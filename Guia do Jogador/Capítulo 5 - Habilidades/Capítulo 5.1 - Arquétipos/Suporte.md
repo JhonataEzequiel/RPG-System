@@ -1,156 +1,157 @@
-
 O Arquétipo do Suporte se dedica apenas a auxiliar seus companheiros.
 
-## Curandeiro (Custo 1)
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|
+|---|---|---|---|
+|Curandeiro|1|3 de Vínculo ou Carisma|-|
+|Alvo Preferencial|1|3 de Vínculo ou Carisma|-|
+|Louçania|1|3 de Carisma|-|
+|Inspiração|1|-|-|
+|Inspiração Melhorada|1|-|"Inspiração" de Custo 1|
+|Movimento Inspirador|2|-|"Inspiração Melhorada" de Custo 1|
+|União|2|3 de Carisma e 2 de Vínculo|-|
+|Insone|2|1 de Vínculo ou Carisma e 3 de Constituição|-|
+|Puro Suporte|2|5 de Vínculo ou Carisma|-|
+|Altruísta|2|6 de Vínculo|-|
+|Armadura Anti-Magia|2|5 de Vínculo ou Carisma|-|
+|Matemático|2|6 de Arcano|-|
+|Saúdem o Rei|3|10 de Carisma e 10 de Vínculo|"Movimento Inspirador" de Custo 2|
+|Rei Oculto|3|5 de Destreza|"Saúdem o Rei" de Custo 3|
+|Arqui-mãe|3|5 de Arcano|"Saúdem o Rei" de Custo 3|
+|Tripulante|3|7 de Carisma|-|
+|Descanso Rápido|3|3 de Vínculo ou Carisma e 8 de Constituição|"Insone" de Custo 2|
+|Vazio|3|8 de Vínculo ou Carisma|-|
+|Numerólogo|3|10 de Arcano|"Matemático" de Custo 2|
+|Vigor Mágico|3|10 de Vínculo ou Carisma|-|
 
-**Requisitos**: 3 de Fé ou Carisma.
+### Curandeiro
 
-Sempre que realizar uma cura a um único alvo, você pode selecionar outro alvo para curá-lo em 1d4 + Fth ou Car gratuitamente. Ao atingir o Nível 10, esse valor aumenta para 1d6 + Fth ou Car. No Nível 16, aumenta para 1d8 + Fth ou Car.
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Vínculo ou Carisma
 
-## Alvo Preferencial (Custo 1)
+- **Curandeiro** (Passiva | Alvo: uma criatura): sempre que curar um único alvo, você pode selecionar outro alvo para curá-lo em Grau 1 sem custo adicional. No Nível 10, essa cura passa a ser de Grau 2, e, no Nível 16, de Grau 3.
 
-**Requisitos**: 3 de Fé ou Carisma.
-**Duração**: 3 Rodadas.
+### Alvo Preferencial
 
-Escolha uma criatura alvo que compartilhe um Descanso Longo com você. Sempre que curá-lo adicione 1d4 de Resistência a qualquer um dos tipos de dano. O limite ao mesmo tempo é de 2d4. Você escolhe o tipo de resistência ao iniciar o Encontro. Você pode refazer a escolha de aliado ao ter um Descanso Longo.
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Vínculo ou Carisma
 
-## Louçania (Custo 1)
+- **Alvo Preferencial** (Passiva | Alvo: um aliado | Duração: 3 Rodadas): você escolhe uma criatura que compartilhe um Descanso Longo com você. Sempre que a curar, você rola Grau 1, e ela recebe o resultado como Resistência a um tipo de dano. Ela pode receber, no total, até duas instâncias dessa Resistência. Você escolhe o tipo de dano ao iniciar o Encontro e pode trocar o aliado escolhido ao ter um Descanso Longo.
 
-**Requisitos**: 3 de Carisma.
-**Custo**: Reação, 4 de Mana.
-**Duração**: 3 Rodadas.
+### Louçania
 
-Ao utilizar uma Magia de Cura em um inimigo, você o força a passar por um Teste de Resistência de Carisma CD 7 + Carisma. Em caso de falha, ele tem a Condição Encantado. O alvo pode repetir o Teste no Início de cada um dos Turnos dele.
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Carisma
 
-## Inspiração (Custo 1)
+- **Louçania** (Ativa | Custo de Ações: Reação | Custo de Mana: 4 PMs | Alvo: um inimigo | Duração: 3 Rodadas | Requisitos de Uso: ter utilizado uma Magia de Cura no alvo): você força o alvo a passar por uma Salvaguarda de Carisma. Em caso de falha, ele tem a Condição Encantado. O alvo pode repetir a Salvaguarda no início de cada um dos Turnos dele.
 
-**Custo**: Uma Ação, 1 de Mana.
-**Duração**: 4 Rodadas.
+### Inspiração
 
-Você tem a capacidade de inspirar seus aliados até 6m de distância, concedendo seu Nível de Carisma como Pontos de Vida Temporários.
+**Custo de PHs**: 1
 
-## Inspiração Melhorada (Custo 1)
+- **Inspiração** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 1 PM | Alcance: Deslocamento | Alvo: seus aliados | Duração: 1 Encontro): você inspira seus aliados, concedendo o seu valor de Carisma como PVs Temporários.
 
-**Requisitos**: Habilidade "Inspiração" de Custo 1.
+### Inspiração Melhorada
 
-Você pode utilizar a Inspiração como um Bônus de Dano ao invés de Pontos de Vida Temporários para todos os seus aliados. Aliados causarão mais dano igual a metade do Bônus de Pontos de Vida Temporários normalmente concedido pela Inspiração. O tipo de dano será de acordo com a Arma de cada um. Se a Arma causar múltiplos tipos, seus aliados escolherão qual aumentará.
+**Custo de PHs**: 1 | **Requisitos de Habilidades**: "Inspiração" de Custo 1
 
-No Nível 8 de Carisma, poderá utilizar Inspiração como uma Ação Bônus, ao invés de uma Ação.
+- **Inspiração Melhorada** (Passiva | Alvo: seus aliados): você pode utilizar a Habilidade "Inspiração" para conceder BD em vez de PVs Temporários a todos os seus aliados. Eles passam a ter um aumento no BD igual à metade do valor de PVs Temporários que seria concedido. O tipo do dano é o da Arma de cada aliado. Se a Arma causar múltiplos tipos de dano, o aliado escolhe qual será aumentado. Apenas Ataques Físicos são afetados.
+- **Inspiração Ágil** (Passiva | Requisitos de Uso: ter 8 ou mais de Carisma): você pode utilizar a Habilidade "Inspiração" como uma Ação Bônus, em vez de uma Ação.
 
-## Movimento Inspirador (Custo 2)
+### Movimento Inspirador
 
-**Requisitos**: Habilidade "Inspiração Melhorada" de Custo 1.
+**Custo de PHs**: 2 | **Requisitos de Habilidades**: "Inspiração Melhorada" de Custo 1
 
-Toda vez que você utilizar Inspiração, adicione os seguintes benefícios:
+Toda vez que você utilizar a Habilidade "Inspiração", os efeitos a seguir são aplicados.
 
-- Você ignora Terreno Difícil, e seus aliados tem mais 1.5m de Deslocamento em Terreno Difícil.
-- Você adiciona o seu Modificador de Carisma à sua CA até o início do seu próximo Turno.
-- Escolha um aliado para receber uma Ação extra no próximo Turno dele. Você só pode utilizar essa característica uma vez por Encontro.
+- **Passos Inspirados** (Passiva | Alvo: você e seus aliados | Duração: 1 Encontro): você ignora Terreno Difícil, e seus aliados têm +1,5 metro de Deslocamento em Terreno Difícil.
+- **Postura Inspirada** (Passiva | Alvo: você | Duração: até o início do seu próximo Turno): você adiciona o seu Modificador de Carisma à sua CA.
+- **Ação Inspirada** (Passiva | Alvo: um aliado | Limite de Usos: uma vez por Encontro): você escolhe um aliado para receber uma Ação extra no próximo Turno dele.
 
-## União (Custo 2)
+### União
 
-**Requisitos**: 3 de Carisma, 2 de Fé.
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Carisma e 2 de Vínculo
 
-Quando um aliado utilizar uma Habilidade que adiciona um efeito positivo em alguém, como curá-lo ou aumentar o Deslocamento de uma criatura alvo, você pode duplicar esse efeito com uma Ação Livre. A Habilidade será utilizada duas vezes. Se a Habilidade pede, por exemplo, para escolher uma criatura alvo, seu aliado poderá escolher duas criaturas, ou utilizar o dobro do efeito em uma só.
+- **União** (Ativa | Custo de Ações: Ação Livre | Alvo: um aliado | Limite de Usos: uma vez por Descanso Longo | Requisitos de Uso: um aliado ter utilizado uma Habilidade que conceda um efeito positivo a alguém): quando um aliado utilizar uma Habilidade que adicione um efeito positivo a alguém, como curá-lo ou aumentar o Deslocamento de uma criatura alvo, você pode duplicar esse efeito. A Habilidade é utilizada duas vezes. Se ela pedir, por exemplo, para escolher uma criatura alvo, seu aliado pode escolher duas criaturas ou aplicar o dobro do efeito em uma só.
 
-Você pode fazer isso uma vez por Descanso Longo. A Habilidade usada não pode ser uma Passiva.
+### Insone
 
-## Insone (Custo 2)
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 1 de Vínculo ou Carisma e 3 de Constituição
 
-**Requisitos**: 1 de Carisma ou Fé, 3 de Constituição.
-**Duração**: Até o próximo Descanso Curto ou Longo.
+- **Insone** (Passiva): você não dorme mais ao ter um Descanso, mas ainda se recupera normalmente apenas meditando. Você se torna Imune à Condição Incapacitado, exceto quando ela for causada pela Condição Morrendo.
+- **Sonhar Acordado** (Ativa | Custo de Mana: 10 PMs | Alvo: você e até duas criaturas | Duração: até o próximo Descanso, Curto ou Longo | Requisitos de Uso: estar tendo um Descanso Longo): você fecha os olhos e imagina cenários que normalmente só apareceriam em sonhos. Fazendo isso, você adquire uma força intrínseca contra fontes de Dano Psíquico e de controle mental. Você pode compartilhar esse conhecimento com até duas outras criaturas, contando o sonho que teve. Você e as criaturas escolhidas têm +10 de Resistência a Dano Psíquico e Imunidade à Condição Incapacitado, exceto quando ela for causada pela Condição Morrendo.
 
-Você não mais dorme quando tem um Descanso qualquer, mas ainda se recupera normalmente apenas meditando. Você se torna Imune à Condição Inconsciente. Além disso, você pode gastar 10 de Mana quando estiver tendo um Descanso Longo para sonhar acordado. Você fecha seus olhos e imagina cenários que normalmente só apareceriam em sonhos. Fazendo isso, você agora possui uma força intrínseca contra fontes de Dano Psíquico e de controle mental. Você pode compartilhar esse seu conhecimento com mais 2 outras criaturas, contando o sonho que teve. Ao fazer isso, tanto você quanto as criaturas alvo terão 10 de Resistência a Dano Psíquico, e serão imunes a Condição Inconsciente. Você recupera 3 de Mana para cada criatura escolhida.
+### Puro Suporte
 
-## Puro Suporte (Custo 2)
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 5 de Vínculo ou Carisma
 
-**Requisitos**: 5 de Carisma ou Fé.
+- **Puro Suporte** (Passiva | Requisitos de Uso: não estar lutando sozinho): sempre que estiver em um Encontro com pelo menos um aliado, você não pode causar dano algum. Você ainda pode utilizar quaisquer meios de causar dano, mas o dano é completamente negado. Em troca, você dobra permanentemente o valor do seu Atributo Carisma ou Vínculo, à sua escolha, e cura um adicional de Grau 5 todas as vezes que curar alguém ou a si mesmo. Caso esteja lutando a sós, a Habilidade é desativada completamente, assim como todos os seus efeitos.
 
-Sempre que estiver em um Encontro e tiver pelo menos uma criatura aliada consigo, você não poderá causar dano algum. Em troca, você dobra permanentemente o valor do seu Atributo de Carisma ou Fé, à sua escolha, e também cura 2d8 a mais todas as vezes que curar alguém ou a si mesmo. 
+### Altruísta
 
-Você ainda poderá se utilizar de quaisquer meios de causar dano, mas o dano será completamente negado. A exceção é se você estiver lutando a sós. Neste caso, essa Habilidade é desativada completamente, assim como todos os seus efeitos.
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 6 de Vínculo
 
-## Altruísta (Custo 2)
+- **Altruísta** (Passiva | Duração: 1 Encontro): sempre que curar um aliado com uma Magia de Cura, você adiciona +1 na sua CA. Sempre que curar um inimigo, você adiciona +2. O máximo de CA adicional concedida por esta Habilidade é +3. Uma Magia que cura múltiplos alvos ao mesmo tempo conta apenas uma vez, e esta Habilidade não tem efeito quando você cura a si mesmo.
 
-**Requisitos**: 6 de Fé.
-**Duração**: 1 Encontro.
+### Armadura Anti-Magia
 
-Sempre que curar um aliado com Magias de Cura, adicione 1 ponto na sua CA. Sempre que curar um inimigo, adicione +2. O máximo de CA adicional é 3 pontos. Uma Magia que cura múltiplos alvos ao mesmo tempo conta apenas uma vez, e essa Habilidade não tem efeito quando você cura a si mesmo.
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 5 de Vínculo ou Carisma
 
-## Armadura Anti-Magia (Custo 2)
+- **Armadura Anti-Magia** (Passiva | Alvo: um aliado | Duração: enquanto o bônus temporário durar): sempre que você conceder temporariamente um bônus na CA ou PVs Temporários a um aliado, ele recebe Resistência a um tipo de Dano Mágico, à sua escolha, igual à metade do seu Nível. Esta Habilidade só tem efeito até duas vezes por alvo.
 
-**Requisitos**: 5 de Carisma ou Fé.
-**Duração**: Enquanto o bônus temporário durar.
+### Matemático
 
-Sempre que você conceder bônus na CA temporariamente a um aliado, ou Pontos de Vida Temporários, o alvo recebe Resistência a um tipo de Dano Mágico igual a metade do seu Nível, à sua escolha. Essa Habilidade só tem efeito até 2 vezes.
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 6 de Arcano
 
-## Matemático (Custo 2)
+- **Matemático** (Ativa | Custo de Ações: Uma Ação | Alvo: até quatro criaturas | Limite de Usos: uma vez por dia | Requisitos de Uso: estar em um Encontro): você analisa a situação atual do Encontro e rola 1d100. Caso tire um número primo, você descobre as Resistências, Fraquezas, Imunidades e a CA de até quatro alvos à sua escolha. O uso não é gasto caso você não tire um número primo.
 
-**Requisitos**: 6 de Inteligência.
-**Custo**: Uma Ação.
+### Saúdem o Rei
 
-Uma vez ao dia você pode analisar a situação atual de um Encontro. Role 1d100. Caso você tire um número primo, você descobrirá as Resistências, Vulnerabilidades, Invulnerabilidades, e a CA de até 4 alvos à sua escolha. Você não gasta essa Habilidade se você não tirar um número primo no d100.
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Carisma e 10 de Vínculo | **Requisitos de Habilidades**: "Movimento Inspirador" de Custo 2
 
-## Saúdem o Rei (Custo 3)
+Você é visto como líder por aqueles ao seu redor. Cativar os corações dos seus aliados e do seu povo é uma tarefa inata para você. Multidões o seguem e obedecem às suas ordens, e creem que você foi enviado por uma divindade para liderá-las, ou por uma força maior do que elas mesmas.
 
-**Requisitos**: Habilidade "Movimento Inspirador" de Custo 2. 10 de Carisma e 10 de Fé.
+- **Saúdem o Rei** (Passiva | Limite de Usos: uma vez por Descanso Longo): você pode ser bem-sucedido em um Teste de Carisma no qual tenha falhado.
+- **Monarca** (Passiva): ao entrar em combate, você ativa automaticamente a sua Inspiração, sem gastar Ações nem PMs.
+- **Pontífice** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 20 PMs | Alcance: Deslocamento | Alvo: seus aliados e mortos-vivos | Duração: 1 Encontro): você cria uma aura curativa ao seu redor. Ao final do Turno de cada criatura, caso ela o termine na aura, ela é afetada. Aliados no alcance são curados em Grau 6 + Vin de PVs. Mortos-vivos a até 18 metros de você recebem Grau 10 + Vin de Dano Luminoso. As curas concedidas por esta Habilidade contam como instância de cura para a Condição Morrendo.
 
-Você será visto como líder por aqueles ao seu redor. Cativar os corações dos seus aliados e de seu povo será uma tarefa inata para você. Multidões te seguirão e obedecerão suas ordens, e crerão que você foi enviado por uma divindade para liderá-los, ou por uma força maior do que eles mesmos. Uma vez por Descanso Longo, pode escolher ser bem sucedido num Teste que utilize seu Atributo de Carisma, se falhar em um.
+### Rei Oculto
 
-**Monarca** (Passiva): Ao entrar em combate você automaticamente ativa sua Inspiração com uma Ação Livre. Para ativá-la novamente quando a duração acabar é necessário gastar a Ação Bônus, como dito na Inspiração Melhorada.
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 5 de Destreza | **Requisitos de Habilidades**: "Saúdem o Rei" de Custo 3
 
-**Pontífice** (Três Ações, 7 de Mana): Põe uma aura curativa ao seu redor. Essa aura recupera 2d6 + Fth de Vida de todos os aliados no alcance de seu Deslocamento ao final do seu Turno. Além disso, se mortos vivos estiverem até 18m de você, eles recebem 4d6 + Fth de Dano Radiante. Aliados Nocauteados já começam com um acerto nas Salvaguardas para se estabilizarem, desde que estejam no alcance. Dura um Encontro.
+- **Rei Oculto** (Passiva | Alcance: Deslocamento | Requisitos de Uso: haver um aliado no alcance): você é bem-sucedido em Testes de Furtividade.
 
-## Rei Oculto (Custo 3)
+### Arqui-mãe
 
-**Requisitos**: Habilidade "Saúdem o Rei" de Custo 3. 10 de Destreza.
-**Alcance**: Deslocamento.
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 5 de Arcano | **Requisitos de Habilidades**: "Saúdem o Rei" de Custo 3
 
-Sempre que houver um aliado dentro do alcance desta Habilidade, você será bem sucedido em Testes de Furtividade, e não sairá do estado de Furtividade quando realizar outras Ações, como Atacar ou falar. 
+- **Arqui-mãe** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 25 PMs | Alcance: Deslocamento | Alvo: seus aliados | Duração: 1 Encontro): você emana uma aura abençoada ao seu redor. Pela duração, todos os seus aliados no alcance utilizam o valor do Atributo, em vez do Modificador, em qualquer Teste que fizerem. Além disso, você concede a todos os seus aliados, menos a você mesmo, PVs Temporários iguais aos seus PVs Atuais. Esta Habilidade ignora a ordem de Iniciativa, caso você opte por utilizá-la no início da Rodada.
 
-Uma vez ao dia, você pode escolher um aliado no alcance para conceder-lhe seu bônus da Perícia de Furtividade em qualquer Teste que ele for fazer.
+### Tripulante
 
-## Arqui-mãe (Custo 3)
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 7 de Carisma
 
-**Requisitos**: Habilidade "Saúdem o Rei" de Custo 3. 10 de Inteligência.
-**Custo**: Três Ações, 4 de Mana.
-**Alcance**: Deslocamento.
-**Duração**: 5 Rodadas.
+Você e seus companheiros de grupo aprofundaram seus laços de equipe, fazendo com que certas ações em conjunto sejam possíveis.
 
-Você emana uma aura abençoada ao seu redor. Todos os seus aliados no alcance da Habilidade utilizarão o Atributo ao invés do Modificador em qualquer Teste que fizerem na duração desta Habilidade. Além disso, concede uma quantidade igual aos seus Pontos de Vida Atuais como Pontos de Vida Temporários a todos os seus aliados, menos a você mesmo.
+- **Ajuda de Amigo** (Ativa | Custo de Ações: Reação | Custo de Mana: 1 PM | Alcance: Deslocamento | Alvo: um aliado): você ajuda o alvo a realizar outra Ação, concedendo a ele o seu Modificador de Carisma como bônus para realizá-la. Por exemplo, se o seu aliado for rolar um Teste para acertar um inimigo em um Ataque, você adiciona o seu Modificador de Carisma à rolagem.
+- **Auxílio Garantido** (Ativa | Custo de Ações: Duas Ações | Alcance: Deslocamento | Alvo: uma criatura | Limite de Usos: três vezes por Descanso Longo): você concede Vantagem ao alvo em um Teste qualquer que ele for fazer.
 
-Essa Habilidade ignora a ordem de Iniciativa, se você optar por utilizá-la no início da Rodada.
+### Descanso Rápido
 
-## Tripulante (Custo 3)
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 3 de Vínculo ou Carisma e 8 de Constituição | **Requisitos de Habilidades**: "Insone" de Custo 2
 
-**Requisitos**: 7 de Carisma.
+- **Descanso Rápido** (Passiva): seus Descansos passam a curar o dobro de PVs e a restaurar o dobro de PMs.
 
-**Ajuda de Amigo** (Uma Ação, 1 de Mana): Você e seus companheiros de grupo aprofundaram seus laços de equipe, fazendo com que certas ações em conjunto sejam possíveis. Você pode ajudar um alvo a realizar alguma outra Ação. Você concede a ele, como bônus, seu Modificador de Carisma para realizar a Ação. Por exemplo, se seu aliado desejar rolar um Teste para acertar um inimigo num ataque, adicione seu Modificador de Carisma à rolagem. O seu aliado deve estar no alcance do seu Deslocamento.
+### Vazio
 
-**Auxílio Garantido** (Duas Ações): Você pode, uma vez por Descanso Longo, conceder Vantagem Dupla em qualquer Teste que uma criatura alvo que esteja no alcance do seu Deslocamento.
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 8 de Vínculo ou Carisma
 
-## Descanso Rápido (Custo 3)
+- **Vazio** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 25 PMs | Alcance: 36 metros | Alvo: até quatro criaturas | Duração: 1 Encontro): você entra em um estado de vazio mental, ficando Incapacitado até o início do seu próximo Turno. Nesse momento, você deixa de estar Incapacitado e escolhe até quatro criaturas no alcance. Pela duração, elas são consideradas Proficientes em tudo em que se pode ser Proficiente, como Magias, Armaduras, Armas, Perícias e Salvaguardas.
 
-**Requisitos**: Habilidade de Suporte "Insone" de Custo 2. 3 de Fé ou Carisma, 8 de Constituição.
+### Numerólogo
 
-Você consegue ter um Descanso Curto em 30 minutos ao invés de 1 hora, e um Descanso Longo em 4 horas ao invés de 8 horas. Você pode escolher um alvo a mais para a Habilidade Insone, mas não recuperará Mana por ele.
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Arcano | **Requisitos de Habilidades**: "Matemático" de Custo 2
 
-## Vazio (Custo 3)
+- **Numerólogo** (Passiva | Requisitos de Uso: ter tirado um número primo com a Habilidade "Matemático"): você descobre também os PVs e PMs Máximos, Atuais e Temporários dos alvos, assim como os valores dos Atributos deles.
 
-**Requisitos**: 8 de Carisma ou Fé.
-**Alcance**: 36m.
+### Vigor Mágico
 
-Você entra em um estado de vazio mental, ficando Incapacitado. No início do seu próximo Turno, você escolhe até 4 criaturas alvo no alcance. Os alvos agora podem utilizar Artes de Batalha sem gastar Mana, e sem serem Proficientes com o tipo de Arma em questão. Você também se liberta de ser Incapacitado no início do seu próximo Turno.
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Vínculo ou Carisma
 
-## Numerólogo (Custo 3)
-
-**Requisitos**: Habilidade "Matemático" de Custo 2. 10 de Inteligência.
-
-Você ganha efeitos adicionais ao conseguir um número primo através da Habilidade Matemático. Você agora sabe os Pontos de Vida e Mana Máximos, Atuais, e Temporários dos alvos. Além disso, você tem acesso aos Atributos das criaturas alvo, sabendo seus valores.
-
-## Vigor Mágico (Custo 3)
-
-**Requisitos**: 10 de Fé ou Carisma.
-**Custo**: Reação.
-
-Sempre que usar uma Magia de Cura em um aliado, e essa magia custar menos que três Ações, você pode escolher conjurá-la com uma Ação a mais e conceder uma Ação adicional ao aliado. Ele deve utilizar essa Ação imediatamente após você, e não poderá causar dano com ela. Você pode usar essa Habilidade um total de vezes igual ao seu Bônus de Proficiência.
+- **Vigor Mágico** (Passiva | Alvo: um aliado | Limite de Usos: uma quantidade de vezes igual ao seu Modificador de Vínculo ou Carisma por Descanso Longo | Requisitos de Uso: ter utilizado uma Magia de Cura em um aliado, e essa Magia custar menos de três Ações): você pode escolher conjurar a Magia com uma Ação a mais e conceder uma Ação adicional ao aliado. Ele deve utilizar essa Ação imediatamente após você, ignorando a ordem de Iniciativa, e não pode causar dano com ela.
