@@ -1,15 +1,15 @@
 O Arquétipo do Especialista contém Habilidades características daqueles que decidem melhorar uma quantidade limitada de Atributos.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Divergente|1|5 de Sabedoria|-|-|
-|Arte Nobre|1|10 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo ou Carisma|-|estar no Nível 14; não ter outro Atributo com valor 10|
-|Armamento Único|1|-|-|-|
-|Minhas Regras|2|-|-|-|
-|Esperteza|2|-|-|-|
-|Polivalente|3|10 de Sabedoria|"Divergente" de Custo 1|-|
-|Impulso Inicial|3|10 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo ou Carisma|-|-|
-|Adaptação|3|10 de Sabedoria e 10 de Constituição|"Divergente" de Custo 1|-|
+| Habilidade      | Custo de PHs | Requisitos de Atributos                                                    | Requisitos de Habilidades | Outros Requisitos                                      |
+| --------------- | ------------ | -------------------------------------------------------------------------- | ------------------------- | ------------------------------------------------------ |
+| Divergente      | 1            | 5 de Sabedoria                                                             | -                         | -                                                      |
+| Arte Nobre      | 1            | 10 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo ou Carisma | -                         | estar no Nível 14; não ter outro Atributo com valor 10 |
+| Armamento Único | 1            | -                                                                          | -                         | -                                                      |
+| Minhas Regras   | 2            | -                                                                          | -                         | estar no Nível 10 ou superior                          |
+| Esperteza       | 2            | -                                                                          | -                         | -                                                      |
+| Polivalente     | 3            | 10 de Sabedoria                                                            | "Divergente" de Custo 1   | -                                                      |
+| Impulso Inicial | 3            | 10 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo ou Carisma | -                         | -                                                      |
+| Adaptação       | 3            | 10 de Sabedoria e 10 de Constituição                                       | "Divergente" de Custo 1   | -                                                      |
 
 ### Divergente
 
@@ -36,7 +36,7 @@ Conhecer a si mesmo é tão importante quanto conhecer o seu oponente.
 
 ### Minhas Regras
 
-**Custo de PHs**: 2
+**Custo de PHs**: 2 | **Outros Requisitos**: estar no Nível 10 ou superior.
 
 - **Minhas Regras** (Passiva): você ignora o LA e quaisquer outros tetos de valor de Atributo.
 

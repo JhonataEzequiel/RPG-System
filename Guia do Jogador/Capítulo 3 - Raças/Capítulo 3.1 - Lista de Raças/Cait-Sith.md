@@ -21,4 +21,4 @@ Tudo é feito de energia, em um grau maior ou menor. Quando um corpo qualquer so
 
 #### Garras Felinas
 
-- **Garras Felinas** (Passiva): você pode escolher causar Dano Cortante, em vez de Dano de Impacto, com cada Ataque Desarmado.
+- **Garras Felinas** (Passiva): você possui a Habilidade de Pugilista (Batedor) "Mãos Versáteis" de custo 1.

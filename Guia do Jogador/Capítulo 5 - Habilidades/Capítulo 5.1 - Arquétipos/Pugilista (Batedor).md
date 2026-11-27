@@ -1,19 +1,19 @@
 O Arquétipo do Pugilista Batedor contém Habilidades relacionadas à luta desarmada, especialmente direcionadas a golpes físicos diretos.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Força Natural|1|2 de Força ou Destreza|-|ser Proficiente em Ataques Desarmados|
-|Pontos de Pressão|1|3 de Força ou Destreza|"Força Natural" de Custo 1|-|
-|Mãos Cortantes|1|-|-|-|
-|Contra-Ataque em Cruz|1|3 de Força ou Destreza|-|-|
-|Gatilho Contínuo|1|5 de Força ou Destreza|-|-|
-|Resina Corporal|2|-|-|-|
-|Corte Ilusório|3|-|"Mãos Cortantes" de Custo 1|-|
-|Cérebro do Demônio|3|10 de Sabedoria|-|-|
-|Costas do Demônio|3|10 de Constituição|-|-|
-|Mandíbula do Demônio|3|10 de Força|-|-|
-|Assassino Instantâneo do Inferno|3|-|"Cérebro do Demônio" de Custo 3, "Costas do Demônio" de Custo 3, "Mandíbula do Demônio" de Custo 3|-|
-|Poder Absurdo|3|10 de Força|-|-|
+| Habilidade                       | Custo de PHs | Requisitos de Atributos | Requisitos de Habilidades                                                                          | Outros Requisitos                     |
+| -------------------------------- | ------------ | ----------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------- |
+| Força Natural                    | 1            | 2 de Força ou Destreza  | -                                                                                                  | ser Proficiente em Ataques Desarmados |
+| Pontos de Pressão                | 1            | 3 de Força ou Destreza  | "Força Natural" de Custo 1                                                                         | -                                     |
+| Mãos Versáteis                   | 1            | -                       | -                                                                                                  | -                                     |
+| Contra-Ataque em Cruz            | 1            | 3 de Força ou Destreza  | -                                                                                                  | -                                     |
+| Gatilho Contínuo                 | 1            | 5 de Força ou Destreza  | -                                                                                                  | -                                     |
+| Resina Corporal                  | 2            | -                       | -                                                                                                  | -                                     |
+| Corte Ilusório                   | 3            | -                       | "Mãos Cortantes" de Custo 1                                                                        | -                                     |
+| Cérebro do Demônio               | 3            | 10 de Sabedoria         | -                                                                                                  | -                                     |
+| Costas do Demônio                | 3            | 10 de Constituição      | -                                                                                                  | -                                     |
+| Mandíbula do Demônio             | 3            | 10 de Força             | -                                                                                                  | -                                     |
+| Assassino Instantâneo do Inferno | 3            | -                       | "Cérebro do Demônio" de Custo 3, "Costas do Demônio" de Custo 3, "Mandíbula do Demônio" de Custo 3 | -                                     |
+| Poder Absurdo                    | 3            | 10 de Força             | -                                                                                                  | -                                     |
 
 ### Força Natural
 
@@ -46,11 +46,11 @@ As Escalas dos Ataques Desarmados concedem os mesmos bônus das Escalas de Armas
 |Segundo|Você causa o dano de um Ataque Desarmado, e o alvo tem -3 no BA de Salvaguardas até o fim do Encontro. Este efeito substitui o efeito negativo em Salvaguardas do primeiro Teste.|
 |Terceiro|Você causa o dano de um Ataque Desarmado, e o alvo fica Atordoado por 3 Rodadas, além de ter -5 no BA de Salvaguardas até o fim do Encontro. Este efeito substitui o efeito negativo em Salvaguardas dos dois primeiros Testes.|
 
-### Mãos Cortantes
+### Mãos Versáteis
 
 **Custo de PHs**: 1
 
-- **Mãos Cortantes** (Passiva): você domina uma técnica que o torna capaz de desferir golpes velozes, cortando o seu oponente. Seus Ataques Desarmados podem causar Dano Cortante, caso você deseje.
+- **Mãos Cortantes** (Passiva): você domina uma técnica que o torna capaz de desferir golpes velozes, cortando o seu oponente ou o perfurando. Seus Ataques Desarmados podem causar Dano Cortante ou Perfurante, caso você deseje.
 
 ### Contra-Ataque em Cruz
 

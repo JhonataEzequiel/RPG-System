@@ -1,72 +1,70 @@
+O Arquétipo do Pugilista Monge contém Habilidades relacionadas à luta desarmada, especialmente direcionadas à manipulação da energia vital (Ki).
 
-O Arquétipo do Pugilista Monge contém Habilidades relacionadas a luta desarmada, especialmente direcionadas a manipulação da energia vital (Ki).
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|
+|---|---|---|---|
+|Ki|1|1 de Sabedoria|-|
+|Selamento|1|3 de Sabedoria|"Ki" de Custo 1|
+|Fluxo do Rio|1|5 de Destreza|"Ki" de Custo 1|
+|Canalizar Energia|2|-|"Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo Pugilista (Batedor)|
+|Explosão de Ki|2|2 de Sabedoria|"Ki" de Custo 1|
+|Punho do Sol|2|3 de Sabedoria|"Ki" de Custo 1|
+|Fusão|3|3 de Destreza e 1 de Sabedoria|"Ki" de Custo 1|
 
-## Ki (Custo 1)
+### Ki
 
-**Requisitos**: 1 de Sabedoria.
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 1 de Sabedoria
 
-Você sente e aprende a ter um controle básico sobre a energia vital do seu corpo. Com isso, seus Ataques Desarmados são fortalecidos. Adicione seu Modificador de Sabedoria apenas para acertar Ataques Desarmados. Você também pode escolher que seus Ataques Desarmados causem Dano Radiante com uma Ação Livre ao invés de usar seu Modificador de Sabedoria nos Ataques. A escolha é feita no início de cada Encontro, ignorando a ordem de Iniciativa.
+- **Ki** (Passiva | Limite de Usos: três vezes por Descanso Curto): você sente e aprende a ter um controle básico sobre a energia vital do seu corpo. Você pode adicionar o seu Modificador de Sabedoria ao BA de uma Salvaguarda que for realizar.
 
-## Selamento (Custo 1)
+### Selamento
 
-**Requisitos**: Habilidade "Ki" de Custo 1. 3 de Sabedoria.
-**Custo**: 3 de Mana.
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Sabedoria | **Requisitos de Habilidades**: "Ki" de Custo 1
 
-O próximo Ataque Desarmado que acertar o seu alvo fará com que o mesmo também precise passar por um Teste de Resistência de Força CD 8 + Sabedoria. Em caso de falha, ele fica Paralisado até sofrer dano de qualquer fonte.
+- **Selamento** (Ativa | Custo de Ações: Reação | Custo de Mana: 1 PM | Alvo: uma criatura | Duração: até o alvo sofrer dano de qualquer fonte | Requisitos de Uso: ter acertado um Ataque Desarmado no alvo): você força o alvo a passar por uma Salvaguarda de Sabedoria. Em caso de falha, ele tem a Condição Atordoado pela duração.
 
-## Descanso Mental e Corporal (Custo 1)
+### Fluxo do Rio
 
-**Requisitos**: Habilidade "Ki" de Custo 1.
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 5 de Destreza | **Requisitos de Habilidades**: "Ki" de Custo 1
 
-No seu primeiro Encontro após ter um Descanso Longo, adicione +3 em Sabedoria e em Constituição. Esse bônus diminui em 1 ponto no início de cada um dos seus Turnos após o primeiro, até chegar em 0.
+- **Fluxo do Rio** (Ativa | Custo de Ações: Ação Bônus | Custo de Mana: 2 PMs | Alvo: uma criatura | Duração: 2 Rodadas): o seu próximo Ataque Desarmado manipula o Ki do alvo, tornando-o mais condutor, caso você o acerte. Pela duração, toda instância de Dano Ígneo ou de Dano Elétrico que o alvo receber, de qualquer fonte, causa um adicional de Grau 5 de dano do mesmo tipo.
 
-## Fluxo do Rio (Custo 1)
+### Canalizar Energia
 
-**Requisitos**: Habilidade "Ki" de Custo 1. 5 de Destreza.
-**Custo**: Ação Bônus, 1 de Mana.
+**Custo de PHs**: 2 | **Requisitos de Habilidades**: "Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo Pugilista (Batedor)
 
-Seu próximo Ataque Desarmado em um alvo o fará estar sob os mesmos efeitos que estaria caso estivesse Encharcado. Você transmuta seu Ki em energia elemental para fazer isso possível.
+- **Canalizar Energia** (Ativa | Custo de Ações: Ação Livre | Alvo: você | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso Longo | Requisitos de Uso: estar no início do seu primeiro Turno em um Encontro): você escolhe o tipo do dano causado pelo BD adicional das Escalas dos seus Ataques Desarmados. Você pode escolher entre o tipo que ele já causaria naturalmente ou um dos tipos de Dano Mágico, com exceção de Dano Sanguíneo.
 
-## Explosão de Ki (Custo 2)
+### Explosão de Ki
 
-**Requisitos**: Habilidade "Ki" de Custo 1. 2 de Sabedoria.
-**Alcance**: 15m.
-**Custo**: Uma Ação.
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 2 de Sabedoria | **Requisitos de Habilidades**: "Ki" de Custo 1
 
-Você concentra parte de sua energia vital e a dispara em um Ataque a Distância. O dano é igual ao do seu Ataque Desarmado. O alcance pode ser aumentado ao gastar Pontos de Mana. Cada ponto gasto equivale a 6m de alcance adicional.
+- **Explosão de Ki** (Ativa | Custo de Ações: Uma Ação | Alcance: Deslocamento | Alvo: uma criatura): você concentra parte da sua energia vital e a dispara em um Ataque à Distância feito de Ki, que causa o dano de um Ataque Desarmado.
+    - **Aprimoramento** (Custo de Mana adicional: quantidade à sua escolha de PMs): cada PM gasto aumenta o alcance em 3 metros.
 
-## Punho do Sol (Custo 2)
+### Punho do Sol
 
-**Requisitos**: Habilidade "Ki" de Custo 1. 3 de Sabedoria.
-**Custo**: Três Ações.
-**Duração**: 3 Rodadas.
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Sabedoria | **Requisitos de Habilidades**: "Ki" de Custo 1
 
-Você concentra seu Ki na palma das mãos, fecha os olhos, e solta uma luz cegante que tem um efeito semelhante a olhar diretamente para o sol. Todos os inimigos dentro de um cone de 9m à sua frente que falharem num Teste de Resistência de Constituição CD 13 + Sab ficarão Cegos pela duração. Caso sejam bem sucedidos, terão -1 para acertar Ataques.
+- **Punho do Sol** (Ativa | Custo de Ações: Duas Ações | Alvo: inimigos em um Cone de 9 metros | Duração: 3 Rodadas): você concentra o seu Ki nas palmas das mãos, fecha os olhos e solta uma luz cegante, com um efeito semelhante ao de olhar diretamente para o sol. Os alvos precisam passar por uma Salvaguarda de Constituição. Em caso de falha, eles têm a Condição Debilitado (visão) e a Condição Atordoado pela duração. Em caso de sucesso, eles têm -1 no BA de Ataques pela duração.
 
-## Fusão (Custo 3)
+### Fusão
 
-**Requisitos**: Habilidade "Ki" de Custo 1. 3 de Destreza, 1 de Sabedoria.
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 3 de Destreza e 1 de Sabedoria | **Requisitos de Habilidades**: "Ki" de Custo 1
 
-Caso você e um outro aliado possuam essa Habilidade, os dois poderão unir seus corpos e multiplicar suas forças, criando uma nova pessoa que herdará características suas e de seu aliado.
+Caso você e um aliado possuam esta Habilidade, vocês podem unir seus corpos e multiplicar suas forças, criando uma nova pessoa que herda características suas e de seu aliado. Vocês devem decidir em conjunto o que fazer em cada uma das vezes que puderem agir.
 
-**Gestos de Equilíbrio**: Escolham um gesto que você e seu aliado farão. Este gesto terá uma condição de falha, como caso um dos dois erre o ângulo, os movimentos, ou caso os dois fiquem dessincronizados em algum momento. Os dois terão que passar por um Teste de Resistência de Destreza CD 16 para se fundir. O único bônus permitido nessa Salvaguarda é o Modificador de Destreza. Caso falhem, a fusão ainda ocorrerá, mas será considerada um completo fracasso. Em caso de sucesso, os Atributos de ambos aumentarão, e também ganharão outros bônus.
-
-**Fundir** (Duas Ações): A duração da fusão será idêntica em caso de sucesso ou fracasso, sendo de 1 Encontro. 
-
-Em caso de fracasso na fusão, as seguintes coisas acontecerão com o personagem resultante:
-- O Deslocamento será de 3m.
-- A CA será de 3.
-- Os Atributos resultantes serão os mais baixos de cada um, com -5 em cada. Ou seja, se alguém tiver 10 de Força e outro tiver 5, a Força será 0.
-- A aparência resultante será uma fraca e patética, e fica a critério do mestre. Ela deve unir características de ambos os personagens originais.
-
-Em caso de sucesso, as seguintes coisas acontecerão com o personagem resultante:
-- O Deslocamento dos dois será somado.
-- A CA dos dois será somada.
-- Os Atributos resultantes serão os mais altos de cada um, dobrados. Ou seja, caso alguém tenha 10 de Força e outro tenha 5, a Força será 20.
-- Imunidade a qualquer Condição Negativa.
-- A aparência resultante ressaltará os pontos positivos de cada um dos personagens que se fundiram, ficando a critério do mestre.
-- Terá duas Ações Bônus e seis Ações normais no Turno, além de duas Reações na Rodada.
-- Terá todas as Habilidades e Magias de ambos os personagens, além das Habilidades de Raça de cada um.
-- Os Pontos de Vida e Mana Atuais serão somados.
-
-Você e seu aliado deverão decidir em conjunto o que vão fazer em cada uma das vezes que puderem realizar algo.
+- **Fundir** (Ativa | Custo de Ações: Duas Ações | Alvo: você e um aliado que possua esta Habilidade | Duração: 30 minutos, ou 3 Encontros caso eles ocorram com um intervalo inferior a 5 minutos entre cada um): vocês escolhem um Gesto de Equilíbrio para realizar juntos. Esse gesto tem uma condição de falha, como um dos dois errar o ângulo ou os movimentos, ou os dois ficarem dessincronizados em algum momento. Para se fundirem, vocês precisam passar em um Teste de Destreza de CD 16, usando apenas o Modificador de Destreza no BA. Em caso de falha, a Fusão ainda ocorre, mas é considerada um fracasso completo. A duração é a mesma em caso de sucesso ou de fracasso.
+- **Fusão Fracassada** (Passiva | Alvo: o personagem resultante | Requisitos de Uso: a Fusão ter fracassado): o personagem resultante tem as seguintes características:
+    - O Deslocamento é de 3 metros.
+    - A CA é a menor entre as dos dois, menos 10.
+    - Cada Atributo é igual ao menor valor entre os dois, com -5. Por exemplo, se um de vocês tiver 10 de Força e o outro tiver 5, a Força resultante é 0.
+    - A aparência é fraca e patética, e fica a critério do Mestre. Ela deve unir características de ambos os personagens originais.
+- **Fusão Bem-Sucedida** (Passiva | Alvo: o personagem resultante | Requisitos de Uso: a Fusão ter sido bem-sucedida): o personagem resultante tem as seguintes características:
+    - O Deslocamento é a soma dos Deslocamentos dos dois.
+    - A CA é a soma das CAs dos dois.
+    - Cada Atributo é igual ao maior valor entre os dois, dobrado. Por exemplo, se um de vocês tiver 10 de Força e o outro tiver 5, a Força resultante é 20. Caso ambos tenham valores negativos em um mesmo Atributo, ele é 0.
+    - É Imune a qualquer Condição Negativa.
+    - Tem duas Ações Bônus e seis Ações no Turno, além de duas Reações na Rodada.
+    - Tem todas as Habilidades e Magias de ambos, além das Habilidades de Raça de cada um.
+    - Os PVs Atuais e os PVs Máximos são somados, assim como os PMs Atuais e os PMs Máximos, aumentando o limite máximo.
+    - A aparência ressalta os pontos positivos de cada um dos personagens que se fundiram e fica a critério do Mestre.
