@@ -49,7 +49,7 @@ Além dos requisitos e da categoria, cada Magia terá propriedades distintas que
 
 - **Custo de Mana**: a quantidade de PMs necessária para conjurar a Magia. Esse é o custo base dela (veja "Metamagia", mais à frente).
 - **Duração**: varia entre instantânea, 1 Rodada, 2 Rodadas, 3 Rodadas, 4 Rodadas, 1 Encontro ou uma quantidade específica de minutos ou horas.
-- **Alcance**: varia entre Toque ou uma quantidade de metros múltipla de 1,5.
+- **Alcance**: varia entre Toque ou uma quantidade de metros múltipla de 1,5. Sempre que o Alcance for Toque, você pode escolher ser o alvo.
 - **Alvos**: define quantas criaturas a Magia afeta e de que maneira. Existem três possibilidades:
     - **Alvo Único**: a Magia afeta uma única criatura.
     - **Área de Efeito**: a Magia afeta todas as criaturas dentro de uma Área, como em uma explosão. O formato e o tamanho da Área seguem as regras do Capítulo 1.6 - Combate.
@@ -62,13 +62,13 @@ Além dos requisitos e da categoria, cada Magia terá propriedades distintas que
 
 Além das Varinhas e dos Cajados disponíveis no Capítulo 4.2 - Armas, você pode utilizar suas mãos como catalisadores de Magia. Os conjuradores que optam por esse caminho precisam de treinamento específico. Esse treinamento exige tempo e materiais para os experimentos mágicos. Com treinamento, a sua Escala com as mãos aumenta e passa a ter os mesmos efeitos e preços de uma Varinha ou Cajado. O tempo de treino cresce conforme a Escala, e os custos em materiais são dados em PO:
 
-| Escala         | Tempo de Treino | Custo em Materiais |
-| -------------- | --------------- | ------------------ |
-| Nenhuma para D | 8 horas         | 3 PO               |
-| D para C       | 24 horas        | 20 PO              |
-| C para B       | 48 horas        | 75 PO              |
-| B para A       | 72 horas        | 300 PO             |
-| A para S       | uma semana      | 2500 PO            |
+|Escala|Tempo de Treino|Custo em Materiais|
+|---|---|---|
+|Nenhuma para D|8 horas|3 PO|
+|D para C|24 horas|20 PO|
+|C para B|48 horas|75 PO|
+|B para A|72 horas|300 PO|
+|A para S|uma semana|2500 PO|
 
 Para conjurar uma Magia utilizando as mãos, ao menos uma delas deve estar livre no momento da conjuração, e você precisará ter, no mínimo, a Escala D já treinada. Assim como as Varinhas e os Cajados, você pode ter duas Escalas em diferentes Atributos ao mesmo tempo, caso opte por treinar ainda mais.
 
