@@ -62,13 +62,13 @@ Além dos requisitos e da categoria, cada Magia terá propriedades distintas que
 
 Além das Varinhas e dos Cajados disponíveis no Capítulo 4.2 - Armas, você pode utilizar suas mãos como catalisadores de Magia. Os conjuradores que optam por esse caminho precisam de treinamento específico. Esse treinamento exige tempo e materiais para os experimentos mágicos. Com treinamento, a sua Escala com as mãos aumenta e passa a ter os mesmos efeitos e preços de uma Varinha ou Cajado. O tempo de treino cresce conforme a Escala, e os custos em materiais são dados em PO:
 
-|Escala|Tempo de Treino|Custo em Materiais|
-|---|---|---|
-|Nenhuma para D|8 horas|3 PO|
-|D para C|24 horas|20 PO|
-|C para B|48 horas|75 PO|
-|B para A|72 horas|300 PO|
-|A para S|uma semana|2500 PO|
+| Escala         | Tempo de Treino | Custo em Materiais |
+| -------------- | --------------- | ------------------ |
+| Nenhuma para D | 8 horas         | 3 PO               |
+| D para C       | 24 horas        | 20 PO              |
+| C para B       | 48 horas        | 75 PO              |
+| B para A       | 72 horas        | 300 PO             |
+| A para S       | uma semana      | 2500 PO            |
 
 Para conjurar uma Magia utilizando as mãos, ao menos uma delas deve estar livre no momento da conjuração, e você precisará ter, no mínimo, a Escala D já treinada. Assim como as Varinhas e os Cajados, você pode ter duas Escalas em diferentes Atributos ao mesmo tempo, caso opte por treinar ainda mais.
 

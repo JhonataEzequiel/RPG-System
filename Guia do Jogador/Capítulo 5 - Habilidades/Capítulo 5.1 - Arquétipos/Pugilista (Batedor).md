@@ -1,116 +1,112 @@
+O Arquétipo do Pugilista Batedor contém Habilidades relacionadas à luta desarmada, especialmente direcionadas a golpes físicos diretos.
 
-O Arquétipo do Pugilista Batedor contém Habilidades relacionadas a luta desarmada, especialmente direcionadas a golpes físicos diretos.
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Força Natural|1|2 de Força ou Destreza|-|ser Proficiente em Ataques Desarmados|
+|Pontos de Pressão|1|3 de Força ou Destreza|"Força Natural" de Custo 1|-|
+|Mãos Cortantes|1|-|-|-|
+|Contra-Ataque em Cruz|1|3 de Força ou Destreza|-|-|
+|Gatilho Contínuo|1|5 de Força ou Destreza|-|-|
+|Resina Corporal|2|-|-|-|
+|Corte Ilusório|3|-|"Mãos Cortantes" de Custo 1|-|
+|Cérebro do Demônio|3|10 de Sabedoria|-|-|
+|Costas do Demônio|3|10 de Constituição|-|-|
+|Mandíbula do Demônio|3|10 de Força|-|-|
+|Assassino Instantâneo do Inferno|3|-|"Cérebro do Demônio" de Custo 3, "Costas do Demônio" de Custo 3, "Mandíbula do Demônio" de Custo 3|-|
+|Poder Absurdo|3|10 de Força|-|-|
 
-## Força Natural (Custo 1)
+### Força Natural
 
-**Requisitos**: 2 de Força ou Destreza.
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Força ou Destreza | **Outros Requisitos**: ser Proficiente em Ataques Desarmados
 
-Seus Punhos agora tem Escala B tanto em Força, quanto em Destreza. Quando você chegar no Nível 10 de personagem, você escolhe uma dessas duas Escalas para aumentá-la para A. Ao chegar no Nível 14 de personagem, o outro atributo que não foi escolhido também terá Escala A.
+Você treina o corpo para lutar sem Armas. Cada treinamento exige tempo e uma quantia de moedas que representam os materiais gastos, como ataduras, bonecos de treino e curativos para os ferimentos decorrentes. A quantidade de materiais aumenta conforme a Escala, de acordo com a tabela a seguir:
 
-Suas Armas de Punho que não sejam seus Punhos têm + 1d8 de dano adicional de um dos tipos capazes de serem causados pela Arma, à sua escolha. Esse dado aumenta para 2d8 no Nível 5, e 3d8 no Nível 15.
+|Escala|Tempo de Treino|Custo em Materiais|
+|---|---|---|
+|Nenhuma para D|8 horas|3 PO|
+|D para C|24 horas|20 PO|
+|C para B|48 horas|75 PO|
+|B para A|72 horas|300 PO|
+|A para S|uma semana|2500 PO|
 
-## Pontos de Pressão (Custo 1)
+As Escalas dos Ataques Desarmados concedem os mesmos bônus das Escalas de Armas (veja o Capítulo 4.2 - Armas). Apenas duas Escalas podem estar ativas ao mesmo tempo para Ataques Desarmados, independentemente da origem.
 
-**Requisitos**: Habilidade "Força Natural" de custo 1. 3 de Força ou Destreza.
-**Custo**: Três Ações, 1 de Mana.
+- **Força Natural** (Passiva): você escolhe um Atributo entre Força, Destreza e Sabedoria. Ao concluir o treinamento, o Atributo escolhido recebe Escala D nos seus Ataques Desarmados. Com o tempo, você pode dedicar-se a treinar para aumentar essa Escala, seguindo a tabela.
+- **Segundo Treino** (Passiva | Requisitos de Uso: estar no Nível 14 ou superior): você escolhe outro Atributo, dentre os dois que não foram escolhidos, para treinar também. O treinamento do novo Atributo parte de "Nenhuma" e segue a mesma tabela.
 
-Você consegue atacar um alvo em seus pontos de pressão, causando danos significativos. Você deverá passar por três Testes nos quais poderá utilizar o Modificador de Força ou o de Destreza, à sua escolha. Somente Ataques Desarmados terão efeitos com esta Habilidade. O primeiro terá CD 10, o segundo CD 15, e o terceiro CD 17. Se falhar em qualquer um dos três, seu Turno se encerra, juntamente com a ativação desta Habilidade. Os efeitos em caso de sucesso são os seguintes:
+### Pontos de Pressão
 
-| Teste    | Efeito                                                                                                                                                                                                              |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Primeiro | Você causa o dano de um Ataque Desarmado, e o alvo tem -1 em Salvaguardas por 3 Rodadas.                                                                                                                            |
-| Segundo  | Você causa o dano de um Ataque Desarmado, e o alvo tem -3 em Salvaguardas pelo resto do Encontro. Este efeito substitui o efeito negativo em Salvaguardas do primeiro Teste.                                        |
-| Terceiro | Você causa o dano de um Ataque Desarmado, e o alvo fica Atordoado por 3 Rodadas, além de ter -5 em Salvaguardas pelo resto do Encontro. Este efeito substitui o efeito negativo em Salvaguardas de ambos os Testes. |
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força ou Destreza | **Requisitos de Habilidades**: "Força Natural" de Custo 1
 
-## Mãos Cortantes (Custo 1)
+- **Pontos de Pressão** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 5 PMs | Alvo: uma criatura): você ataca o alvo em seus pontos de pressão, causando danos significativos. Você realiza até três Testes consecutivos, usando o Modificador de Força ou o de Destreza, à sua escolha. A CD é 10 no primeiro Teste, 13 no segundo e 15 no terceiro. Somente Ataques Desarmados têm efeito com esta Habilidade. Se você falhar em qualquer um dos Testes, o seu Turno se encerra, juntamente com a ativação desta Habilidade. Os efeitos de cada sucesso estão na tabela a seguir.
 
-Você domina um técnica que te torna capaz de desferir golpes velozes, cortando seu oponente. Seus Punhos poderão causar Dano Cortante, caso você deseje.
+|Teste|Efeito|
+|---|---|
+|Primeiro|Você causa o dano de um Ataque Desarmado, e o alvo tem -1 no BA de Salvaguardas por 3 Rodadas.|
+|Segundo|Você causa o dano de um Ataque Desarmado, e o alvo tem -3 no BA de Salvaguardas até o fim do Encontro. Este efeito substitui o efeito negativo em Salvaguardas do primeiro Teste.|
+|Terceiro|Você causa o dano de um Ataque Desarmado, e o alvo fica Atordoado por 3 Rodadas, além de ter -5 no BA de Salvaguardas até o fim do Encontro. Este efeito substitui o efeito negativo em Salvaguardas dos dois primeiros Testes.|
 
-## Contra-Ataque em Cruz (Custo 1)
+### Mãos Cortantes
 
-**Requisitos**: 3 de Força ou Destreza.
-**Custo**: Reação, 2 de Mana.
+**Custo de PHs**: 1
 
-Ao ser acertado por um Ataque você contra-ataca rapidamente, utilizando o movimento do inimigo para sua vantagem. Você Ataca o inimigo com Vantagem, causando 1d10 de Dano Verdadeiro adicional caso acerte, além do dano de um Ataque Desarmado. Você ainda sofre o dano normalmente.
+- **Mãos Cortantes** (Passiva): você domina uma técnica que o torna capaz de desferir golpes velozes, cortando o seu oponente. Seus Ataques Desarmados podem causar Dano Cortante, caso você deseje.
 
-## Gatilho Contínuo (Custo 1)
+### Contra-Ataque em Cruz
 
-**Requisitos**: 5 de Força ou Destreza.
-**Custo**: Ação Bônus, 5 de Mana.
-**Duração**: até o fim do seu próximo Turno.
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força ou Destreza
 
-Você converte a Penalidade de Ataques em um bônus positivo para seus Ataques Desarmados. Caso possua a Habilidade "Ataque Extra" e/ou "Ataque Extra Aprimorado" de Guerreiro (Marcial), você ainda recebe os bônus positivos.
+- **Contra-Ataque em Cruz** (Ativa | Custo de Ações: Reação | Custo de Mana: 2 PMs | Alvo: um inimigo | Requisitos de Uso: ter sido acertado por um Ataque do alvo): você contra-ataca rapidamente, utilizando o movimento do inimigo a seu favor. Você Ataca o alvo com Vantagem, causando um adicional de Grau 4 de dano caso acerte, além do dano de um Ataque Desarmado. Você ainda sofre o dano do Ataque normalmente.
 
-## Evolução Pugilista (Custo 2)
+### Gatilho Contínuo
 
-**Requisitos**: Habilidade "Força Natural" de Custo 1. Você deve estar pelo menos Nível 12.
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 5 de Força ou Destreza
 
-Você pode escolher um dos seguintes benefícios:
-- Suas escalas A em Força e em Destreza com os Punhos agora serão S;
-- Seus Punhos terão escala S em algum outro atributo de sua escolha, com exceção de Força e Destreza;
-- Você aumenta seu Deslocamento em 6m, ganha +3 em Iniciativa, +1 de CA, e sua Potência Crítica aumenta em 1 ponto enquanto só estiver equipado com Armas de Punho;
+- **Gatilho Contínuo** (Ativa | Custo de Ações: Ação Bônus | Custo de Mana: 10 PMs | Alvo: você | Duração: até o fim do seu próximo Turno): você converte as Penalidades de Ataque em bônus positivos de mesmo valor no BA dos seus Ataques Desarmados. Caso tenha adquirido a Habilidade "Provação" de Custo 1 do Arquétipo Guerreiro (Marcial), você ainda recebe os bônus positivos de todas as Penalidades de Ataque, acumulando-os.
 
-## Punho Divino e Blasfemo (Custo 2)
+### Resina Corporal
 
-**Requisitos**: Habilidade "Evolução Pugilista" de custo 2.
+**Custo de PHs**: 2
 
-Você agora tem opção de causar Dano Sombrio ou Radiante com seus Ataques Desarmados. Caso você esteja apenas com seus Punhos, seu dano de Ataques Desarmados recebe um aumento de 1d8 + Int ou Fth de Dano Radiante ou Sombrio, à sua escolha. Caso seus Modificadores de Inteligência ou Fé sejam negativos, você pode optar por não utilizá-los para o dano adicional.
+- **Resina Corporal** (Passiva): você pode aplicar Resinas nos seus Ataques Desarmados, passando-as nos seus braços ou pernas.
 
-Caso esteja com uma Arma de Punho que já cause algum desses tipos de dano, adicione metade do seu Nível ao dano causado por ela. O tipo de dano adicional será de acordo com o tipo de dano causado pela Arma.
+### Corte Ilusório
 
-## Golpe Cromático (Custo 3)
+**Custo de PHs**: 3 | **Requisitos de Habilidades**: "Mãos Cortantes" de Custo 1
 
-**Requisitos**: Habilidade "Força Natural" de Custo 1. 6 de Força ou Destreza, 1 de Inteligência ou Sabedoria. 
+- **Corte Ilusório** (Passiva | Alvo: uma criatura): você consegue cortar o seu inimigo com artes marciais mesmo sem fazer contato físico com ele. O inimigo sente como se fosse cortado, ainda que não tenha sido. Todas as vezes que você falhar em um Ataque Desarmado, você causa Grau 1 + Sab de Dano Psíquico. Esta Habilidade não tem efeito em Falhas Críticas.
 
-**Sinergia Corpo e Mente** (Passiva): Você consegue manipular parte de sua energia mental para canalizar o poder de algum elemento no seu corpo. Você adiciona seu Modificador de Sabedoria ou Inteligência aos Ataques Desarmados, caso sejam positivos.
+### Cérebro do Demônio
 
-**Elementar** (Ação Bônus): Você troca o tipo de dano do seu Ataque Desarmado para qualquer um dos tipos elementais. Você pode voltar ao dano padrão de seus Ataques Desarmados com uma Ação Bônus.
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Sabedoria
 
-## Corte Ilusório (Custo 3)
+Seu cérebro funciona mais rapidamente que o das outras pessoas, e você processa informações de combate mais rápido que todas elas. Além disso, você é capaz de trazer à tona elementos da sua mente, como uma luta imaginária que de fato tem efeito no mundo real.
 
-**Requisitos**: Habilidade "Mãos Cortantes" de Custo 1. 3 de Sabedoria.
+- **Endorfina** (Passiva): o tempo que um sinal enviado pelo seu cérebro leva para ter efeito no seu corpo é cortado completamente. Sua CA aumenta em 1, e você tem +1 no BA de Ataques Desarmados.
+- **Revelar** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 3 PMs | Alvo: suas ilusões | Duração: 1 hora | Limite de Usos: uma vez por Descanso Longo): quaisquer ilusões que você criar e que não visem fazer mal a uma criatura, seja por Dano Psíquico, seja por um efeito negativo, podem ser manifestadas na realidade pela duração. Você pode interagir com elas como se existissem, e elas têm efeito no plano material.
 
-Você agora consegue cortar o seu inimigo com artes marciais mesmo não fazendo contato fisicamente com ele. O inimigo sente como se fosse cortado, ainda que não tenha sido. Todas as vezes que errar um Ataque Desarmado você causará 1d4 + Sab de Dano Psíquico. Com Erros Críticos, esta Habilidade não terá efeito.
+### Costas do Demônio
 
-Você pode gastar 3 Pontos de Mana por Encontro como uma Ação Livre para aumentar o dano desta Habilidade para 2d8 + Sab durante todo o Encontro.
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Constituição
 
-## Cérebro do Demônio (Custo 3)
+- **Costas do Demônio** (Ativa | Custo de Ações: Duas Ações | Alvo: você | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso Longo): você contrai as costas, que ficam tão definidas que é possível enxergar uma figura demoníaca em seus músculos. Seu Deslocamento aumenta em 3 metros, sua CA aumenta em 1 ponto, seus Ataques Desarmados causam um adicional de Grau 5 de dano, e você ganha 15 PVs Temporários.
 
-**Requisitos**: 10 de Sabedoria.
+### Mandíbula do Demônio
 
-Seu cérebro funciona mais rapidamente que o das outras pessoas, e você processa informações de combate mais rápido que todas elas. Além disso, você é capaz de trazer à tona elementos de sua mente, como uma luta imaginária que de fato tem efeito no mundo real.
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Força
 
-**Endorfina** (Passiva): O tempo que leva para um sinal enviado pelo seu cérebro ter efeito no seu corpo é cortado completamente. Sua CA aumenta em 1, e você tem +1 para acertar Ataques.
+- **Mandíbula do Demônio** (Ativa | Custo de Ações: Duas Ações | Alvo: uma criatura): você ataca o seu oponente com a mandíbula, mordendo-o, e seus dentes brilham como a luz refletida em um metal. Esta Habilidade é considerada um Ataque Desarmado, e o dano continua sendo calculado da mesma maneira. Caso o Ataque acerte, o alvo fica Atordoado até o início do próximo Turno dele.
 
-**Revelar** (Três Ações, 3 de Mana): Quaisquer ilusões que você criar que não visem fazer mal a uma criatura, seja com danos psíquicos ou causando um efeito negativo nela, podem ser manifestadas na realidade por 1 hora. Você pode interagir com elas como se existissem, e elas tem efeito no plano material. Só pode ser usada uma vez por Descanso Longo.
+### Assassino Instantâneo do Inferno
 
-## Costas do Demônio (Custo 3)
+**Custo de PHs**: 3 | **Requisitos de Habilidades**: "Cérebro do Demônio" de Custo 3, "Costas do Demônio" de Custo 3, "Mandíbula do Demônio" de Custo 3
 
-**Requisitos**: 10 de Constituição.
-**Custo**: Duas Ações.
-**Duração**: 1 Encontro.
+- **Assassino Instantâneo do Inferno** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 20 PMs | Alvo: uma criatura | Duração: 2 Rodadas): você avança contra o alvo, golpeando-o com extrema velocidade e força. O alvo fica Incapacitado pela duração caso falhe em uma Salvaguarda de Constituição. A CD dessa Salvaguarda é 8 + BP + Sab + Con + For. Independentemente do resultado da Salvaguarda, o alvo recebe o dano de três Ataques Desarmados ao mesmo tempo. Esta Habilidade sempre acerta.
 
-Uma vez por Descanso Longo, você contrai suas costas, que ficam tão definidas que é possível enxergar uma figura demoníaca em seus músculos. Aumenta seu Deslocamento em 3m, sua CA em 1 ponto, seu Dano Físico causado por Ataques em 2d8 (desde que seus Ataques causem Dano Físico), e você ganha 15 Pontos de Vida Temporários.
+### Poder Absurdo
 
-## Mandíbula do Demônio (Custo 3)
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Força
 
-**Requisitos**: 10 de Força.
-**Custo**: Duas Ações.
-
-Você ataca seu oponente com sua mandíbula, o mordendo. Essa Habilidade é considerada um Ataque Desarmado. Seus dentes brilham como a luz refletindo em um metal. O dano continuará sendo calculado da mesma maneira de um Ataque Desarmado, mas o alvo ficará Atordoado até o início do próximo Turno dele caso o Ataque acerte.
-
-## Assassino Instantâneo do Inferno (Custo 3)
-
-**Requisitos**: Habilidades "Cérebro do Demônio", "Costas do Demônio", e "Mandíbula do Demônio" de Custo 3.
-**Custo**: Três Ações, 7 de Mana.
-**Duração**: 2 Rodadas.
-
-Você avança para cima do alvo, golpeando-o com extrema velocidade e força. O alvo fica Incapacitado pela duração caso falhe num Teste de Resistência de Constituição CD 5 + Con + For + Sab + Bônus de Proficiência. Sendo bem sucedido ou não, recebe o dano de três Ataques Desarmados ao mesmo tempo. Essa Habilidade sempre acerta.
-
-## Poder Absurdo (Custo 3)
-
-**Requisitos**: 10 de Força.
-**Custo**: Três Ações.
-**Alcance**: 18m.
-
-Você coleta toda a sua energia vital em um único golpe, acertando o chão e criando uma cratera. Todas as criaturas em uma área circular de Raio igual ao alcance desta Habilidade precisarão realizar uma Salvaguarda de Destreza CD 8 + Força. Em caso de falha, recebem o dano de 10 Ataques Desarmados seus de uma vez como Dano de Impacto. Em caso de sucesso, recebem metade do dano total. Uma vez utilizada essa Habilidade, você terá a Condição de Exaustão 4, mas curará um Nível de Exaustão no início de cada um de seus Turnos, até estar completamente curado. Você recupera quaisquer Pontos de Vida perdidos pela Condição de Exaustão 4 quando você diminuir 1 Nível da Condição.
+- **Poder Absurdo** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 10 PMs | Alcance: 18 metros | Alvo: múltiplas criaturas): você coleta toda a sua energia vital em um único golpe, acertando o chão e criando uma cratera. Todas as criaturas em uma área circular com origem em você e raio igual ao alcance desta Habilidade devem realizar uma Salvaguarda de Destreza. Em caso de falha, recebem o dano de dez Ataques Desarmados seus de uma só vez, como Dano de Impacto. Em caso de sucesso, recebem metade do dano total.
+    
+    Ao usar esta Habilidade, você passa a ter a Condição Exausto com Valor de Exaustão 4, mas diminui um Valor de Exaustão no início de cada um dos seus Turnos, até estar completamente curado. Você recupera quaisquer PVs perdidos pelo Valor de Exaustão 4 quando diminuir um Valor.

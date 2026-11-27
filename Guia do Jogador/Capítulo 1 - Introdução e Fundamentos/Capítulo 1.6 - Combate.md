@@ -107,6 +107,16 @@ Caso uma criatura seja desarmada, ela perde o acesso à sua Arma. A depender do 
 
 Os Ataques Desarmados causam, por padrão, Dano de Impacto (explicado no Capítulo 1.7 - Tipos de Dano) de Grau 1.
 
+O BA de um Ataque Desarmado é dado por:
+
+**BA do Ataque Desarmado = For ou Des + BP + Outros**
+
+- **For ou Des**: o Modificador de Força ou o de Destreza, à sua escolha.
+- **BP**: o seu Bônus de Proficiência, adicionado apenas se você for Proficiente em Ataques Desarmados. Caso contrário, vale 0.
+- **Outros**: a soma de quaisquer outros bônus ou penalidades que você tenha no Ataque.
+
+Caso os seus Ataques Desarmados possuam Escalas, o BA passa a seguir a fórmula do BA da Arma (veja o Capítulo 4.2 - Armas), e o Modificador de Força ou de Destreza deixa de ser somado.
+
 ## Desviar
 
 Você pode tentar Desviar de um Ataque. Desviar requer que você encerre seu Turno e custa duas Ações. Fazendo isso, qualquer Ataque direcionado a você tem -3 de BA até o início do seu próximo Turno.
