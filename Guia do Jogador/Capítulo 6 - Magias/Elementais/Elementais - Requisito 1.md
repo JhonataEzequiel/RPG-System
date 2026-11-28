@@ -1,16 +1,16 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Raio de Fogo||1 de Arcano|
-|Relâmpago Gêmeo||1 de Arcano|
-|Bolha Ácida||1 de Arcano|
-|Toque Gélido||1 de Arcano|
-|Esquentar Metal||1 de Arcano|
-|Bolha de Ar||1 de Arcano|
-|Conjurar Golem Menor||1 de Arcano|
-|Criar Água||1 de Arcano|
-|Jato D'água||1 de Arcano|
-|Mãos Flamejantes||1 de Arcano|
-|Jato Ácido||1 de Arcano|
+| Magia                | Custo Base de Mana | Requisitos de Atributos |
+| -------------------- | ------------------ | ----------------------- |
+| Raio de Fogo         |                    | 1 de Arcano             |
+| Relâmpago Gêmeo      |                    | 1 de Arcano             |
+| Bolha Ácida          |                    | 1 de Arcano             |
+| Toque Gélido         |                    | 1 de Arcano             |
+| Esquentar Metal      |                    | 1 de Arcano             |
+| Bolha de Ar          |                    | 1 de Arcano             |
+| Conjurar Golem Menor |                    | 1 de Arcano             |
+| Criar Água           |                    | 1 de Arcano             |
+| Jato D'água          |                    | 1 de Arcano             |
+| Mãos Flamejantes     |                    | 1 de Arcano             |
+| Jato Ácido           |                    | 1 de Arcano             |
 
 ### Raio de Fogo
 

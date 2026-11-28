@@ -49,6 +49,7 @@ Além dos requisitos e da categoria, cada Magia terá propriedades distintas que
 
 - **Custo de Mana**: a quantidade de PMs necessária para conjurar a Magia. Esse é o custo base dela (veja "Metamagia", mais à frente).
 - **Duração**: varia entre instantânea, 1 Rodada, 2 Rodadas, 3 Rodadas, 4 Rodadas, 1 Encontro ou uma quantidade específica de minutos ou horas.
+- **Limite de Usos**: quantidade de vezes que se pode conjurar a Magia antes de ser necessário um Descanso, caso ela tenha um limite. As Magias sem esta propriedade não têm limite de usos além dos PMs.
 - **Alcance**: varia entre Toque ou uma quantidade de metros múltipla de 1,5. Sempre que o Alcance for Toque, você pode escolher ser o alvo.
 - **Alvos**: define quantas criaturas a Magia afeta e de que maneira. Existem três possibilidades:
     - **Alvo Único**: a Magia afeta uma única criatura.

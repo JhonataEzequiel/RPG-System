@@ -5,7 +5,7 @@ Este documento define como toda Magia é escrita (Capítulo 6). Cada Magia tem u
 ```
 ### Nome da Magia
 
-**Requisitos de Atributos**: X | **Outros Requisitos**: Y | **Custo de Mana**: Z | **Tempo de Conjuração**: W | **Alcance**: V | **Alvo**: U | **Duração**: T | **Servo Invocado**: S | **Requisitos de Uso**: R
+**Requisitos de Atributos**: X | **Outros Requisitos**: Y | **Custo de Mana**: Z | **Tempo de Conjuração**: W | **Alcance**: V | **Alvo**: U | **Duração**: T | **Limite de Usos**: L | **Servo Invocado**: S | **Requisitos de Uso**: R
 
 Descrição: o que a Magia faz.
 
@@ -26,6 +26,7 @@ Os campos são sempre escritos na ordem da tabela.
 |Alcance|Apenas a distância até a qual a Magia pode ser conjurada: Toque, Deslocamento ou uma distância em metros, sempre múltipla de 1,5. O Deslocamento pode ser somado a uma distância, como em "9 metros + Deslocamento". Quando o alcance for o Deslocamento, escreve-se apenas "Deslocamento". Omitido quando a Magia afeta apenas você. Sempre que o Alcance for Toque, você pode escolher ser o alvo, além de criaturas adjacentes.|
 |Alvo|Apenas quem ou o que é afetado, o que também define o tipo de Magia quanto aos alvos. Alvo Único: uma criatura, um Objeto ou você. Área de Efeito: o formato e o tamanho da Área, como em "criaturas em uma Esfera de 3 metros de raio". Múltiplos Alvos: a quantidade de alvos, como em "até três criaturas". Não indica distância. Por padrão, o alvo é "uma criatura". "Um aliado" ou "um inimigo" só são usados quando a temática da Magia exigir.|
 |Duração|Instantânea, 1 Rodada, 2 Rodadas, 3 Rodadas, 4 Rodadas, 1 Encontro ou uma quantidade específica de minutos ou horas.|
+|Limite de Usos|Quantas vezes a Magia pode ser conjurada e a cada quanto tempo, como uma vez por Encontro, por Descanso, por Descanso Curto ou por Descanso Longo. Omitido se a Magia não tiver limite, caso em que ela é limitada apenas pelos PMs.|
 |Servo Invocado|O nome do servo, quando a Magia conjura, invoca ou revive uma criatura sob o seu controle. As estatísticas dele ficam em uma tabela logo após a descrição. Omitido se a Magia não tiver servos.|
 |Requisitos de Uso|As condições que precisam estar cumpridas a cada vez que a Magia é conjurada, como itens, estado do personagem ou circunstância. Escrito no infinitivo, como em "estar com um Símbolo Sagrado". Havendo mais de uma condição, são separadas por "e" ou por ponto e vírgula. Omitido se não houver.|
 
@@ -54,7 +55,7 @@ O nome de cada arquivo segue o formato "Categoria - Requisito N", em que a categ
 
 Cada arquivo deve começar com uma tabela para consulta rápida. Ela segue os mesmos formatos das propriedades: os Atributos escritos por extenso e o Custo Base de Mana em PMs. Campos sem requisitos recebem "-".
 
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Nome da Magia|X PMs|3 de Arcano e 2 de Vínculo|
-|Nome da Magia|X PMs|-|
+| Magia         | Custo Base de Mana | Requisitos de Atributos    |
+| ------------- | ------------------ | -------------------------- |
+| Nome da Magia | X PMs              | 3 de Arcano e 2 de Vínculo |
+| Nome da Magia | X PMs              | -                          |
