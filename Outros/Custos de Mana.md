@@ -8,6 +8,8 @@ Este documento calcula o preço, em PMs, de certos efeitos. O principal intuito 
 4. Aplique os descontos percentuais. Eles se somam entre si, até o máximo de 50%.
 5. Subtraia o desconto fixo de Sacrifício de PV.
 6. Arredonde (0,5 vira 1). O custo final nunca fica abaixo de 25% do custo bruto (o valor obtido no passo 3) e nunca fica abaixo de 1 PM.
+7. Caso um custo de Mana ultrapasse 190 PMs, ele será "Toda a sua Mana com um mínimo de 150 PMs"
+8. O custo mínimo de uma Magia é 0 naturalmente, caso ela não tenha nenhum custo adicional já de cara. Por exemplo, o dano de Grau 1 é gratuito.
 
 Uma Magia com vários efeitos soma o preço de cada um no passo 1.
 
@@ -19,18 +21,18 @@ O dano de Grau 3 custa 1 PM, e esse é o parâmetro base da análise. Graus meno
 
 A tabela a seguir mostra quanto cada Grau de dano, cura e restauração de Mana se converte em PMs. A cura custa 2x o preço do dano. Os preços são diferentes dos presentes nos equipamentos devido ao fato de que o dano aqui calculado é instantâneo, ou seja, uma instância de dano por PMs, ao invés de uma quantidade de dano sempre possível de ser causada através de Ataques. Os preços não são lineares.
 
-|Grau|Média|Custo do Dano|Custo da Cura|Custo de PMs Restaurados|
-|---|---|---|---|---|
-|1|2,5|0 PM|0 PM|4 PM|
-|2|3,5|0 PM|0 PM|5 PM|
-|3|4,5|1 PM|2 PM|7 PM|
-|4|5,5|1,5 PM|3 PM|8 PM|
-|5|6,5|2 PM|4 PM|10 PM|
-|6|7,0|2,5 PM|5 PM|11 PM|
-|7|9,0|3 PM|6 PM|14 PM|
-|8|11,0|3,5 PM|7 PM|17 PM|
-|9|13,0|4 PM|8 PM|20 PM|
-|10|16,5|5 PM|10 PM|25 PM|
+| Grau | Média | Custo do Dano | Custo da Cura | Custo de PMs Restaurados |
+| ---- | ----- | ------------- | ------------- | ------------------------ |
+| 1    | 2,5   | 0 PM          | 0 PM          | 4 PM                     |
+| 2    | 3,5   | 0 PM          | 0 PM          | 5 PM                     |
+| 3    | 4,5   | 1 PM          | 2 PM          | 7 PM                     |
+| 4    | 5,5   | 1,5 PM        | 3 PM          | 8 PM                     |
+| 5    | 6,5   | 2 PM          | 4 PM          | 10 PM                    |
+| 6    | 7,0   | 2,5 PM        | 5 PM          | 11 PM                    |
+| 7    | 9,0   | 3 PM          | 6 PM          | 14 PM                    |
+| 8    | 11,0  | 3,5 PM        | 7 PM          | 17 PM                    |
+| 9    | 13,0  | 4 PM          | 8 PM          | 20 PM                    |
+| 10   | 16,5  | 5 PM          | 10 PM         | 25 PM                    |
 
 Uma Magia de dano que não soma o BD do conjurador paga metade do custo de dano da tabela.
 
@@ -44,19 +46,21 @@ Magias que têm um requisito adicional (como um item) não têm o custo diminuí
 
 O multiplicador de Área vale para o preço de todos os efeitos que afetam as criaturas dentro dela: dano, cura, Dano Contínuo, Regeneração, Condições, bônus, penalidades e demais.
 
-|Raio equivalente|Multiplicador|
-|---|---|
-|1,5 metros|2x|
-|3 metros|2,5x|
-|4,5 metros|3x|
-|6 metros|3,5x|
-|7,5 metros|4x|
-|9 metros|4,5x|
-|Cada 1,5 metros a mais|+0,5x|
+| Raio equivalente       | Multiplicador |
+| ---------------------- | ------------- |
+| 1,5 metros             | 1,75x         |
+| 3 metros               | 2x            |
+| 4,5 metros             | 2,5x          |
+| 6 metros               | 3x            |
+| 7,5 metros             | 3,5x          |
+| 9 metros               | 4x            |
+| Cada 1,5 metros a mais | +0,5x         |
 
 - **Esfera e Cilindro**: o raio equivalente é o próprio raio.
 - **Cone e Cubo**: o raio equivalente é metade do comprimento (Cone) ou do lado (Cubo), arredondado para cima ao múltiplo de 1,5 metros mais próximo, com mínimo de 1,5 metros.
 - **Linha**: o raio equivalente é 1,5 metros para cada 9 metros de comprimento (arredondando para cima), mais 1,5 metros caso a largura seja de 3 metros ou mais.
+
+O custo de Área para de ser multiplicado a partir de 18 metros de área.
 
 #### Múltiplos Alvos
 
@@ -64,10 +68,12 @@ O preço total dos efeitos é multiplicado pela quantidade de alvos escolhidos. 
 
 #### Alcance
 
-|Alcance|Custo|
-|---|---|
-|Toque e até 9 metros|Gratuito|
-|Cada 1,5 metros além de 9 metros|0,2 PM|
+| Alcance                            | Custo    |
+| ---------------------------------- | -------- |
+| Toque e até 9 metros               | Gratuito |
+| Cada 1,5 metros além de 9 metros   | 0,2 PM   |
+| cada 1,5 metros acima de 36 metros | 0,02 PM  |
+| cada 1,5 metros acima de 48 metros | gratuito |
 
 Em Magias de Múltiplos Alvos, o custo de Alcance é multiplicado pela quantidade de alvos. Em Magias de Área, o Alcance é pago uma única vez, até o Ponto de Origem.
 
@@ -98,22 +104,22 @@ Desconto fixo, aplicado depois dos percentuais:
 
 ### 2.1 Efeitos Instantâneos
 
-|Efeito|Custo|
-|---|---|
-|1 de dano|0,25 PM|
-|1 de cura|0,5 PM|
-|1 PM restaurado|1,5 PM|
-|Empurrar ou puxar o alvo (1,5 metros)|0,25 PM|
-|Teletransporte (1,5 metros)|0,25 PM|
-|Remover uma Condição negativa|Metade do preço da Condição por 1 Encontro|
-|Condição Morto aplicada|200 PM|
-|Reviver uma criatura Morta|100 PM|
-|1 de PV em um servo invocado|0,1 PM|
-|1 de CA em um servo invocado|0,25 PM|
-|1 de dano em um servo invocado|0,1 PM|
-|1 de BA em um servo invocado|0,25 PM|
-|1,5 metros de Deslocamento em um servo invocado|0,25 PM|
-|1 Ação de um servo invocado por Rodada (até 3)|3 PM|
+| Efeito                                          | Custo                                      |
+| ----------------------------------------------- | ------------------------------------------ |
+| 1 de dano                                       | 0,25 PM                                    |
+| 1 de cura                                       | 0,5 PM                                     |
+| 1 PM restaurado                                 | 1,5 PM                                     |
+| Empurrar ou puxar o alvo (1,5 metros)           | 0,25 PM                                    |
+| Teletransporte (1,5 metros)                     | 0,25 PM                                    |
+| Remover uma Condição negativa                   | Metade do preço da Condição por 1 Encontro |
+| Condição Morto aplicada                         | 200 PM                                     |
+| Reviver uma criatura Morta                      | 100 PM                                     |
+| 1 de PV em um servo invocado                    | 0,1 PM                                     |
+| 1 de CA acima de 10 em um servo invocado        | 0,25 PM                                    |
+| 1 de dano em um servo invocado                  | 0,1 PM                                     |
+| 1 de BA em um servo invocado                    | 0,25 PM                                    |
+| 1,5 metros de Deslocamento em um servo invocado | 0,25 PM                                    |
+| 1 Ação de um servo invocado por Rodada (até 3)  | 3 PM                                       |
 
 Servos invocados sempre duram 1 Encontro e sempre agem logo após o mestre deles na Iniciativa.
 

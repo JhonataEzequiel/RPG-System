@@ -108,7 +108,7 @@ Caso a descrição de uma Magia mencione especificamente que seus aliados també
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 6 de Sabedoria
 
-- **Arcano Aprimorado** (Passiva): ao adquirir esta Habilidade, escolha uma Magia da sua lista de Magias Conhecidas. A escolha não pode ser trocada depois. Essa Magia custa 1 PM a menos para ser conjurada. A Magia escolhida não pode ser de custo base 7 ou superior. Você adiciona +1 na CD para evitar os efeitos negativos da Magia escolhida, caso ela possua alguma Salvaguarda para tal.
+- **Arcano Aprimorado** (Passiva): ao adquirir esta Habilidade, escolha uma Magia da sua lista de Magias Conhecidas de custo base 5 ou superior. A escolha não pode ser trocada depois. Essa Magia custa 3 PMs a menos para ser conjurada, com um mínimo de 1. A Magia escolhida não pode ser de custo base 7 ou superior. Você adiciona +1 na CD para evitar os efeitos negativos da Magia escolhida, caso ela possua alguma Salvaguarda para tal.
 
 ### Troca Equivalente
 
@@ -171,7 +171,7 @@ Você deve fazer as suas escolhas no momento em que adquirir esta Habilidade, e 
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 8 de Arcano e 2 de Sabedoria
 
-- **Foco Vocal** (Ativa | Custo de Ações: Ação Livre | Custo de Mana: 1 PM): sempre que você falar o nome de uma Magia antes de conjurá-la, adicione +1 na CD para evitar quaisquer efeitos negativos dela. Esse valor aumenta em +2 caso você conjure apenas essa Magia durante o seu Turno e não faça mais nada, o que inclui não utilizar quaisquer Ações ou Ações Bônus restantes. Você ainda pode utilizar Reações na Rodada, assim como formas de Movimentação.
+- **Foco Vocal** (Ativa | Custo de Ações: Ação Livre | Limite de Usos: uma vez por cada Turno seu): sempre que você falar o nome de uma Magia antes de conjurá-la, adicione +1 na CD para evitar quaisquer efeitos negativos dela. Esse valor aumenta em +2 caso você conjure apenas essa Magia durante o seu Turno e não faça mais nada, o que inclui não utilizar quaisquer Ações ou Ações Bônus restantes. Você ainda pode utilizar Reações na Rodada, assim como formas de Movimentação.
 
 ### Mestre das Magias
 

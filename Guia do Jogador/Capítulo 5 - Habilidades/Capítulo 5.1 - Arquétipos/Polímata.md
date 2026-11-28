@@ -88,7 +88,7 @@ Você aprendeu uma maneira de transferir conhecimento apenas por ter uma alianç
 
 **Custo de PHs**: 2 | **Outros Requisitos**: estar no Nível 10 ou superior
 
-- **Reserva Extra** (Passiva): escolha um Modificador entre Arc, Vin ou Car. Para cada ponto nesse Modificador, você aumenta os seus PMs Máximos em 4. Esse ganho não cessa: sempre que aumentar o Modificador escolhido ao evoluir seus Atributos, você recebe +4 de PMs Máximos.
+- **Reserva Extra** (Passiva): escolha um Modificador entre Arc, Vin ou Car. Para cada ponto nesse Modificador, você aumenta os seus PMs Máximos em 5. Esse ganho não cessa: sempre que aumentar o Modificador escolhido ao evoluir seus Atributos, você recebe +5 de PMs Máximos.
 
 ### Canivete
 
