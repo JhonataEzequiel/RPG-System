@@ -30,7 +30,7 @@ Os Dados de Vida e de Mana são contáveis. Você ganha um de cada a cada Nível
 
 ## Proficiências
 
-Você pode ser Proficiente em Armaduras, Armas Corpo a Corpo, Armas à Distância, Ataques Desarmados, Magias no geral, Salvaguardas (cada Proficiência vale para a Salvaguarda de um Atributo) e Perícias (tornando-se Perito). Você pode escolher suas Proficiências na seção "Origem".
+Você pode ser Proficiente em Armaduras, Armas Corpo a Corpo, Armas à Distância, Ataques Desarmados e Perícias (tornando-se Perito). Todos são Proficientes em todas as Salvaguardas, portanto elas não podem ser escolhidas aqui (veja o Capítulo 1.5 - Interações Com o Mundo). A Proficiência em Magias não é escolhida: ela vem da iniciação (veja a seção "Iniciado em Magia"). Você pode escolher suas Proficiências na seção "Origem".
 
 ## Escolha de Habilidades
 
@@ -42,7 +42,7 @@ Você faz algumas escolhas atreladas à origem do seu personagem. No total, são
 
 Cada Ponto de Origem gasto aumenta em um o Grau de um dos dois dados, até o máximo de Grau 5. Ao escolher uma Proficiência, você também gasta 1 Ponto de Origem. Você também pode trocar Pontos de Origem por Pontos de Habilidade ou Pontos de Atributo, na proporção de 1 para 1, e adquirir novas Habilidades e valores de Atributo com eles. Você pode guardar esses PHs e PAs para utilizar em Níveis futuros, se assim desejar.
 
-Por último, você pode escolher ser capaz de utilizar Magias. Essa escolha também requer 1 Ponto de Origem. Para poder realizá-la, seu valor de Sabedoria deve ser igual ou superior a 1. Você pode adquirir essa capacidade em Níveis futuros pelo preço de 1 PH, mas, uma vez escolhido o uso de Magias, você não pode mais desfazer essa escolha. Confira a seção "Iniciado em Magia" mais à frente para mais detalhes.
+Por último, você pode se tornar capaz de utilizar Magias. Isso não custa Pontos de Origem nem Pontos de Habilidade: basta cumprir o requisito da seção "Iniciado em Magia", mais à frente neste capítulo.
 
 ## PVs e PMs Máximos
 
@@ -56,4 +56,16 @@ Você começa com 150 Peças de Ouro (PO) que pode gastar da maneira que quiser 
 
 Como iniciado em Magia, você pode conjurar Magias. A fonte dos seus poderes mágicos pode ser diversa. Você pode ser um Mago que passou anos estudando, alguém que acordou um dia sabendo usar Magias ou alguém que recebeu seus poderes de uma entidade externa, seja por um contrato, seja por devoção.
 
-Você conhece uma quantidade de Magias que aumenta conforme seu valor de Sabedoria. A quantidade de Magias que você conhece é sempre o dobro do seu valor de Sabedoria. Você escolhe suas Magias iniciais no NV 1 e escolhe novas Magias quando subir de Nível, caso aumente seu valor de Sabedoria. Por último, você pode trocar, ao ter um Descanso Longo, uma quantidade de Magias igual ao seu Modificador de Sabedoria, se assim desejar.
+### Requisito de Iniciação
+
+Você se torna iniciado em Magia quando a soma dos seus valores de Sabedoria, Arcano, Vínculo e Carisma for igual ou superior a 5, desde que o seu valor de Sabedoria não seja negativo. Valores negativos entram na soma. Por exemplo, 3 de Sabedoria e 2 de Arcano são suficientes.
+
+A iniciação não custa Pontos de Origem nem Pontos de Habilidade. O requisito é verificado uma única vez, no momento em que você o cumpre, seja na criação do personagem, seja ao evoluir de Nível. Uma vez iniciado, você não pode desfazer essa escolha, ainda que a soma ou a Sabedoria diminuam depois. Efeitos temporários que modifiquem os seus Atributos não contam para o requisito.
+
+**Justificativa Narrativa (opcional)**: o Mestre pode exigir que o jogador apresente uma justificativa narrativa para a iniciação do personagem, como anos de estudo, um dom inato ou um pacto com uma entidade. Ela deve ser aprovada pelo Mestre. Caso a regra esteja em uso e a justificativa não seja aprovada, o personagem não é iniciado, ainda que cumpra o requisito de Atributos.
+
+### Benefícios da Iniciação
+
+Ao se tornar iniciado, você é Proficiente em Magias: adiciona o seu BP ao BA das Magias conjuradas com Varinhas, Cajados ou mãos (veja o Capítulo 4.2 - Armas e o Capítulo 6 - Magias).
+
+Você conhece uma quantidade de Magias que depende do seu valor de Sabedoria. Com Sabedoria 0, você conhece apenas 1 Magia. Com Sabedoria 1 ou superior, você conhece o dobro do seu valor de Sabedoria. Você escolhe suas Magias iniciais ao se tornar iniciado e escolhe novas Magias sempre que a quantidade de Magias que você conhece aumentar. Por último, você pode trocar, ao ter um Descanso Longo, uma quantidade de Magias igual ao seu Modificador de Sabedoria, com um mínimo de 1, se assim desejar.

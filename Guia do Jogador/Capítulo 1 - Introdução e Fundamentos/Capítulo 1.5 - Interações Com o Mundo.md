@@ -82,7 +82,11 @@ Um Teste genérico de um Atributo recebe seu nome. Por exemplo, um Teste de Dest
 
 ## Salvaguardas
 
-Salvaguardas são Testes feitos com o intuito de resistir ou evitar um efeito, seja totalmente ou parcialmente. Elas são separadas pelos sete Atributos. Uma Salvaguarda de Destreza, por exemplo, usaria o seu Modificador de Destreza no BA.
+Salvaguardas são Testes feitos com o intuito de resistir ou evitar um efeito, seja totalmente ou parcialmente. Elas são separadas pelos sete Atributos. Todos são Proficientes em todas as Salvaguardas, ou seja, sempre adicionam o BP ao BA delas. Essa Proficiência é universal e não precisa ser adquirida. O BA de uma Salvaguarda é dado por:
+
+**BA da Salvaguarda = Modificador do Atributo + BP + Outros**
+
+Uma Salvaguarda de Destreza, por exemplo, usaria o seu Modificador de Destreza e o seu BP no BA.
 
 A CD padrão de uma Salvaguarda causada por você é dada pela seguinte fórmula:
 

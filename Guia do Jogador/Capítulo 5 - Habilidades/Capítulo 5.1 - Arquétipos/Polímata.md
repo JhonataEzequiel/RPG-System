@@ -70,7 +70,7 @@ Você aprendeu uma maneira de transferir conhecimento apenas por ter uma alianç
 
 - **Pacifista** (Passiva): você é fisicamente incapaz de causar dano a outras criaturas, direta ou indiretamente, seja por um voto pessoal, seja por alguma característica específica sua. Isso significa que qualquer dano que você causar a uma criatura, seja por um Ataque, uma Magia ou meios diretos similares, ou por meios indiretos, como controlar autômatos, é completamente anulado. Você hesita no último segundo, incapaz de ferir qualquer ser.
     
-    Em troca, você é Proficiente em todas as Salvaguardas e tem uma quantidade de Vantagens, igual à metade do seu BP, nas primeiras Salvaguardas que realizar após um Descanso Longo. Por fim, você tem Grau 4 de PMs Máximos adicionais.
+    Em troca, você tem +4 no BA de todas as Salvaguardas e tem uma quantidade de Vantagens, igual à metade do seu BP, nas primeiras Salvaguardas que realizar após um Descanso Longo. Por fim, você tem Grau 4 de PMs Máximos adicionais.
     
 - **Conceder Vantagens** (Ativa | Custo de Ações: Ação Livre | Alvo: um aliado): você concede uma ou mais das suas Vantagens ao alvo, fazendo com que ele possa utilizá-las em qualquer Salvaguarda.
     
@@ -79,9 +79,9 @@ Você aprendeu uma maneira de transferir conhecimento apenas por ter uma alianç
 
 **Custo de PHs**: 2
 
-- **Amostra Grátis** (Passiva | Duração: até o próximo Descanso Longo): todas as vezes que tiver um Descanso Longo, escolha uma coisa na qual você não é Proficiente para ser Proficiente nela até o próximo Descanso Longo. Isso inclui Perícias, tipos de Arma e Salvaguardas. Você não pode repetir a sua escolha até escolher outras três coisas diferentes.
+- **Amostra Grátis** (Passiva | Duração: até o próximo Descanso Longo): todas as vezes que tiver um Descanso Longo, escolha uma das opções a seguir até o próximo Descanso Longo: tornar-se Proficiente em uma Perícia ou em um tipo de Arma em que não é, ou receber +3 no BA de uma Salvaguarda. Você não pode repetir a sua escolha até escolher outras três coisas diferentes.
     
-    Por exemplo, caso opte por ser Proficiente em Salvaguardas de Arcano, você não pode optar por isso novamente até escolher outras três coisas diferentes, o que inclui outras Salvaguardas.
+    Por exemplo, caso opte por receber +3 no BA de Salvaguardas de Arcano, você não pode optar por isso novamente até escolher outras três coisas diferentes, o que inclui outras Salvaguardas.
     
 
 ### Reserva Extra

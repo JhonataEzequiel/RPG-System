@@ -67,7 +67,7 @@ O Arquétipo do Parágono diz respeito ao indivíduo que atingiu o ápice de sua
 
 **Custo de PHs**: 3 | **Outros Requisitos**: ser Humano; estar no Nível 10 ou superior
 
-- **Potencial Infinito** (Passiva): você se torna Perito em uma Perícia adicional e Proficiente em uma Salvaguarda adicional, à sua escolha. O seu BP também aumenta em 2 pontos.
+- **Potencial Infinito** (Passiva): você se torna Perito em uma Perícia adicional, à sua escolha, e recebe +4 no BA de uma Salvaguarda, também à sua escolha. O seu BP também aumenta em 2 pontos.
 
 ### Aurora Aprimorada
 

@@ -1,9 +1,9 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Caos Cromático||10 de Arcano|
-|Tsunami||10 de Arcano|
-|Sol Proibido||10 de Arcano|
-|Trovão Flamejante||10 de Arcano|
+| Magia             | Custo Base de Mana | Requisitos de Atributos |
+| ----------------- | ------------------ | ----------------------- |
+| Caos Cromático    |                    | 10 de Arcano            |
+| Tsunami           |                    | 10 de Arcano            |
+| Sol Proibido      |                    | 10 de Arcano            |
+| Trovão Flamejante |                    | 10 de Arcano            |
 
 ### Caos Cromático
 

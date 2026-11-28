@@ -142,7 +142,7 @@ Você e seus companheiros de grupo aprofundaram seus laços de equipe, fazendo c
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 8 de Vínculo ou Carisma
 
-- **Vazio** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 25 PMs | Alcance: 36 metros | Alvo: até quatro criaturas | Duração: 1 Encontro): você entra em um estado de vazio mental, ficando Incapacitado até o início do seu próximo Turno. Nesse momento, você deixa de estar Incapacitado e escolhe até quatro criaturas no alcance. Pela duração, elas são consideradas Proficientes em tudo em que se pode ser Proficiente, como Magias, Armaduras, Armas, Perícias e Salvaguardas.
+- **Vazio** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 25 PMs | Alcance: 36 metros | Alvo: até quatro criaturas | Duração: 1 Encontro): você entra em um estado de vazio mental, ficando Incapacitado até o início do seu próximo Turno. Nesse momento, você deixa de estar Incapacitado e escolhe até quatro criaturas no alcance. Pela duração, elas são consideradas Proficientes em tudo em que se pode ser Proficiente, como Magias, Armaduras, Armas e Perícias, e têm +4 no BA de todas as Salvaguardas.
 
 ### Numerólogo
 

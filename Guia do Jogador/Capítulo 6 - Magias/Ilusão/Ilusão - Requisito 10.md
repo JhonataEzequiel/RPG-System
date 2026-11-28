@@ -1,11 +1,11 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Controle Mental Completo||10 de Arcano ou Carisma|
-|Sumir||10 de Arcano ou Carisma|
-|Duplicata||10 de Arcano ou Carisma|
-|Espaço Branco||10 de Arcano e 10 de Carisma|
-|Espaço Negro||10 de Arcano e 10 de Carisma|
-|Livro do Fim||10 de Arcano e 10 de Carisma|
+| Magia                    | Custo Base de Mana | Requisitos de Atributos      |
+| ------------------------ | ------------------ | ---------------------------- |
+| Controle Mental Completo |                    | 10 de Arcano ou Carisma      |
+| Sumir                    |                    | 10 de Arcano ou Carisma      |
+| Duplicata                |                    | 10 de Arcano ou Carisma      |
+| Espaço Branco            |                    | 10 de Arcano e 10 de Carisma |
+| Espaço Negro             |                    | 10 de Arcano e 10 de Carisma |
+| Livro do Fim             |                    | 10 de Arcano e 10 de Carisma |
 
 ### Controle Mental Completo
 

@@ -48,7 +48,7 @@ Você pode optar por uma das especializações disponíveis. Cada uma concede ca
     
     - Você se torna Proficiente em um tipo de Arma em que não é Proficiente, à sua escolha.
     - Você se torna Perito em uma Perícia em que não é Perito, à sua escolha.
-    - Você se torna Proficiente em uma Salvaguarda em que não é Proficiente, à sua escolha.
+    - Você tem +3 no BA de uma Salvaguarda, à sua escolha.
     
     Os PMs gastos por esta Habilidade não são recuperados pelo Descanso em que você a usar.
     

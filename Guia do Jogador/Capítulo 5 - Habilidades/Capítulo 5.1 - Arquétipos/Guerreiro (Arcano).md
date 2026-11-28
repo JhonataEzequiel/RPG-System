@@ -4,7 +4,7 @@ O Arquétipo do Guerreiro Arcano contém Habilidades que focam em misturar estra
 |---|---|---|---|---|
 |Energia Confiscada|1|3 de Constituição e 1 de Sabedoria|-|-|
 |Ataque Mágico Extra|1|-|"Provação" de Custo 1 do Arquétipo Guerreiro (Marcial)|-|
-|Iniciado em Arcanos Menores|1|2 de Destreza ou de Força|-|-|
+|Iniciação Menor|1|2 de Destreza ou de Força|-|-|
 |Vínculo Bélico|1|3 de Sabedoria e 3 de Arcano, Vínculo ou Carisma|-|-|
 |Memória Perfeita|1|-|-|ser Perito em Erudição|
 |Forma Mágica|2|4 de Constituição, 2 de Arcano e 1 de Sabedoria|-|-|
@@ -28,11 +28,13 @@ O Arquétipo do Guerreiro Arcano contém Habilidades que focam em misturar estra
 
 - **Ataque Mágico Extra** (Passiva | Requisitos de Uso: ter passado por pelo menos a primeira Provação): em vez de utilizar um Ataque a mais sem sofrer Penalidades de Ataque, você pode optar por conjurar uma Magia de custo base 0 com uma Ação Livre. Fazendo isso, seu próximo Ataque ainda terá Penalidades de Ataque. Caso você tenha passado por ambas as Provações e opte por conjurar a Magia, você anula as Penalidades de Ataque de apenas um Ataque, e não de dois.
 
-### Iniciado em Arcanos Menores
+### Iniciação Menor
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Destreza ou de Força
 
-- **Iniciado em Arcanos Menores** (Passiva): suas Magias de custo base 0 não têm mais requisitos de Atributos, mas você só poderá conjurar essas Magias. Caso você tenha 4 ou mais de Sabedoria, essa restrição é anulada.
+Esta Habilidade é uma iniciação parcial: você não é um conjurador completo, mas pode usar as Magias mais simples.
+
+- **Iniciação Menor** (Passiva | Requisitos de Uso: estar com uma Varinha ou um Cajado equipado, ou estar com uma mão livre e ter treinamento com as mãos): você pode conjurar Magias de custo base 0 sem ser iniciado em Magia, e elas não têm mais requisitos de Atributos. Para essas Magias, você tem as características de um iniciado, como poder aplicar Metamagias e adicionar o seu BP ao BA. Você conhece uma quantidade dessas Magias segundo a regra de Magias conhecidas da seção "Iniciado em Magia" do Capítulo 2 - Criação de Personagens, com um mínimo de 1. Enquanto não for iniciado, você só pode conjurar Magias de custo base 0. Ao se tornar iniciado, essa restrição deixa de valer, mas as Magias de custo base 0 continuam sem requisitos de Atributos.
 
 ### Vínculo Bélico
 

@@ -123,7 +123,7 @@ Alternativamente, o Mestre pode escolher que munições tenham Peso. Nesse caso,
 
 ## Varinhas e Cajados
 
-Por padrão, Varinhas e Cajados concedem Escalas de Armas particularmente úteis para conjuradores. Você deve ser iniciado em Magia, de acordo com as regras do Capítulo 2 - Criação de Personagens para utilizar esses itens. As Escalas de Varinhas e Cajados têm bônus diferentes dos das Armas comuns. O BA concedido normalmente por uma Escala só funciona para Magias conjuradas com a Varinha ou Cajado, assim como o BD adicional. O tipo do dano adicional é de um dos tipos capazes de serem causados pela Magia, conforme o Capítulo 4.6 - Aprimoramento e Infusões.
+Por padrão, Varinhas e Cajados concedem Escalas de Armas particularmente úteis para conjuradores. Você deve ser iniciado em Magia, de acordo com as regras do Capítulo 2 - Criação de Personagens, ou ter a Habilidade "Iniciação Menor" do Arquétipo Guerreiro (Arcano), para utilizar esses itens. As Escalas de Varinhas e Cajados têm bônus diferentes dos das Armas comuns. O BA concedido normalmente por uma Escala só funciona para Magias conjuradas com a Varinha ou Cajado, assim como o BD adicional. O tipo do dano adicional é de um dos tipos capazes de serem causados pela Magia, conforme o Capítulo 4.6 - Aprimoramento e Infusões.
 
 Varinhas e Cajados concedem Escala em algum Atributo entre Sabedoria, Arcano, Vínculo ou Carisma. Ao equipar dois desses objetos ao mesmo tempo, você receberá os efeitos apenas do mais forte. Você também pode Atacar Corpo a Corpo com esses itens, dando bofetadas nos alvos. O Grau da tabela refere-se ao dano causado por esse Ataque. Esse Ataque não se beneficia de qualquer bônus de Escala.
 
