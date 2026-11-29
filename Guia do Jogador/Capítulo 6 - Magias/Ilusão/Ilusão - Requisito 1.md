@@ -1,14 +1,14 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Amizade|0 PMs|1 de Arcano ou Carisma|
-|Mensagem|0 PMs|1 de Arcano ou Carisma|
-|Sons Fantasmas|23 PMs|1 de Arcano ou Carisma|
-|Batalha Mental|0 PMs|1 de Arcano ou Carisma|
-|Acalmar|8 PMs|1 de Arcano e 1 de Carisma|
-|Anular Cheiro|7 PMs|1 de Arcano ou Carisma|
-|Aura Mágica|1 PM|1 de Arcano ou Carisma|
-|Disfarce Ilusório|4 PMs|1 de Arcano e 1 de Carisma|
-|Caleidoscópio|6 PMs|1 de Arcano e 1 de Carisma|
+| Magia             | Custo Base de Mana | Requisitos de Atributos    |
+| ----------------- | ------------------ | -------------------------- |
+| Amizade           | 0 PMs              | 1 de Arcano ou Carisma     |
+| Mensagem          | 0 PMs              | 1 de Arcano ou Carisma     |
+| Sons Fantasmas    | 3 PMs              | 1 de Arcano ou Carisma     |
+| Batalha Mental    | 0 PMs              | 1 de Arcano ou Carisma     |
+| Acalmar           | 7 PMs              | 1 de Arcano e 1 de Carisma |
+| Anular Cheiro     | 7 PMs              | 1 de Arcano ou Carisma     |
+| Aura Mágica       | 1 PM               | 1 de Arcano ou Carisma     |
+| Disfarce Ilusório | 4 PMs              | 1 de Arcano e 1 de Carisma |
+| Caleidoscópio     | 6 PMs              | 1 de Arcano e 1 de Carisma |
 
 ### Amizade
 
@@ -28,7 +28,7 @@ Você pode conjurar esta Magia para falar com qualquer criatura marcada por ela 
 
 ### Sons Fantasmas
 
-**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 23 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 18 metros | **Alvo**: criaturas em uma Esfera de 24 metros de raio | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 15 metros | **Alvo**: criaturas em uma Esfera de 3 metros de raio | **Duração**: 4 Rodadas
 
 Descrição: você escolhe um local dentro do alcance, que será a origem da área. Qualquer criatura capaz de ouvir na área começa a escutar um som à sua escolha. As criaturas com valor de Arcano 0 ou superior sabem automaticamente que se trata de uma ilusão. As que têm valor de Arcano inferior a 0 são levadas a crer que o som é real e se distraem com ele, concedendo Vantagem para Atacá-las.
 
@@ -42,7 +42,7 @@ Esta Magia não tem efeito em criaturas com valor de Arcano inferior a -2.
 
 ### Acalmar
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Carisma | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 18 metros | **Alvo**: criaturas em uma Esfera de 6 metros de raio | **Duração**: 1 minuto
+**Requisitos de Atributos**: 1 de Arcano e 1 de Carisma | **Custo de Mana**: 7 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 18 metros | **Alvo**: criaturas em uma Esfera de 6 metros de raio | **Duração**: 1 minuto
 
 Descrição: você tenta suprimir emoções fortes em um grupo de pessoas. Você escolhe um ponto dentro do alcance como origem da área, e cada criatura na área com valor de Arcano igual ou superior a -1 faz uma Salvaguarda de Carisma. Uma criatura pode escolher falhar nessa Salvaguarda, se desejar, inclusive criaturas com 0 ou mais de Arcano. Para cada criatura que falhar, você escolhe um dos dois efeitos a seguir:
 

@@ -1,17 +1,17 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Conjurar Luz||1 de Arcano|
-|Detectar Magia||1 de Arcano, Vínculo ou Carisma|
-|Mão Espectral||1 de Arcano|
-|Aposta||1 de Arcano, Vínculo ou Carisma|
-|Marcação||1 de Arcano|
-|Ajuda||1 de Vínculo e 1 de Carisma|
-|Alarme||1 de Arcano|
-|Armadura Arcana||1 de Arcano|
-|Leitura Dinâmica||1 de Arcano|
-|Emendar||1 de Arcano|
-|Golpe Certo||1 de Arcano ou Carisma|
-|Mísseis Mágicos||1 de Arcano|
+| Magia            | Custo Base de Mana | Requisitos de Atributos         |
+| ---------------- | ------------------ | ------------------------------- |
+| Conjurar Luz     |                    | 1 de Arcano                     |
+| Detectar Magia   |                    | 1 de Arcano, Vínculo ou Carisma |
+| Mão Espectral    |                    | 1 de Arcano                     |
+| Aposta           |                    | 1 de Arcano, Vínculo ou Carisma |
+| Marcação         |                    | 1 de Arcano                     |
+| Ajuda            |                    | 1 de Vínculo e 1 de Carisma     |
+| Alarme           |                    | 1 de Arcano                     |
+| Armadura Arcana  |                    | 1 de Arcano                     |
+| Leitura Dinâmica |                    | 1 de Arcano                     |
+| Emendar          |                    | 1 de Arcano                     |
+| Golpe Certo      |                    | 1 de Arcano ou Carisma          |
+| Mísseis Mágicos  |                    | 1 de Arcano                     |
 
 ### Conjurar Luz
 

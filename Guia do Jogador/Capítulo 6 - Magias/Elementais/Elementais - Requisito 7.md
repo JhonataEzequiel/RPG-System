@@ -2,7 +2,7 @@
 |---|---|---|
 |Arco Cromático|7 PMs|7 de Arcano|
 |Explosão Atrasada|9 PMs|7 de Arcano|
-|Cubo de Ácido|14 PMs|7 de Arcano|
+|Cubo de Ácido|11 PMs|7 de Arcano|
 |Gaiola|2 PMs|7 de Arcano|
 
 ### Arco Cromático
@@ -30,7 +30,7 @@ Você pode ter múltiplas esferas ativas ao mesmo tempo e detonar quantas quiser
 
 ### Cubo de Ácido
 
-**Requisitos de Atributos**: 7 de Arcano | **Custo de Mana**: 14 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 36 metros | **Alvo**: criaturas em um Cubo de 9 metros | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 7 de Arcano | **Custo de Mana**: 11 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 36 metros | **Alvo**: criaturas em um Cubo de 9 metros | **Duração**: 1 Encontro
 
 Descrição: você faz com que uma grande quantidade de ácido líquido apareça logo acima de uma criatura alvo, ocupando um Cubo de 9 metros que cai sobre o alvo. O alvo faz uma Salvaguarda de Destreza. Em caso de falha, recebe Grau 6 de Dano Ácido e tem a CA diminuída em 2 pontos pela duração da Magia. Em caso de sucesso, recebe metade do dano, e a CA é diminuída em 1 ponto pela duração da Magia. Caso múltiplas criaturas estejam dentro da área escolhida, todas elas podem ser vítimas dos efeitos da Magia e fazem a Salvaguarda de Destreza também.
 

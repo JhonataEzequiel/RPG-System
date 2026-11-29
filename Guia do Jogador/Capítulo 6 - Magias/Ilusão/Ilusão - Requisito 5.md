@@ -1,8 +1,8 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Alucinação|2 PMs|5 de Arcano e 5 de Carisma|
-|Dragão Azul Devorador|23 PMs|5 de Arcano e 5 de Carisma|
-|Cópia Ilusória de Ataque|3 PMs|5 de Arcano e 5 de Carisma|
+| Magia                    | Custo Base de Mana | Requisitos de Atributos    |
+| ------------------------ | ------------------ | -------------------------- |
+| Alucinação               | 2 PMs              | 5 de Arcano e 5 de Carisma |
+| Dragão Azul Devorador    | 18 PMs             | 5 de Arcano e 5 de Carisma |
+| Cópia Ilusória de Ataque | 3 PMs              | 5 de Arcano e 5 de Carisma |
 
 ### Alucinação
 
@@ -16,7 +16,7 @@ Em caso de sucesso, a criatura recebe Grau 3 de Dano Psíquico.
 
 ### Dragão Azul Devorador
 
-**Requisitos de Atributos**: 5 de Arcano e 5 de Carisma | **Custo de Mana**: 23 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 36 metros | **Alvo**: até duas criaturas | **Duração**: 1 Rodada
+**Requisitos de Atributos**: 5 de Arcano e 5 de Carisma | **Custo de Mana**: 18 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 27 metros | **Alvo**: até duas criaturas | **Duração**: 1 Rodada
 
 Descrição: as criaturas alvo visualizam um dragão azul emergindo do espírito delas e devorando-as. Elas sentem como se já estivessem mortas com um único ataque e fazem uma Salvaguarda de Sabedoria. Em caso de falha, ficam Incapacitadas pela duração da Magia. Em caso de sucesso, não são afetadas pela ilusão e não recebem nenhuma Condição Negativa, mas ainda recebem Grau 5 de Dano Psíquico.
 

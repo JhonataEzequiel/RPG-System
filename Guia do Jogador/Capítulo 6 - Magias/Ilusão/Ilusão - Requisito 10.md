@@ -1,15 +1,15 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Controle Mental Completo|88 PMs|10 de Arcano ou Carisma|
-|Sumir|8 PMs|10 de Arcano ou Carisma|
-|Duplicata|6 PMs|10 de Arcano ou Carisma|
-|Espaço Branco|18 PMs|10 de Arcano e 10 de Carisma|
-|Espaço Negro|23 PMs|10 de Arcano e 10 de Carisma|
-|Livro do Fim|2 PMs|10 de Arcano e 10 de Carisma|
+| Magia                    | Custo Base de Mana | Requisitos de Atributos      |
+| ------------------------ | ------------------ | ---------------------------- |
+| Controle Mental Completo | 40 PMs             | 10 de Arcano ou Carisma      |
+| Sumir                    | 8 PMs              | 10 de Arcano ou Carisma      |
+| Duplicata                | 6 PMs              | 10 de Arcano ou Carisma      |
+| Espaço Branco            | 18 PMs             | 10 de Arcano e 10 de Carisma |
+| Espaço Negro             | 23 PMs             | 10 de Arcano e 10 de Carisma |
+| Livro do Fim             | 50 PMs             | 10 de Arcano e 10 de Carisma |
 
 ### Controle Mental Completo
 
-**Requisitos de Atributos**: 10 de Arcano ou Carisma | **Custo de Mana**: 88 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 10 de Arcano ou Carisma | **Custo de Mana**: 40 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: a criatura alvo passa por uma Salvaguarda de Sabedoria.
 
@@ -55,7 +55,7 @@ Você faz três Salvaguardas, e a CD de cada uma é maior do que a da anterior. 
 
 ### Livro do Fim
 
-**Requisitos de Atributos**: 10 de Arcano e 10 de Carisma | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: Permanente
+**Requisitos de Atributos**: 10 de Arcano e 10 de Carisma | **Custo de Mana**: 50 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: Permanente
 
 Descrição: você conjura um pequeno livro nas suas mãos, que toma a aparência que você desejar. Esse livro contém todas as informações sobre a vida da criatura alvo que você tocar. Você sabe tudo sobre ela, inclusive as estatísticas, as possíveis Ações, os trejeitos etc.
 

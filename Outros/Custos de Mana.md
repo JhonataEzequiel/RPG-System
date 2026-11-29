@@ -57,18 +57,18 @@ O multiplicador depende do Peso de Área de cada efeito, que mede o quanto ele p
 
 |Raio equivalente|Pleno|Reduzido|Mínimo|
 |---|---|---|---|
-|1,5 metros|1,75x|1,38x|1,19x|
-|3 metros|2x|1,5x|1,25x|
-|4,5 metros|2,5x|1,75x|1,38x|
-|6 metros|3x|2x|1,5x|
-|7,5 metros|3,5x|2,25x|1,63x|
-|9 metros|4x|2,5x|1,75x|
-|10,5 metros|4,5x|2,75x|1,88x|
-|12 metros|5x|3x|2x|
-|13,5 metros|5,5x|3,25x|2,13x|
-|15 metros|6x|3,5x|2,25x|
-|16,5 metros|6,5x|3,75x|2,38x|
-|18 metros|7x|4x|2,5x|
+|1,5 metros|1,5x|1,25x|1,15x|
+|3 metros|1,75x|1,5x|1,3x|
+|4,5 metros|2x|1,75x|1,4x|
+|6 metros|2,25x|2x|1,5x|
+|7,5 metros|2,5x|2,25x|1,6x|
+|9 metros|2,75x|2,5x|1,7x|
+|10,5 metros|3x|2,75x|1,9x|
+|12 metros|3,25x|3x|2x|
+|13,5 metros|3,5x|3,25x|2,15x|
+|15 metros|3,75x|3,5x|2,25x|
+|16,5 metros|4x|3,75x|2,40x|
+|18 metros|4,25x|4x|2,5x|
 
 - **Esfera e Cilindro**: o raio equivalente é o próprio raio.
 - **Cone e Cubo**: o raio equivalente é metade do comprimento (Cone) ou do lado (Cubo), arredondado para cima ao múltiplo de 1,5 metros mais próximo, com mínimo de 1,5 metros.

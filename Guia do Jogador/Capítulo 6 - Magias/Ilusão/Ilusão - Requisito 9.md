@@ -1,12 +1,12 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Mansão Mental|26 PMs|9 de Arcano e 9 de Carisma|
-|Psicose|44 PMs|9 de Arcano e 9 de Carisma|
-|Horror de Argila|27 PMs|9 de Arcano e 9 de Carisma|
+| Magia            | Custo Base de Mana | Requisitos de Atributos    |
+| ---------------- | ------------------ | -------------------------- |
+| Mansão Mental    | 20 PMs             | 9 de Arcano e 9 de Carisma |
+| Psicose          | 30 PMs             | 9 de Arcano e 9 de Carisma |
+| Horror de Argila | 12 PMs             | 9 de Arcano e 9 de Carisma |
 
 ### Mansão Mental
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 26 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 20 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 3 Rodadas
 
 Descrição: a criatura alvo passa por uma Salvaguarda de Sabedoria.
 
@@ -16,7 +16,7 @@ Em caso de sucesso, a criatura recebe apenas Grau 5 de Dano Psíquico, sem sofre
 
 ### Psicose
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 44 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 30 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: a criatura alvo passa por uma Salvaguarda de Sabedoria.
 
@@ -24,10 +24,10 @@ Em caso de falha, o alvo entra em um estado de choque imediato, se desconectando
 
 O alvo tem a Condição Debilitado (todos os sentidos) pela duração e não pode se libertar por conta própria, sendo necessária ajuda externa de alguma forma, como uma Magia capaz de curar Condições. Enquanto a Condição durar, ele recebe Grau 5 de Dano Psíquico Contínuo.
 
-Em caso de sucesso, o alvo recebe metade do dano e não fica Debilitado, apenas Atordoado.
+Em caso de sucesso, o alvo recebe metade do dano e não fica Debilitado, apenas Atordoado, e não recebe o Dano Contínuo.
 
 ### Horror de Argila
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 27 PMs | **Tempo de Conjuração**: Três Ações | **Alvo**: inimigos em uma Esfera de 18 metros de raio com origem em você | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: Três Ações | **Alvo**: inimigos em uma Esfera de 12 metros de raio com origem em você | **Duração**: 1 Encontro
 
 Descrição: você cria uma ilusão de uma figura feita de argila que aparece em um local adjacente a você. Todos os inimigos na área fazem uma Salvaguarda de Vínculo. Em caso de falha, a ilusão os impede de sequer olhar na sua direção, anulando Ataques direcionados a você. Uma criatura afetada pode repetir a Salvaguarda no início de cada um dos Turnos dela, em troca de duas Ações.

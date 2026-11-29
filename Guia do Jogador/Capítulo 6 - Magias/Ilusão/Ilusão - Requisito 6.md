@@ -1,8 +1,8 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Despistar|9 PMs|6 de Arcano ou Carisma|
-|Paralisia Cerebral|19 PMs|6 de Arcano e 6 de Carisma|
-|Comunicação Onírica|7 PMs|6 de Arcano ou Carisma|
+| Magia               | Custo Base de Mana | Requisitos de Atributos    |
+| ------------------- | ------------------ | -------------------------- |
+| Despistar           | 9 PMs              | 6 de Arcano ou Carisma     |
+| Paralisia Cerebral  | 15 PMs             | 6 de Arcano e 6 de Carisma |
+| Comunicação Onírica | 7 PMs              | 6 de Arcano ou Carisma     |
 
 ### Despistar
 
@@ -14,7 +14,7 @@ As criaturas ao redor podem descobrir a ilusão ao passarem em uma Salvaguarda d
 
 ### Paralisia Cerebral
 
-**Requisitos de Atributos**: 6 de Arcano e 6 de Carisma | **Custo de Mana**: 19 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 6 de Arcano e 6 de Carisma | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 15 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
 
 Descrição: você adentra a mente da criatura alvo. Ela passa por uma Salvaguarda de Sabedoria. Em caso de falha, a criatura tem a Condição Incapacitado pela duração e recebe Grau 6 de Dano Psíquico. Em caso de sucesso, recebe apenas Grau 3 de Dano Psíquico.
 

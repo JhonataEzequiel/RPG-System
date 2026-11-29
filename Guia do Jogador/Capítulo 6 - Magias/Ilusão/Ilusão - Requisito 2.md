@@ -1,8 +1,8 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Devorar Pesadelos|2 PMs|2 de Arcano e 1 de Carisma|
-|Ilusão Menor|22 PMs|2 de Arcano e 2 de Carisma|
-|Ensurdecer|3 PMs|2 de Arcano e 2 de Carisma|
+| Magia             | Custo Base de Mana | Requisitos de Atributos    |
+| ----------------- | ------------------ | -------------------------- |
+| Devorar Pesadelos | 2 PMs              | 2 de Arcano e 1 de Carisma |
+| Ilusão Menor      | 7 PMs              | 2 de Arcano e 2 de Carisma |
+| Ensurdecer        | 3 PMs              | 2 de Arcano e 2 de Carisma |
 
 ### Devorar Pesadelos
 
@@ -12,7 +12,7 @@ Descrição: você se alimenta dos medos mais profundos do alvo, causando Grau 3
 
 ### Ilusão Menor
 
-**Requisitos de Atributos**: 2 de Arcano e 2 de Carisma | **Custo de Mana**: 22 PMs | **Tempo de Conjuração**: Duas Ações | **Alvo**: criaturas em uma Esfera de 18 metros de raio com origem em você | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 2 de Arcano e 2 de Carisma | **Custo de Mana**: 7 PMs | **Tempo de Conjuração**: Duas Ações | **Alvo**: criaturas em uma Esfera de 6 metros de raio com origem em você | **Duração**: 2 Rodadas
 
 Descrição: fora de combate, esta Magia custa 0 PMs para ser conjurada.
 

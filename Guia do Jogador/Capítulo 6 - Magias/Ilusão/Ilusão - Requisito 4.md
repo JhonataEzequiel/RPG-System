@@ -1,12 +1,12 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Campo Falso|46 PMs|4 de Arcano e 4 de Carisma|
-|Mundo Invertido|4 PMs|4 de Arcano e 4 de Carisma|
-|Chocolate|18 PMs|4 de Arcano ou Carisma|
+| Magia           | Custo Base de Mana | Requisitos de Atributos    |
+| --------------- | ------------------ | -------------------------- |
+| Campo Falso     | 15 PMs             | 4 de Arcano e 4 de Carisma |
+| Mundo Invertido | 4 PMs              | 4 de Arcano e 4 de Carisma |
+| Chocolate       | 12 PMs             | 4 de Arcano ou Carisma     |
 
 ### Campo Falso
 
-**Requisitos de Atributos**: 4 de Arcano e 4 de Carisma | **Custo de Mana**: 46 PMs | **Tempo de Conjuração**: Três Ações | **Alvo**: criaturas em uma Esfera de 108 metros de raio com origem em você | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 4 de Arcano e 4 de Carisma | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: Três Ações | **Alvo**: criaturas em uma Esfera de 18 metros de raio com origem em você | **Duração**: 3 Rodadas
 
 Descrição: você altera o local ao seu redor, fazendo com que o terreno assuma uma aparência ao seu comando. Este efeito é apenas ilusório. A ilusão afeta todas as criaturas na área, que fazem uma Salvaguarda de Sabedoria. Em caso de falha, elas têm a Condição Atordoado até o fim da duração. Em caso de sucesso, elas enxergam através da ilusão, mas ainda se sentem um pouco desnorteadas, tendo -1 no BA de Ataques. Criaturas com valor de Arcano inferior a 1 falham automaticamente na Salvaguarda.
 
@@ -22,7 +22,7 @@ O alvo faz uma Salvaguarda de Arcano. Em caso de falha, ela tem Desvantagem em A
 
 ### Chocolate
 
-**Requisitos de Atributos**: 4 de Arcano ou Carisma | **Custo de Mana**: 18 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 4 de Arcano ou Carisma | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 15 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
 
 Descrição: a criatura alvo passa por uma Salvaguarda de Arcano. Em caso de falha, a criatura acredita, sem dúvida alguma, que é um chocolate e tem a Condição Incapacitado até o fim da duração. Quando a duração acabar, você terá Vantagem em Testes de Perícias de Carisma contra ela por 10 minutos.
 
