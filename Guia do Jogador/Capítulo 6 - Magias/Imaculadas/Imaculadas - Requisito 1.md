@@ -5,7 +5,7 @@
 | Mão Espectral    |                    | 1 de Arcano                     |
 | Aposta           |                    | 1 de Arcano, Vínculo ou Carisma |
 | Marcação         |                    | 1 de Arcano                     |
-| Ajuda            |                    | 1 de Vínculo e 1 de Carisma     |
+| Ajuda            |                    | 1 de Vínculo ou 1 de Carisma    |
 | Alarme           |                    | 1 de Arcano                     |
 | Armadura Arcana  |                    | 1 de Arcano                     |
 | Leitura Dinâmica |                    | 1 de Arcano                     |
@@ -17,7 +17,7 @@
 
 **Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: uma criatura ou um Objeto | **Duração**: 24 horas
 
-Descrição: você cria uma esfera de luz sobre o alvo, iluminando uma Esfera de 12 metros de raio ao redor dele. Você pode desfazer a Magia quando quiser.
+Descrição: você cria uma esfera de luz sobre o alvo, iluminando uma Esfera de 12 metros de raio ao redor dele. Você pode desfazer a Magia quando quiser com uma Ação Livre.
 
 ### Detectar Magia
 
@@ -62,11 +62,11 @@ Descrição: você deixa uma marca invisível, que apenas você pode ver, no Obj
 
 ### Ajuda
 
-**Requisitos de Atributos**: 1 de Vínculo e 1 de Carisma | **Custo de Mana**: | **Tempo de Conjuração**: Duas Ações | **Alcance**: Deslocamento | **Alvo**: até três criaturas | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 1 de Vínculo ou 1 de Carisma | **Custo de Mana**: | **Tempo de Conjuração**: Duas Ações | **Alcance**: Deslocamento | **Alvo**: até três criaturas | **Duração**: 1 Encontro
 
 Descrição: cada alvo recebe 5 PVs Temporários, que desaparecem quando a Magia termina.
 
-- **Reforço Temporário** (Custo de Mana adicional: 1 PM): os PVs Temporários concedidos aumentam em 5. Esta Metamagia pode ser aplicada múltiplas vezes na mesma conjuração.
+- **Reforço Temporário** (Custo de Mana adicional: 1 PM): os PVs Temporários concedidos aumentam em 5.
 
 ### Alarme
 
@@ -78,9 +78,10 @@ Descrição: você põe um alarme no Objeto alvo. Caso uma criatura toque nele d
 
 **Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: | **Tempo de Conjuração**: Duas Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 24 horas | **Requisitos de Uso**: o alvo não estar usando Armadura
 
-Descrição: você conjura uma proteção mágica em volta do alvo, que substitui a CA dele por 9 + valor de Arcano. A proteção tem Escala B em Arcano.
+Descrição: você conjura uma proteção mágica em volta do alvo, que substitui a CA dele por 10 + BP. A proteção tem Escala D em Arcano.
 
-- **Armadura Suprema** (Custo de Mana adicional: 5 PMs): a Escala da proteção passa a ser S.
+- **Escala Aumentada** (Custo de Mana adicional: 5 PMs): você sobe a Escala da proteção para uma de um grau maior.
+- **Escala Adicional** (Custo de Mana adicional: 3 PMs): você adiciona uma Escala D extra em qualquer Atributo que quiser (com exceção de Arcano). Essa Escala extra também pode ser alvo da Metamagia Escala Aumentada.
 
 ### Leitura Dinâmica
 
@@ -104,6 +105,6 @@ Descrição: o próximo Ataque realizado pelo alvo tem +4 no BA. Você pode esco
 
 **Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: | **Tempo de Conjuração**: Uma Ação | **Alcance**: 24 metros | **Alvo**: uma criatura por míssil | **Duração**: Instantânea
 
-Descrição: você dispara um pequeno foguete mágico no alvo, causando Grau 3 de Dano Ígneo ou de Impacto, à sua escolha. Os mísseis sempre acertam.
+Descrição: você dispara um pequeno foguete mágico no alvo, causando Grau 3 de Dano Ígneo ou de Impacto, à sua escolha.
 
-Você pode gastar Ações adicionais para aumentar a quantidade de mísseis disparados: a quantidade aumenta em 1 para cada Ação adicional. Caso dispare mais de um míssil, você pode selecionar múltiplos alvos. Ao custo de uma Ação Bônus, você pode disparar um quarto míssil, mas não pode conjurar esta Magia na próxima Rodada.
+Você pode gastar Ações adicionais para aumentar a quantidade de mísseis disparados: a quantidade aumenta em 1 para cada Ação adicional. Caso dispare mais de um míssil, você pode selecionar múltiplos alvos. Ao custo de uma Ação Bônus, você pode disparar um quarto míssil, mas não pode conjurar esta Magia na próxima Rodada se fizer isso.
