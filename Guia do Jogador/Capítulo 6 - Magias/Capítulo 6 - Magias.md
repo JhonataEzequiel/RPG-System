@@ -105,6 +105,7 @@ Sem PMs suficientes, é impossível aplicar qualquer efeito metamágico. Você p
 - **Aumento de Alcance de Ataques Mágicos**: você adiciona +1,5 metros de alcance aos seus Ataques Mágicos, sejam eles Corpo a Corpo ou à Distância. Um Ataque Mágico Corpo a Corpo que receba esse aumento se torna um Ataque à Distância com 3 metros de alcance (os 1,5 metros padrão mais os 1,5 metros adicionais).
 - **Aumento de Dano Contínuo**: você adiciona +1 fixo ao Dano Contínuo de uma Magia que cause Dano Contínuo. O aumento vale para o dano como um todo, ou seja, para cada instância de Dano Contínuo, e não para o Grau.
 - **Aumento de PV de Servos**: algumas Magias permitem que você invoque criaturas e as controle. Você aumenta os PVs Máximos delas em +5.
+- **Aumento de Deslocamento**: se a Magia aumentar o Deslocamento do alvo, você pode aumentá-lo em 1,5 metros a mais.
 
 ### Metamagia Média
 

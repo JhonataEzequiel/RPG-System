@@ -13,6 +13,8 @@ Este documento calcula o preço, em PMs, de certos efeitos. O principal intuito 
 9. Arredonde (0,5 vira 1). O custo final nunca fica abaixo de 25% do custo bruto e nunca fica abaixo de 1 PM.
 10. Caso um custo de Mana ultrapasse 190 PMs, ele será "Toda a sua Mana com um mínimo de 150 PMs".
 11. O custo mínimo de uma Magia é 0 naturalmente, caso ela não tenha nenhum custo adicional já de cara. Por exemplo, o dano de Grau 1 é gratuito.
+12. Magias com opções ou várias combinações de Ações e Área, o custo base é a média.
+13. Ações adicionais para multiplicar ou adicionar efeitos (como em Mísseis Mágicos) contam como custo suficiente, sem cobrança extra de Mana.
 
 Uma Magia com vários efeitos soma o preço de cada um no passo 4.
 
@@ -99,23 +101,25 @@ Em Magias de Múltiplos Alvos, o custo de Alcance é multiplicado pela quantidad
 
 O preço de um efeito pressupõe que ele ocorre sempre e por toda a duração. Tudo o que reduz a chance de o efeito ocorrer, ou o tempo em que ele de fato dura, entra aqui como um fator multiplicativo. Diante de um caso novo, pergunte quanto ele reduz a chance ou a duração efetiva do efeito, e escolha o fator da linha mais próxima.
 
-|Situação|Fator|
-|---|---|
-|Efeito automático, sem Ataque Mágico nem Salvaguarda|1,00|
-|Dano em alvo único com Ataque Mágico|1,00|
-|Dano em alvo único sem Ataque Mágico e sem Salvaguarda|1,05|
-|Efeito não danoso que exige acertar um Ataque Mágico|0,90|
-|Salvaguarda que reduz o dano à metade em caso de sucesso|0,85|
-|Salvaguarda que nega o efeito em caso de sucesso|0,75|
-|O alvo repete a Salvaguarda sem custo|0,80|
-|O alvo repete a Salvaguarda gastando Ações|0,95|
-|O efeito se encerra caso o alvo sofra dano ou seja alvo de um Ataque|0,85|
-|O efeito falha automaticamente em criaturas com valor de Atributo 0 ou superior|0,85|
+| Situação                                                                                   | Fator |
+| ------------------------------------------------------------------------------------------ | ----- |
+| Efeito automático, sem Ataque Mágico nem Salvaguarda                                       | 1,00  |
+| Dano em alvo único com Ataque Mágico                                                       | 1,00  |
+| Dano em alvo único sem Ataque Mágico e sem Salvaguarda                                     | 1,05  |
+| Efeito não danoso que exige acertar um Ataque Mágico                                       | 0,90  |
+| Salvaguarda que reduz o dano à metade em caso de sucesso                                   | 0,85  |
+| Salvaguarda que nega o efeito em caso de sucesso                                           | 0,75  |
+| O alvo repete a Salvaguarda sem custo                                                      | 0,80  |
+| O alvo repete a Salvaguarda gastando Ações                                                 | 0,95  |
+| O efeito se encerra caso o alvo sofra dano ou seja alvo de um Ataque                       | 0,85  |
+| O efeito falha automaticamente em criaturas com valor de Atributo 0 ou superior            | 0,85  |
+| O efeito só funciona na próxima coisa que o alvo fizer, e é benéfico (Ataque, Magia, etc.) | 0,50  |
 
 - Todo dano em alvo único é um Ataque Mágico por padrão, e a tabela de Graus já considera isso. Por isso, ele é a linha de base, e o fator de 1,05 só vale para as Magias que, de forma explícita, causam dano em alvo único sem Ataque Mágico e sem Salvaguarda.
 - Cada fator vale para o efeito a que se refere, e não para a Magia inteira. Por exemplo, em uma Magia cuja Salvaguarda nega uma Condição, mas cujo dano é sempre recebido, o fator de 0,75 se aplica apenas à Condição.
 - Os fatores de um mesmo efeito se multiplicam entre si, e o resultado nunca fica abaixo de 0,50.
 - Falhas Críticas com efeitos pré-estabelecidos pela Magia não alteram o fator.
+- Ao se conceder os efeitos de uma Arma, Armadura, ou Escudo, mesmo que não sejam um item conjurado em si, eles substituem a forma padrão. Uma Armadura com duas Escalas, por exemplo, seria por vezes muito mais cara se a fórmula padrão fosse seguida. Por isso, caso o requisito de uso da Habilidade seja não estar com uma Armadura equipada, ela custará bem menos, podendo ser de um patamar Menor ou Moderado, de acordo com a seção 2.6. Para Armas e Escudos, estar com as mãos necessárias desocupadas torna a Magia mais barata, porque é como se estivesse sendo entregue uma Arma, não causando dano em si com a Magia. Ela ainda exige Ataques, que exigem Testes, e por ai vai.
 
 #### Restrições de Alvo
 
