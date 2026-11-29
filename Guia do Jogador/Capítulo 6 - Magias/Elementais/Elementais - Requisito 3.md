@@ -1,9 +1,9 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Bola de Fogo|5 PMs|3 de Arcano|
-|Muralha de Vento|5 PMs|3 de Arcano|
-|Relâmpago|2 PMs|3 de Arcano|
-|Lâmina Corrosiva|5 PMs|3 de Arcano|
+| Magia            | Custo Base de Mana | Requisitos de Atributos |
+| ---------------- | ------------------ | ----------------------- |
+| Bola de Fogo     | 5 PMs              | 3 de Arcano             |
+| Muralha de Vento | 5 PMs              | 3 de Arcano             |
+| Relâmpago        | 2 PMs              | 3 de Arcano             |
+| Lâmina Corrosiva | 5 PMs              | 3 de Arcano             |
 
 ### Bola de Fogo
 

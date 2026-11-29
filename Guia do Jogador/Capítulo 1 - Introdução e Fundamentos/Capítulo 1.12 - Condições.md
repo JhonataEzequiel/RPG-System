@@ -83,4 +83,4 @@ Você é Imune a doenças, mas Venenos e doenças que já estão em seu corpo s�
 
 ### Sangramento
 
-Você sofre Grau 2 de Dano Sanguíneo Contínuo. Essa Condição possui Valores, assim como a Exaustão. Ao aumentar o seu Valor de Sangramento, você sofre uma instância adicional de Grau 2 de Dano Sanguíneo Contínuo. Receber uma instância de cura reduz o Valor de Sangramento em 2.
+Você sofre Grau 2 de Dano Sanguíneo Contínuo. Essa Condição possui Valores, assim como a Exaustão. Ao aumentar o seu Valor de Sangramento, o Grau do Dano Contínuo aumenta em 1, e tem efeito a partir do seu próximo Turno. Receber uma instância de cura reduz o Valor de Sangramento em 1.

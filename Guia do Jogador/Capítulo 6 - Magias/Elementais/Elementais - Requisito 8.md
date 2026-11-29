@@ -1,7 +1,7 @@
 |Magia|Custo Base de Mana|Requisitos de Atributos|
 |---|---|---|
 |Lança de Raio|5 PMs|8 de Arcano|
-|Terremoto|15 PMs|8 de Arcano|
+|Terremoto|8 PMs|8 de Arcano|
 |Domo de Gelo|13 PMs|8 de Arcano|
 |Geoforça|5 PMs|8 de Arcano|
 
@@ -16,7 +16,7 @@ Descrição: você canaliza um raio na palma da sua mão e o arremessa contra um
 
 ### Terremoto
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: Três Ações | **Alvo**: criaturas em contato com o solo em uma Esfera de 600 metros de raio com origem em você | **Duração**: Instantânea
+**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: Três Ações | **Alvo**: criaturas em contato com o solo em uma Esfera de 600 metros de raio com origem em você | **Duração**: Instantânea
 
 Descrição: um pequeno terremoto toma conta da área. Todas as criaturas afetadas fazem uma Salvaguarda de Destreza. Em caso de falha, recebem Grau 10 de Dano de Impacto e têm a Condição Caído. Em caso de sucesso, recebem apenas o dano. Esta Magia não soma o seu BD ao dano. Você é Imune aos efeitos desta Magia, mas seus aliados não são.
 

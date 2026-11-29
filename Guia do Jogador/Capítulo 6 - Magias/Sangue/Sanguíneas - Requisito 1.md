@@ -1,11 +1,11 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Espalhar Sangue Fervente||1 de Arcano e 1 de Vínculo|
-|Sangue de Fera||1 de Arcano e 1 de Vínculo|
-|Corte de Papel||1 de Arcano e 1 de Vínculo|
-|Dreno Vital||1 de Arcano e 1 de Vínculo|
-|Tormenta Carmesim||1 de Arcano e 1 de Vínculo|
-|Garras de Sangue||1 de Arcano e 1 de Vínculo|
+| Magia                    | Custo Base de Mana | Requisitos de Atributos    |
+| ------------------------ | ------------------ | -------------------------- |
+| Espalhar Sangue Fervente |                    | 1 de Arcano e 1 de Vínculo |
+| Sangue de Fera           |                    | 1 de Arcano e 1 de Vínculo |
+| Corte de Papel           |                    | 1 de Arcano e 1 de Vínculo |
+| Dreno Vital              |                    | 1 de Arcano e 1 de Vínculo |
+| Tormenta Carmesim        |                    | 1 de Arcano e 1 de Vínculo |
+| Garras de Sangue         |                    | 1 de Arcano e 1 de Vínculo |
 
 ### Espalhar Sangue Fervente
 

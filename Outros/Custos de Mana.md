@@ -13,7 +13,7 @@ Este documento calcula o preço, em PMs, de certos efeitos. O principal intuito 
 9. Arredonde (0,5 vira 1). O custo final nunca fica abaixo de 25% do custo bruto e nunca fica abaixo de 1 PM.
 10. Caso um custo de Mana ultrapasse 190 PMs, ele será "Toda a sua Mana com um mínimo de 150 PMs".
 11. O custo mínimo de uma Magia é 0 naturalmente, caso ela não tenha nenhum custo adicional já de cara. Por exemplo, o dano de Grau 1 é gratuito.
-12. Magias com opções ou várias combinações de Ações e Área, o custo base é a média.
+12. Magias com opções ou várias combinações de Ações e Área, o custo base é a média. Se ela tiver efeitos diferentes dependendo do alvo, o custo base é a média dos dois.
 13. Ações adicionais para multiplicar ou adicionar efeitos (como em Mísseis Mágicos) contam como custo suficiente, sem cobrança extra de Mana.
 
 Uma Magia com vários efeitos soma o preço de cada um no passo 4.
@@ -26,18 +26,18 @@ O dano de Grau 3 custa 1 PM, e esse é o parâmetro base da análise. Graus meno
 
 A tabela a seguir mostra quanto cada Grau de dano, cura e restauração de Mana se converte em PMs. A cura custa 2x o preço do dano. Os preços são diferentes dos presentes nos equipamentos devido ao fato de que o dano aqui calculado é instantâneo, ou seja, uma instância de dano por PMs, ao invés de uma quantidade de dano sempre possível de ser causada através de Ataques. Os preços não são lineares.
 
-|Grau|Média|Custo do Dano|Custo da Cura|Custo de PMs Restaurados|
-|---|---|---|---|---|
-|1|2,5|0 PM|0 PM|4 PM|
-|2|3,5|0 PM|0 PM|5 PM|
-|3|4,5|1 PM|2 PM|7 PM|
-|4|5,5|1,5 PM|3 PM|8 PM|
-|5|6,5|2 PM|4 PM|10 PM|
-|6|7,0|2,5 PM|5 PM|11 PM|
-|7|9,0|3 PM|6 PM|14 PM|
-|8|11,0|3,5 PM|7 PM|17 PM|
-|9|13,0|4 PM|8 PM|20 PM|
-|10|16,5|5 PM|10 PM|25 PM|
+| Grau | Média | Custo do Dano | Custo da Cura | Custo de PMs Restaurados |
+| ---- | ----- | ------------- | ------------- | ------------------------ |
+| 1    | 2,5   | 0 PM          | 0 PM          | 4 PM                     |
+| 2    | 3,5   | 0 PM          | 0 PM          | 5 PM                     |
+| 3    | 4,5   | 1 PM          | 2 PM          | 7 PM                     |
+| 4    | 5,5   | 1,5 PM        | 3 PM          | 8 PM                     |
+| 5    | 6,5   | 2 PM          | 4 PM          | 10 PM                    |
+| 6    | 7,0   | 2,5 PM        | 5 PM          | 11 PM                    |
+| 7    | 9,0   | 3 PM          | 6 PM          | 14 PM                    |
+| 8    | 11,0  | 3,5 PM        | 7 PM          | 17 PM                    |
+| 9    | 13,0  | 4 PM          | 8 PM          | 20 PM                    |
+| 10   | 16,5  | 5 PM          | 10 PM         | 25 PM                    |
 
 Uma Magia de dano que não soma o BD do conjurador paga apenas 1 PM, independente do Grau.
 
@@ -101,19 +101,23 @@ Em Magias de Múltiplos Alvos, o custo de Alcance é multiplicado pela quantidad
 
 O preço de um efeito pressupõe que ele ocorre sempre e por toda a duração. Tudo o que reduz a chance de o efeito ocorrer, ou o tempo em que ele de fato dura, entra aqui como um fator multiplicativo. Diante de um caso novo, pergunte quanto ele reduz a chance ou a duração efetiva do efeito, e escolha o fator da linha mais próxima.
 
-| Situação                                                                                   | Fator |
-| ------------------------------------------------------------------------------------------ | ----- |
-| Efeito automático, sem Ataque Mágico nem Salvaguarda                                       | 1,00  |
-| Dano em alvo único com Ataque Mágico                                                       | 1,00  |
-| Dano em alvo único sem Ataque Mágico e sem Salvaguarda                                     | 1,05  |
-| Efeito não danoso que exige acertar um Ataque Mágico                                       | 0,90  |
-| Salvaguarda que reduz o dano à metade em caso de sucesso                                   | 0,85  |
-| Salvaguarda que nega o efeito em caso de sucesso                                           | 0,75  |
-| O alvo repete a Salvaguarda sem custo                                                      | 0,80  |
-| O alvo repete a Salvaguarda gastando Ações                                                 | 0,95  |
-| O efeito se encerra caso o alvo sofra dano ou seja alvo de um Ataque                       | 0,85  |
-| O efeito falha automaticamente em criaturas com valor de Atributo 0 ou superior            | 0,85  |
-| O efeito só funciona na próxima coisa que o alvo fizer, e é benéfico (Ataque, Magia, etc.) | 0,50  |
+| Situação                                                                                                                                                                                                                      | Fator                                             |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| Efeito automático, sem Ataque Mágico nem Salvaguarda                                                                                                                                                                          | 1,00                                              |
+| Dano em alvo único com Ataque Mágico                                                                                                                                                                                          | 1,00                                              |
+| Dano em alvo único sem Ataque Mágico e sem Salvaguarda                                                                                                                                                                        | 1,05                                              |
+| Efeito não danoso que exige acertar um Ataque Mágico                                                                                                                                                                          | 0,90                                              |
+| Salvaguarda que reduz o dano à metade em caso de sucesso                                                                                                                                                                      | 0,85                                              |
+| Salvaguarda que nega o efeito em caso de sucesso                                                                                                                                                                              | 0,75                                              |
+| O alvo repete a Salvaguarda sem custo                                                                                                                                                                                         | 0,80                                              |
+| O alvo repete a Salvaguarda gastando Ações                                                                                                                                                                                    | 0,95                                              |
+| O efeito se encerra caso o alvo sofra dano ou seja alvo de um Ataque                                                                                                                                                          | 0,85                                              |
+| O efeito falha automaticamente em criaturas com valor de Atributo 0 ou superior                                                                                                                                               | 0,85                                              |
+| O efeito só funciona na próxima coisa que o alvo fizer, e é benéfico (Ataque, Magia, etc.)                                                                                                                                    | 0,50                                              |
+| O efeito só acontecer no próximo Turno, e é distinto da situação logo acima. Por exemplo, uma cura que só é concedida no início do próximo Turno. Caso demore múltiplos Turnos para acontecer, o fator é aplicado duas vezes. | 0,80                                              |
+| Um dos efeitos da Magia só funciona em um tipo de criatura específico                                                                                                                                                         | o efeito em si tem fator 0,90                     |
+| Dano causado em estruturas                                                                                                                                                                                                    | 0,60                                              |
+| Efeito duplicado em um outro alvo através de uma Metamagia                                                                                                                                                                    | a Metamagia custa 0,75 do preço original da Magia |
 
 - Todo dano em alvo único é um Ataque Mágico por padrão, e a tabela de Graus já considera isso. Por isso, ele é a linha de base, e o fator de 1,05 só vale para as Magias que, de forma explícita, causam dano em alvo único sem Ataque Mágico e sem Salvaguarda.
 - Cada fator vale para o efeito a que se refere, e não para a Magia inteira. Por exemplo, em uma Magia cuja Salvaguarda nega uma Condição, mas cujo dano é sempre recebido, o fator de 0,75 se aplica apenas à Condição.
@@ -202,29 +206,29 @@ Servos invocados sempre duram 1 Encontro e sempre agem logo após o mestre deles
 
 ### 2.3 Condições
 
-|Condição aplicada|1 Rodada|2 Rodadas|3 Rodadas|4 Rodadas|1 Encontro|
-|---|---|---|---|---|---|
-|Caído|5 PM|6 PM|7 PM|8 PM|10 PM|
-|Agarrado|6 PM|12 PM|18 PM|24 PM|60 PM|
-|Amedrontado|4 PM|7 PM|9 PM|12 PM|14 PM|
-|Atordoado|5 PM|8 PM|11 PM|14 PM|20 PM|
-|Debilitado (visão)|6 PM|9 PM|12 PM|18 PM|18 PM|
-|Encantado|14 PM|27 PM|41 PM|54 PM|135 PM|
-|Incapacitado|15 PM|30 PM|45 PM|60 PM|150 PM|
-|Petrificado|23 PM|45 PM|68 PM|90 PM|225 PM|
-|Furtivo|2 PM|3 PM|4 PM|5 PM|6 PM|
-|Invisível|3 PM|4 PM|5 PM|6 PM|8 PM|
+| Condição aplicada  | 1 Rodada | 2 Rodadas | 3 Rodadas | 4 Rodadas | 1 Encontro |
+| ------------------ | -------- | --------- | --------- | --------- | ---------- |
+| Caído              | 2 PM     | 3 PM      | 5 PM      | 6 PM      | 10 PM      |
+| Agarrado           | 3 PM     | 5 PM      | 10 PM     | 20 PM     | 30 PM      |
+| Amedrontado        | 4 PM     | 7 PM      | 9 PM      | 12 PM     | 14 PM      |
+| Atordoado          | 3 PM     | 5 PM      | 12 PM     | 14 PM     | 18 PM      |
+| Debilitado (visão) | 3 PM     | 5 PM      | 7 PM      | 9 PM      | 12 PM      |
+| Encantado          | 7 PM     | 15 PM     | 22 PM     | 25 PM     | 30 PM      |
+| Incapacitado       | 15 PM    | 25 PM     | 35 PM     | 45 PM     | 60 PM      |
+| Petrificado        | 15 PM    | 25 PM     | 35 PM     | 50 PM     | 75 PM      |
+| Furtivo            | 2 PM     | 3 PM      | 4 PM      | 5 PM      | 6 PM       |
+| Invisível          | 3 PM     | 4 PM      | 5 PM      | 6 PM      | 8 PM       |
 
 A Condição Exausto dura até um Descanso Longo. O preço é pelo Valor de Exaustão aplicado, já incluindo os efeitos dos Valores anteriores.
 
-|Valor de Exaustão|Custo|
-|---|---|
-|1|30 PM|
-|2|50 PM|
-|3|100 PM|
-|4|150 PM|
-|5|200 PM|
-|6|200 PM|
+| Valor de Exaustão | Custo  |
+| ----------------- | ------ |
+| 1                 | 10 PM  |
+| 2                 | 20 PM  |
+| 3                 | 35 PM  |
+| 4                 | 45 PM  |
+| 5                 | 100 PM |
+| 6                 | 200 PM |
 
 ### 2.4 Durações Longas
 

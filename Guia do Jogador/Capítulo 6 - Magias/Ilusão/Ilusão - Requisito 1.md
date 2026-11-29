@@ -1,14 +1,14 @@
-| Magia             | Custo Base de Mana | Requisitos de Atributos    |
-| ----------------- | ------------------ | -------------------------- |
-| Amizade           | 0 PMs              | 1 de Arcano ou Carisma     |
-| Mensagem          | 0 PMs              | 1 de Arcano ou Carisma     |
-| Sons Fantasmas    | 3 PMs              | 1 de Arcano ou Carisma     |
-| Batalha Mental    | 0 PMs              | 1 de Arcano ou Carisma     |
-| Acalmar           | 7 PMs              | 1 de Arcano e 1 de Carisma |
-| Anular Cheiro     | 7 PMs              | 1 de Arcano ou Carisma     |
-| Aura Mágica       | 1 PM               | 1 de Arcano ou Carisma     |
-| Disfarce Ilusório | 4 PMs              | 1 de Arcano e 1 de Carisma |
-| Caleidoscópio     | 6 PMs              | 1 de Arcano e 1 de Carisma |
+|Magia|Custo Base de Mana|Requisitos de Atributos|
+|---|---|---|
+|Amizade|0 PMs|1 de Arcano ou Carisma|
+|Mensagem|0 PMs|1 de Arcano ou Carisma|
+|Sons Fantasmas|3 PMs|1 de Arcano ou Carisma|
+|Batalha Mental|0 PMs|1 de Arcano ou Carisma|
+|Acalmar|7 PMs|1 de Arcano e 1 de Carisma|
+|Anular Cheiro|5 PMs|1 de Arcano ou Carisma|
+|Aura Mágica|1 PM|1 de Arcano ou Carisma|
+|Disfarce Ilusório|4 PMs|1 de Arcano e 1 de Carisma|
+|Caleidoscópio|4 PMs|1 de Arcano e 1 de Carisma|
 
 ### Amizade
 
@@ -51,7 +51,7 @@ Descrição: você tenta suprimir emoções fortes em um grupo de pessoas. Você
 
 ### Anular Cheiro
 
-**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 7 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 9 metros + Deslocamento | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 9 metros + Deslocamento | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: você conjura uma cortina de fumaça que engana o nariz da criatura alvo. Você realiza um Ataque Mágico contra ela. Caso o Ataque acerte, a criatura não consegue ver a fumaça em si, mas o olfato dela fica caótico pela duração, e ela tem a Condição Debilitado (olfato).
 
@@ -69,6 +69,6 @@ Descrição: o alvo assume a aparência de outra criatura de mesmo Tamanho, imit
 
 ### Caleidoscópio
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Carisma | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 1 de Arcano e 1 de Carisma | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
 
 Descrição: você faz a criatura alvo enxergar como no interior de um caleidoscópio quando olha para qualquer lugar. Ela passa por uma Salvaguarda de Sabedoria. Em caso de falha, a criatura tem a Condição Atordoado até o fim da duração da Magia.

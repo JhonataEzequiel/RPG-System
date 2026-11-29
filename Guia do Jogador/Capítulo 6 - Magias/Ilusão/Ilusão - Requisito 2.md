@@ -1,8 +1,8 @@
-| Magia             | Custo Base de Mana | Requisitos de Atributos    |
-| ----------------- | ------------------ | -------------------------- |
-| Devorar Pesadelos | 2 PMs              | 2 de Arcano e 1 de Carisma |
-| Ilusão Menor      | 7 PMs              | 2 de Arcano e 2 de Carisma |
-| Ensurdecer        | 3 PMs              | 2 de Arcano e 2 de Carisma |
+|Magia|Custo Base de Mana|Requisitos de Atributos|
+|---|---|---|
+|Devorar Pesadelos|2 PMs|2 de Arcano e 1 de Carisma|
+|Ilusão Menor|7 PMs|2 de Arcano e 2 de Carisma|
+|Ensurdecer|2 PMs|2 de Arcano e 2 de Carisma|
 
 ### Devorar Pesadelos
 
@@ -26,6 +26,6 @@ Outros efeitos podem ser criados. Converse com o Mestre para decidir se o que vo
 
 ### Ensurdecer
 
-**Requisitos de Atributos**: 2 de Arcano e 2 de Carisma | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 15 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 2 de Arcano e 2 de Carisma | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 15 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
 
 Descrição: você projeta na criatura alvo um campo que impede que qualquer som seja emitido por ela. O alvo passa por uma Salvaguarda de Sabedoria. Em caso de falha, ele não consegue escutar nada, tendo a Condição Debilitado (audição) pela duração. Caso a criatura tenha uma Falha Crítica na Salvaguarda, ela fica ainda mais desnorteada e perde uma de suas Ações pela duração da Magia.

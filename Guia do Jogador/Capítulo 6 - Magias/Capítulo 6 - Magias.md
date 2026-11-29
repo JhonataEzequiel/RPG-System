@@ -106,6 +106,7 @@ Sem PMs suficientes, é impossível aplicar qualquer efeito metamágico. Você p
 - **Aumento de Dano Contínuo**: você adiciona +1 fixo ao Dano Contínuo de uma Magia que cause Dano Contínuo. O aumento vale para o dano como um todo, ou seja, para cada instância de Dano Contínuo, e não para o Grau.
 - **Aumento de PV de Servos**: algumas Magias permitem que você invoque criaturas e as controle. Você aumenta os PVs Máximos delas em +5.
 - **Aumento de Deslocamento**: se a Magia aumentar o Deslocamento do alvo, você pode aumentá-lo em 1,5 metros a mais.
+- **Diminuição de Deslocamento**: se a Magia diminuir o Deslocamento do alvo, você pode diminuí-lo em 1,5 metros a mais, até um mínimo de 0.
 
 ### Metamagia Média
 

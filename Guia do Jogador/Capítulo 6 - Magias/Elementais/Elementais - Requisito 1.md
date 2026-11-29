@@ -8,7 +8,7 @@
 |Bolha de Ar|1 PM|1 de Arcano|
 |Conjurar Golem Menor|7 PMs|1 de Arcano|
 |Criar Água|0 PMs|1 de Arcano|
-|Jato D'água|4 PMs|1 de Arcano|
+|Jato D'água|2 PMs|1 de Arcano|
 |Mãos Flamejantes|3 PMs|1 de Arcano|
 |Jato Ácido|3 PMs|1 de Arcano|
 
@@ -80,7 +80,7 @@ Descrição: você faz com que saia água das suas mãos, até um total de 8 lit
 
 ### Jato D'água
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 9 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 9 metros | **Alvo**: uma criatura | **Duração**: Instantânea
 
 Descrição: você dispara um jato d'água com pressão alta. O alvo recebe Grau 3 de Dano de Impacto e faz uma Salvaguarda de Força. Em caso de falha, ele tem a Condição Caído.
 
