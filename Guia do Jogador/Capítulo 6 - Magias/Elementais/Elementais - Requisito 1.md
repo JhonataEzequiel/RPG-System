@@ -1,16 +1,16 @@
-| Magia                | Custo Base de Mana | Requisitos de Atributos |
-| -------------------- | ------------------ | ----------------------- |
-| Raio de Fogo         | 0 PMs              | 1 de Arcano             |
-| Relâmpago Gêmeo      | 0 PMs              | 1 de Arcano             |
-| Bolha Ácida          | 1 PM               | 1 de Arcano             |
-| Toque Gélido         | 3 PMs              | 1 de Arcano             |
-| Esquentar Metal      | 20 PMs             | 1 de Arcano             |
-| Bolha de Ar          | 1 PM               | 1 de Arcano             |
-| Conjurar Golem Menor | 7 PMs              | 1 de Arcano             |
-| Criar Água           | 0 PMs              | 1 de Arcano             |
-| Jato D'água          | 3 PMs              | 1 de Arcano             |
-| Mãos Flamejantes     | 3 PMs              | 1 de Arcano             |
-| Jato Ácido           | 3 PMs              | 1 de Arcano             |
+|Magia|Custo Base de Mana|Requisitos de Atributos|
+|---|---|---|
+|Raio de Fogo|0 PMs|1 de Arcano|
+|Relâmpago Gêmeo|0 PMs|1 de Arcano|
+|Bolha Ácida|1 PM|1 de Arcano|
+|Toque Gélido|3 PMs|1 de Arcano|
+|Esquentar Metal|14 PMs|1 de Arcano|
+|Bolha de Ar|1 PM|1 de Arcano|
+|Conjurar Golem Menor|7 PMs|1 de Arcano|
+|Criar Água|0 PMs|1 de Arcano|
+|Jato D'água|4 PMs|1 de Arcano|
+|Mãos Flamejantes|3 PMs|1 de Arcano|
+|Jato Ácido|3 PMs|1 de Arcano|
 
 ### Raio de Fogo
 
@@ -38,11 +38,11 @@ Descrição: a palma da sua mão se torna congelante, afetando qualquer um que v
 
 ### Esquentar Metal
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 20 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 18 metros | **Alvo**: um Objeto metálico ou uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 14 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 18 metros | **Alvo**: um Objeto metálico ou uma criatura | **Duração**: 1 Encontro
 
 Descrição: você aumenta a temperatura de um material metálico dentro do alcance, fazendo com que quem o toque receba Grau 1 de Dano Ígneo.
 
-Você também pode ter como alvo uma criatura que esteja utilizando uma Armadura. Neste caso, o alvo perde o próximo Turno dele para se livrar completamente das partes de metal da Armadura, e a CA dele também diminui em 2 pontos. Caso ele opte por permanecer com a Armadura equipada, recebe Grau 1 de Dano Ígneo Contínuo a partir do próximo Turno dele.
+Você também pode ter como alvo uma criatura que esteja utilizando uma Armadura. Neste caso, o alvo perde o próximo Turno dele para se livrar completamente das partes de metal da Armadura. Caso ele opte por permanecer com a Armadura equipada, recebe Grau 1 de Dano Ígneo Contínuo a partir do próximo Turno dele.
 
 Se você tiver como alvo uma criatura empunhando uma Arma, ela deve soltá-la como uma Ação Livre ou receberá Grau 1 de Dano Ígneo Contínuo enquanto a segurar, a partir do próximo Turno dela.
 
@@ -80,7 +80,7 @@ Descrição: você faz com que saia água das suas mãos, até um total de 8 lit
 
 ### Jato D'água
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 9 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 9 metros | **Alvo**: uma criatura | **Duração**: Instantânea
 
 Descrição: você dispara um jato d'água com pressão alta. O alvo recebe Grau 3 de Dano de Impacto e faz uma Salvaguarda de Força. Em caso de falha, ele tem a Condição Caído.
 

@@ -2,7 +2,7 @@
 |---|---|---|
 |Munição Elemental|3 PMs|5 de Arcano|
 |Esmagamento de Rochas|3 PMs|5 de Arcano|
-|Águas Dançantes|12 PMs|5 de Arcano|
+|Águas Dançantes|14 PMs|5 de Arcano|
 |Corpo Elemental|2 PMs|5 de Arcano|
 
 ### Munição Elemental
@@ -19,7 +19,7 @@ Descrição: você comanda o solo ao redor para se reunir e formar duas pilastra
 
 ### Águas Dançantes
 
-**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 18 metros | **Alvo**: até duas criaturas | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 14 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 18 metros | **Alvo**: até duas criaturas | **Duração**: 3 Rodadas
 
 Descrição: uma pequena corrente de água começa a serpentear pelo campo de batalha e se divide entre os alvos, os atingindo e se mesclando ao corpo deles, o que diminui a potência de ataques direcionados a eles. A CA dos alvos aumenta em 2 pontos pela duração. Quando a Magia acabar, eles ganham +1,5 metros de Deslocamento pelo resto do Encontro.
 
@@ -29,4 +29,4 @@ Descrição: uma pequena corrente de água começa a serpentear pelo campo de ba
 
 Descrição: você escolhe um dos três elementos (Ígneo, Elétrico ou Gélido) e muda temporariamente a composição do seu corpo para ele, ficando Imune ao tipo de dano escolhido pela duração.
 
-- **Aura Elemental** (Custo de Mana adicional: 10 PMs): você cria uma aura ao seu redor que emana o poder do elemento escolhido. A duração da Magia passa a ser de 3 Rodadas, e todas as criaturas que terminarem o Turno dentro de uma Esfera de 4,5 metros de raio com origem em você fazem uma Salvaguarda de Destreza. Em caso de falha, recebem Grau 6 de dano do elemento escolhido. Em caso de sucesso, recebem metade do dano.
+- **Aura Elemental** (Custo de Mana adicional: 11 PMs): você cria uma aura ao seu redor que emana o poder do elemento escolhido. A duração da Magia passa a ser de 3 Rodadas, e todas as criaturas que terminarem o Turno dentro de uma Esfera de 4,5 metros de raio com origem em você fazem uma Salvaguarda de Destreza. Em caso de falha, recebem Grau 6 de dano do elemento escolhido. Em caso de sucesso, recebem metade do dano.

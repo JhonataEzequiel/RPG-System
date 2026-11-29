@@ -1,17 +1,20 @@
-Este documento calcula o preço, em PMs, de certos efeitos. O principal intuito dele não é providenciar um balanceamento 100% correto, sempre sendo seguido à risca, mas sim uma ideia de como cada efeito contribui para o todo.
+Este documento calcula o preço, em PMs, de certos efeitos. O principal intuito dele não é providenciar um balanceamento 100% correto, sempre sendo seguido à risca, mas sim uma ideia de como cada efeito contribui para o todo. O que a tabela não cobre diretamente é tratado pelos Patamares de efeitos utilitários (seção 2.6) e pelo Ajuste de Design (seção 3).
 
 ## Ordem de Cálculo
 
-1. Some o preço de cada efeito da Magia (seção 2), incluindo Graus e duração.
-2. Multiplique pelo fator de Área ou de Múltiplos Alvos, quando houver.
-3. Some o custo de Alcance.
-4. Aplique os descontos percentuais. Eles se somam entre si, até o máximo de 50%.
-5. Subtraia o desconto fixo de Sacrifício de PV.
-6. Arredonde (0,5 vira 1). O custo final nunca fica abaixo de 25% do custo bruto (o valor obtido no passo 3) e nunca fica abaixo de 1 PM.
-7. Caso um custo de Mana ultrapasse 190 PMs, ele será "Toda a sua Mana com um mínimo de 150 PMs"
-8. O custo mínimo de uma Magia é 0 naturalmente, caso ela não tenha nenhum custo adicional já de cara. Por exemplo, o dano de Grau 1 é gratuito.
+1. Para cada efeito da Magia, determine o preço (seção 2), incluindo Graus e duração.
+2. Multiplique o preço de cada efeito pelo seu Fator de Efetividade (seção 1.3).
+3. Multiplique o resultado de cada efeito pelo fator de Área ou de Múltiplos Alvos, quando houver (seção 1.2).
+4. Some os efeitos.
+5. Some o custo de Alcance. O resultado é o custo bruto.
+6. Aplique os descontos percentuais (seção 1.4). Eles se somam entre si, até o máximo de 50%.
+7. Subtraia o desconto fixo de Sacrifício de PV.
+8. Aplique o Ajuste de Design, quando houver (seção 3).
+9. Arredonde (0,5 vira 1). O custo final nunca fica abaixo de 25% do custo bruto e nunca fica abaixo de 1 PM.
+10. Caso um custo de Mana ultrapasse 190 PMs, ele será "Toda a sua Mana com um mínimo de 150 PMs".
+11. O custo mínimo de uma Magia é 0 naturalmente, caso ela não tenha nenhum custo adicional já de cara. Por exemplo, o dano de Grau 1 é gratuito.
 
-Uma Magia com vários efeitos soma o preço de cada um no passo 1.
+Uma Magia com vários efeitos soma o preço de cada um no passo 4.
 
 ## 1. Custo Base
 
@@ -21,20 +24,20 @@ O dano de Grau 3 custa 1 PM, e esse é o parâmetro base da análise. Graus meno
 
 A tabela a seguir mostra quanto cada Grau de dano, cura e restauração de Mana se converte em PMs. A cura custa 2x o preço do dano. Os preços são diferentes dos presentes nos equipamentos devido ao fato de que o dano aqui calculado é instantâneo, ou seja, uma instância de dano por PMs, ao invés de uma quantidade de dano sempre possível de ser causada através de Ataques. Os preços não são lineares.
 
-| Grau | Média | Custo do Dano | Custo da Cura | Custo de PMs Restaurados |
-| ---- | ----- | ------------- | ------------- | ------------------------ |
-| 1    | 2,5   | 0 PM          | 0 PM          | 4 PM                     |
-| 2    | 3,5   | 0 PM          | 0 PM          | 5 PM                     |
-| 3    | 4,5   | 1 PM          | 2 PM          | 7 PM                     |
-| 4    | 5,5   | 1,5 PM        | 3 PM          | 8 PM                     |
-| 5    | 6,5   | 2 PM          | 4 PM          | 10 PM                    |
-| 6    | 7,0   | 2,5 PM        | 5 PM          | 11 PM                    |
-| 7    | 9,0   | 3 PM          | 6 PM          | 14 PM                    |
-| 8    | 11,0  | 3,5 PM        | 7 PM          | 17 PM                    |
-| 9    | 13,0  | 4 PM          | 8 PM          | 20 PM                    |
-| 10   | 16,5  | 5 PM          | 10 PM         | 25 PM                    |
+|Grau|Média|Custo do Dano|Custo da Cura|Custo de PMs Restaurados|
+|---|---|---|---|---|
+|1|2,5|0 PM|0 PM|4 PM|
+|2|3,5|0 PM|0 PM|5 PM|
+|3|4,5|1 PM|2 PM|7 PM|
+|4|5,5|1,5 PM|3 PM|8 PM|
+|5|6,5|2 PM|4 PM|10 PM|
+|6|7,0|2,5 PM|5 PM|11 PM|
+|7|9,0|3 PM|6 PM|14 PM|
+|8|11,0|3,5 PM|7 PM|17 PM|
+|9|13,0|4 PM|8 PM|20 PM|
+|10|16,5|5 PM|10 PM|25 PM|
 
-Uma Magia de dano que não soma o BD do conjurador paga metade do custo de dano da tabela.
+Uma Magia de dano que não soma o BD do conjurador paga apenas 1 PM, independente do Grau.
 
 ### 1.2 Estatísticas da Magia
 
@@ -46,21 +49,32 @@ Magias que têm um requisito adicional (como um item) não têm o custo diminuí
 
 O multiplicador de Área vale para o preço de todos os efeitos que afetam as criaturas dentro dela: dano, cura, Dano Contínuo, Regeneração, Condições, bônus, penalidades e demais.
 
-| Raio equivalente       | Multiplicador |
-| ---------------------- | ------------- |
-| 1,5 metros             | 1,75x         |
-| 3 metros               | 2x            |
-| 4,5 metros             | 2,5x          |
-| 6 metros               | 3x            |
-| 7,5 metros             | 3,5x          |
-| 9 metros               | 4x            |
-| Cada 1,5 metros a mais | +0,5x         |
+O multiplicador depende do Peso de Área de cada efeito, que mede o quanto ele pesa no combate. Quanto mais leve o efeito, mais devagar o preço cresce com o tamanho da Área. Uma Magia com efeitos de Pesos diferentes aplica a cada um o seu próprio multiplicador.
+
+- **Pleno**: dano, cura, restauração de Mana, Dano Contínuo, Dano Persistente em Área, Regeneração, PVs e PMs Temporários e as Condições Agarrado, Atordoado, Encantado, Incapacitado, Petrificado, Exausto e Morto.
+- **Reduzido**: as demais Condições, bônus e penalidades (BA, CA, Atributos, Perícias e Margem de Ameaça), Resistências, Fraquezas, Imunidades, Deslocamento, empurrar, puxar e teletransporte.
+- **Mínimo**: efeitos utilitários, precificados pelos Patamares da seção 2.6.
+
+|Raio equivalente|Pleno|Reduzido|Mínimo|
+|---|---|---|---|
+|1,5 metros|1,75x|1,38x|1,19x|
+|3 metros|2x|1,5x|1,25x|
+|4,5 metros|2,5x|1,75x|1,38x|
+|6 metros|3x|2x|1,5x|
+|7,5 metros|3,5x|2,25x|1,63x|
+|9 metros|4x|2,5x|1,75x|
+|10,5 metros|4,5x|2,75x|1,88x|
+|12 metros|5x|3x|2x|
+|13,5 metros|5,5x|3,25x|2,13x|
+|15 metros|6x|3,5x|2,25x|
+|16,5 metros|6,5x|3,75x|2,38x|
+|18 metros|7x|4x|2,5x|
 
 - **Esfera e Cilindro**: o raio equivalente é o próprio raio.
 - **Cone e Cubo**: o raio equivalente é metade do comprimento (Cone) ou do lado (Cubo), arredondado para cima ao múltiplo de 1,5 metros mais próximo, com mínimo de 1,5 metros.
 - **Linha**: o raio equivalente é 1,5 metros para cada 9 metros de comprimento (arredondando para cima), mais 1,5 metros caso a largura seja de 3 metros ou mais.
 
-O custo de Área para de ser multiplicado a partir de 18 metros de área.
+O custo de Área para de ser multiplicado a partir de 18 metros de raio equivalente.
 
 #### Múltiplos Alvos
 
@@ -68,16 +82,50 @@ O preço total dos efeitos é multiplicado pela quantidade de alvos escolhidos. 
 
 #### Alcance
 
-| Alcance                            | Custo    |
-| ---------------------------------- | -------- |
-| Toque e até 9 metros               | Gratuito |
-| Cada 1,5 metros além de 9 metros   | 0,2 PM   |
-| cada 1,5 metros acima de 36 metros | 0,02 PM  |
-| cada 1,5 metros acima de 48 metros | gratuito |
+Considere que, quando uma Magia tiver como alcance o Deslocamento, ele é 9 metros.
+
+|Alcance|Custo|
+|---|---|
+|Toque, até 9 metros ou Deslocamento|Gratuito|
+|Cada 1,5 metros além de 9 metros, até 36|0,2 PM|
+|Cada 1,5 metros além de 36 metros, até 48|0,02 PM|
+|Cada 1,5 metros além de 48 metros|Gratuito|
+
+Efeitos utilitários de Patamar Trivial têm o Alcance gratuito até 36 metros. Acima disso, vale a tabela normalmente.
 
 Em Magias de Múltiplos Alvos, o custo de Alcance é multiplicado pela quantidade de alvos. Em Magias de Área, o Alcance é pago uma única vez, até o Ponto de Origem.
 
-### 1.3 Descontos
+### 1.3 Fator de Efetividade
+
+O preço de um efeito pressupõe que ele ocorre sempre e por toda a duração. Tudo o que reduz a chance de o efeito ocorrer, ou o tempo em que ele de fato dura, entra aqui como um fator multiplicativo. Diante de um caso novo, pergunte quanto ele reduz a chance ou a duração efetiva do efeito, e escolha o fator da linha mais próxima.
+
+|Situação|Fator|
+|---|---|
+|Efeito automático, sem Ataque Mágico nem Salvaguarda|1,00|
+|Dano em alvo único com Ataque Mágico|1,00|
+|Dano em alvo único sem Ataque Mágico e sem Salvaguarda|1,05|
+|Efeito não danoso que exige acertar um Ataque Mágico|0,90|
+|Salvaguarda que reduz o dano à metade em caso de sucesso|0,85|
+|Salvaguarda que nega o efeito em caso de sucesso|0,75|
+|O alvo repete a Salvaguarda sem custo|0,80|
+|O alvo repete a Salvaguarda gastando Ações|0,95|
+|O efeito se encerra caso o alvo sofra dano ou seja alvo de um Ataque|0,85|
+|O efeito falha automaticamente em criaturas com valor de Atributo 0 ou superior|0,85|
+
+- Todo dano em alvo único é um Ataque Mágico por padrão, e a tabela de Graus já considera isso. Por isso, ele é a linha de base, e o fator de 1,05 só vale para as Magias que, de forma explícita, causam dano em alvo único sem Ataque Mágico e sem Salvaguarda.
+- Cada fator vale para o efeito a que se refere, e não para a Magia inteira. Por exemplo, em uma Magia cuja Salvaguarda nega uma Condição, mas cujo dano é sempre recebido, o fator de 0,75 se aplica apenas à Condição.
+- Os fatores de um mesmo efeito se multiplicam entre si, e o resultado nunca fica abaixo de 0,50.
+- Falhas Críticas com efeitos pré-estabelecidos pela Magia não alteram o fator.
+
+#### Restrições de Alvo
+
+Algumas Magias só funcionam, ou só falham, dependendo do valor de um Atributo do alvo. O preço pressupõe um alvo comum, então a restrição só dá desconto quando exclui a maior parte dos alvos prováveis.
+
+- Se a Magia falha automaticamente em criaturas com valor de Atributo 0 ou superior, aplica-se o fator de 0,85.
+- Se a Magia é bem-sucedida automaticamente em criaturas com valor de Atributo inferior a 0, não há fator.
+- Qualquer outra restrição por valor de Atributo, como um limite diferente de 0, não tem fator.
+
+### 1.4 Descontos
 
 Os descontos percentuais abaixo se somam, até o máximo de 50%.
 
@@ -90,9 +138,10 @@ Os descontos percentuais abaixo se somam, até o máximo de 50%.
 |Duas Ações|-20%|
 |Três Ações|-25%|
 |Minutos (só fora de combate)|-50%|
-|Salvaguarda que reduz o dano à metade em caso de sucesso|-15%|
-|Salvaguarda que nega o efeito em caso de sucesso|-25%|
 |Afeta somente você|-10%|
+|Limite de Usos: uma vez por Encontro|-10%|
+|Limite de Usos: uma vez por Descanso ou por Descanso Curto|-20%|
+|Limite de Usos: uma vez por Descanso Longo|-30%|
 
 Desconto fixo, aplicado depois dos percentuais:
 
@@ -104,51 +153,48 @@ Desconto fixo, aplicado depois dos percentuais:
 
 ### 2.1 Efeitos Instantâneos
 
-| Efeito                                          | Custo                                      |
-| ----------------------------------------------- | ------------------------------------------ |
-| 1 de dano                                       | 0,25 PM                                    |
-| 1 de cura                                       | 0,5 PM                                     |
-| 1 PM restaurado                                 | 1,5 PM                                     |
-| Empurrar ou puxar o alvo (1,5 metros)           | 0,25 PM                                    |
-| Teletransporte (1,5 metros)                     | 0,25 PM                                    |
-| Remover uma Condição negativa                   | Metade do preço da Condição por 1 Encontro |
-| Condição Morto aplicada                         | 200 PM                                     |
-| Reviver uma criatura Morta                      | 100 PM                                     |
-| 1 de PV em um servo invocado                    | 0,1 PM                                     |
-| 1 de CA acima de 10 em um servo invocado        | 0,25 PM                                    |
-| 1 de dano em um servo invocado                  | 0,1 PM                                     |
-| 1 de BA em um servo invocado                    | 0,25 PM                                    |
-| 1,5 metros de Deslocamento em um servo invocado | 0,25 PM                                    |
-| 1 Ação de um servo invocado por Rodada (até 3)  | 3 PM                                       |
+|Efeito|Custo|
+|---|---|
+|1 de dano|0,25 PM|
+|1 de cura|0,5 PM|
+|1 PM restaurado|1,5 PM|
+|Empurrar ou puxar o alvo (1,5 metros)|0,25 PM|
+|Teletransporte (1,5 metros)|0,25 PM|
+|Remover uma Condição negativa|Metade do preço da Condição por 1 Encontro|
+|Condição Morto aplicada|200 PM|
+|Reviver uma criatura Morta|100 PM|
+|1 de PV em um servo invocado|0,1 PM|
+|1 de CA acima de 10 em um servo invocado|0,25 PM|
+|1 de dano em um servo invocado|0,1 PM|
+|1 de BA em um servo invocado|0,25 PM|
+|1,5 metros de Deslocamento em um servo invocado|0,25 PM|
+|1 Ação de um servo invocado por Rodada (até 3)|3 PM|
 
 Servos invocados sempre duram 1 Encontro e sempre agem logo após o mestre deles na Iniciativa.
 
 ### 2.2 Efeitos Temporários
 
-| Efeito                                               | 1 Rodada | 2 Rodadas | 3 Rodadas | 4 Rodadas | 1 Encontro |
-| ---------------------------------------------------- | -------- | --------- | --------- | --------- | ---------- |
-| +1 de BD                                             | 0,1 PM   | 0,15 PM   | 0,2 PM    | 0,25 PM   | 0,5 PM     |
-| +1 de Resistência (por tipo de dano)                 | 0,1 PM   | 0,15 PM   | 0,2 PM    | 0,25 PM   | 0,5 PM     |
-| +1 de Fraqueza aplicada (por tipo de dano)           | 0,1 PM   | 0,15 PM   | 0,2 PM    | 0,25 PM   | 0,5 PM     |
-| +1,5 metros de Alcance Corpo a Corpo                 | 2 PM     | 2,5 PM    | 3 PM      | 4 PM      | 5 PM       |
-| +1,5 metros de Alcance de Ataques Mágicos            | 2 PM     | 2,5 PM    | 3 PM      | 4 PM      | 5 PM       |
-| +1,5 metros de Deslocamento / -1,5 metros no alvo    | 1 PM     | 2 PM      | 2,5 PM    | 3 PM      | 4 PM       |
-| Deslocamento do alvo reduzido pela metade            | 3 PM     | 6 PM      | 8 PM      | 9 PM      | 12 PM      |
-| Deslocamento de Voo (1,5 metros)                     | 1 PM     | 2,5 PM    | 3 PM      | 3,5 PM    | 5 PM       |
-| +1 em Teste de Perícia                               | 0,25 PM  | 0,3 PM    | 0,35 PM   | 0,4 PM    | 0,5 PM     |
-| +1 em um Atributo                                    | 0,5 PM   | 0,9 PM    | 1,3 PM    | 1,6 PM    | 2,5 PM     |
-| +1 de BA / retirar 1 de BA do alvo                   | 1 PM     | 1,5 PM    | 2 PM      | 3 PM      | 3 PM       |
-| +1 de CA / retirar 1 de CA do alvo                   | 1 PM     | 1,5 PM    | 2 PM      | 3 PM      | 3 PM       |
-| +1 na Margem de Ameaça                               | 0,3 PM   | 0,45 PM   | 0,6 PM    | 0,75 PM   | 1,5 PM     |
-| 1 PV Temporário                                      | 0,3 PM   | 0,35 PM   | 0,4 PM    | 0,45 PM   | 0,5 PM     |
-| 1 PM Temporário                                      | 0,75 PM  | 0,9 PM    | 1 PM      | 1,1 PM    | 1,25 PM    |
-| 1 de Regeneração de PV                               | 0,5 PM   | 1,1 PM    | 1,8 PM    | 2,5 PM    | 6 PM       |
-| 1 de Regeneração de PM                               | 1,5 PM   | 3,3 PM    | 5,4 PM    | 7,5 PM    | 18 PM      |
-| 1 de Dano Contínuo                                   | 0,25 PM  | 0,55 PM   | 0,9 PM    | 1,25 PM   | 3 PM       |
-| 1 de Dano Persistente em Área (multiplica pela Área) | 0,25 PM  | 0,5 PM    | 0,75 PM   | 1 PM      | 2 PM       |
-| Efeito utilitário menor                              | 0,25 PM  | 0,4 PM    | 0,5 PM    | 0,6 PM    | 1 PM       |
-
-Efeitos utilitários menores são efeitos situacionais, sem impacto direto no combate e que não são Condições, como respirar debaixo d'água, escalar paredes ou enxergar no escuro.
+|Efeito|1 Rodada|2 Rodadas|3 Rodadas|4 Rodadas|1 Encontro|
+|---|---|---|---|---|---|
+|+1 de BD|0,1 PM|0,15 PM|0,2 PM|0,25 PM|0,5 PM|
+|+1 de Resistência (por tipo de dano)|0,1 PM|0,15 PM|0,2 PM|0,25 PM|0,5 PM|
+|+1 de Fraqueza aplicada (por tipo de dano)|0,1 PM|0,15 PM|0,2 PM|0,25 PM|0,5 PM|
+|+1,5 metros de Alcance Corpo a Corpo|2 PM|2,5 PM|3 PM|4 PM|5 PM|
+|+1,5 metros de Alcance de Ataques Mágicos|2 PM|2,5 PM|3 PM|4 PM|5 PM|
+|+1,5 metros de Deslocamento / -1,5 metros no alvo|1 PM|2 PM|2,5 PM|3 PM|4 PM|
+|Deslocamento do alvo reduzido pela metade|3 PM|6 PM|8 PM|9 PM|12 PM|
+|Deslocamento de Voo (1,5 metros)|1 PM|2,5 PM|3 PM|3,5 PM|5 PM|
+|+1 em Teste de Perícia|0,25 PM|0,3 PM|0,35 PM|0,4 PM|0,5 PM|
+|+1 em um Atributo|0,5 PM|0,9 PM|1,3 PM|1,6 PM|2,5 PM|
+|+1 de BA / retirar 1 de BA do alvo|1 PM|1,5 PM|2 PM|3 PM|3 PM|
+|+1 de CA / retirar 1 de CA do alvo|1 PM|1,5 PM|2 PM|3 PM|3 PM|
+|+1 na Margem de Ameaça|0,3 PM|0,45 PM|0,6 PM|0,75 PM|1,5 PM|
+|1 PV Temporário|0,3 PM|0,35 PM|0,4 PM|0,45 PM|0,5 PM|
+|1 PM Temporário|0,75 PM|0,9 PM|1 PM|1,1 PM|1,25 PM|
+|1 de Regeneração de PV|0,5 PM|1,1 PM|1,8 PM|2,5 PM|6 PM|
+|1 de Regeneração de PM|1,5 PM|3,3 PM|5,4 PM|7,5 PM|18 PM|
+|1 de Dano Contínuo|0,25 PM|0,55 PM|0,9 PM|1,25 PM|3 PM|
+|1 de Dano Persistente em Área (multiplica pela Área)|0,25 PM|0,5 PM|0,75 PM|1 PM|2 PM|
 
 ### 2.3 Condições
 
@@ -157,6 +203,7 @@ Efeitos utilitários menores são efeitos situacionais, sem impacto direto no co
 |Caído|5 PM|6 PM|7 PM|8 PM|10 PM|
 |Agarrado|6 PM|12 PM|18 PM|24 PM|60 PM|
 |Amedrontado|4 PM|7 PM|9 PM|12 PM|14 PM|
+|Atordoado|5 PM|8 PM|11 PM|14 PM|20 PM|
 |Debilitado (visão)|6 PM|9 PM|12 PM|18 PM|18 PM|
 |Encantado|14 PM|27 PM|41 PM|54 PM|135 PM|
 |Incapacitado|15 PM|30 PM|45 PM|60 PM|150 PM|
@@ -185,12 +232,77 @@ Para efeitos de bônus e penalidades, Condições, PVs e PMs Temporários e efei
 |1 hora|1,5x|
 |8 horas|2x|
 |24 horas|2,5x|
+|72 horas|3x|
+|1 semana|4x|
+|Permanente|6x|
 
 ### 2.5 Equivalências
 
-- **Vantagem ou Desvantagem**: em Ataques, em todas as Salvaguardas ou em todos os Testes, valem 5 pontos de BA. Em um único Atributo, Perícia ou tipo restrito de Teste, valem 2 pontos de BA.
+- **Vantagem ou Desvantagem**: em Ataques, em todas as Salvaguardas ou em todos os Testes, valem 2 pontos de BA. Em um único Atributo, Perícia ou tipo restrito de Teste, valem 1 ponto de BA.
 - **Resistência**: Resistência a Dano Físico (Cortante, Perfurante e de Impacto juntos) custa 2x o preço de um tipo. Resistência a todos os tipos de dano custa 5x.
 - **Imunidade a um tipo de dano**: custa como 20 pontos de Resistência.
 - **Imunidade a uma Condição negativa**: custa metade do preço da Condição, na mesma duração.
 - **Debilitado em outro sentido**: custa metade do preço de Debilitado (visão).
 - **Valores de referência**: efeitos que somam o BP, o Nível ou um Modificador são cobrados com BP 8, Nível 6 e Modificador +4.
+- **Efeitos sem preço na tabela**: efeitos que não têm linha nas seções anteriores e que não são dano, cura, bônus, penalidade nem Condição são enquadrados em um Patamar da seção 2.6.
+
+### 2.6 Efeitos Utilitários
+
+Efeitos situacionais, narrativos ou de informação não têm uma linha própria na tabela. Cada um é enquadrado em um Patamar, que define o preço por duração. Para escolher o Patamar, compare o efeito com os exemplos de cada um. Na dúvida entre dois, escolha o mais alto.
+
+|Patamar|1 Rodada|2 Rodadas|3 Rodadas|4 Rodadas|1 Encontro|
+|---|---|---|---|---|---|
+|Trivial|0 PM|0 PM|0 PM|0 PM|0 PM|
+|Menor|0,25 PM|0,4 PM|0,5 PM|0,6 PM|1 PM|
+|Moderado|0,75 PM|1,2 PM|1,5 PM|1,8 PM|3 PM|
+|Maior|2 PM|3,2 PM|4 PM|4,8 PM|8 PM|
+|Superior|5 PM|8 PM|10 PM|12 PM|20 PM|
+
+Efeitos instantâneos usam a coluna de 1 Rodada. Durações maiores que 1 Encontro seguem a seção 2.4. Em Magias com Área, efeitos utilitários usam o Peso de Área Mínimo.
+
+- **Trivial**: efeito sem impacto mecânico mensurável ou que apenas substitui algo que qualquer um faria de graça, como se comunicar por um curto período (Mensagem) ou produzir água (Criar Água).
+- **Menor**: efeito situacional sem impacto direto em combate, como respirar em locais sem ar (Bolha de Ar), esconder um cheiro ou mascarar a aura de um objeto.
+- **Moderado**: efeito situacional relevante, capaz de mudar uma cena sem controlar criaturas, como uma ilusão sensorial convincente em uma região (Sons Fantasmas), um disfarce completo de aparência e voz ou uma comunicação de longo alcance.
+- **Maior**: efeito que dá uma vantagem estratégica significativa, como revelar tudo sobre uma criatura (a leitura do Livro do Fim) ou atravessar obstáculos que normalmente barrariam o caminho.
+- **Superior**: efeito que reescreve a cena ou a mente, como alterar memórias ou criar um local inteiro habitável.
+
+## 3. Ajuste de Design
+
+Quando o preço calculado destoa da intenção da Magia por motivos que a tabela não captura, como fantasia, sinergias ou riscos de abuso, aplique um ajuste de até 20% do custo ou 3 PMs, o que for maior, para cima ou para baixo. O ajuste é aplicado no passo 8 da Ordem de Cálculo, antes do arredondamento e dos limites mínimos.
+
+- Todo ajuste leva uma justificativa de uma linha, anotada junto à Magia, fora da descrição publicada.
+- O ajuste cobre apenas o que a tabela não cobre. Ele não substitui um Fator de Efetividade, um Peso de Área nem um Patamar quando um deles se aplica.
+- Se várias Magias exigirem o mesmo tipo de ajuste, é sinal de que falta uma regra, e ela deve ser adicionada a este documento.
+
+## 4. Revisão de Custos
+
+A revisão não exige preço exato. Ela serve para encontrar Magias que fogem do esperado e merecem uma segunda olhada.
+
+### 4.1 Faixa Esperada por Requisito
+
+A tabela mostra o intervalo esperado de custo base para cada valor de Requisito. Para Magias de requisitos em mais de um Atributo, use o valor em que a Magia está localizada (veja o Capítulo 6 - Magias). Magias de custo "toda a sua Mana" ficam de fora. O piso vale apenas para Magias que causam dano ou aplicam Condições, e não para as utilitárias.
+
+|Requisito|Piso|Teto|
+|---|---|---|
+|1|0 PM|8 PM|
+|2|0 PM|12 PM|
+|3|1 PM|16 PM|
+|4|2 PM|22 PM|
+|5|2 PM|28 PM|
+|6|3 PM|36 PM|
+|7|4 PM|44 PM|
+|8|5 PM|54 PM|
+|9|6 PM|64 PM|
+|10|8 PM|80 PM|
+
+### 4.2 Coerência por Patamar
+
+Magias utilitárias de mesmo Patamar e mesma duração devem custar na mesma ordem de grandeza, descontados Área, Alcance e Ações. Uma diferença maior que 3x entre duas delas pede revisão.
+
+### 4.3 Tratamento dos Casos Fora do Padrão
+
+Uma Magia fora da faixa ou incoerente com as outras do mesmo Patamar deve passar por uma das saídas a seguir.
+
+- Corrigir as estatísticas dela (Área, alvos, duração ou efeitos), caso o preço esteja coerente com elas, mas a fantasia pretendida seja outra.
+- Corrigir o enquadramento dela (Peso de Área, Fator de Efetividade ou Patamar).
+- Aplicar o Ajuste de Design, com a justificativa de uma linha.
