@@ -95,7 +95,7 @@ O custo base de uma Magia é o custo que ela tem sem nenhuma Metamagia aplicada,
 
 A Metamagia é uma alteração direta nas características básicas da Mana necessária para conjurar uma Magia. Algumas criaturas conseguem impedir modificações em demasia devido ao poder massivo que possuem e à maneira como interagem com a Mana. Em Encontros com Criaturas Lendárias (confira o Capítulo 7.3 - Criaturas), você só poderá aplicar até 5 efeitos metamágicos (Metamagias) em uma mesma Magia. Em outros Encontros, não há limite.
 
-Sem PMs suficientes, é impossível aplicar qualquer efeito metamágico.
+Sem PMs suficientes, é impossível aplicar qualquer efeito metamágico. Você pode aplicar quantas Metamagias quiser antes de conjurar uma Magia, e pode repeti-las.
 
 ### Metamagia Básica
 

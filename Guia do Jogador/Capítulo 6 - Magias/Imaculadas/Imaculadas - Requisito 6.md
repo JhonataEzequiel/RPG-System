@@ -1,9 +1,9 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Nuvem Voadora||6 de Arcano ou Carisma|
-|Batida Pesada||6 de Arcano ou Carisma|
-|Azul||6 de Arcano|
-|Estalo||6 de Arcano|
+| Magia         | Custo Base de Mana | Requisitos de Atributos |
+| ------------- | ------------------ | ----------------------- |
+| Nuvem Voadora |                    | 6 de Arcano ou Carisma  |
+| Batida Pesada |                    | 6 de Arcano ou Carisma  |
+| Azul          |                    | 6 de Arcano             |
+| Estalo        |                    | 6 de Arcano             |
 
 ### Nuvem Voadora
 

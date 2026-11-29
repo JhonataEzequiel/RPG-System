@@ -1,12 +1,12 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Fortificar Flora||3 de Carisma|
-|Teletransporte||3 de Arcano|
-|Arma Incorpórea||3 de Arcano ou Vínculo|
+| Magia            | Custo Base de Mana | Requisitos de Atributos |
+| ---------------- | ------------------ | ----------------------- |
+| Fortificar Flora |                    | 3 de Carisma            |
+| Teletransporte   |                    | 3 de Arcano             |
+| Arma Incorpórea  |                    | 3 de Arcano ou Vínculo  |
 
 ### Fortificar Flora
 
-**Requisitos de Atributos**: 3 de Carisma | **Custo de Mana**: | **Tempo de Conjuração**: Duas Ações ou 8 horas | **Alcance**: 45 metros | **Alvo**: plantas em uma Esfera de 30 metros de raio | **Duração**: 1 Encontro ou 1 ano | **Requisitos de Uso**: haver flora no alcance da Magia
+**Requisitos de Atributos**: 3 de Carisma | **Custo de Mana**: | **Tempo de Conjuração**: Duas Ações ou 8 horas | **Alcance**: 45 metros | **Alvo**: plantas em uma Esfera de 18 metros de raio | **Duração**: 1 Encontro ou 1 ano | **Requisitos de Uso**: haver flora no alcance da Magia
 
 Descrição: você fortifica a vegetação do local.
 
