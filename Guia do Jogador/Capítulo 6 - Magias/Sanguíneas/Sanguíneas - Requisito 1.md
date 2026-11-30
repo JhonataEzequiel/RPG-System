@@ -1,6 +1,6 @@
 | Magia                    | Custo Base de Mana | Requisitos de Atributos    |
 | ------------------------ | ------------------ | -------------------------- |
-| Espalhar Sangue Fervente | 1 PM               | 1 de Arcano e 1 de Vínculo |
+| Espalhar Sangue Fervente | 0 PM               | 1 de Arcano e 1 de Vínculo |
 | Sangue de Fera           | 4 PMs              | 1 de Arcano e 1 de Vínculo |
 | Corte de Papel           | 1 PM               | 1 de Arcano e 1 de Vínculo |
 | Dreno Vital              | 2 PMs              | 1 de Arcano e 1 de Vínculo |
@@ -9,7 +9,7 @@
 
 ### Espalhar Sangue Fervente
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Vínculo | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: Uma Ação | **Alcance**: 4,5 metros + Deslocamento | **Alvo**: criaturas em uma Linha de 6 metros de comprimento | **Duração**: 1 Rodada
+**Requisitos de Atributos**: 1 de Arcano e 1 de Vínculo | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: Uma Ação | **Alcance**: Deslocamento | **Alvo**: criaturas em uma Linha de 6 metros de comprimento | **Duração**: 1 Rodada
 
 Descrição: você espalha sangue do seu próprio corpo em uma linha horizontal à sua frente, no alcance da Magia. Você escolhe quantos PVs sacrifica para conjurá-la, com um mínimo de 1 PV. A criatura afetada diretamente quando você jorra o sangue recebe Grau 2 de Dano Ígneo. Caso ela termine o Turno dentro da área da Magia, recebe o dobro dos PVs sacrificados como Dano Ígneo.
 
