@@ -1,16 +1,16 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Raio de Fogo|0 PMs|1 de Arcano|
-|Relâmpago Gêmeo|0 PMs|1 de Arcano|
-|Bolha Ácida|1 PM|1 de Arcano|
-|Toque Gélido|3 PMs|1 de Arcano|
-|Esquentar Metal|14 PMs|1 de Arcano|
-|Bolha de Ar|1 PM|1 de Arcano|
-|Conjurar Golem Menor|7 PMs|1 de Arcano|
-|Criar Água|0 PMs|1 de Arcano|
-|Jato D'água|2 PMs|1 de Arcano|
-|Mãos Flamejantes|3 PMs|1 de Arcano|
-|Jato Ácido|3 PMs|1 de Arcano|
+| Magia                | Custo Base de Mana | Requisitos de Atributos |
+| -------------------- | ------------------ | ----------------------- |
+| Raio de Fogo         | 0 PMs              | 1 de Arcano             |
+| Relâmpago Gêmeo      | 0 PMs              | 1 de Arcano             |
+| Bolha Ácida          | 1 PM               | 1 de Arcano             |
+| Toque Gélido         | 3 PMs              | 1 de Arcano             |
+| Esquentar Metal      | 14 PMs             | 1 de Arcano             |
+| Bolha de Ar          | 1 PM               | 1 de Arcano             |
+| Conjurar Golem Menor | 7 PMs              | 1 de Arcano             |
+| Criar Água           | 0 PMs              | 1 de Arcano             |
+| Jato D'água          | 2 PMs              | 1 de Arcano             |
+| Mãos Flamejantes     | 3 PMs              | 1 de Arcano             |
+| Jato Ácido           | 3 PMs              | 1 de Arcano             |
 
 ### Raio de Fogo
 
