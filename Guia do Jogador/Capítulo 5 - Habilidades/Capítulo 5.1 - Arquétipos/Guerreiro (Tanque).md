@@ -146,7 +146,7 @@ A sua resiliência acima do normal é notória.
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 1 de Constituição e 1 de Força
 
-- **Fortitude Corporal** (Passiva): você pode adicionar o seu Modificador de Força aos seus PVs Máximos toda vez que subir de Nível. Esta Habilidade não se aplica retroativamente, ou seja, ela só tem efeito a partir do momento em que for adquirida. Ela também tem efeito no Nível em que você a adquirir, incluindo o Nível 1.
+- **Fortitude Corporal** (Passiva): para cada ponto no seu Modificador de Força, você aumenta os seus PVs Máximos em 4. Esse ganho não cessa: sempre que aumentar o Modificador ao evoluir seus Atributos, você recebe +4 de PVs Máximos.
 
 ### Temperança
 
@@ -181,14 +181,14 @@ A sua resiliência acima do normal é notória.
 
 - **Tamanho é Documento** (Passiva): dependendo do seu Tamanho, você ganha os bônus indicados na tabela a seguir.
 
-|Tamanho|Bônus|
-|---|---|
-|Minúsculo|Seu Deslocamento dobra, e você tem +2 de CA|
-|Pequeno|Você tem +1 na Iniciativa e +1 de CA|
-|Médio|Sua CA nunca pode ser menor que 14 + BP, e passa a ser 14 + BP caso seja atualmente menor|
-|Grande|Você tem +3 no BA de Salvaguardas de Força e de Constituição|
-|Enorme|Você tem Vantagem em Salvaguardas de Força e de Constituição|
-|Colossal|Você pode escolher ser bem-sucedido em uma Salvaguarda na qual falhou, três vezes por Descanso Longo|
+| Tamanho   | Bônus                                                                                                |
+| --------- | ---------------------------------------------------------------------------------------------------- |
+| Minúsculo | Seu Deslocamento dobra, e você tem +2 de CA                                                          |
+| Pequeno   | Você tem +1 na Iniciativa e +1 de CA                                                                 |
+| Médio     | Você tem +1 de CA                                                                                    |
+| Grande    | Você tem +3 no BA de Salvaguardas de Força e de Constituição                                         |
+| Enorme    | Você tem Vantagem em Salvaguardas de Força e de Constituição                                         |
+| Colossal  | Você pode escolher ser bem-sucedido em uma Salvaguarda na qual falhou, três vezes por Descanso Longo |
 
 ### Amigo
 
