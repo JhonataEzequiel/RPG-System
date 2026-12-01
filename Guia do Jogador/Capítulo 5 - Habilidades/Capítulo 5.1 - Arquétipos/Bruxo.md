@@ -1,18 +1,18 @@
 O Arquétipo do Bruxo governa o oculto e seus poderes perigosos e desconhecidos.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|
-|---|---|---|---|
-|Domínio|1|1 de Arcano e 1 de Vínculo|-|
-|Cemitério|1|1 de Arcano e 1 de Vínculo|-|
-|Desordem Estrutural|1|3 de Arcano e 3 de Vínculo|-|
-|Amor ao Pecado|1|1 de Arcano e 3 de Vínculo|-|
-|Mente Vazia|1|no máximo 0 de Sabedoria|-|
-|Contrato Fechado|1|-|"Mente Vazia" de Custo 1|
-|Impulso Sinistro|2|3 de Arcano e 3 de Vínculo|-|
-|Culto ao Desconhecido|3|7 de Arcano e 6 de Vínculo|-|
-|Dia das Bruxas|3|10 de Arcano e 10 de Vínculo|-|
-|Anjo Caído|3|5 de Arcano e 10 de Vínculo|"Amor ao Pecado" de Custo 1|
-|Fênix da Morte|3|10 de Arcano e 10 de Vínculo|-|
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Domínio|1|1 de Arcano e 1 de Vínculo|-|-|
+|Cemitério|1|1 de Arcano e 1 de Vínculo|-|-|
+|Desordem Estrutural|1|3 de Arcano e 3 de Vínculo|-|-|
+|Amor ao Pecado|1|1 de Arcano e 3 de Vínculo|-|-|
+|Mente Vazia|1|no máximo 0 de Sabedoria|-|-|
+|Contrato Fechado|1|-|"Mente Vazia" de Custo 1|-|
+|Impulso Sinistro|2|3 de Arcano e 3 de Vínculo|-|-|
+|Culto ao Desconhecido|3|7 de Arcano e 6 de Vínculo|-|-|
+|Dia das Bruxas|3|10 de Arcano e 10 de Vínculo|-|-|
+|Anjo Caído|3|5 de Arcano e 10 de Vínculo|"Amor ao Pecado" de Custo 1|-|
+|Fênix da Morte|3|10 de Arcano e 10 de Vínculo|-|-|
 
 ### Domínio
 

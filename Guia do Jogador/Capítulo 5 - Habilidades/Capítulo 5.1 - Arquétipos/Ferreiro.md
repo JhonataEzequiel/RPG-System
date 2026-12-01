@@ -30,7 +30,7 @@ O tempo para forjar um item aumenta conforme o Peso dele:
 
 **Custo de PHs**: 1
 
-- **Afiação** (Passiva | Requisitos de Uso: ter uma Pedra de Amolar): ao afiar a lâmina de uma Arma com a Pedra de Amolar, o Grau da Arma aumenta em 2, em vez de 1. Esse bônus não é cumulativo caso você afie a mesma Arma mais de uma vez.
+- **Afiação** (Passiva | Requisitos de Uso: ter uma Pedra de Amolar): ao afiar a lâmina de uma Arma com Traço Lâmina com a Pedra de Amolar, o Grau da Arma aumenta em 2, em vez de 1. Esse bônus não é cumulativo caso você afie a mesma Arma mais de uma vez.
 
 ### Aprendiz do Erro
 

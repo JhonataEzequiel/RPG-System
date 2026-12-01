@@ -1,24 +1,24 @@
 O Arquétipo do Velocista contém Habilidades relacionadas ao uso e ao aumento de velocidade.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|
-|---|---|---|---|
-|Leve Como uma Pena|1|-|-|
-|Escalador|1|5 de Destreza ou Força|-|
-|Coração Forte|1|-|-|
-|Sonido|1|4 de Destreza|-|
-|Pulo Duplo|1|2 de Destreza e 1 de Arcano|-|
-|Adrenalina|1|-|-|
-|Folha na Água|2|7 de Destreza|-|
-|Investida|2|5 de Destreza|-|
-|Velocidade de Gato|2|8 de Destreza|-|
-|Desvanecer-se|2|6 de Destreza|-|
-|Desfoque|2|6 de Destreza|-|
-|Guepardo|3|-|"Leve Como uma Pena" de Custo 1, "Velocidade de Gato" de Custo 2|
-|Aumento de Velocidade|3|9 de Destreza|-|
-|Intocável|3|10 de Destreza|-|
-|Blitzkrieg|3|10 de Destreza|-|
-|Relâmpago de Plasma|3|-|-|
-|Monarca do Movimento|3|10 de Destreza|-|
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Leve Como uma Pena|1|-|-|-|
+|Escalador|1|5 de Destreza ou Força|-|-|
+|Coração Forte|1|-|-|-|
+|Sonido|1|4 de Destreza|-|-|
+|Pulo Duplo|1|2 de Destreza e 1 de Arcano|-|-|
+|Adrenalina|1|-|-|-|
+|Folha na Água|2|7 de Destreza|-|-|
+|Investida|2|5 de Destreza|-|-|
+|Velocidade de Gato|2|8 de Destreza|-|-|
+|Desvanecer-se|2|6 de Destreza|-|-|
+|Desfoque|2|6 de Destreza|-|-|
+|Guepardo|3|-|"Leve Como uma Pena" de Custo 1, "Velocidade de Gato" de Custo 2|-|
+|Aumento de Velocidade|3|9 de Destreza|-|-|
+|Intocável|3|10 de Destreza|-|-|
+|Blitzkrieg|3|10 de Destreza|-|-|
+|Relâmpago de Plasma|3|-|-|-|
+|Monarca do Movimento|3|10 de Destreza|-|-|
 
 ### Leve Como uma Pena
 

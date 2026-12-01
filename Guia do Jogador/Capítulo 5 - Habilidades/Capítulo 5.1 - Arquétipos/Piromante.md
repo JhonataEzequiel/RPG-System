@@ -1,16 +1,16 @@
 O Arquétipo do Piromante contém Habilidades relacionadas ao controle do fogo e a Magias que causem Dano Ígneo.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|
-|---|---|---|---|
-|Chama Viva|1|2 de Arcano|-|
-|Incinerar|1|3 de Arcano|-|
-|Temperatura Ambiente|1|5 de Arcano|-|
-|Fogo Aplicado|1|3 de Arcano|-|
-|Absorver Chamas|1|3 de Arcano|-|
-|Conflagração|1|5 de Arcano|-|
-|Chama Frenética|2|3 de Sabedoria|"Conflagração" de Custo 1, "Absorver Chamas" de Custo 1|
-|Determinação de Fogo|3|8 de Arcano|-|
-|Fênix|3|10 de Arcano|"Determinação de Fogo" de Custo 3|
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Chama Viva|1|2 de Arcano|-|-|
+|Incinerar|1|3 de Arcano|-|-|
+|Temperatura Ambiente|1|5 de Arcano|-|-|
+|Fogo Aplicado|1|3 de Arcano|-|-|
+|Absorver Chamas|1|3 de Arcano|-|-|
+|Conflagração|1|5 de Arcano|-|-|
+|Chama Frenética|2|3 de Sabedoria|"Conflagração" de Custo 1, "Absorver Chamas" de Custo 1|-|
+|Determinação de Fogo|3|8 de Arcano|-|-|
+|Fênix|3|10 de Arcano|"Determinação de Fogo" de Custo 3|-|
 
 ### Chama Viva
 

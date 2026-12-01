@@ -1,16 +1,16 @@
 O Arquétipo do Eletromante contém Habilidades relacionadas ao controle da eletricidade e a Magias que causem Dano Elétrico.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|
-|---|---|---|---|
-|Conduzir|1|1 de Arcano|-|
-|Bobina|1|3 de Sabedoria e 3 de Arcano|-|
-|Campo Elétrico|1|4 de Arcano|-|
-|Apressado|1|2 de Arcano|-|
-|Nuvem Carregada|1|1 de Arcano|-|
-|Nuvem de Tempestade|1|2 de Arcano|"Nuvem Carregada" de Custo 1|
-|Corrente Alternada e Contínua|2|5 de Arcano|-|
-|Conversão Elétrica|3|10 de Arcano|-|
-|Hertz|3|10 de Arcano|"Conduzir" de Custo 1, "Apressado" de Custo 1|
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Conduzir|1|1 de Arcano|-|-|
+|Bobina|1|3 de Sabedoria e 3 de Arcano|-|-|
+|Campo Elétrico|1|4 de Arcano|-|-|
+|Apressado|1|2 de Arcano|-|-|
+|Nuvem Carregada|1|1 de Arcano|-|-|
+|Nuvem de Tempestade|1|2 de Arcano|"Nuvem Carregada" de Custo 1|-|
+|Corrente Alternada e Contínua|2|5 de Arcano|-|-|
+|Conversão Elétrica|3|10 de Arcano|-|-|
+|Hertz|3|10 de Arcano|"Conduzir" de Custo 1, "Apressado" de Custo 1|-|
 
 ### Conduzir
 

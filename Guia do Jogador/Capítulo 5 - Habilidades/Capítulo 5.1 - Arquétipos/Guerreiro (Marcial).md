@@ -1,28 +1,38 @@
 O Arquétipo do Guerreiro Marcial contém Habilidades relacionadas ao combate físico em geral.
 
-| Habilidade          | Custo de PHs | Requisitos de Atributos              | Requisitos de Habilidades                  |
-| ------------------- | ------------ | ------------------------------------ | ------------------------------------------ |
-| Provação            | 1            | -                                    | -                                          |
-| Riposta             | 1            | 2 de Destreza                        | -                                          |
-| Ataque Carregado    | 1            | -                                    | -                                          |
-| Dualidade Militar   | 1            | 4 de Força e 4 de Destreza           | -                                          |
-| Dança Combatente    | 1            | 2 de Força ou de Destreza            | -                                          |
-| Pressa de Batalha   | 1            | 2 de Força ou de Destreza            | -                                          |
-| Mente Calma         | 1            | 3 de Sabedoria                       | -                                          |
-| Ataque Afortunado   | 1            | 3 de Força ou de Destreza            | "Sorte" de Custo 1 do Arquétipo Afortunado |
-| Inércia             | 1            | 5 de Força, Constituição ou Destreza | -                                          |
-| Foco de Ataque      | 1            | 2 de Força ou de Destreza            | -                                          |
-| Infiltrador         | 1            | 4 de Força ou de Destreza            | -                                          |
-| Golpe Duplo         | 2            | 4 de Força ou de Destreza            | -                                          |
-| Despedaçar Proteção | 2            | 3 de Força                           | -                                          |
-| Dilacerar           | 2            | 4 de Força                           | -                                          |
-| Nove Vidas          | 2            | 5 de Destreza                        | -                                          |
-| Risco e Recompensa  | 2            | -                                    | -                                          |
-| Rajada de Estocadas | 2            | 3 de Força ou de Destreza            | -                                          |
-| Estilo de Luta      | 2            | 3 de Força e 3 de Destreza           | -                                          |
-| Golpe Triplo        | 2            | -                                    | "Golpe Duplo" de Custo 2                   |
-| Flanco Tático       | 3            | 5 de Força ou de Destreza            | -                                          |
-| Show do Imperador   | 3            | -                                    | -                                          |
+| Habilidade          | Custo de PHs | Requisitos de Atributos              | Requisitos de Habilidades                  | Outros Requisitos |
+| ------------------- | ------------ | ------------------------------------ | ------------------------------------------ | ----------------- |
+| Provação            | 1            | -                                    | -                                          | -                 |
+| Puxar Alvo          | 1            | -                                    | -                                          | -                 |
+| Riposta             | 1            | 2 de Destreza                        | -                                          | -                 |
+| Dor Pontiaguda      | 1            | 2 de Destreza                        | -                                          | -                 |
+| Impulso Frontal     | 1            | 3 de Força                           | -                                          | -                 |
+| Ataque Carregado    | 1            | -                                    | -                                          | -                 |
+| Dualidade Militar   | 1            | 4 de Força e 4 de Destreza           | -                                          | -                 |
+| Dança Combatente    | 1            | 2 de Força ou de Destreza            | -                                          | -                 |
+| Guarda Longa        | 1            | 3 de Força                           | -                                          | -                 |
+| Controle de Espaço  | 1            | 2 de Força                           | -                                          | -                 |
+| Pressa de Batalha   | 1            | 2 de Força ou de Destreza            | -                                          | -                 |
+| Mente Calma         | 1            | 3 de Sabedoria                       | -                                          | -                 |
+| Ataque Afortunado   | 1            | 3 de Força ou de Destreza            | "Sorte" de Custo 1 do Arquétipo Afortunado | -                 |
+| Inércia             | 1            | 5 de Força, Constituição ou Destreza | -                                          | -                 |
+| Chicotada Ágil      | 1            | 4 de Destreza                        | -                                          | -                 |
+| Laçar               | 1            | 6 de Destreza                        | -                                          | -                 |
+| Finta               | 1            | 3 de Destreza                        | -                                          | -                 |
+| Foco de Ataque      | 1            | 2 de Força ou de Destreza            | -                                          | -                 |
+| Infiltrador         | 1            | 4 de Força ou de Destreza            | -                                          | -                 |
+| Golpe Duplo         | 2            | 4 de Força ou de Destreza            | -                                          | -                 |
+| Despedaçar Proteção | 2            | 3 de Força                           | -                                          | -                 |
+| Dilacerar           | 2            | 4 de Força                           | -                                          | -                 |
+| Nove Vidas          | 2            | 5 de Destreza                        | -                                          | -                 |
+| Risco e Recompensa  | 2            | -                                    | -                                          | -                 |
+| Rajada de Estocadas | 2            | 3 de Força ou de Destreza            | -                                          | -                 |
+| Sangrar             | 2            | 7 de Destreza                        | -                                          | -                 |
+| Estilo de Luta      | 2            | 3 de Força e 3 de Destreza           | -                                          | -                 |
+| Golpe Triplo        | 2            | -                                    | "Golpe Duplo" de Custo 2                   | -                 |
+| Flanco Tático       | 3            | 5 de Força ou de Destreza            | -                                          | -                 |
+| Show do Imperador   | 3            | -                                    | -                                          | -                 |
+| A Lâmina Sou Eu     | 3            | 10 de Força ou de Destreza           | -                                          | -                 |
 
 ### Provação
 
@@ -34,17 +44,29 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
     - **Primeira Provação**: você precisará enfrentar uma Criatura Lendária sem cair a 0 PVs em nenhum momento. Confira o Capítulo 7.3 - Criaturas para mais detalhes.
     - **Segunda Provação**: ao atingir o valor 10 em Constituição, Destreza, ou Força, você poderá passar por essa Provação. Você deve finalizar um combate ou exploração onde a recompensa seja um Item Especial de Patamar 3. Comprar o item ou adquiri-lo de outra maneira não conclui essa Provação.
 
+### Puxar Alvo
+
+**Custo de PHs**: 1
+
+- **Puxar Alvo** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 1 PM | Alvo: uma criatura | Requisitos de Uso: uma Arma com o Traço Haste): você realiza um Ataque contra o alvo e, em caso de sucesso, puxa-o com a Haste da sua Arma, trazendo-o 1,5 metro mais próximo de você.
+
 ### Riposta
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Destreza
 
 - **Riposta** (Ativa | Custo de Ações: Três Ações | Alvo: você | Duração: 1 Rodada): você se põe em uma postura preparada para realizar contra-ataques, sendo capaz de desviar e atacar o inimigo ao mesmo tempo. Você encerra seu Turno para poder usar três Reações nesta Rodada. Os inimigos têm -5 no BA de Ataques contra você enquanto esta Habilidade estiver ativa. Caso falhem em um Ataque, você pode realizar um Ataque de Oportunidade com Vantagem.
 
+### Dor Pontiaguda
+
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Destreza
+
+- **Dor Pontiaguda** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 1 PM | Alcance: Deslocamento | Alvo: uma criatura | Requisitos de Uso: uma Arma com o Traço Estocada): você Ataca o alvo, acertando algum local particularmente doloroso, causando Grau 2 de Dano Psíquico como adicional.
+
 ### Impulso Frontal
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força
 
-- **Impulso Frontal** (Passiva | Requisitos de Uso: uma Arma com Traço Pesada): se você se moveu 3 metros em linha reta antes de executar um Ataque com uma Arma Pesada, você tem +1 no BD. Esse efeito se acumular indefinidamente.
+- **Impulso Frontal** (Passiva | Requisitos de Uso: uma Arma com o Traço Pesada): se você se moveu 3 metros em linha reta antes de executar um Ataque com uma Arma Pesada, você tem +1 no BD. Esse efeito se acumula indefinidamente.
 
 ### Ataque Carregado
 
@@ -63,6 +85,18 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Força ou de Destreza
 
 - **Dança Combatente** (Passiva | Duração: 1 Encontro | Requisitos de Uso: estar com uma Arma que cause Dano Cortante, Perfurante ou de Impacto equipada): ao derrotar um inimigo em um Encontro, adicione Grau 1 de Dano Físico (Cortante, Perfurante ou de Impacto) a todos os seus Ataques pelo resto do Encontro, de acordo com o tipo causado pela sua Arma. Esse bônus é cumulativo até um máximo de 4 vezes.
+
+### Guarda Longa
+
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força
+
+- **Guarda Longa** (Passiva | Requisitos de Uso: uma Arma com o Traço Haste): sempre que uma criatura entrar no alcance da sua Arma você tem um Ataque de Oportunidade contra ela.
+
+### Controle de Espaço
+
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Força
+
+- **Controle de Espaço** (Passiva | Requisitos de Uso: uma Arma com Traço Haste): caso um inimigo esteja dentro do seu alcance de Ataque, mas fora do alcance dele, ele tem -1 no BA de Ataques. Esse valor aumenta para -3 quando você chegar no Nível 14.
 
 ### Pressa de Batalha
 
@@ -88,6 +122,24 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 - **Inércia** (Passiva): você agora não pode realizar mais do que um Ataque por Turno. Além disso, você não pode usar Habilidades que causem dano e tenham como custo duas ou três Ações. Em troca, seus Ataques causam um adicional de Grau 5 de dano. Isso só funciona para Ataques Físicos.
 
+### Chicotada Ágil
+
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 4 de Destreza
+
+- **Chicotada Ágil** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 2 PMs | Alcance: o mesmo da Arma | Alvo: uma criatura | Duração: 3 Rodadas | Limite de Usos: uma vez por criatura por Encontro | Requisitos de Uso: uma Arma com o Traço Flexível): você golpeia rapidamente o alvo, que passa por uma Salvaguarda de Constituição. Em caso de falha, ele tem a Condição Atordoado pela duração.
+
+### Laçar
+
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 6 de Destreza
+
+- **Laçar** (Ativa | Custo de Ações: uma Ação | Alcance: o mesmo da Arma | Alvo: uma criatura | Duração: enquanto o alvo falhar na Salvaguarda | Requisitos de Uso: uma Arma com o Traço Flexível): você laça o alvo, fazendo-o passar por uma Salvaguarda de Força. Em caso de falha, ele tem a Condição Agarrado. Ele pode repetir a Salvaguarda no início de cada um dos Turnos dele ao troco de uma Ação. O alvo não pode ser Enorme ou Colossal. Você não pode Atacar com a Arma que está sendo usada para laçar o alvo enquanto ele estiver sendo Agarrado. Você pode soltá-lo com uma Ação Livre.
+
+### Finta
+
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Destreza
+
+- **Finta** (Ativa | Custo de Ações: Ação Bônus | Alcance: mesmo alcance da Arma | Alvo: uma criatura | Duração: até o fim do próximo Turno do alvo | Requisitos de Uso: uma Arma com o Traço Leve ou Ágil): você se posiciona como se fosse Atacar, mas cancela seu Ataque na última hora. O alvo passa por uma Salvaguarda de Sabedoria. Em caso de falha, ele não poderá utilizar Reações até o fim da duração.
+
 ### Foco de Ataque
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Força ou de Destreza
@@ -110,7 +162,7 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Força
 
-- **Despedaçar Proteção** (Passiva | Requisitos de Uso: uma Arma com o Traço Contundente): ao acertar um Ataque em um alvo, você diminui a CA dele em 1. Caso o alvo esteja utilizando um Escudo, você aplica +1 de Fraqueza a Dano Físico a ele. Estes efeitos se acumulam até um máximo de três vezes cada.
+- **Despedaçar Proteção** (Passiva | Duração: 2 Rodadas | Requisitos de Uso: uma Arma com o Traço Contundente): ao acertar um Ataque em um alvo, você diminui a CA dele em 1. Caso o alvo esteja utilizando um Escudo, você aplica +1 de Fraqueza a Dano Físico a ele. Estes efeitos não se acumulam.
 
 ### Dilacerar
 
@@ -135,6 +187,12 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Força ou de Destreza
 
 - **Rajada de Estocadas** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 3 PMs | Alvo: uma criatura | Requisitos de Uso: uma Arma com o Traço Estocada): você ataca várias vezes em estocada, causando o dano de um Ataque normal, sempre como Dano Perfurante, e adicionando seu BP ao dano. Esta Habilidade sempre acerta. O alvo fica Caído caso falhe em uma Salvaguarda de Constituição.
+
+### Sangrar
+
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 7 de Destreza
+
+- **Sangrar** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 8 PMs | Alvo: uma criatura | Requisitos de Uso: uma Arma com o Traço Lâmina): você Ataca o alvo. Caso o Ataque acerte, ele tem a Condição Sangramento.
 
 ### Estilo de Luta
 
@@ -166,9 +224,10 @@ Escolha um dos seguintes estilos de luta. Essa escolha é permanente.
 - **Show do Imperador** (Passiva): para cada Encontro que sobreviver com mais de 1 PV e sem ser vítima de nenhuma Condição Negativa, você ganha 1 Ponto do Imperador. Cada Ponto do Imperador é convertido em 1 de dano adicional.
     
     Ao ser vítima de uma Condição Negativa, você perde metade dos seus Pontos do Imperador. Ao ficar Morrendo, você perde todos os pontos. Se você derrotar a criatura que o deixou com 0 PVs, ou que lhe causou a Condição Negativa, ainda no mesmo Encontro, você recupera todos os pontos perdidos. Você deve causar o golpe final para recuperar seus pontos. O limite de Pontos do Imperador é 20.
+    
 
 ### A Lâmina Sou Eu
 
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Destreza ou 10 de Força
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Força ou de Destreza
 
-- **A Lâmina Sou Eu** (Passiva | Duração: 1 Encontro | Requisitos de Uso: uma Arma com o Traço Lâmina): sempre que acertar um Ataque você ganha +3 metros de Deslocamento. Ao obter +9 metros de Deslocamento ao mesmo tempo concedidos por essa Habilidade, você começa a acumular Resistências no lugar. Você ganha +3 de Resistência a um tipo de dano, à sua escolha. A cada Ataque acertado você pode escolher outro tipo de dano, se assim desejar.
+- **A Lâmina Sou Eu** (Passiva | Duração: 1 Encontro | Requisitos de Uso: uma Arma com o Traço Lâmina): sempre que acertar um Ataque, você ganha +3 metros de Deslocamento. Ao ter +9 metros de Deslocamento concedidos ao mesmo tempo por essa Habilidade, você começa a acumular Resistências no lugar. Você ganha +3 de Resistência a um tipo de dano, à sua escolha. A cada Ataque acertado você pode escolher outro tipo de dano, se assim desejar.

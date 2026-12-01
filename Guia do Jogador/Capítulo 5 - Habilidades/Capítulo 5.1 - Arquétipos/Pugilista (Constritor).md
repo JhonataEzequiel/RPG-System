@@ -1,14 +1,14 @@
 O Arquétipo do Pugilista Constritor contém Habilidades relacionadas à luta desarmada, especialmente direcionadas ao controle de grupo.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|
-|---|---|---|---|
-|Submissão|1|-|"Agarrar" de Custo 2|
-|Danificar Tímpanos|1|3 de Força|-|
-|Estremecer|2|6 de Força|-|
-|Agarrar|2|3 de Força|-|
-|Luta Agarrada|2|3 de Destreza|"Agarrar" de Custo 2|
-|Mata-Leão|2|5 de Força|"Submissão" de Custo 1|
-|Corta-Fôlego|3|10 de Força|-|
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Submissão|1|-|"Agarrar" de Custo 2|-|
+|Danificar Tímpanos|1|3 de Força|-|-|
+|Estremecer|2|6 de Força|-|-|
+|Agarrar|2|3 de Força|-|-|
+|Luta Agarrada|2|3 de Destreza|"Agarrar" de Custo 2|-|
+|Mata-Leão|2|5 de Força|"Submissão" de Custo 1|-|
+|Corta-Fôlego|3|10 de Força|-|-|
 
 ### Submissão
 

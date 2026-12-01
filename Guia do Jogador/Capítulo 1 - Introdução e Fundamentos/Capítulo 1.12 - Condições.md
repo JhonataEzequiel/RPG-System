@@ -85,4 +85,4 @@ Você é Imune a doenças, mas Venenos e doenças que já estão em seu corpo s�
 
 Você sofre Grau 2 de Dano Sanguíneo Contínuo. Essa Condição possui Valores, assim como a Exaustão. Ao aumentar o seu Valor de Sangramento, o Grau do Dano Contínuo aumenta em 1, e tem efeito a partir do seu próximo Turno. Receber uma instância de cura reduz o Valor de Sangramento em 1.
 
-Caso você receba a Condição Sangramento quando já a tiver, o valor é aumentado em 1.
+Caso você receba a Condição Sangramento quando já a tiver, o valor é aumentado em 1. Se não houver duração especificada, a Condição Sangramento dura por 2 Rodadas, mas a duração é restaurada ao ter o valor de Sangramento aumentado.

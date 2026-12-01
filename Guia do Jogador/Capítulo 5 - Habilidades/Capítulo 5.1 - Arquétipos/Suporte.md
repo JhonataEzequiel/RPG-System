@@ -1,27 +1,27 @@
 O Arquétipo do Suporte se dedica apenas a auxiliar seus companheiros.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|
-|---|---|---|---|
-|Curandeiro|1|3 de Vínculo ou Carisma|-|
-|Alvo Preferencial|1|3 de Vínculo ou Carisma|-|
-|Louçania|1|3 de Carisma|-|
-|Inspiração|1|-|-|
-|Inspiração Melhorada|1|-|"Inspiração" de Custo 1|
-|Movimento Inspirador|2|-|"Inspiração Melhorada" de Custo 1|
-|União|2|3 de Carisma e 2 de Vínculo|-|
-|Insone|2|1 de Vínculo ou Carisma e 3 de Constituição|-|
-|Puro Suporte|2|5 de Vínculo ou Carisma|-|
-|Altruísta|2|6 de Vínculo|-|
-|Armadura Anti-Magia|2|5 de Vínculo ou Carisma|-|
-|Matemático|2|6 de Arcano|-|
-|Saúdem o Rei|3|10 de Carisma e 10 de Vínculo|"Movimento Inspirador" de Custo 2|
-|Rei Oculto|3|5 de Destreza|"Saúdem o Rei" de Custo 3|
-|Arqui-mãe|3|5 de Arcano|"Saúdem o Rei" de Custo 3|
-|Tripulante|3|7 de Carisma|-|
-|Descanso Rápido|3|3 de Vínculo ou Carisma e 8 de Constituição|"Insone" de Custo 2|
-|Vazio|3|8 de Vínculo ou Carisma|-|
-|Numerólogo|3|10 de Arcano|"Matemático" de Custo 2|
-|Vigor Mágico|3|10 de Vínculo ou Carisma|-|
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Curandeiro|1|3 de Vínculo ou Carisma|-|-|
+|Alvo Preferencial|1|3 de Vínculo ou Carisma|-|-|
+|Louçania|1|3 de Carisma|-|-|
+|Inspiração|1|-|-|-|
+|Inspiração Melhorada|1|-|"Inspiração" de Custo 1|-|
+|Movimento Inspirador|2|-|"Inspiração Melhorada" de Custo 1|-|
+|União|2|3 de Carisma e 2 de Vínculo|-|-|
+|Insone|2|1 de Vínculo ou Carisma e 3 de Constituição|-|-|
+|Puro Suporte|2|5 de Vínculo ou Carisma|-|-|
+|Altruísta|2|6 de Vínculo|-|-|
+|Armadura Anti-Magia|2|5 de Vínculo ou Carisma|-|-|
+|Matemático|2|6 de Arcano|-|-|
+|Saúdem o Rei|3|10 de Carisma e 10 de Vínculo|"Movimento Inspirador" de Custo 2|-|
+|Rei Oculto|3|5 de Destreza|"Saúdem o Rei" de Custo 3|-|
+|Arqui-mãe|3|5 de Arcano|"Saúdem o Rei" de Custo 3|-|
+|Tripulante|3|7 de Carisma|-|-|
+|Descanso Rápido|3|3 de Vínculo ou Carisma e 8 de Constituição|"Insone" de Custo 2|-|
+|Vazio|3|8 de Vínculo ou Carisma|-|-|
+|Numerólogo|3|10 de Arcano|"Matemático" de Custo 2|-|
+|Vigor Mágico|3|10 de Vínculo ou Carisma|-|-|
 
 ### Curandeiro
 

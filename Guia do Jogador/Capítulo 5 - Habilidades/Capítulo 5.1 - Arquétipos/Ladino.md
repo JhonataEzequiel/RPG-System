@@ -1,22 +1,23 @@
 O Arquétipo do Ladino contém Habilidades características do especialista em Furtividade e Ladroagem.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Acrobata|1|-|-|-|
-|Mercado Negro|1|-|-|estar no Nível 1|
-|Ataque Furtivo|1|3 de Destreza|-|ser Perito em Furtividade|
-|Ataque Invisível|1|-|"Ataque Furtivo" de Custo 1|-|
-|Espreitador|1|-|-|ser Perito em Furtividade|
-|Ladrão|1|-|-|ser Perito em Ladroagem|
-|Retirada Tática|1|-|-|-|
-|Andarilho Silencioso|1|3 de Destreza|-|-|
-|Gatuno|1|-|-|ser Perito em Furtividade|
-|Destrancar Rapidamente|2|-|-|-|
-|Justiça Cega|2|1 de Destreza e 3 de Carisma|-|-|
-|Impostor|3|7 de Carisma e 4 de Destreza|-|-|
-|Ataque Furtivo Aprimorado|3|-|"Ataque Furtivo" de Custo 1|-|
-|Furtividade das Sombras|3|-|"Ataque Furtivo Aprimorado" de Custo 3|-|
-|Maior Vigarice|3|-|"Ladrão" de Custo 1|-|
+| Habilidade                | Custo de PHs | Requisitos de Atributos      | Requisitos de Habilidades              | Outros Requisitos         |
+| ------------------------- | ------------ | ---------------------------- | -------------------------------------- | ------------------------- |
+| Acrobata                  | 1            | -                            | -                                      | -                         |
+| Mercado Negro             | 1            | -                            | -                                      | estar no Nível 1          |
+| Ataque Furtivo            | 1            | 3 de Destreza                | -                                      | ser Perito em Furtividade |
+| Ataque Invisível          | 1            | -                            | "Ataque Furtivo" de Custo 1            | -                         |
+| Espreitador               | 1            | -                            | -                                      | ser Perito em Furtividade |
+| Ladrão                    | 1            | -                            | -                                      | ser Perito em Ladroagem   |
+| Retirada Tática           | 1            | -                            | -                                      | -                         |
+| Andarilho Silencioso      | 1            | 3 de Destreza                | -                                      | -                         |
+| Gatuno                    | 1            | -                            | -                                      | ser Perito em Furtividade |
+| Destrancar Rapidamente    | 2            | -                            | -                                      | -                         |
+| Justiça Cega              | 2            | 1 de Destreza e 3 de Carisma | -                                      | -                         |
+| Precisão Furtiva          | 2            | 6 de Destreza                | -                                      | -                         |
+| Impostor                  | 3            | 7 de Carisma e 4 de Destreza | -                                      | -                         |
+| Ataque Furtivo Aprimorado | 3            | -                            | "Ataque Furtivo" de Custo 1            | -                         |
+| Furtividade das Sombras   | 3            | -                            | "Ataque Furtivo Aprimorado" de Custo 3 | -                         |
+| Maior Vigarice            | 3            | -                            | "Ladrão" de Custo 1                    | -                         |
 
 ### Acrobata
 
@@ -42,7 +43,7 @@ Você conhece os pormenores do submundo do crime e é capaz de vender e comprar 
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Destreza | **Outros Requisitos**: ser Perito em Furtividade
 
-- **Ataque Furtivo** (Passiva): caso você tenha Vantagem em um Ataque, ele causa um adicional de dano. O tipo do dano adicional é um dos tipos que você consegue causar com a sua Arma, à sua escolha. O Grau do dano adicional é igual ao seu Nível, até o Grau 10, mesmo que você tenha adquirido esta Habilidade em um Nível posterior.
+- **Ataque Furtivo** (Passiva): caso você tenha Vantagem em um Ataque, ele causa um adicional de dano. O Grau do dano adicional é igual ao seu Nível, até o Grau 10, mesmo que você tenha adquirido esta Habilidade em um Nível posterior.
 
 ### Ataque Invisível
 
@@ -98,6 +99,12 @@ Você conhece os pormenores do submundo do crime e é capaz de vender e comprar 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 1 de Destreza e 3 de Carisma
 
 - **Justiça Cega** (Passiva): você tem Vantagem em Testes de Persuasão e de Enganação contra autoridades da lei ao tentar evadir de um crime que você cometeu, ao tentar subornar alguém ou em outras situações parecidas. Testes de Intimidação com o intuito de intimidar pessoas participantes do submundo do crime têm +2 no BA, além da Vantagem.
+
+### Precisão Furtiva
+
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 6 de Destreza
+
+- **Precisão Furtiva** (Passiva | Requisitos de Uso: uma Arma com Traço Leve ou Ágil): você tem +2 na Margem de Ameaça enquanto Furtivo.
 
 ### Impostor
 

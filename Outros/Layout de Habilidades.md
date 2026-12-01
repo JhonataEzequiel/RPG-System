@@ -111,9 +111,9 @@ Se o personagem empunhar uma Arma Haste em uma mão e uma Adaga na outra, e fize
 
 ## Tabela-Índice de Arquétipo
 
-Opcionalmente, cada Arquétipo pode começar com uma tabela para consulta rápida. Ela segue os mesmos formatos do cabeçalho: os Atributos escritos por extenso, as Habilidades requeridas com o custo e, quando for o caso, o Arquétipo, e os Outros Requisitos escritos como no cabeçalho, separados por ponto e vírgula. Campos sem requisitos recebem "-".
+Cada Arquétipo pode começar com uma tabela para consulta rápida. A tabela é opcional, mas, quando existir, deve ter sempre as cinco colunas a seguir, na mesma ordem, e todas elas são obrigatórias: Habilidade, Custo de PHs, Requisitos de Atributos, Requisitos de Habilidades e Outros Requisitos. A coluna Outros Requisitos nunca é omitida, mesmo que nenhuma Habilidade do Arquétipo tenha esse tipo de requisito. Todas as Habilidades do Arquétipo devem aparecer na tabela. Ela segue os mesmos formatos do cabeçalho: os Atributos escritos por extenso, as Habilidades requeridas com o custo e, quando for o caso, o Arquétipo, e os Outros Requisitos escritos como no cabeçalho, separados por ponto e vírgula. Células sem requisitos recebem "-", e nenhuma célula fica vazia.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Nome da Habilidade|X|3 de Arcano|"Nome da Habilidade Requerida" de Custo X|-|
-|Nome da Habilidade|X|-|"Nome da Habilidade Requerida" de Custo X do Arquétipo Y|ser Perito em Erudição|
+| Habilidade         | Custo de PHs | Requisitos de Atributos | Requisitos de Habilidades                                | Outros Requisitos      |
+| ------------------ | ------------ | ----------------------- | -------------------------------------------------------- | ---------------------- |
+| Nome da Habilidade | X            | 3 de Arcano             | "Nome da Habilidade Requerida" de Custo X                | -                      |
+| Nome da Habilidade | X            | -                       | "Nome da Habilidade Requerida" de Custo X do Arquétipo Y | ser Perito em Erudição |

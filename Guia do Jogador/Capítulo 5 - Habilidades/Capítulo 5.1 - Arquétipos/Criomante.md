@@ -1,16 +1,16 @@
 O Arquétipo do Criomante contém Habilidades relacionadas ao controle do gelo e a Magias que causem Dano Gélido.
 
-| Habilidade                     | Custo de PHs | Requisitos de Atributos         | Requisitos de Habilidades |
-| ------------------------------ | ------------ | ------------------------------- | ------------------------- |
-| Nevoeiro Congelante            | 1            | 3 de Arcano                     | -                         |
-| Habitante de Terras Congeladas | 1            | 3 de Arcano e 2 de Constituição | -                         |
-| Sopro de Gelo                  | 1            | 5 de Arcano                     | -                         |
-| Prisão Gélida                  | 1            | 1 de Arcano                     | -                         |
-| Sangue Frio                    | 1            | -                               | -                         |
-| Patinação no Gelo              | 1            | 3 de Arcano                     | -                         |
-| Era do Gelo                    | 2            | 7 de Arcano                     | -                         |
-| Friagem                        | 3            | 10 de Arcano                    | -                         |
-| Sono Criogênico                | 3            | 10 de Arcano                    | -                         |
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Nevoeiro Congelante|1|3 de Arcano|-|-|
+|Habitante de Terras Congeladas|1|3 de Arcano e 2 de Constituição|-|-|
+|Sopro de Gelo|1|5 de Arcano|-|-|
+|Prisão Gélida|1|1 de Arcano|-|-|
+|Sangue Frio|1|-|-|-|
+|Patinação no Gelo|1|3 de Arcano|-|-|
+|Era do Gelo|2|7 de Arcano|-|-|
+|Friagem|3|10 de Arcano|-|-|
+|Sono Criogênico|3|10 de Arcano|-|-|
 
 ### Nevoeiro Congelante
 

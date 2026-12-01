@@ -1,15 +1,17 @@
 O Arquétipo do Pugilista Monge contém Habilidades relacionadas à luta desarmada, especialmente direcionadas à manipulação da energia vital (Ki).
 
-| Habilidade        | Custo de PHs | Requisitos de Atributos        | Requisitos de Habilidades                                                    |
-| ----------------- | ------------ | ------------------------------ | ---------------------------------------------------------------------------- |
-| Ki                | 1            | 1 de Sabedoria                 | -                                                                            |
-| Extensão do Corpo | 1            | -                              | -                                                                            |
-| Selamento         | 1            | 3 de Sabedoria                 | "Ki" de Custo 1                                                              |
-| Fluxo do Rio      | 1            | 5 de Destreza                  | "Ki" de Custo 1                                                              |
-| Canalizar Energia | 2            | -                              | "Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo Pugilista (Batedor) |
-| Explosão de Ki    | 2            | 2 de Sabedoria                 | "Ki" de Custo 1                                                              |
-| Punho do Sol      | 2            | 3 de Sabedoria                 | "Ki" de Custo 1                                                              |
-| Fusão             | 3            | 3 de Destreza e 1 de Sabedoria | "Ki" de Custo 1                                                              |
+| Habilidade        | Custo de PHs | Requisitos de Atributos                | Requisitos de Habilidades                                                    | Outros Requisitos |
+| ----------------- | ------------ | -------------------------------------- | ---------------------------------------------------------------------------- | ----------------- |
+| Ki                | 1            | 1 de Sabedoria                         | -                                                                            | -                 |
+| Extensão do Corpo | 1            | -                                      | -                                                                            | -                 |
+| Postura de Monge  | 1            | 2 de Força ou Desteza                  | -                                                                            | -                 |
+| Selamento         | 1            | 3 de Sabedoria                         | "Ki" de Custo 1                                                              | -                 |
+| Fluxo do Rio      | 1            | 5 de Destreza                          | "Ki" de Custo 1                                                              | -                 |
+| Canalizar Energia | 2            | -                                      | "Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo Pugilista (Batedor) | -                 |
+| Kata Armado       | 2            | 4 de Força ou Destreza, 3 de Sabedoria | -                                                                            | -                 |
+| Explosão de Ki    | 2            | 2 de Sabedoria                         | "Ki" de Custo 1                                                              | -                 |
+| Punho do Sol      | 2            | 3 de Sabedoria                         | "Ki" de Custo 1                                                              | -                 |
+| Fusão             | 3            | 3 de Destreza e 1 de Sabedoria         | "Ki" de Custo 1                                                              | -                 |
 
 ### Ki
 
@@ -22,6 +24,12 @@ O Arquétipo do Pugilista Monge contém Habilidades relacionadas à luta desarma
 **Custo de PHs**: 1
 
 - **Extensão do Corpo** (Passiva): Armas com os Traços Monge ou Punho contam como Ataque Desarmado para Habilidades e outros efeitos. O dano e as Escalas são os da arma.
+
+### Postura de Monge
+
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Força ou Destreza
+
+- **Postura de Monge** (Ativa | Custo de Ações: Reação | Custo de Mana: 1 PM | Requisitos de Uso: uma Arma com o Traço Monge): pouco antes de receber um Ataque você entra em uma postura defensiva. O Ataque causa Grau 1 a menos de dano, e você tem um Ataque de Oportunidade caso a criatura que te Atacou esteja adjacente a você.
 
 ### Selamento
 
@@ -40,6 +48,12 @@ O Arquétipo do Pugilista Monge contém Habilidades relacionadas à luta desarma
 **Custo de PHs**: 2 | **Requisitos de Habilidades**: "Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo Pugilista (Batedor)
 
 - **Canalizar Energia** (Ativa | Custo de Ações: Ação Livre | Alvo: você | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso Longo | Requisitos de Uso: estar no início do seu primeiro Turno em um Encontro): você escolhe o tipo do dano causado pelo BD adicional das Escalas dos seus Ataques Desarmados. Você pode escolher entre o tipo que ele já causaria naturalmente ou um dos tipos de Dano Mágico, com exceção de Dano Sanguíneo.
+
+### Kata Armado
+
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 4 de Força ou Destreza, 3 de Sabedoria
+
+- **Kata Armado** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 10 PMs | Requisitos de Uso: uma Arma com Traço Monge ou Punho): você Ataca três vezes, sendo necessário acertar apenas uma. Você não pode mais Atacar neste Turno.
 
 ### Explosão de Ki
 

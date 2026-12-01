@@ -1,16 +1,16 @@
-O Arquétipo do Artífice contém Habilidades relacionadas à criação de bugigangas e itens mecânicos. 
+O Arquétipo do Artífice contém Habilidades relacionadas à criação de bugigangas e itens mecânicos.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|
-|---|---|---|---|
-|Autômatos Menores|1|2 de Arcano|-|
-|Mecânico|1|3 de Arcano|"Autômatos Menores" de Custo 1|
-|Gaiolas Diminuidoras|2|3 de Arcano|-|
-|Autômatos Medianos|2|5 de Arcano|"Autômatos Menores" de Custo 1|
-|Gatilhos Mágicos|2|4 de Arcano|-|
-|Mestre das Gaiolas|3|6 de Arcano|"Gaiolas Diminuidoras" de Custo 2|
-|Autômatos Maiores|3|10 de Arcano|"Autômatos Medianos" de Custo 2|
-|Engenharia Reversa|3|7 de Arcano|-|
-|Baterias|3|10 de Arcano|-|
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Autômatos Menores|1|2 de Arcano|-|-|
+|Mecânico|1|3 de Arcano|"Autômatos Menores" de Custo 1|-|
+|Gaiolas Diminuidoras|2|3 de Arcano|-|-|
+|Autômatos Medianos|2|5 de Arcano|"Autômatos Menores" de Custo 1|-|
+|Gatilhos Mágicos|2|4 de Arcano|-|-|
+|Mestre das Gaiolas|3|6 de Arcano|"Gaiolas Diminuidoras" de Custo 2|-|
+|Autômatos Maiores|3|10 de Arcano|"Autômatos Medianos" de Custo 2|-|
+|Engenharia Reversa|3|7 de Arcano|-|-|
+|Baterias|3|10 de Arcano|-|-|
 
 ### Autômatos Menores
 

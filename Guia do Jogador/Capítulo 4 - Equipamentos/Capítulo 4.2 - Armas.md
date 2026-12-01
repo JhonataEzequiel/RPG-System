@@ -100,6 +100,7 @@ As regras gerais de Escalas estão no Capítulo 4 - Equipamentos. O bônus de BD
 |Espada Curta|19 PO|Grau 2|Cortante ou Perfurante|D em Força e D em Destreza|1 de Força, 1 de Destreza|Lâmina, Leve|-|-|2|
 |Clava Imensa|23 PO|Grau 5|Impacto|C em Força|5 de Força|Contundente, Pesada|-|-|10|
 |Machado de Batalha|24 PO|Grau 3|Cortante|C em Força|3 de Força|Lâmina|-|-|4|
+|Nunchaku|24 PO|Grau 2|Impacto|C em Destreza|2 de Destreza|Monge, Flexível, Ágil|-|-|2|
 |Kanabo|27 PO|Grau 4|Impacto ou Perfurante|C em Força|5 de Força|Contundente, Pesada|-|-|9|
 |Katana|30 PO|Grau 3|Cortante|D em Força e C em Destreza|2 de Força, 1 de Destreza|Lâmina, Ágil|-|-|3|
 |Martelo de Guerra|30 PO|Grau 5|Impacto ou Perfurante|C em Força|5 de Força|Contundente, Pesada|-|-|7|
@@ -109,6 +110,7 @@ As regras gerais de Escalas estão no Capítulo 4 - Equipamentos. O bônus de BD
 |Espada Longa|36 PO|Grau 3|Cortante ou Perfurante|C em Força e D em Destreza|1 de Força, 1 de Destreza|Lâmina|-|-|3|
 |Urumi|36 PO|Grau 3|Cortante|C em Destreza|2 de Destreza|Lâmina, Flexível, Ágil|-|+1,5 metros|3|
 |Chicote|37 PO|Grau 3|Impacto|C em Destreza|1 de Destreza|Flexível, Ágil|-|+1,5 metros|2|
+|Foice Grande|37 PO|Grau 4|Cortante|D em Força e C em Destreza|3 de Força, 3 de Destreza|Lâmina, Haste, Pesada|-|+1,5 metros|7|
 |Shotel|38 PO|Grau 3|Cortante ou Perfurante|D em Força e C em Destreza|1 de Força, 2 de Destreza|Lâmina, Ágil|Ignora 1 ponto da Resistência concedida pelo Escudo do alvo.|-|2|
 |Glaive|41 PO|Grau 4|Cortante ou Perfurante|C em Destreza|3 de Destreza|Lâmina, Haste, Estocada|-|+1,5 metros|4|
 |Alabarda|45 PO|Grau 4|Cortante, Perfurante, ou Impacto|C em Força|4 de Força|Lâmina, Haste, Estocada, Pesada|-|+1,5 metros|5|
