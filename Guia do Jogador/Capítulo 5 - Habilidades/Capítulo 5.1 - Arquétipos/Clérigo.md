@@ -51,7 +51,7 @@ Você coloca a sua divindade ou o seu ideal como prioridade, abrindo o caminho p
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Vínculo
 
-- **Barreira Celestial** (Ativa | Custo de Ações: Reação | Alvo: um inimigo | Limite de Usos: uma vez por Descanso Longo, ou duas vezes ao atingir o valor 10 de Vínculo | Requisitos de Uso: ter um Símbolo Sagrado): você ergue o seu Símbolo Sagrado para cima e faz com que uma barreira se erga em volta de você. Você repele de volta ao inimigo um Ataque que esteja prestes a sofrer, fazendo com que ele cause apenas metade do dano total (avalie os tipos de dano individualmente, diminuindo cada um pela metade) e causando-lhe Grau 5 de Dano Radiante. O inimigo é empurrado 1,5 metro para trás.
+- **Barreira Celestial** (Ativa | Custo de Ações: Reação | Alvo: um inimigo | Limite de Usos: uma vez por Descanso Longo, ou duas vezes ao atingir o valor 10 de Vínculo | Requisitos de Uso: ter um Símbolo Sagrado): você ergue o seu Símbolo Sagrado para cima e faz com que uma barreira se erga em volta de você. Você repele de volta ao inimigo um Ataque que esteja prestes a sofrer, fazendo com que ele cause apenas metade do dano total (avalie os tipos de dano individualmente, diminuindo cada um pela metade) e causando-lhe Grau 5 de Dano Luminoso. O inimigo é empurrado 1,5 metro para trás.
 
 ### Salvação Maravilhosa
 
@@ -59,7 +59,7 @@ Você coloca a sua divindade ou o seu ideal como prioridade, abrindo o caminho p
 
 - **Salvação Maravilhosa** (Passiva | Duração: até o próximo Descanso Curto | Requisitos de Uso: estar segurando um Símbolo Sagrado): você escolhe uma das opções a seguir e pode refazer a escolha ao ter um Descanso Curto.
     - As suas Magias de Cura curam Grau 3 a mais.
-    - As suas Magias que causem Dano Radiante causam Grau 3 a mais de Dano Radiante.
+    - As suas Magias que causem Dano Luminoso causam Grau 3 a mais de Dano Luminoso.
 
 ### Luz da Madrugada
 
@@ -73,7 +73,7 @@ Você coloca a sua divindade ou o seu ideal como prioridade, abrindo o caminho p
 
 Ao adquirir esta Habilidade, você escolhe um dos efeitos a seguir.
 
-- **Atributo Cármico** (Passiva): você escolhe um dos Atributos disponíveis. O valor desse Atributo aumenta permanentemente em 5. Todas as vezes que você causar dano a uma criatura, o dano é refletido em você como Dano Radiante.
+- **Atributo Cármico** (Passiva): você escolhe um dos Atributos disponíveis. O valor desse Atributo aumenta permanentemente em 5. Todas as vezes que você causar dano a uma criatura, o dano é refletido em você como Dano Luminoso.
 - **Dano Cármico** (Passiva): você adiciona Grau 8 a qualquer instância de dano que causar, sendo o tipo do dano adicional um dos tipos causados pela Arma. Em troca, você precisa gastar um Ponto de Atributo ao adquirir esta Habilidade.
 
 ### Transpor Energia
@@ -120,12 +120,12 @@ Você só pode guardar a cura de uma única fonte, seja uma Magia, uma Habilidad
 
 Os bônus de Querido Deus seguem a tabela a seguir:
 
-|Valor Resultante|Bônus|
-|---|---|
-|1|Sua CA aumenta em 3 pontos.|
-|2|Seu Deslocamento dobra.|
-|3|Você tem Vantagem em qualquer Salvaguarda.|
-|4|Você tem Vantagem em Ataques e causa 1d10 de Dano Radiante adicional caso acerte.|
+| Valor Resultante | Bônus                                                                               |
+| ---------------- | ----------------------------------------------------------------------------------- |
+| 1                | Sua CA aumenta em 3 pontos.                                                         |
+| 2                | Seu Deslocamento dobra.                                                             |
+| 3                | Você tem Vantagem em qualquer Salvaguarda.                                          |
+| 4                | Você tem Vantagem em Ataques e causa Grau 4 de Dano Luminoso adicional caso acerte. |
 
 - **Querido Deus** (Ativa | Custo de Ações: Uma Ação | Alvo: você | Duração: 3 Rodadas | Requisitos de Uso: ter um Símbolo Sagrado): você se ajoelha por um momento no combate, rezando e pedindo por auxílio. Role 1d4, e o resultado corresponde ao bônus recebido, conforme a tabela. Você pode ter múltiplos desses bônus ao mesmo tempo.
     - **Rolar Novamente** (Custo de Mana adicional: 3 PMs): você rola novamente o dado e obtém um novo bônus, sem gastar Ações adicionais. Um bônus já obtido pode ser o resultado novamente, sendo adicionado de novo. A cada nova rolagem a partir de então, o custo de Mana dobra.
@@ -143,5 +143,5 @@ Você atingiu um patamar superior de devoção. Um último teste à sua fé ser�
 
 **Custo de PHs**: 3 | **Requisitos de Habilidades**: "Santidade" de Custo 3
 
-- **Luz Punitiva** (Passiva | Alcance: 150 metros | Alvo: múltiplos inimigos): ao causar dano a um inimigo, os outros inimigos no combate recebem Grau 5 de Dano Radiante, de uma luz que desce sobre eles.
+- **Luz Punitiva** (Passiva | Alcance: 150 metros | Alvo: múltiplos inimigos): ao causar dano a um inimigo, os outros inimigos no combate recebem Grau 5 de Dano Luminoso, de uma luz que desce sobre eles.
 - **Luz Restauradora** (Passiva | Alcance: 150 metros | Alvo: múltiplos aliados): ao curar um aliado, os outros aliados também são curados em Grau 5.

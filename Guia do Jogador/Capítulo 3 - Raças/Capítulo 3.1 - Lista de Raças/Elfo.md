@@ -10,7 +10,7 @@ Os Altos Elfos têm facilidade em aprender sobre temas diversos. São uma Raça 
 
 #### Descanso Élfico
 
-- **Descanso Élfico** (Passiva): seus Dados de Vida e Mana aumentam em dois Graus, mas apenas para a recuperação ao gastá-los em um Descanso Curto. Esse Grau aumentado pode ultrapassar o Grau 10.
+- **Descanso Élfico** (Passiva): seus Dados de Vida e Mana aumentam em dois Graus, mas apenas para a recuperação ao gastá-los em um Descanso Curto. Esse Grau aumentado pode ultrapassar o Grau 10, mas pode ultrapassar o Grau 5 que é o limite natural desses dados.
 
 ## Elfo da Floresta
 
