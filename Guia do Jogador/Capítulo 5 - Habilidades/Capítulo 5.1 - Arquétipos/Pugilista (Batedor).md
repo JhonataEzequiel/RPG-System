@@ -1,19 +1,19 @@
 O Arquétipo do Pugilista Batedor contém Habilidades relacionadas à luta desarmada, especialmente direcionadas a golpes físicos diretos.
 
-| Habilidade                       | Custo de PHs | Requisitos de Atributos | Requisitos de Habilidades                                                                          | Outros Requisitos                     |
-| -------------------------------- | ------------ | ----------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------- |
-| Força Natural                    | 1            | 2 de Força ou Destreza  | -                                                                                                  | ser Proficiente em Ataques Desarmados |
-| Pontos de Pressão                | 1            | 3 de Força ou Destreza  | "Força Natural" de Custo 1                                                                         | -                                     |
-| Mãos Versáteis                   | 1            | -                       | -                                                                                                  | -                                     |
-| Contra-Ataque em Cruz            | 1            | 3 de Força ou Destreza  | -                                                                                                  | -                                     |
-| Gatilho Contínuo                 | 1            | 5 de Força ou Destreza  | -                                                                                                  | -                                     |
-| Resina Corporal                  | 2            | -                       | -                                                                                                  | -                                     |
-| Corte Ilusório                   | 3            | -                       | "Mãos Cortantes" de Custo 1                                                                        | -                                     |
-| Cérebro do Demônio               | 3            | 10 de Sabedoria         | -                                                                                                  | -                                     |
-| Costas do Demônio                | 3            | 10 de Constituição      | -                                                                                                  | -                                     |
-| Mandíbula do Demônio             | 3            | 10 de Força             | -                                                                                                  | -                                     |
-| Assassino Instantâneo do Inferno | 3            | -                       | "Cérebro do Demônio" de Custo 3, "Costas do Demônio" de Custo 3, "Mandíbula do Demônio" de Custo 3 | -                                     |
-| Poder Absurdo                    | 3            | 10 de Força             | -                                                                                                  | -                                     |
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Força Natural|1|2 de Força ou Destreza|-|ser Proficiente em Ataques Desarmados|
+|Pontos de Pressão|1|3 de Força ou Destreza|"Força Natural" de Custo 1|-|
+|Mãos Versáteis|1|-|-|-|
+|Contra-Ataque em Cruz|1|3 de Força ou Destreza|-|-|
+|Gatilho Contínuo|1|5 de Força ou Destreza|-|-|
+|Resina Corporal|2|-|-|-|
+|Corte Ilusório|3|-|"Mãos Cortantes" de Custo 1|-|
+|Cérebro do Demônio|3|10 de Sabedoria|-|-|
+|Costas do Demônio|3|10 de Constituição|-|-|
+|Mandíbula do Demônio|3|10 de Força|-|-|
+|Assassino Instantâneo do Inferno|3|-|"Cérebro do Demônio" de Custo 3, "Costas do Demônio" de Custo 3, "Mandíbula do Demônio" de Custo 3|-|
+|Poder Absurdo|3|10 de Força|-|-|
 
 ### Força Natural
 
@@ -50,7 +50,7 @@ As Escalas dos Ataques Desarmados concedem os mesmos bônus das Escalas de Armas
 
 **Custo de PHs**: 1
 
-- **Mãos Cortantes** (Passiva): você domina uma técnica que o torna capaz de desferir golpes velozes, cortando o seu oponente ou o perfurando. Seus Ataques Desarmados podem causar Dano Cortante ou Perfurante, caso você deseje.
+- **Mãos Cortantes** (Passiva): você domina uma técnica que o torna capaz de desferir golpes velozes, cortando o seu oponente ou o perfurando. Seus Ataques Desarmados podem causar Dano Cortante ou Perfurante, caso você deseje. Além disso, eles passam a ter o Traço Lâmina, e você pode cumprir com eles qualquer Requisito de Uso de Habilidades e efeitos que exija uma Arma com esse Traço.
 
 ### Contra-Ataque em Cruz
 

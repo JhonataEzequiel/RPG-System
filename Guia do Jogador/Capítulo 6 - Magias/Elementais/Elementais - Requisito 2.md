@@ -8,9 +8,13 @@
 
 **Requisitos de Atributos**: 2 de Arcano | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro | **Requisitos de Uso**: o alvo ter uma mão livre
 
-Descrição: você faz surgir uma espada longa feita de água em constante movimento, tão rápida que é capaz de cortar. A espada já surge equipada na mão do alvo e é uma Arma que conta como Ataque Mágico Corpo a Corpo. Ela causa Grau 3 de Dano Cortante por Ataque e usa as Escalas que você tiver no momento da conjuração.
+Descrição: você faz surgir uma espada longa feita de água em constante movimento, tão rápida que é capaz de cortar. A espada já surge equipada na mão do alvo e é uma Arma que conta como Ataque Mágico Corpo a Corpo. As características dela estão na tabela abaixo.
 
 Caso haja uma fonte de água próxima com, no mínimo, 10 litros, você pode utilizá-la como matéria-prima da espada. A água gasta volta ao seu estado normal após a duração, e você pode utilizá-la novamente caso a mantenha em um recipiente adequado.
+
+|Arma|Dano|Tipo de Dano|Escalas|Traços|Aumento de Alcance|Peso|
+|---|---|---|---|---|---|---|
+|Lâmina D'água|Grau 3|Cortante|As que você tiver no momento da conjuração|Lâmina|-|2|
 
 ### Pele de Pedra
 

@@ -1,17 +1,17 @@
 O Arquétipo do Hemomante diz respeito a Habilidades que impactam Magias Sanguíneas ou que têm uma temática similar.
 
-| Habilidade              | Custo de PHs | Requisitos de Atributos      | Requisitos de Habilidades        | Outros Requisitos                                   |
-| ----------------------- | ------------ | ---------------------------- | -------------------------------- | --------------------------------------------------- |
-| Economia de Sangue      | 1            | 3 de Arcano e 3 de Vínculo   | -                                | -                                                   |
-| Sacrifício              | 1            | 2 de Arcano e 2 de Vínculo   | -                                | -                                                   |
-| Hemomancia Venenosa     | 1            | 2 de Arcano e 2 de Vínculo   | -                                | -                                                   |
-| Tipo AB                 | 1            | 5 de Arcano e 1 de Vínculo   | -                                | não ter adquirido a Habilidade "Tipo O" de Custo 1  |
-| Tipo O                  | 1            | 1 de Arcano e 5 de Vínculo   | -                                | não ter adquirido a Habilidade "Tipo AB" de Custo 1 |
-| Oferenda                | 2            | 2 de Arcano e 5 de Vínculo   | -                                | -                                                   |
-| Sólido de Vigor         | 2            | 4 de Arcano e 4 de Vínculo   | -                                | -                                                   |
-| Veneno Potente Carmesim | 3            | 7 de Arcano e 7 de Vínculo   | "Hemomancia Venenosa" de Custo 1 | -                                                   |
-| Cura Carmesim           | 3            | 10 de Arcano e 10 de Vínculo | "Tipo O" de Custo 1              | -                                                   |
-| Sanguessuga             | 3            | 10 de Arcano e 10 de Vínculo | "Tipo AB" de Custo 1             | -                                                   |
+|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Economia de Sangue|1|3 de Arcano e 3 de Vínculo|-|-|
+|Sacrifício|1|2 de Arcano e 2 de Vínculo|-|-|
+|Hemomancia Venenosa|1|2 de Arcano e 2 de Vínculo|-|-|
+|Tipo AB|1|5 de Arcano e 1 de Vínculo|-|não ter adquirido a Habilidade "Tipo O" de Custo 1|
+|Tipo O|1|1 de Arcano e 5 de Vínculo|-|não ter adquirido a Habilidade "Tipo AB" de Custo 1|
+|Oferenda|2|2 de Arcano e 5 de Vínculo|-|-|
+|Sólido de Vigor|2|4 de Arcano e 4 de Vínculo|-|-|
+|Veneno Potente Carmesim|3|7 de Arcano e 7 de Vínculo|"Hemomancia Venenosa" de Custo 1|-|
+|Cura Carmesim|3|10 de Arcano e 10 de Vínculo|"Tipo O" de Custo 1|-|
+|Sanguessuga|3|10 de Arcano e 10 de Vínculo|"Tipo AB" de Custo 1|-|
 
 ### Economia de Sangue
 
@@ -30,7 +30,7 @@ O Arquétipo do Hemomante diz respeito a Habilidades que impactam Magias Sanguí
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Arcano e 2 de Vínculo
 
-- **Hemomancia Venenosa** (Ativa | Custo de Ações: Reação | Custo de Mana: 1 PM | Alvo: uma criatura | Requisitos de Uso: ter causado Dano Cortante ou Perfurante ao alvo com um Ataque Corpo a Corpo): você escorre parte do seu sangue para dentro do alvo, causando Dano Venenoso igual ao dobro dos PVs que desejar gastar. Os PVs sacrificados não podem ser recuperados até o fim do Encontro. O máximo de PVs gastos por instância desta Habilidade é 10 + Vin + Arc.
+- **Hemomancia Venenosa** (Ativa | Custo de Ações: Reação | Custo de Mana: 1 PM | Alvo: uma criatura | Requisitos de Uso: ter acertado o alvo com um Ataque Corpo a Corpo com uma Arma com o Traço Lâmina ou Estocada): você escorre parte do seu sangue para dentro do alvo, causando Dano Venenoso igual ao dobro dos PVs que desejar gastar. Os PVs sacrificados não podem ser recuperados até o fim do Encontro. O máximo de PVs gastos por instância desta Habilidade é 10 + Vin + Arc.
 
 ### Tipo AB
 

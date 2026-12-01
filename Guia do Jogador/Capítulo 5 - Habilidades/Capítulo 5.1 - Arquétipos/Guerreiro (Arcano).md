@@ -71,7 +71,7 @@ Seu corpo é particularmente ligado às propriedades da sua Mana que dizem respe
 
 Seguindo um caminho de fé, você compreende aspectos metafísicos da vida e percebe que, nas pequenas coisas, há milagres. Seus cortes se tornam divinizados, e você aprende a seguir o caminho da espada.
 
-- **Um Com os Céus** (Passiva | Requisitos de Uso: estar com uma Arma capaz de causar Dano Cortante equipada): você causa um adicional de Grau 3 de Dano Luminoso em cada Ataque que originalmente cause algum Dano Cortante.
+- **Um Com os Céus** (Passiva | Requisitos de Uso: estar com uma Arma com o Traço Lâmina equipada): você causa um adicional de Grau 3 de Dano Luminoso em cada Ataque com ela que cause Dano Cortante.
 - **Bênção dos Céus** (Passiva): você tem +4 no BA de Salvaguardas de Vínculo.
 
 ### Mãos Espectrais

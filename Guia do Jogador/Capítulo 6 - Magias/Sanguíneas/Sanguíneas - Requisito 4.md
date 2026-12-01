@@ -8,7 +8,11 @@
 
 **Requisitos de Atributos**: 4 de Arcano e 4 de Vínculo | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: Uma Ação | **Alvo**: você | **Duração**: 1 Encontro
 
-Descrição: você brande o próprio sangue para conjurar uma espada feita de sangue coagulado. Ela é tão afiada quanto qualquer outra espada. Você sacrifica Grau 3 de PVs para conjurar a lâmina, que causa Grau 5 de Dano Cortante. Ela tem Escala B em Vínculo e Escala D em Arcano.
+Descrição: você brande o próprio sangue para conjurar uma espada feita de sangue coagulado. Ela é tão afiada quanto qualquer outra espada. Você sacrifica Grau 3 de PVs para conjurar a lâmina, que é uma Arma com as características da tabela abaixo.
+
+|Arma|Dano|Tipo de Dano|Escalas|Traços|Aumento de Alcance|Peso|
+|---|---|---|---|---|---|---|
+|Lâmina de Sangue|Grau 5|Cortante|B em Vínculo e D em Arcano|Lâmina|-|2|
 
 - **Sangue Borbulhante** (Custo de Mana adicional: 2 PMs): você sacrifica Grau 2 de PVs adicionais para que cada Ataque seu faça o sangue do oponente borbulhar, transformando todo o dano em Dano Sanguíneo.
 

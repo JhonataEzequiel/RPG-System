@@ -105,11 +105,13 @@ As Pedras Mundana e de Qualidade concedem duas Escalas em uma única infusão, p
 
 ### Dano Dividido
 
-O tipo de dano é uma propriedade da Escala, e não do item. O Grau original de uma Arma permanece sempre no tipo de dano original dela. O bônus de dano de cada Escala assume o tipo da Pedra de Infusão que a criou. Escalas de fábrica e Escalas criadas pelas Pedras Pesada, Afiada, de Qualidade e Mundana causam o tipo original da Arma. Caso a Arma tenha múltiplos tipos de dano, você escolhe qual deles receberá o bônus.
+O tipo de dano é uma propriedade da Escala, e não do item. O bônus de dano de cada Escala assume o tipo da Pedra de Infusão que a criou. Escalas de fábrica e Escalas criadas pelas Pedras Pesada, Afiada, de Qualidade e Mundana causam o mesmo tipo de Dano Físico do Grau da Arma. Em uma Arma com tipos alternativos de dano (por exemplo, "Cortante ou Perfurante"), você escolhe o tipo antes de Atacar, e tanto o Grau quanto o BD dessas Escalas seguem a sua escolha (veja o Capítulo 4.2 - Armas). Em uma Arma que causa múltiplos tipos de dano ao mesmo tempo, você escolhe qual deles recebe o BD dessas Escalas, a cada Ataque.
 
 As Escalas criadas pela Pedra Mágica causam Dano Elemental (Ígneo, Gélido ou Elétrico) à sua escolha. As criadas pela Pedra Transcendente causam Dano Luminoso ou Sombrio, à sua escolha. E as criadas pela Pedra Charmosa causam Dano Venenoso ou Ácido, à sua escolha. A escolha é feita ao infundir. Ao infundir novamente uma Pedra Mágica ou Transcendente em uma Escala que já existe, você pode escolher um tipo diferente. A Pedra Branca não é necessária para isso.
 
 Por exemplo, um Machado de Batalha tem Escala C em Força de fábrica, e recebeu uma Escala C em Arcano através de uma Pedra Mágica, optando por Dano Ígneo. Com 6 de Força e 6 de Arcano, cada Escala C concede +2 nos valores de Atributo 2, 4, 6, 8 e 10, ou seja, +6 por Escala. O dano total do Ataque será de Grau 3 de Dano Cortante, +6 de Dano Cortante (Escala de Força) e +6 de Dano Ígneo (Escala de Arcano).
+
+Com tipos alternativos, uma Espada Longa (Cortante ou Perfurante) com a mesma Escala C em Arcano de Dano Ígneo causa, caso você escolha Dano Perfurante antes de Atacar, o Grau 3 e o BD da Escala de Força como Dano Perfurante, e o BD da Escala de Arcano continua sendo Dano Ígneo.
 
 As Resistências, Fraquezas e Imunidades se aplicam a cada parcela de dano individualmente, como explicado no Capítulo 1.7 - Tipos de Dano.
 
@@ -143,7 +145,7 @@ A Pedra Bruta remove o aspecto mágico e especializado do item, deixando-o bruto
 |---|---|---|
 |+BP|+NV/4|150 PO|
 
-O bônus de dano de uma Arma é de um dos tipos de Dano Físico que ela pode causar, à sua escolha. Além disso, qualquer dano mágico presente no dano original da Arma é substituído por um dos três tipos de Dano Físico (Cortante, Perfurante ou de Impacto), à sua escolha.
+O bônus de dano de uma Arma segue o tipo de Dano Físico escolhido para o Ataque, entre os que ela pode causar. Além disso, qualquer dano mágico presente no dano original da Arma é substituído por um dos três tipos de Dano Físico (Cortante, Perfurante ou de Impacto), à sua escolha.
 
 ### Pedra Branca
 

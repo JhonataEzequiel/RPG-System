@@ -1,8 +1,8 @@
-| Magia           | Custo Base de Mana | Requisitos de Atributos    |
-| --------------- | ------------------ | -------------------------- |
-| Perseguidores   | 15 PMs             | 8 de Arcano e 8 de Vínculo |
-| Ruína           | 10 PMs             | 8 de Arcano e 8 de Vínculo |
-| Espada de Ossos | 6 PMs              | 8 de Arcano e 8 de Vínculo |
+|Magia|Custo Base de Mana|Requisitos de Atributos|
+|---|---|---|
+|Perseguidores|15 PMs|8 de Arcano e 8 de Vínculo|
+|Ruína|10 PMs|8 de Arcano e 8 de Vínculo|
+|Espada de Ossos|6 PMs|8 de Arcano e 8 de Vínculo|
 
 ### Perseguidores
 
@@ -22,4 +22,8 @@ Descrição: você dispara um raio capaz de corroer equipamentos contra a criatu
 
 **Requisitos de Atributos**: 8 de Arcano e 8 de Vínculo | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: Ação Bônus | **Alvo**: você | **Duração**: 1 Encontro
 
-Descrição: você conjura uma espada feita de ossos, que é uma Arma. Você pode entregá-la a uma criatura, se desejar. Ela tem Escala B em Arcano e Escala C em Vínculo. Cada Ataque feito com ela causa Grau 5 de Dano Sombrio, Grau 5 de Dano Cortante.
+Descrição: você conjura uma espada feita de ossos, que é uma Arma. Você pode entregá-la a uma criatura, se desejar. Cada Ataque feito com ela causa Grau 5 de Dano Sombrio e Grau 5 de Dano Cortante, e as demais características dela estão na tabela abaixo.
+
+| Arma            | Dano            | Tipo de Dano       | Escalas                    | Traços | Aumento de Alcance | Peso |
+| --------------- | --------------- | ------------------ | -------------------------- | ------ | ------------------ | ---- |
+| Espada de Ossos | Grau 5 e Grau 5 | Sombrio e Cortante | B em Arcano e C em Vínculo | Lâmina | -                  | 3    |

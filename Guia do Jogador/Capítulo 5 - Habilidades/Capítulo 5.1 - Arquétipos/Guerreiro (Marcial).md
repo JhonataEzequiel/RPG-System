@@ -121,7 +121,7 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Força ou de Destreza
 
-- **Rajada de Estocadas** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 3 PMs | Alvo: uma criatura | Requisitos de Uso: estar com uma Arma capaz de causar Dano Perfurante equipada): você ataca várias vezes em estocada, causando o dano de um Ataque normal e adicionando seu BP ao dano. Esta Habilidade sempre acerta. O alvo fica Caído caso falhe em uma Salvaguarda de Constituição.
+- **Rajada de Estocadas** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 3 PMs | Alvo: uma criatura | Requisitos de Uso: estar com uma Arma com o Traço Estocada equipada): você ataca várias vezes em estocada, causando o dano de um Ataque normal, sempre como Dano Perfurante, e adicionando seu BP ao dano. Esta Habilidade sempre acerta. O alvo fica Caído caso falhe em uma Salvaguarda de Constituição.
 
 ### Estilo de Luta
 
@@ -130,9 +130,9 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 Escolha um dos seguintes estilos de luta. Essa escolha é permanente.
 
 - **Duelista de Escudo** (Passiva | Requisitos de Uso: estar com uma Arma em uma mão e um Escudo na outra): seu Escudo concede +1 de CA.
-- **Leveza** (Passiva | Requisitos de Uso: estar utilizando duas Armas ao mesmo tempo, ambas com Peso inferior a 2): você adiciona +5 ao BD ao Atacar com as duas.
+- **Leveza** (Passiva | Requisitos de Uso: estar utilizando duas Armas com o Traço Leve ao mesmo tempo): você adiciona +5 ao BD ao Atacar com as duas.
 - **Empunhadura Única** (Passiva | Requisitos de Uso: estar empunhando uma Arma com duas mãos): você aumenta sua Margem de Ameaça em 2 em Ataques de Oportunidade.
-- **Posição de Poder** (Passiva | Requisitos de Uso: estar utilizando duas Armas ao mesmo tempo): você adiciona metade do Peso total delas ao dano.
+- **Posição de Poder** (Passiva | Requisitos de Uso: estar utilizando duas Armas ao mesmo tempo, ao menos uma delas com o Traço Pesada): você adiciona metade do Peso total delas ao dano.
 
 ### Golpe Triplo
 
