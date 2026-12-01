@@ -39,7 +39,7 @@ Algumas Armas podem aumentar o alcance padrão de Ataques Corpo a Corpo, como de
 Toda Arma causa um ou mais tipos de Dano Físico (Cortante, Perfurante ou de Impacto), listados na coluna "Tipo de Dano" da Lista de Armas. Uma Arma pode ter mais de um tipo de dano de duas formas:
 
 - **Tipos alternativos ("ou")**: você escolhe um dos tipos antes de realizar o Ataque. O Grau da Arma e o BD das Escalas físicas (de fábrica ou concedidas pelas Pedras Pesada, Afiada, de Qualidade e Mundana) seguem o tipo escolhido. A escolha vale para todo o dano físico daquele Ataque, inclusive o de Ataques Críticos, e é refeita a cada Ataque. Ao Atacar com duas Armas ao mesmo tempo, você faz uma escolha para cada Arma. Por exemplo, a Espada Longa causa Dano Cortante ou Perfurante: você escolhe um deles antes de Atacar.
-- **Tipos simultâneos ("e")**: cada tipo tem o seu próprio Grau, e todos são causados no mesmo Ataque. O BD das Escalas físicas recai sobre apenas um dos tipos, à sua escolha, a cada Ataque.
+- **Tipos simultâneos ("e")**: todos os tipos compartilham um único Grau, informado uma só vez na coluna "Dano", e todos são causados no mesmo Ataque. O dado do Grau é rolado separadamente para cada tipo. O BD das Escalas físicas recai sobre apenas um dos tipos, à sua escolha, a cada Ataque.
 
 Armas com um único tipo de dano não têm escolha a fazer. Ter mais de um tipo é uma vantagem, pois permite contornar Resistências, Fraquezas e Imunidades específicas e atender a Habilidades que dependam do tipo. Por isso, essas Armas custam mais. As Escalas criadas por outras Pedras de Infusão mantêm o tipo da Pedra (veja o Capítulo 4.6 - Aprimoramento e Infusões).
 
@@ -49,22 +49,23 @@ Traços são classificações que dizem o que uma Arma é e como ela costuma ser
 
 Os Traços de Família dizem o que a Arma é:
 
-| Traço       | Descrição                                                                   |
-| ----------- | --------------------------------------------------------------------------- |
-| Lâmina      | Armas com gume feito para cortar, como espadas, adagas e machados.          |
-| Contundente | Armas contundentes, feitas para golpear com a cabeça de um cabo.            |
-| Haste       | Armas de cabo longo.                                                        |
-| Punho       | Armas presas ou empunhadas na mão fechada, que estendem o golpe dos punhos. |
-| Flexível    | Armas que se movem como uma corda ou uma corrente, como o Chicote.          |
+|Traço|Descrição|
+|---|---|
+|Lâmina|Armas com gume feito para cortar, como espadas, adagas e machados.|
+|Contundente|Armas contundentes, feitas para golpear com a cabeça de um cabo.|
+|Haste|Armas de cabo longo.|
+|Punho|Armas presas ou empunhadas na mão fechada, que estendem o golpe dos punhos.|
+|Monge|Armas comumente utilizadas por monges em seus treinamentos e em combate.|
+|Flexível|Armas que se movem como uma corda ou uma corrente, como o Chicote.|
 
 Os Traços de Característica dizem como a Arma se comporta:
 
-| Traço    | Descrição                                                                                                                                      |
-| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Estocada | Armas cuja essência é estocar o inimigo, como lanças e rapieiras. Armas versáteis que também podem perfurar, como a Adaga, não têm este Traço. |
-| Leve     | Armas que se empunham com facilidade, sem exigir força para serem manejadas.                                                                   |
-| Pesada   | Armas grandes e difíceis de manejar, em que a massa da própria Arma faz parte do golpe.                                                        |
-| Ágil     | Armas pensadas para precisão e rapidez.                                                                                                        |
+|Traço|Descrição|
+|---|---|
+|Estocada|Armas cuja essência é estocar o inimigo, como lanças e rapieiras. Armas versáteis que também podem perfurar, como a Adaga, não têm este Traço.|
+|Leve|Armas que se empunham com facilidade, sem exigir força para serem manejadas.|
+|Pesada|Armas grandes e difíceis de manejar, em que a massa da própria Arma faz parte do golpe.|
+|Ágil|Armas pensadas para precisão e rapidez.|
 
 ## Escalas de Arma
 
@@ -80,33 +81,41 @@ As regras gerais de Escalas estão no Capítulo 4 - Equipamentos. O bônus de BD
 
 ## Lista de Armas
 
-| Arma               | Preço | Dano   | Tipo de Dano                     | Escalas                    | Requisitos                | Traços                          | Característica Única                                                                                                 | Aumento de Alcance | Peso |
-| ------------------ | ----- | ------ | -------------------------------- | -------------------------- | ------------------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------ | ---- |
-| Manopla de Ferro   | 8 PO  | Grau 1 | Impacto                          | D em Força                 | 2 de Força                | Punho, Leve                     | -                                                                                                                    | -                  | 1    |
-| Clava Pesada       | 8 PO  | Grau 4 | Impacto                          | D em Força                 | 4 de Força                | Contundente, Pesada             | -                                                                                                                    | -                  | 8    |
-| Soco Inglês        | 9 PO  | Grau 1 | Impacto                          | D em Força                 | 1 de Força                | Punho, Leve                     | -                                                                                                                    | -                  | 1    |
-| Katar              | 9 PO  | Grau 1 | Perfurante                       | D em Força                 | 1 de Força                | Punho, Leve                     | -                                                                                                                    | -                  | 1    |
-| Rapieira           | 10 PO | Grau 2 | Perfurante                       | D em Destreza              | 2 de Destreza             | Lâmina, Leve, Ágil, Estocada    | -                                                                                                                    | -                  | 1    |
-| Clava              | 10 PO | Grau 2 | Impacto                          | D em Força                 | 1 de Força                | Maça                            | -                                                                                                                    | -                  | 2    |
-| Cimitarra          | 11 PO | Grau 3 | Cortante                         | D em Destreza              | 2 de Destreza             | Lâmina, Ágil                    | -                                                                                                                    | -                  | 2    |
-| Maça               | 11 PO | Grau 3 | Impacto                          | D em Força                 | 2 de Força                | Contundente                     | -                                                                                                                    | -                  | 3    |
-| Adaga              | 15 PO | Grau 1 | Cortante ou Perfurante           | D em Destreza              | -                         | Lâmina, Leve, Ágil              | -                                                                                                                    | -                  | 1    |
-| Lâmina Gêmea       | 15 PO | Grau 1 | Cortante                         | D em Destreza              | 3 de Destreza             | Lâmina, Pesada                  | Causa um adicional de dano igual à metade do dano do Ataque. O dano adicional leva Ataques Críticos em consideração. | -                  | 5    |
-| Maça-Estrela       | 16 PO | Grau 3 | Perfurante ou Impacto            | D em Força                 | 2 de Força                | Contundente                     | -                                                                                                                    | -                  | 3    |
-| Espada Curta       | 19 PO | Grau 2 | Cortante ou Perfurante           | D em Força e D em Destreza | 1 de Força, 1 de Destreza | Lâmina, Leve                    | -                                                                                                                    | -                  | 2    |
-| Clava Imensa       | 23 PO | Grau 5 | Impacto                          | C em Força                 | 5 de Força                | Contundente, Pesada             | -                                                                                                                    | -                  | 10   |
-| Machado de Batalha | 24 PO | Grau 3 | Cortante                         | C em Força                 | 3 de Força                | Lâmina                          | -                                                                                                                    | -                  | 4    |
-| Chicote            | 27 PO | Grau 3 | Impacto                          | C em Destreza              | 1 de Destreza             | Flexível, Ágil                  | -                                                                                                                    | -                  | 2    |
-| Katana             | 30 PO | Grau 3 | Cortante                         | D em Força e C em Destreza | 2 de Força, 1 de Destreza | Lâmina, Ágil                    | -                                                                                                                    | -                  | 3    |
-| Martelo de Guerra  | 30 PO | Grau 5 | Impacto ou Perfurante            | C em Força                 | 5 de Força                | Contundente, Pesada             | -                                                                                                                    | -                  | 7    |
-| Espada Colossal    | 32 PO | Grau 5 | Cortante                         | C em Força                 | 6 de Força                | Lâmina, Pesada                  | -                                                                                                                    | +1,5 metros        | 10   |
-| Lança              | 35 PO | Grau 3 | Perfurante                       | C em Destreza              | 3 de Destreza             | Haste, Estocada                 | -                                                                                                                    | +1,5 metros        | 3    |
-| Espada Longa       | 36 PO | Grau 3 | Cortante ou Perfurante           | C em Força e D em Destreza | 1 de Força, 1 de Destreza | Lâmina                          | -                                                                                                                    | -                  | 3    |
-| Glaive             | 41 PO | Grau 4 | Cortante ou Perfurante           | C em Destreza              | 3 de Destreza             | Lâmina, Haste, Estocada         | -                                                                                                                    | +1,5 metros        | 4    |
-| Alabarda           | 45 PO | Grau 4 | Cortante, Perfurante, ou Impacto | C em Força                 | 4 de Força                | Lâmina, Haste, Estocada, Pesada | -                                                                                                                    | +1,5 metros        | 5    |
-| Claymore           | 47 PO | Grau 5 | Cortante ou Perfurante           | C em Força e C em Destreza | 5 de Força, 3 de Destreza | Lâmina, Pesada                  | -                                                                                                                    | -                  | 6    |
-| Pique              | 54 PO | Grau 3 | Perfurante                       | C em Destreza              | 3 de Destreza             | Haste, Estocada                 | -                                                                                                                    | +3 metros          | 5    |
-| Lança de Cavalaria | 56 PO | Grau 5 | Perfurante                       | C em Força                 | 4 de Força                | Haste, Estocada, Pesada         | -                                                                                                                    | +3 metros          | 6    |
+|Arma|Preço|Dano|Tipo de Dano|Escalas|Requisitos|Traços|Característica Única|Aumento de Alcance|Peso|
+|---|---|---|---|---|---|---|---|---|---|
+|Manopla de Ferro|8 PO|Grau 1|Impacto|D em Força|2 de Força|Punho, Leve|-|-|1|
+|Clava Pesada|8 PO|Grau 4|Impacto|D em Força|4 de Força|Contundente, Pesada|-|-|8|
+|Soco Inglês|9 PO|Grau 1|Impacto|D em Força|1 de Força|Punho, Leve|-|-|1|
+|Katar|9 PO|Grau 1|Perfurante|D em Força|1 de Força|Punho, Leve, Monge|-|-|1|
+|Rapieira|10 PO|Grau 2|Perfurante|D em Destreza|2 de Destreza|Lâmina, Leve, Ágil, Estocada|-|-|1|
+|Clava|10 PO|Grau 2|Impacto|D em Força|1 de Força|Contundente|-|-|2|
+|Cimitarra|11 PO|Grau 3|Cortante|D em Destreza|2 de Destreza|Lâmina, Ágil|-|-|2|
+|Maça|11 PO|Grau 3|Impacto|D em Força|2 de Força|Contundente|-|-|3|
+|Tonfa|11 PO|Grau 2|Impacto|D em Força|1 de Força|Punho, Monge, Leve|-|-|1|
+|Bastão|14 PO|Grau 2|Impacto|D em Força e D em Destreza|1 de Força, 1 de Destreza|Monge, Ágil|-|-|2|
+|Adaga|15 PO|Grau 1|Cortante ou Perfurante|D em Destreza|-|Lâmina, Leve, Ágil|-|-|1|
+|Lâmina Gêmea|15 PO|Grau 1|Cortante|D em Destreza|3 de Destreza|Lâmina, Pesada|Causa um adicional de dano igual à metade do dano do Ataque. O dano adicional leva Ataques Críticos em consideração.|-|5|
+|Maça-Estrela|16 PO|Grau 3|Perfurante ou Impacto|D em Força|2 de Força|Contundente|-|-|3|
+|Karambit|16 PO|Grau 2|Cortante ou Perfurante|D em Destreza|1 de Destreza|Lâmina, Punho, Leve, Ágil|-|-|1|
+|Espada Curta|19 PO|Grau 2|Cortante ou Perfurante|D em Força e D em Destreza|1 de Força, 1 de Destreza|Lâmina, Leve|-|-|2|
+|Clava Imensa|23 PO|Grau 5|Impacto|C em Força|5 de Força|Contundente, Pesada|-|-|10|
+|Machado de Batalha|24 PO|Grau 3|Cortante|C em Força|3 de Força|Lâmina|-|-|4|
+|Kanabo|27 PO|Grau 4|Impacto ou Perfurante|C em Força|5 de Força|Contundente, Pesada|-|-|9|
+|Katana|30 PO|Grau 3|Cortante|D em Força e C em Destreza|2 de Força, 1 de Destreza|Lâmina, Ágil|-|-|3|
+|Martelo de Guerra|30 PO|Grau 5|Impacto ou Perfurante|C em Força|5 de Força|Contundente, Pesada|-|-|7|
+|Espada Colossal|32 PO|Grau 5|Cortante|C em Força|6 de Força|Lâmina, Pesada|-|+1,5 metros|10|
+|Mangual|34 PO|Grau 3|Impacto|C em Força|3 de Força|Contundente, Flexível|-|+1,5 metros|4|
+|Lança|35 PO|Grau 3|Perfurante|C em Destreza|3 de Destreza|Haste, Estocada|-|+1,5 metros|3|
+|Espada Longa|36 PO|Grau 3|Cortante ou Perfurante|C em Força e D em Destreza|1 de Força, 1 de Destreza|Lâmina|-|-|3|
+|Urumi|36 PO|Grau 3|Cortante|C em Destreza|2 de Destreza|Lâmina, Flexível, Ágil|-|+1,5 metros|3|
+|Chicote|37 PO|Grau 3|Impacto|C em Destreza|1 de Destreza|Flexível, Ágil|-|+1,5 metros|2|
+|Shotel|38 PO|Grau 3|Cortante ou Perfurante|D em Força e C em Destreza|1 de Força, 2 de Destreza|Lâmina, Ágil|Ignora 1 ponto da Resistência concedida pelo Escudo do alvo.|-|2|
+|Glaive|41 PO|Grau 4|Cortante ou Perfurante|C em Destreza|3 de Destreza|Lâmina, Haste, Estocada|-|+1,5 metros|4|
+|Alabarda|45 PO|Grau 4|Cortante, Perfurante, ou Impacto|C em Força|4 de Força|Lâmina, Haste, Estocada, Pesada|-|+1,5 metros|5|
+|Claymore|47 PO|Grau 5|Cortante ou Perfurante|C em Força e C em Destreza|5 de Força, 3 de Destreza|Lâmina, Pesada|-|-|6|
+|Pique|54 PO|Grau 3|Perfurante|C em Destreza|3 de Destreza|Haste, Estocada|-|+3 metros|5|
+|Lança de Cavalaria|56 PO|Grau 5|Perfurante|C em Força|4 de Força|Haste, Estocada, Pesada|-|+3 metros|6|
+|Guandao|63 PO|Grau 4|Cortante ou Perfurante|C em Força e D em Destreza|4 de Força, 1 de Destreza|Lâmina, Haste, Estocada|-|+3 metros|6|
 
 ## Armas à Distância
 
@@ -157,7 +166,7 @@ Alternativamente, o Mestre pode escolher que munições tenham Peso. Nesse caso,
 
 Por padrão, Varinhas e Cajados concedem Escalas de Armas particularmente úteis para conjuradores. Você deve ser iniciado em Magia, de acordo com as regras do Capítulo 2 - Criação de Personagens, ou ter a Habilidade "Iniciação Menor" do Arquétipo Guerreiro (Arcano), para utilizar esses itens. As Escalas de Varinhas e Cajados têm bônus diferentes dos das Armas comuns. O BA concedido normalmente por uma Escala só funciona para Magias conjuradas com a Varinha ou Cajado, assim como o BD adicional. O tipo do dano adicional é de um dos tipos capazes de serem causados pela Magia, conforme o Capítulo 4.6 - Aprimoramento e Infusões.
 
-Varinhas e Cajados concedem Escala em algum Atributo entre Sabedoria, Arcano, Vínculo ou Carisma. Ao equipar dois desses objetos ao mesmo tempo, você receberá os efeitos apenas do mais forte. Você também pode Atacar Corpo a Corpo com esses itens, dando bofetadas nos alvos. O Grau da tabela refere-se ao dano causado por esse Ataque. Esse Ataque não se beneficia de qualquer bônus de Escala.
+Varinhas e Cajados concedem Escala em algum Atributo entre Sabedoria, Arcano, Vínculo ou Carisma. Ao equipar dois desses objetos ao mesmo tempo, você receberá os efeitos apenas do mais forte. Você também pode Atacar Corpo a Corpo com esses itens, dando bofetadas nos alvos. O Grau da tabela refere-se ao dano causado por esse Ataque. Esse Ataque não se beneficia dos bônus das Escalas mágicas do item, mas possui uma Escala física própria: as Varinhas têm Escala D em Destreza, e os Cajados, Escala D em Força. Essa Escala segue as regras de Escalas de Arma (BA e BD, com o dano causado sendo de Impacto) e vale apenas para esse Ataque físico. Ela é fixa: não pode ser aprimorada, infundida, substituída nem removida, e não conta para o limite de duas Escalas mágicas do item. As Escalas mágicas, por sua vez, podem ser aprimoradas e alteradas conforme o Capítulo 4.6 - Aprimoramento e Infusões.
 
 |Varinha ou Cajado Mágico|Preço|Dano|Requisitos|Escalas|Aumento de Alcance|Peso|
 |---|---|---|---|---|---|---|

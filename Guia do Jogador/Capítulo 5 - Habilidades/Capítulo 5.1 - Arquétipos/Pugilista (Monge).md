@@ -1,20 +1,27 @@
 O Arquétipo do Pugilista Monge contém Habilidades relacionadas à luta desarmada, especialmente direcionadas à manipulação da energia vital (Ki).
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|
-|---|---|---|---|
-|Ki|1|1 de Sabedoria|-|
-|Selamento|1|3 de Sabedoria|"Ki" de Custo 1|
-|Fluxo do Rio|1|5 de Destreza|"Ki" de Custo 1|
-|Canalizar Energia|2|-|"Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo Pugilista (Batedor)|
-|Explosão de Ki|2|2 de Sabedoria|"Ki" de Custo 1|
-|Punho do Sol|2|3 de Sabedoria|"Ki" de Custo 1|
-|Fusão|3|3 de Destreza e 1 de Sabedoria|"Ki" de Custo 1|
+| Habilidade        | Custo de PHs | Requisitos de Atributos        | Requisitos de Habilidades                                                    |
+| ----------------- | ------------ | ------------------------------ | ---------------------------------------------------------------------------- |
+| Ki                | 1            | 1 de Sabedoria                 | -                                                                            |
+| Extensão do Corpo | 1            | -                              | -                                                                            |
+| Selamento         | 1            | 3 de Sabedoria                 | "Ki" de Custo 1                                                              |
+| Fluxo do Rio      | 1            | 5 de Destreza                  | "Ki" de Custo 1                                                              |
+| Canalizar Energia | 2            | -                              | "Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo Pugilista (Batedor) |
+| Explosão de Ki    | 2            | 2 de Sabedoria                 | "Ki" de Custo 1                                                              |
+| Punho do Sol      | 2            | 3 de Sabedoria                 | "Ki" de Custo 1                                                              |
+| Fusão             | 3            | 3 de Destreza e 1 de Sabedoria | "Ki" de Custo 1                                                              |
 
 ### Ki
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 1 de Sabedoria
 
 - **Ki** (Passiva | Limite de Usos: três vezes por Descanso Curto): você sente e aprende a ter um controle básico sobre a energia vital do seu corpo. Você pode adicionar o seu Modificador de Sabedoria ao BA de uma Salvaguarda que for realizar.
+
+### Extensão do Corpo
+
+**Custo de PHs**: 1
+
+- **Extensão do Corpo** (Passiva): Armas com os Traços Monge ou Punho contam como Ataque Desarmado para Habilidades e outros efeitos. O dano e as Escalas são os da arma.
 
 ### Selamento
 

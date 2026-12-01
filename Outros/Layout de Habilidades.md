@@ -57,7 +57,7 @@ Cada efeito é um item da lista, com a sua própria linha de parênteses. Os cam
 |Alvo|Todo efeito|Apenas quem ou o que é afetado: você, uma criatura, múltiplas criaturas, um Objeto, uma Área (formato e tamanho) etc. Não indica distância.|
 |Duração|Todo efeito|Instantânea, uma quantidade de Rodadas, um Encontro, uma quantidade de horas ou de dias etc.|
 |Limite de Usos|Todo efeito|Quantas vezes o efeito pode ser usado e a cada quanto tempo, como uma vez por Encontro, por Descanso, por Descanso Curto ou por Descanso Longo.|
-|Requisitos de Uso|Todo efeito|As condições que precisam estar cumpridas para usar o efeito ou, se ele for passivo, para que ele tenha efeito: itens, estado do personagem ou circunstância. Escrito no infinitivo, como em "estar com uma Arma que cause Dano Perfurante equipada". Havendo mais de uma condição, são separadas por "e" ou por ponto e vírgula. Omitido se não houver.|
+|Requisitos de Uso|Todo efeito|As condições que precisam estar cumpridas para usar o efeito ou, se ele for passivo, para que ele tenha efeito: itens, estado do personagem ou circunstância. Escrito no infinitivo, como em "estar com uma Arma que cause Dano Perfurante equipada". Quando o requisito for uma Arma com um Traço, segue o formato descrito em "Armas com Traço". Havendo mais de uma condição, são separadas por "e" ou por ponto e vírgula. Omitido se não houver.|
 
 ## Requisitos de Uso
 
@@ -74,9 +74,27 @@ O Requisito de Uso pertence ao efeito, e não à Habilidade. Uma Habilidade com 
 
 Itens, equipamentos, estados do personagem e circunstâncias exigidos para usar um efeito sempre vão em Requisitos de Uso, e nunca no cabeçalho nem na descrição geral.
 
+## Armas com Traço
+
+Quando um efeito depende de uma Arma com um Traço específico, o Requisito de Uso é escrito no formato "uma Arma com o Traço X", sem acrescentar "equipada", "empunhada" ou "usada". Esse formato já subentende duas condições: a Arma precisa estar equipada, e ela precisa ser usada na atividade do efeito. Não basta empunhá-la, ela deve fazer parte do Ataque ou da ação. Aqui, "ação" está em minúsculo e se refere a qualquer atividade, e não ao Custo de Ações.
+
+- Um Traço: "Requisitos de Uso: uma Arma com o Traço Haste".
+- Mais de um Traço exigido ao mesmo tempo: "Requisitos de Uso: uma Arma com os Traços Leve e Ágil". A mesma Arma precisa ter todos eles.
+- Traços alternativos: "Requisitos de Uso: uma Arma com o Traço Lâmina ou Haste". A Arma precisa ter pelo menos um deles.
+- Combinado com outra condição: "Requisitos de Uso: uma Arma com o Traço Pesada; estar com as duas mãos na Arma".
+
+Exemplo de um efeito ativo, que só funciona se o Ataque for feito com uma Arma Haste:
+
+```
+- **Guarda Longa** (Ativa | Custo de Ações: Reação | Alvo: uma criatura | Requisitos de Uso: uma Arma com o Traço Haste): descrição do efeito.
+```
+
+Se o personagem empunhar uma Arma Haste em uma mão e uma Adaga na outra, e fizer o Ataque com a Adaga, o efeito não vale. Para efeitos passivos que não estejam ligados a uma atividade, basta ter a Arma equipada.
+
 ## Regras de Escrita
 
 - Campos que não se aplicam a um efeito são omitidos.
+- Requisitos de Uso que exigem uma Arma com Traço são escritos como "uma Arma com o Traço X", como em "Armas com Traço".
 - Quando mais de um efeito da mesma Habilidade tem o mesmo Requisito de Uso, ele é repetido em cada um deles. Efeitos sem o requisito não o recebem.
 - Requisitos de aquisição que não sejam de Atributos nem de Habilidades, como um Nível mínimo ou ser Perito em uma Perícia, ficam no campo Outros Requisitos do cabeçalho, e não na descrição geral.
 - Alcance e Alvo são campos separados. O Alcance traz apenas a distância, e o Alvo traz apenas quem ou o que é afetado, sem mencionar o alcance. Por exemplo, "Alcance: 9 metros | Alvo: múltiplas criaturas", e não "Alvo: criaturas no alcance".

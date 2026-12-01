@@ -25,6 +25,12 @@ Os Requisitos de Uso pertencem a cada efeito, e não à Habilidade como um todo.
 
 Efeitos passivos só valem enquanto os Requisitos de Uso estiverem cumpridos, voltando a valer automaticamente assim que forem cumpridos de novo. Efeitos ativos exigem que os Requisitos de Uso estejam cumpridos no momento em que são usados. A não ser que a descrição do efeito diga o contrário, deixar de cumpri-los depois disso não encerra o efeito.
 
+### Armas com Traço como Requisito de Uso
+
+Quando o Requisito de Uso de um efeito é "uma Arma com o Traço X", subentende-se que a Arma precisa estar equipada e ser usada na atividade em questão. Não basta empunhá-la: ela deve fazer parte do Ataque ou da ação que o efeito melhora, modifica ou utiliza. Aqui, "ação" não se refere ao Custo de Ações, mas a qualquer atividade que você realize. Ao Atacar com duas Armas, o efeito vale apenas para os Ataques feitos com a Arma que possui o Traço.
+
+Caso o efeito não esteja ligado a nenhuma atividade, como um bônus passivo que especificamente não exige que alguma atividade esteja ocorrendo com a Arma em questão, basta ter a Arma equipada, a não ser que a descrição diga o contrário.
+
 ## Limites de CA e BA
 
 Caso Habilidades concedam aumentos na sua CA, esses aumentos funcionam normalmente até +3. Caso concedam ao BA de Ataques, você recebe esses pontos normalmente até +10. Após isso, cada dois pontos concedidos é equivalente a um. Ou seja, +2 vira +1. BAs de outros Testes não têm esse limite.

@@ -1,27 +1,28 @@
 O Arquétipo do Guerreiro Marcial contém Habilidades relacionadas ao combate físico em geral.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|
-|---|---|---|---|
-|Provação|1|-|-|
-|Riposta|1|2 de Destreza|-|
-|Ataque Carregado|1|-|-|
-|Dualidade Militar|1|4 de Força e 4 de Destreza|-|
-|Dança Combatente|1|2 de Força ou de Destreza|-|
-|Pressa de Batalha|1|2 de Força ou de Destreza|-|
-|Mente Calma|1|3 de Sabedoria|-|
-|Ataque Afortunado|1|3 de Força ou de Destreza|"Sorte" de Custo 1 do Arquétipo Afortunado|
-|Inércia|1|5 de Força, Constituição ou Destreza|-|
-|Foco de Ataque|1|2 de Força ou de Destreza|-|
-|Infiltrador|1|4 de Força ou de Destreza|-|
-|Golpe Duplo|2|4 de Força ou de Destreza|-|
-|Dilacerar|2|4 de Força|-|
-|Nove Vidas|2|5 de Destreza|-|
-|Risco e Recompensa|2|-|-|
-|Rajada de Estocadas|2|3 de Força ou de Destreza|-|
-|Estilo de Luta|2|3 de Força e 3 de Destreza|-|
-|Golpe Triplo|2|-|"Golpe Duplo" de Custo 2|
-|Flanco Tático|3|5 de Força ou de Destreza|-|
-|Show do Imperador|3|-|-|
+| Habilidade          | Custo de PHs | Requisitos de Atributos              | Requisitos de Habilidades                  |
+| ------------------- | ------------ | ------------------------------------ | ------------------------------------------ |
+| Provação            | 1            | -                                    | -                                          |
+| Riposta             | 1            | 2 de Destreza                        | -                                          |
+| Ataque Carregado    | 1            | -                                    | -                                          |
+| Dualidade Militar   | 1            | 4 de Força e 4 de Destreza           | -                                          |
+| Dança Combatente    | 1            | 2 de Força ou de Destreza            | -                                          |
+| Pressa de Batalha   | 1            | 2 de Força ou de Destreza            | -                                          |
+| Mente Calma         | 1            | 3 de Sabedoria                       | -                                          |
+| Ataque Afortunado   | 1            | 3 de Força ou de Destreza            | "Sorte" de Custo 1 do Arquétipo Afortunado |
+| Inércia             | 1            | 5 de Força, Constituição ou Destreza | -                                          |
+| Foco de Ataque      | 1            | 2 de Força ou de Destreza            | -                                          |
+| Infiltrador         | 1            | 4 de Força ou de Destreza            | -                                          |
+| Golpe Duplo         | 2            | 4 de Força ou de Destreza            | -                                          |
+| Despedaçar Proteção | 2            | 3 de Força                           | -                                          |
+| Dilacerar           | 2            | 4 de Força                           | -                                          |
+| Nove Vidas          | 2            | 5 de Destreza                        | -                                          |
+| Risco e Recompensa  | 2            | -                                    | -                                          |
+| Rajada de Estocadas | 2            | 3 de Força ou de Destreza            | -                                          |
+| Estilo de Luta      | 2            | 3 de Força e 3 de Destreza           | -                                          |
+| Golpe Triplo        | 2            | -                                    | "Golpe Duplo" de Custo 2                   |
+| Flanco Tático       | 3            | 5 de Força ou de Destreza            | -                                          |
+| Show do Imperador   | 3            | -                                    | -                                          |
 
 ### Provação
 
@@ -38,6 +39,12 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Destreza
 
 - **Riposta** (Ativa | Custo de Ações: Três Ações | Alvo: você | Duração: 1 Rodada): você se põe em uma postura preparada para realizar contra-ataques, sendo capaz de desviar e atacar o inimigo ao mesmo tempo. Você encerra seu Turno para poder usar três Reações nesta Rodada. Os inimigos têm -5 no BA de Ataques contra você enquanto esta Habilidade estiver ativa. Caso falhem em um Ataque, você pode realizar um Ataque de Oportunidade com Vantagem.
+
+### Impulso Frontal
+
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força
+
+- **Impulso Frontal** (Passiva | Requisitos de Uso: uma Arma com Traço Pesada): se você se moveu 3 metros em linha reta antes de executar um Ataque com uma Arma Pesada, você tem +1 no BD. Esse efeito se acumular indefinidamente.
 
 ### Ataque Carregado
 
@@ -99,6 +106,12 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 - **Golpe Duplo** (Ativa | Custo de Ações: Ação Livre): você ataca novamente logo após realizar um Ataque, causando Grau 1 de dano, sem precisar acertar e sem gastar Ações. Esse segundo Ataque conta como um Ataque normal, sendo afetado por efeitos que afetem os Ataques, assim como por quaisquer bônus disponíveis, com exceção das Escalas, mas não conta para a Penalidade de Ataque.
 
+### Despedaçar Proteção
+
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Força
+
+- **Despedaçar Proteção** (Passiva | Requisitos de Uso: uma Arma com o Traço Contundente): ao acertar um Ataque em um alvo, você diminui a CA dele em 1. Caso o alvo esteja utilizando um Escudo, você aplica +1 de Fraqueza a Dano Físico a ele. Estes efeitos se acumulam até um máximo de três vezes cada.
+
 ### Dilacerar
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 4 de Força
@@ -121,7 +134,7 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Força ou de Destreza
 
-- **Rajada de Estocadas** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 3 PMs | Alvo: uma criatura | Requisitos de Uso: estar com uma Arma com o Traço Estocada equipada): você ataca várias vezes em estocada, causando o dano de um Ataque normal, sempre como Dano Perfurante, e adicionando seu BP ao dano. Esta Habilidade sempre acerta. O alvo fica Caído caso falhe em uma Salvaguarda de Constituição.
+- **Rajada de Estocadas** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 3 PMs | Alvo: uma criatura | Requisitos de Uso: uma Arma com o Traço Estocada): você ataca várias vezes em estocada, causando o dano de um Ataque normal, sempre como Dano Perfurante, e adicionando seu BP ao dano. Esta Habilidade sempre acerta. O alvo fica Caído caso falhe em uma Salvaguarda de Constituição.
 
 ### Estilo de Luta
 
@@ -131,7 +144,7 @@ Escolha um dos seguintes estilos de luta. Essa escolha é permanente.
 
 - **Duelista de Escudo** (Passiva | Requisitos de Uso: estar com uma Arma em uma mão e um Escudo na outra): seu Escudo concede +1 de CA.
 - **Leveza** (Passiva | Requisitos de Uso: estar utilizando duas Armas com o Traço Leve ao mesmo tempo): você adiciona +5 ao BD ao Atacar com as duas.
-- **Empunhadura Única** (Passiva | Requisitos de Uso: estar empunhando uma Arma com duas mãos): você aumenta sua Margem de Ameaça em 2 em Ataques de Oportunidade.
+- **Empunhadura Única** (Passiva | Requisitos de Uso: estar empunhando uma Arma com duas mãos): você aumenta sua Margem de Ameaça em 3 em Ataques de Oportunidade.
 - **Posição de Poder** (Passiva | Requisitos de Uso: estar utilizando duas Armas ao mesmo tempo, ao menos uma delas com o Traço Pesada): você adiciona metade do Peso total delas ao dano.
 
 ### Golpe Triplo
@@ -153,3 +166,9 @@ Escolha um dos seguintes estilos de luta. Essa escolha é permanente.
 - **Show do Imperador** (Passiva): para cada Encontro que sobreviver com mais de 1 PV e sem ser vítima de nenhuma Condição Negativa, você ganha 1 Ponto do Imperador. Cada Ponto do Imperador é convertido em 1 de dano adicional.
     
     Ao ser vítima de uma Condição Negativa, você perde metade dos seus Pontos do Imperador. Ao ficar Morrendo, você perde todos os pontos. Se você derrotar a criatura que o deixou com 0 PVs, ou que lhe causou a Condição Negativa, ainda no mesmo Encontro, você recupera todos os pontos perdidos. Você deve causar o golpe final para recuperar seus pontos. O limite de Pontos do Imperador é 20.
+
+### A Lâmina Sou Eu
+
+**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Destreza ou 10 de Força
+
+- **A Lâmina Sou Eu** (Passiva | Duração: 1 Encontro | Requisitos de Uso: uma Arma com o Traço Lâmina): sempre que acertar um Ataque você ganha +3 metros de Deslocamento. Ao obter +9 metros de Deslocamento ao mesmo tempo concedidos por essa Habilidade, você começa a acumular Resistências no lugar. Você ganha +3 de Resistência a um tipo de dano, à sua escolha. A cada Ataque acertado você pode escolher outro tipo de dano, se assim desejar.
