@@ -311,7 +311,9 @@ O **orçamento do dia** é T total de 4. Quatro Encontros medianos, ou dois medi
 
 Exemplo: 4 PDJs de NV 5 contra um monstro de NV 7. O w dele (4,32) dividido pelo w do grupo (3,05) dá 1,42, e o multiplicador de +2 NV (1,23) leva a W = 1,74 e T = 3,0. É um Encontro entre difícil e mortal, e não mediano.
 
-**Chefes sozinhos.** Um monstro único gasta só 3 Ações e 1 Reação por Rodada contra 4 PDJs. Sugestão para o Guia do Mestre: dar a ele 1 ou 2 Ações Lendárias por Rodada (contadas como ataques extras no DLE), ou dividir o dano em vários ataques pequenos. Cuidado com a armadilha do exemplo D: muitos golpes pequenos perdem para a Resistência.
+## 6.1. Criaturas Lendárias
+
+Uma Criatura Lendária é pensada para ser um único desafio que vale por quatro encontros. A Criatura Lendária pode ser qualquer uma, e recebe as seguintes modificações: PVs dobrados, PMs dobrados, uma Reação a mais por rodada, e um Turno a mais após o Turno de qualquer um dos jogadores, à escolha do Mestre.
 
 ## 7. Sistemas consultados
 
