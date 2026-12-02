@@ -76,7 +76,7 @@ O golem é um autômato, portanto é Imune a efeitos que afetem apenas criaturas
 
 Descrição: você faz com que saia água das suas mãos, até um total de 8 litros.
 
-- **Fonte Abundante** (Custo de Mana adicional: 0 PMs): você cria outros 8 litros de água. Esta Metamagia pode ser aplicada múltiplas vezes na mesma conjuração.
+- **Fonte Abundante** (Custo de Mana adicional: 1 PMs): você cria outros 8 litros de água.
 
 ### Jato D'água
 

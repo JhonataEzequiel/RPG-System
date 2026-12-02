@@ -1,8 +1,8 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Lâmina D'água|2 PMs|2 de Arcano|
-|Pele de Pedra|0 PMs|2 de Arcano|
-|Proteção Elemental|3 PMs|2 de Arcano|
+| Magia              | Custo Base de Mana | Requisitos de Atributos |
+| ------------------ | ------------------ | ----------------------- |
+| Lâmina D'água      | 2 PMs              | 2 de Arcano             |
+| Pele de Pedra      | 0 PMs              | 2 de Arcano             |
+| Proteção Elemental | 3 PMs              | 2 de Arcano             |
 
 ### Lâmina D'água
 
