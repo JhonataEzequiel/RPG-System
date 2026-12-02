@@ -1,0 +1,191 @@
+Este documento define como todo monstro é escrito e serve como ponto de partida para criá-los. Ele tem duas partes: um passo a passo curto, que transforma as tabelas do Balanceamento de Monstros em uma ficha, e o layout da ficha em si. Monstros são PDMs, portanto seguem as mesmas regras de Ações, Turnos, Reações e Condições dos PDJs, a não ser que a ficha diga o contrário. As Tabelas 1 a 3 e os Papéis ficam no Balanceamento de Monstros, e não são repetidos aqui.
+
+## Por Onde Começar
+
+1. **Ideia, NV e Papel**: decida o que o monstro é, escolha um NV (1/8, 1/4, 1/2 ou de 1 a 20) e um Papel (Equilibrado, Canhão de Vidro, Muralha, Enxame, Controlador ou Conjurador). Um monstro de NV X é um desafio mediano para 4 PDJs de NV X e leva 4 Rodadas para cair.
+2. **Estatísticas base e PVs**: copie da Tabela 1 do Balanceamento de Monstros a CA, o BA, a CD, as Salvaguardas e os PMs. Os PVs são os da tabela multiplicados pelo fator de PVs do Papel.
+3. **Dano**: pegue o dano líquido (N) da Tabela 2, multiplique pelo fator de dano do Papel e use a fórmula do Balanceamento para achar o dano por acerto de cada Ataque e de cada Habilidade de área.
+4. **Defesas e extras**: acrescente CA diferente da tabela, Resistências, Fraquezas, Imunidades, Condições e efeitos especiais. Cada um tem um preço (seção 4 do Balanceamento de Monstros): defesas reduzem os PVs, e controle e efeitos reduzem o dano.
+5. **Conferência**: calcule o Índice de Poder (seção 5 do Balanceamento de Monstros). Ele deve ficar entre 0,8 e 1,25. Se não ficar, ajuste o monstro ou troque o NV e refaça a conta.
+6. **Ficha**: escreva a ficha no layout deste documento. O dano é escrito como Grau + BD: escolha o Grau (o recomendado de Armas por Nível é 5 + NV/4, com teto 10) e calcule o BD como o dano desejado menos a média do Grau (Capítulo 1.5). Arredonde os PVs para o múltiplo de 5 mais próximo.
+
+Os monstros de NV fracionário seguem os mesmos passos, com as estatísticas de NV 1 reduzidas pela fração (as tabelas já trazem os valores).
+
+## Layout
+
+```
+### Nome do Monstro
+
+Parágrafo curto de ambientação, opcional.
+
+**Nível**: N | **Tamanho**: T | **Tipo**: Y | **Papel**: P
+
+**CA**: A | **PVs**: B | **PMs**: C | **BA**: D | **CD**: E | **BD de Magias**: F | **Deslocamento**: G | **Iniciativa**: H
+
+| Atributo     | Constituição | Sabedoria | Força | Destreza | Arcano | Vínculo | Carisma |
+| ------------ | ------------ | --------- | ----- | -------- | ------ | ------- | ------- |
+| Valor        | 0            | 0         | 0     | 0        | 0      | 0       | 0       |
+| Modificador  | +0           | +0        | +0    | +0       | +0     | +0      | +0      |
+| Salvaguarda  | +0           | +0        | +0    | +0       | +0     | +0      | +0      |
+
+**Perícias**: P | **Sentidos**: V | **Idiomas**: I
+
+**Resistências**: R | **Fraquezas**: W | **Imunidades**: M | **Imunidades a Condições**: C
+
+#### Habilidades
+
+Descrição geral: regras que valem para todos os efeitos do monstro.
+
+- **Nome do Efeito 1** (Passiva | Alvo: W | Duração: V | Requisitos de Uso: R): descrição do efeito.
+- **Nome do Efeito 2** (Ativa | Custo de Ações: X | Custo de Mana: Y | Alcance: Z | Alvo: W | Duração: V | Limite de Usos: U | Requisitos de Uso: R): descrição do efeito.
+  - **Aprimoramento** (Custo de Mana adicional: Y): descrição do aprimoramento.
+
+```
+
+## Propriedades
+
+Os campos são sempre escritos na ordem do layout. Campos que o monstro não utiliza são omitidos.
+
+### Primeira Linha
+
+|Campo|Preenchimento|
+|---|---|
+|Nível|O NV do monstro: 1/8, 1/4, 1/2 ou um número de 1 a 20. É o NV final da conferência, e não o de partida.|
+|Tamanho|Minúsculo, Pequeno, Médio, Grande, Enorme ou Colossal (Capítulo 1.13).|
+|Tipo|O que o monstro é, como Animal, Autômato, Celestial, Dracônico, Fada, Humanoide, Ínfero, Monstruosidade, Morto-Vivo ou Planta. O Tipo serve como Requisito de Uso de Habilidades e Magias, e não altera nada por si só. Um monstro pode ter mais de um Tipo, separados por vírgula.|
+|Papel|Equilibrado, Canhão de Vidro, Muralha, Enxame, Controlador ou Conjurador. Documenta a intenção do monstro, não tem efeito mecânico.|
+
+### Segunda Linha
+
+|Campo|Preenchimento|
+|---|---|
+|CA|A CA total do monstro, já somando tudo. Segue a Tabela 1, e cada ponto acima ou abaixo dela entra no Fator de Defesa.|
+|PVs|Os PVs Máximos.|
+|PMs|Os PMs Máximos, ou "-" se o monstro não gasta Mana.|
+|BA|O BA dos Ataques do monstro, já somando tudo. Segue a Tabela 1. Um Ataque com BA diferente declara o próprio valor no efeito, e a chance de acerto da conferência muda em 0,05 por ponto.|
+|CD|A CD das Salvaguardas causadas pelo monstro, já somando tudo (8 + BP + um Modificador). Segue a Tabela 1.|
+|BD de Magias|O BD somado às Magias de Dano que o monstro conjura, quando conjurar alguma. Omitido se ele não conjura. O dano dos Ataques e das Habilidades é escrito já com o BD, como explicado em "Dano e Cura".|
+|Deslocamento|O Deslocamento Terrestre em metros, múltiplo de 1,5. Outros tipos de Deslocamento vêm depois, como em "9 metros; Aéreo 12 metros; Aquático 9 metros".|
+|Iniciativa|O BA do Teste de Iniciativa, normalmente o Modificador de Destreza.|
+
+### Atributos e Salvaguardas
+
+Os sete Atributos e as Salvaguardas entram em uma única tabela, na ordem Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma, com três linhas: o valor do Atributo, o Modificador e o BA da Salvaguarda correspondente.
+
+Os Atributos do monstro não alteram o BA, a CA, os PVs nem a CD, pois esses valores vêm da Tabela 1. Eles servem para Testes, Perícias, como Requisito de Magias e para tudo o que as regras pedirem. Quando o Atributo importar para um efeito (por exemplo, "Grau 3 + For"), o monstro usa o Modificador escrito na tabela.
+
+O BA da Salvaguarda é escrito já somado. Por padrão, todas as sete usam a Salvaguarda média da Tabela 1, e só as exceções diferem dela, como em Destreza +9 e Sabedoria +1 num monstro cuja média é +5. Cada ponto acima ou abaixo da média em todas as Salvaguardas vale cerca de 1% dos PVs.
+
+### Defesas e Testes
+
+|Campo|Preenchimento|
+|---|---|
+|Perícias|Apenas as Perícias relevantes, com o BA total, como em "Atletismo +10; Percepção +6". Perícias não listadas usam apenas o Modificador do Atributo. A Percepção Passiva é calculada normalmente (10 + Percepção).|
+|Sentidos|Visão no Escuro, Visão na Penumbra e outros, com o alcance em metros. Omitido se não houver.|
+|Idiomas|Os Idiomas que o monstro fala e entende (Capítulo 2.2). Escreve-se "-" se ele não fala. Todo monstro que fala conhece o Idioma Comum, a não ser que a ficha diga o contrário.|
+|Resistências|Cada Resistência no formato "20 de Resistência a Dano Físico", separadas por vírgula. Escolha o valor pelas faixas da Tabela 3 do Balanceamento de Monstros, e não passe da faixa Máxima.|
+|Fraquezas|Cada Fraqueza no formato "5 de Fraqueza a Dano Luminoso".|
+|Imunidades|Os tipos de dano aos quais o monstro é Imune, como em "Dano Ígneo". Veja a observação a seguir: Imunidades são raras.|
+|Imunidades a Condições|As Condições às quais o monstro é Imune. Quando for Imune a todas as Condições Negativas, escreve-se "todas as Condições Negativas".|
+
+**Observação sobre Imunidades**: Imunidades a tipos de dano devem ser raras e usadas apenas em último caso, quando a natureza do monstro realmente exigir. Um Elemental de Fogo, por exemplo, é Imune a Dano Ígneo, pois é feito de fogo. Um Zumbi, por outro lado, não é Imune a Dano Venenoso: ele é Resistente. Na dúvida, prefira uma Resistência. Isso evita o problema de outros sistemas, em que tipos de dano como o Venenoso viram basicamente inúteis por serem anulados por muitos monstros, e mantém todos os tipos de dano relevantes. O valor da Resistência depende do monstro e do NV dele, e segue as faixas da Tabela 3 do Balanceamento de Monstros.
+
+## Habilidades
+
+As Habilidades do monstro usam o mesmo layout das Habilidades dos PDJs (Layout de Habilidades), com as diferenças a seguir.
+
+- Monstros não têm Custo de PHs nem requisitos de aquisição. A Habilidade é gratuita, e quem a mede é o Balanceamento de Monstros, e não o Custo de PHs.
+- A lista de efeitos fica na seção "#### Habilidades", com os efeitos passivos primeiro, depois os ativos por Custo de Ações, do mais barato ao mais caro. A descrição geral, quando houver, vem logo abaixo do título da seção.
+- O texto é escrito em segunda pessoa, e "você" é o monstro.
+- Todo Ataque é um efeito ativo. Um Ataque diz se é Físico ou Mágico e se é Corpo a Corpo ou à Distância, e diz o dano de uma só vez, como em "Grau 4 + 12 de Dano de Impacto".
+- Salvaguardas são escritas como "Salvaguarda de Atributo", sem a CD, que é a do campo CD da ficha, e a descrição diz o que acontece em caso de falha e de sucesso.
+- Um monstro tem 3 Ações, uma Ação Bônus e uma Reação por Rodada, como um PDJ, a não ser que a ficha diga o contrário. **Os Ataques de um monstro não sofrem Penalidades de Ataque**, e a conferência do Balanceamento já conta 3 Ataques por Rodada para um Ataque de Uma Ação.
+- O Limite de Usos de um efeito é medido apenas pelas vezes que ele será usado em um Encontro (4 Rodadas). Efeitos que gastam Mana não passam dos PMs da ficha.
+- Magias são listadas pelo nome e pelo custo final (Capítulo 6.1), e a ficha só repete as regras que forem mudadas. O monstro ignora os requisitos de Atributo das Magias que ele possui, e o dano delas soma o BD de Magias.
+
+### Dano e Cura
+
+- O dano é escrito pelo Grau, pelo BD e pelo tipo, como em "Grau 5 + 20 de Dano Cortante". Ao contrário das Magias de PDJs, o BD dos monstros é sempre escrito, para que o Mestre possa conferir o dano. Dano Contínuo, Regeneração e cura seguem o mesmo formato.
+- O dano de uma instância nunca passa do teto por instância da Tabela 2 do Balanceamento de Monstros, para que ela não chegue perto da Morte Direta.
+- Dano que ignora Resistências ou que não permite Salvaguarda é medido sem a subtração de R ou sem o fator de Salvaguarda, respectivamente.
+
+### Controle e Efeitos Especiais
+
+Condições aplicadas a PDJs, voo, Invisibilidade, teletransporte, Reações extras e Imunidades a Ataques têm um preço em porcentagem (seção 4 do Balanceamento de Monstros). O Mestre limita o total de controle a +50% e o de efeitos especiais a +30%.
+
+## Criaturas Lendárias
+
+Ser Lendário não é uma característica da ficha, e sim uma regra geral: qualquer monstro pode ser uma Criatura Lendária, bastando que o Mestre queira. A ficha do monstro continua sendo a mesma, e o Mestre aplica o seguinte na hora do Encontro. Uma Criatura Lendária vale por quatro Encontros.
+
+- Os PVs e os PMs do monstro são dobrados.
+- Ela tem uma Reação a mais por Rodada.
+- Ela tem um Turno adicional logo após o Turno de um dos PDJs, à escolha do Mestre, a cada Rodada.
+- Em Encontros com Criaturas Lendárias, só se podem aplicar até 5 Metamagias em uma mesma Magia (Capítulo 6 - Magias).
+- Para montar Encontros, uma Criatura Lendária vale 2 contra um grupo do mesmo NV (seção 7 do Balanceamento de Monstros). Os PVs dobrados e o Turno adicional multiplicam o Poder por cerca de 4, e é por isso que ela conta como um Encontro Mortal.
+
+## Servos e Capangas
+
+Servos invocados por Magias e Habilidades (campo "Servo Invocado" do Layout de Magias) e capangas simples de um Encontro não precisam de uma ficha completa. Eles usam a ficha simplificada, que é uma tabela de estatísticas logo após o efeito que os cria, no mesmo formato das Magias do Capítulo 6. O preço do servo já é cobrado em Mana pela Magia que o cria, então ele não passa pela conferência.
+
+|Estatística|Valor|
+|---|---|
+|Tamanho|Médio|
+|Pontos de Vida|X|
+|Classe de Armadura|X|
+|Deslocamento|X metros|
+|Atributos|Todos X|
+|Dano|Grau X + Y de Dano Z por Ataque|
+
+Servos duram 1 Encontro e agem logo após o Turno de quem os criou. Eles não têm Ação Bônus nem Reação. A quantidade de Ações por Turno é escrita na descrição da Magia.
+
+## Organização dos Arquivos
+
+Os monstros são separados em arquivos por Nível, apenas para organização. Os arquivos ficam na pasta "Criaturas" do Guia dos Monstros. O nome de cada arquivo segue o formato "Nível N", em que N é o NV do monstro, como em "Nível 5". Os monstros de NV fracionário (1/8, 1/4 e 1/2) ficam todos no arquivo "Nível 0". Cada monstro fica no arquivo do NV escrito na ficha, e não no NV de partida. Por isso, o Tipo e o Papel não são dados pelo arquivo e continuam escritos em cada ficha.
+
+Cada arquivo começa com uma tabela-índice para consulta rápida, em ordem alfabética. No arquivo "Nível 0", a ordem é 1/8, 1/4 e 1/2, e em ordem alfabética dentro de cada NV. A tabela segue os mesmos formatos da ficha, e todos os monstros do arquivo devem aparecer nela. A coluna Tipo repete o campo da ficha, com mais de um Tipo separados por vírgula. Nenhuma pontuação interna de balanceamento aparece na tabela: o Mestre e os jogadores veem apenas o Nível.
+
+|Monstro|Nível|Tamanho|Tipo|Papel|
+|---|---|---|---|---|
+|Nome do Monstro|N|Médio|Humanoide|Equilibrado|
+
+Depois da tabela, as fichas seguem na mesma ordem dela, cada uma começando com o título "### Nome do Monstro".
+
+## Exemplo
+
+O monstro a seguir é o "Brutamontes" do Balanceamento de Monstros (seção 6), escrito no layout. As estatísticas base são as do NV 5 da Tabela 1, e o Papel é Equilibrado. Como a Maçada é um Ataque de Uma Ação, ele ataca 3 vezes por Rodada, e o dano por acerto é o da coluna de 3 Ataques da Tabela 2 (14,4), escrito como Grau 4 + 9.
+
+```
+### Brutamontes
+
+Um gigante de pele grossa, que arrasta uma maça maior que um homem.
+
+**Nível**: 5 | **Tamanho**: Grande | **Tipo**: Humanoide | **Papel**: Equilibrado
+
+**CA**: 22 | **PVs**: 500 | **PMs**: - | **BA**: 17 | **CD**: 19 | **Deslocamento**: 9 metros | **Iniciativa**: +0
+
+| Atributo     | Constituição | Sabedoria | Força | Destreza | Arcano | Vínculo | Carisma |
+| ------------ | ------------ | --------- | ----- | -------- | ------ | ------- | ------- |
+| Valor        | 5            | -1        | 6     | 0        | -3     | 0       | -2      |
+| Modificador  | +2           | -1        | +3    | 0        | -2     | 0       | -1      |
+| Salvaguarda  | +5           | +5        | +5    | +5       | +5     | +5      | +5      |
+
+**Perícias**: Atletismo +10; Intimidação +6 | **Idiomas**: Comum, Orquídeo
+
+#### Habilidades
+
+- **Maçada** (Ativa | Custo de Ações: Uma Ação | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 4 + 9 de Dano de Impacto.
+```
+
+## Lista de Conferência
+
+Antes de dar um monstro por terminado, confira:
+
+- O NV da ficha é o NV final da conferência, e não o de partida, e o Índice de Poder está entre 0,8 e 1,25.
+- A CA, o BA, a CD, as Salvaguardas e os PVs batem com a Tabela 1 (e com o Papel), ou o desvio está contabilizado no Fator de Defesa ou no Fator de Extras.
+- Imunidades a tipos de dano são raras e só aparecem quando a natureza do monstro exige. Na dúvida, o monstro tem uma Resistência.
+- Nenhuma instância de dano passa do teto por instância, e a razão entre PVs e dano não passa de 2 para cima nem para baixo.
+- Nenhuma Resistência passa da faixa Máxima da Tabela 3.
+- Controle soma no máximo +50% e efeitos especiais, no máximo +30%.
+- Os custos de Mana de um Encontro não passam dos PMs da ficha.
+- Os campos que o monstro não utiliza foram omitidos, e os valores estão escritos já somados (CA, BA, CD, PVs e PMs).
+- O monstro está no arquivo "Nível N" do NV da ficha (o NV fracionário vai para o "Nível 0"), e a tabela-índice do arquivo está atualizada, em ordem alfabética, sem nenhuma pontuação interna.

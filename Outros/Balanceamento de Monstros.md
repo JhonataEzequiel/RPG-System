@@ -1,346 +1,352 @@
-Este documento continua o rascunho de Balanceamento. Ele transforma os valores âncora do NV 20 em uma curva completa de Níveis, define Níveis fracionários para monstros pequenos e explica como medir o quanto cada efeito (Resistências, CA, controle, Dano Contínuo etc.) muda o Nível de um monstro. Todos os números das tabelas são gerados pelas fórmulas da seção 3, então basta mudar uma premissa e refazer a conta.
+Este documento ensina a criar monstros balanceados com contas simples, que cabem em uma calculadora de bolso. Os números são os mesmos do rascunho de Balanceamento (por exemplo, no NV 20: CA 50, BA 42, 193,5 PVs por PDJ). De onde as tabelas saem está no Apêndice, e o Mestre não precisa lê-lo.
 
-## 1. Princípios
+## 1. A Ideia em um Minuto
 
 - Um monstro de NV X é um desafio mediano para 4 PDJs de NV X. Ele leva 4 Rodadas para cair e drena 20% dos recursos do grupo, que equivalem a 10% dos PVs Máximos do grupo por Rodada.
-- O dia padrão tem 4 Encontros medianos, ou seja, 80% dos recursos gastos antes do Descanso Longo. A quantidade de Descansos Curtos continua a critério do Mestre.
-- Os valores do rascunho para o NV 20 são âncoras e não mudam: CA 50, BA 42, 193,5 PVs por PDJ, 77,4 de dano líquido por Rodada ao grupo, 111,5 de dano por Ataque de um PDJ e cerca de 3.500 PVs para o monstro.
-- A dificuldade de um monstro é o **Poder**: PVs efetivos multiplicados pelo dano líquido esperado por Rodada. O motivo é simples: o dano que o grupo sofre é, grosso modo, (tempo que o monstro leva para morrer) × (dano que ele causa por Rodada). Um monstro com o triplo de PVs e um terço do dano tem o mesmo Poder, e portanto o mesmo NV, que um balanceado.
-- A **Ameaça (w)** é a raiz quadrada da razão entre o Poder e o Poder de um monstro de NV 1. Ela é aditiva, e é com ela que se monta um Encontro (seção 6).
+- O dia padrão tem 4 Encontros medianos. A quantidade de Descansos Curtos fica a critério do Mestre.
+- Todo monstro tem duas metades: **PVs** (quanto tempo demora para cair) e **Dano** (quanto machuca por Rodada). O que define o NV é o produto das duas. Um monstro com o triplo dos PVs e um terço do dano tem o mesmo NV de um equilibrado.
+- Por isso, **defesas extras gastam PVs** (CA alta, Resistências) e **controle e efeitos especiais gastam dano**. O passo a passo da seção 3 faz exatamente isso, e a seção 5 confere o resultado.
 
-## 2. Escala de Nível
+## 2. Tabelas
 
-Um monstro de NV 1 vale 4 PDJs de NV 1. Os Níveis fracionários são frações dele, e por isso as contas ficam lineares:
+### Níveis fracionários
 
-|NV|Ameaça (w)|Equivale a|
-|---|---|---|
-|1/8|0,125|meio PDJ de NV 1|
-|1/4|0,25|um PDJ de NV 1|
-|1/2|0,5|dois PDJs de NV 1|
-|1|1|quatro PDJs de NV 1 (um Encontro mediano)|
+Um monstro de NV 1 vale 4 PDJs de NV 1. Os Níveis fracionários são frações dele:
 
-Regras dos Níveis fracionários:
+|NV|Equivale a|
+|---|---|
+|1/8|meio PDJ de NV 1|
+|1/4|um PDJ de NV 1|
+|1/2|dois PDJs de NV 1|
+|1|quatro PDJs de NV 1 (um Encontro mediano)|
 
-- PVs, PMs e dano líquido são multiplicados pela fração. CA, BA, CD e Salvaguardas ficam iguais aos de NV 1, porque a chance de acertar o PDJ não depende do tamanho do monstro. O Mestre pode baixar a CA de criaturas frágeis em até 3 pontos, e isso conta como o ajuste da seção 5.1.
-- A Resistência do PDJ não é dividida. Um monstro de NV 1/8 ainda precisa passar pela Resistência de um PDJ de NV 1, então o dano por acerto dele é pequeno mas nunca desprezível (veja a Tabela 2).
-- Oito monstros de NV 1/8 somam w = 1, ou seja, um Encontro mediano de NV 1.
-
-## 3. O PDJ de referência
-
-Para ter uma curva em todos os Níveis, usamos um PDJ típico cujos valores no NV 20 batem com o rascunho. Os números são médias suavizadas, sem os degraus dos Níveis em que se ganha 2 PAs.
-
-- **Pontos de Atributo**: PA(N) = 6 + N + ⌊N/5⌋. No NV 20 são 30 PAs, divididos em três partes iguais: Constituição, o Atributo da Arma e o Atributo da Armadura. Cada Atributo vale PA/3, e cada Escala avança PA/6 degraus (os valores pares).
-- **Rank médio das Escalas**: r(N) = 1 + 4 × (N − 1)/19, de D (1) a S (5). É o bônus por degrau.
-- **PVs**: PV(N) = 8 + c + (N − 1) × (4,5 + c), com c = PA/6 (Dado de Vida Grau 3). No NV 20 dá 193,5.
-- **CA**: 10 + BP + PA/4 + Armadura + 0,15 × N, com Armadura = 4 + 3 × (N − 1)/19. É o "típico" do rascunho: 1,5 Escala na Armadura, bônus de +4 a +7 e Habilidades chegando a +3.
-- **BA**: BP + PA/3 + N/2 (duas Escalas de Arma e Habilidades chegando a +10 no NV 20).
-- **Dano por acerto (H)**: Grau + 3 × r × PA/6 + N. O Grau é a média do "Grau recomendado de Armas por Nível" do rascunho (5 + ⌊N/4⌋), interpolada entre as faixas. O fator 3 é o das duas Armas ao mesmo tempo (75 de BD no NV 20), e o "+N" são as Habilidades (+20 no NV 20).
-- **Acertos por Rodada (a)**: a = 1,2 + 0,75 × (N − 1)/19. No NV 1 as Penalidades de Ataque ainda pesam (0,65 + 0,40 + 0,15 = 1,2). No NV 20 elas foram anuladas pelas Habilidades (1,95 acertos, valor do rascunho).
-- **Resistência Física típica (R)**: 2 × r × PA/6. No NV 20 dá 50, como no rascunho.
-- **Dano líquido que o monstro deve causar ao grupo por Rodada**: 10% × 4 × PV do PDJ.
-- **PVs do monstro**: 4 Rodadas × 4 PDJs × dano por Rodada do PDJ (a × H). Isso resolve o "Pendente" do rascunho: a curva dos PVs não é linear, e cresce cerca de 25% por Nível no começo e 9% a 14% por Nível no fim.
-- **CA do monstro**: BA típico do PDJ + 8. **BA do monstro**: CA típica do PDJ − 8. Com isso os dois lados acertam 65% das vezes, como no rascunho.
-- **CD típica**: 8 + BP + (3 + 0,15 × N). Contra as Salvaguardas médias dos PDJs, isso dá cerca de 55% de falha. **Salvaguarda média do monstro**: BP + PA/6 − 4, que faz as CDs dos PDJs conjuradores falharem também em cerca de 55%.
-- **PMs**: um monstro conjurador tem o mesmo PM Máximo que um PDJ do mesmo Nível.
-
-### Tabela 3 - PDJ de referência
-
-|NV|PVs|CA|BA|Dano por acerto (H)|Acertos por Rodada|Dano por Rodada|Resistência Física típica (R)|R de 50% do dano (H/2)|
-|---|---|---|---|---|---|---|---|---|
-|1|9|19|6|11|1,20|13|2|6|
-|2|15|20|8|13|1,24|17|3|7|
-|3|20|22|10|16|1,28|21|4|8|
-|4|30|24|11|19|1,32|25|5|9|
-|5|35|25|14|23|1,36|31|7|11|
-|6|45|27|15|27|1,40|37|9|13|
-|7|50|28|17|31|1,44|44|11|15|
-|8|60|30|19|35|1,48|51|12|17|
-|9|70|32|21|39|1,52|59|14|20|
-|10|80|33|23|45|1,56|70|17|23|
-|11|90|35|25|50|1,59|80|20|25|
-|12|100|37|27|55|1,63|91|22|28|
-|13|110|38|29|61|1,67|102|25|30|
-|14|120|40|30|66|1,71|114|27|33|
-|15|130|41|33|74|1,75|130|32|37|
-|16|140|43|34|80|1,79|144|35|40|
-|17|150|45|36|87|1,83|159|38|43|
-|18|170|46|38|94|1,87|175|41|47|
-|19|180|48|40|101|1,91|193|45|51|
-|20|190|50|42|112|1,95|217|50|56|
-
-A última coluna é uma régua. Uma Resistência que corta mais que isso do dano por acerto passa a dominar o combate.
-
-## 4. Tabelas de monstros por Nível
+Nos Níveis fracionários, os PVs, os PMs e o dano líquido são multiplicados pela fração (as Tabelas 1 e 2 já trazem isso). A CA, o BA, a CD e as Salvaguardas são as do NV 1. O Mestre pode baixar a CA de criaturas frágeis em até 3 pontos, e o ajuste entra na conta do Fator de Defesa (seção 4).
 
 ### Tabela 1 - Estatísticas base
 
-| NV  | BP  | CA  | BA  | PVs   | PMs | CD  | Salvaguarda média |
-| --- | --- | --- | --- | ----- | --- | --- | ----------------- |
-| 1/8 | 3   | 14  | 11  | 25    | 2   | 14  | 0                 |
-| 1/4 | 3   | 14  | 11  | 55    | 3   | 14  | 0                 |
-| 1/2 | 3   | 14  | 11  | 110   | 5   | 14  | 0                 |
-| 1   | 3   | 14  | 11  | 210   | 9   | 14  | 0                 |
-| 2   | 4   | 16  | 12  | 260   | 15  | 15  | 1                 |
-| 3   | 5   | 18  | 14  | 330   | 20  | 16  | 3                 |
-| 4   | 6   | 19  | 16  | 400   | 30  | 18  | 4                 |
-| 5   | 7   | 22  | 17  | 500   | 35  | 19  | 5                 |
-| 6   | 8   | 23  | 19  | 590   | 45  | 20  | 6                 |
-| 7   | 9   | 25  | 20  | 700   | 50  | 21  | 7                 |
-| 8   | 10  | 27  | 22  | 820   | 60  | 22  | 9                 |
-| 9   | 11  | 29  | 24  | 950   | 70  | 23  | 10                |
-| 10  | 12  | 31  | 25  | 1.130 | 80  | 25  | 11                |
-| 11  | 13  | 33  | 27  | 1.280 | 90  | 26  | 12                |
-| 12  | 14  | 35  | 29  | 1.450 | 100 | 27  | 13                |
-| 13  | 15  | 37  | 30  | 1.630 | 110 | 28  | 15                |
-| 14  | 16  | 38  | 32  | 1.820 | 120 | 29  | 16                |
-| 15  | 17  | 41  | 33  | 2.080 | 130 | 30  | 17                |
-| 16  | 18  | 42  | 35  | 2.300 | 140 | 31  | 18                |
-| 17  | 19  | 44  | 37  | 2.540 | 150 | 33  | 19                |
-| 18  | 20  | 46  | 38  | 2.800 | 170 | 34  | 21                |
-| 19  | 21  | 48  | 40  | 3.090 | 180 | 35  | 22                |
-| 20  | 22  | 50  | 42  | 3.480 | 190 | 36  | 23                |
+Copie a linha do NV escolhido. Todos os valores são para um monstro sem Resistências, contra 4 PDJs típicos do mesmo NV.
 
-### Tabela 2 - Dano do monstro
-
-Todos os valores são para um monstro sem Resistências e contra um grupo de 4 PDJs típicos do mesmo Nível.
-
-- **Dano líquido do grupo**: o orçamento, 10% de 4 PDJs. É o dano depois de subtrair a Resistência.
-- **Bruto, alvo único / área**: as colunas do rascunho (dano líquido + R, e dano líquido + 4R somando os 4 alvos).
-- **Dano por acerto**: o dano de cada acerto para entregar o orçamento. Com 1 ataque por Rodada a chance de acerto é 0,65. Com 3 ataques o total esperado é 1,95. Em área, cada alvo leva 1/4 do orçamento, e o fator esperado é 0,775 (Salvaguarda que reduz o dano à metade, 55% de falha).
-- **Teto por instância**: 1,5 vezes os PVs do PDJ. Acima disso uma instância se aproxima da Morte Direta (o dobro dos PVs Máximos).
-
-|NV|Dano líquido do grupo|Bruto, alvo único|Bruto, área (soma)|Por acerto, 1 ataque|Por acerto, 3 ataques|Por alvo, em área|Teto por instância|
+|NV|BP|CA|BA|PVs|PMs|CD|Salvaguarda média|
 |---|---|---|---|---|---|---|---|
-|1/8|0,5|2,8|9,8|3,0|2,6|2,5|14|
-|1/4|0,9|3,2|10,2|3,7|2,8|2,6|14|
-|1/2|1,8|4,2|11,2|5,2|3,3|2,9|14|
-|1|3,7|6,0|13,0|8,0|4,2|3,5|14|
-|2|6,1|9,3|19,0|12,6|6,3|5,2|23|
-|3|8,6|12,9|25,7|17,5|8,7|7,0|32|
-|4|11,3|16,7|33,0|22,8|11,2|9,1|42|
-|5|14,4|21,8|43,9|29,5|14,8|12,0|54|
-|6|17,4|26,3|53,0|35,7|17,8|14,5|65|
-|7|20,5|31,1|62,8|42,2|21,1|17,2|77|
-|8|23,8|36,2|73,3|49,0|24,6|20,0|89|
-|9|27,2|41,5|84,5|56,2|28,3|23,1|102|
-|10|31,4|48,8|100,9|65,7|33,5|27,5|118|
-|11|35,1|54,8|113,8|73,7|37,7|31,0|132|
-|12|39,0|61,1|127,4|82,1|42,1|34,7|146|
-|13|43,0|67,7|141,7|90,8|46,7|38,6|161|
-|14|47,1|74,5|156,7|99,9|51,6|42,6|177|
-|15|52,4|84,0|178,7|112,2|58,5|48,5|197|
-|16|56,9|91,5|195,5|122,1|63,8|53,0|213|
-|17|61,5|99,3|212,9|132,4|69,4|57,7|231|
-|18|66,2|107,4|231,0|143,1|75,2|62,6|248|
-|19|71,1|115,8|249,9|154,0|81,1|67,6|267|
-|20|77,4|127,4|277,4|169,1|89,7|75,0|290|
+|1/8|3|14|11|25|2|14|0|
+|1/4|3|14|11|55|3|14|0|
+|1/2|3|14|11|110|5|14|0|
+|1|3|14|11|210|9|14|0|
+|2|4|16|12|260|15|15|1|
+|3|5|18|14|330|20|16|3|
+|4|6|19|16|400|30|18|4|
+|5|7|22|17|500|35|19|5|
+|6|8|23|19|590|45|20|6|
+|7|9|25|20|700|50|21|7|
+|8|10|27|22|820|60|22|9|
+|9|11|29|24|950|70|23|10|
+|10|12|31|25|1.130|80|25|11|
+|11|13|33|27|1.280|90|26|12|
+|12|14|35|29|1.450|100|27|13|
+|13|15|37|30|1.630|110|28|15|
+|14|16|38|32|1.820|120|29|16|
+|15|17|41|33|2.080|130|30|17|
+|16|18|42|35|2.300|140|31|18|
+|17|19|44|37|2.540|150|33|19|
+|18|20|46|38|2.800|170|34|21|
+|19|21|48|40|3.090|180|35|22|
+|20|22|50|42|3.480|190|36|23|
 
-### Tabela 4 - Poder e Ameaça
+### Tabela 2 - Dano
 
-O Poder de referência é PVs × dano líquido do grupo. Para achar o NV de um monstro, calcule o Poder dele (seção 5) e procure a faixa de w. A faixa é a distância média em escala logarítmica até os Níveis vizinhos, então o NV é o mais próximo.
+- **Dano líquido por Rodada (N)**: o dano que o monstro deve causar ao grupo por Rodada, depois de subtrair a Resistência.
+- **R dos PDJs**: a Resistência Física típica dos PDJs. Cada instância de dano paga R separadamente.
+- **Dano por acerto**: o dano de cada acerto para entregar N, caso o monstro faça 1, 2 ou 3 Ataques por Rodada (Papel Equilibrado). Os Ataques acertam 65% das vezes (BA da Tabela 1).
+- **Dano por alvo em área**: o dano em cada alvo de uma Habilidade de área, em que a Salvaguarda reduz o dano à metade no sucesso e o monstro atinge 4 alvos.
+- **Teto por instância**: nenhuma instância de dano passa disso, para não chegar perto da Morte Direta.
 
-|NV|Poder de referência|Ameaça (w)|Faixa de w|
+|NV|Dano líquido por Rodada (N)|R dos PDJs|Dano por acerto com 1 Ataque|Dano por acerto com 2 Ataques|Dano por acerto com 3 Ataques|Dano por alvo em área|Teto por instância|
+|---|---|---|---|---|---|---|---|
+|1/8|0,5|2|2,8|2,4|2,3|2,2|14|
+|1/4|0,9|2|3,4|2,7|2,5|2,3|14|
+|1/2|1,8|2|4,8|3,4|2,9|2,6|14|
+|1|3,7|2|7,7|4,8|3,9|3,2|14|
+|2|6,1|3|12,4|7,7|6,1|5,0|23|
+|3|8,6|4|17,2|10,6|8,4|6,8|32|
+|4|11,3|5|22,4|13,7|10,8|8,6|42|
+|5|14,4|7|29,2|18,1|14,4|11,6|54|
+|6|17,4|9|35,8|22,4|17,9|14,6|65|
+|7|20,5|11|42,5|26,8|21,5|17,6|77|
+|8|23,8|12|48,6|30,3|24,2|19,7|89|
+|9|27,2|14|55,8|34,9|27,9|22,8|102|
+|10|31,4|17|65,3|41,2|33,1|27,1|118|
+|11|35,1|20|74,0|47,0|38,0|31,3|132|
+|12|39,0|22|82,0|52,0|42,0|34,6|146|
+|13|43,0|25|91,2|58,1|47,1|38,9|161|
+|14|47,1|27|99,5|63,2|51,2|42,2|177|
+|15|52,4|32|112,6|72,3|58,9|48,9|197|
+|16|56,9|35|122,5|78,8|64,2|53,4|213|
+|17|61,5|38|132,6|85,3|69,5|57,8|231|
+|18|66,2|41|142,8|91,9|74,9|62,4|248|
+|19|71,1|45|154,4|99,7|81,5|67,9|267|
+|20|77,4|50|169,1|109,5|89,7|75,0|290|
+
+### Tabela 3 - Faixas de Resistência
+
+Uma Resistência vale em proporção ao dano por acerto dos PDJs, e não em valor absoluto: a mesma Resistência 20 que praticamente anula um PDJ de NV 5 é só um desconto de 44% no NV 10. Por isso, escolha a Resistência por faixa. A tabela mostra o valor em pontos de cada faixa em cada NV.
+
+|NV|Leve (20%)|Média (40%)|Alta (60%)|Máxima (80%)|
+|---|---|---|---|---|
+|1/8|2|4|7|9|
+|1/4|2|4|7|9|
+|1/2|2|4|7|9|
+|1|2|4|7|9|
+|2|3|5|8|10|
+|3|3|6|10|13|
+|4|4|8|11|15|
+|5|5|9|14|18|
+|6|5|11|16|22|
+|7|6|12|19|25|
+|8|7|14|21|28|
+|9|8|16|23|31|
+|10|9|18|27|36|
+|11|10|20|30|40|
+|12|11|22|33|44|
+|13|12|24|37|49|
+|14|13|26|40|53|
+|15|15|30|44|59|
+|16|16|32|48|64|
+|17|17|35|52|70|
+|18|19|38|56|75|
+|19|20|40|61|81|
+|20|22|45|67|90|
+
+Resistências na faixa Máxima já são o limite: acima disso, o monstro trava o combate. Valores entre faixas usam a faixa mais próxima.
+
+## 3. Passo a Passo
+
+1. **NV e Papel**: escolha o NV e um Papel (tabela a seguir). Copie a linha da Tabela 1 (CA, BA, PVs, PMs, CD, Salvaguardas).
+    
+2. **PVs**: multiplique os PVs da Tabela 1 pelo fator de PVs do Papel.
+    
+3. **Dano**: pegue o N da Tabela 2 e multiplique pelo fator de dano do Papel. Isso é o seu orçamento de dano líquido. O monstro tem 3 Ações por Rodada, então meça o orçamento pela Rodada em que ele só ataca (um Ataque de Uma Ação são 3 Ataques por Rodada). Para cada Ataque, o dano por acerto é:
+    
+    **dano por acerto = orçamento ÷ (0,65 × quantidade de Ataques por Rodada) + R**
+    
+    Para um dano em área com Salvaguarda que reduz à metade, o dano por alvo é **orçamento ÷ 3,1 + R**. Se a Salvaguarda nega o efeito, use ÷ 2,2.
+    
+4. **Defesas e extras**: se o monstro tiver CA diferente da tabela, Resistências, Fraquezas, controle ou efeitos especiais, olhe a seção 4. Defesas reduzem os PVs, e controle e efeitos reduzem o dano. Ou seja, divida os PVs pelo Fator de Defesa e o orçamento de dano pelo Fator de Extras, e só depois refaça a fórmula do passo 3.
+    
+5. **Conferência**: calcule o Índice de Poder (seção 5). Ele deve ficar entre 0,8 e 1,25.
+    
+6. **Ficha**: escreva a ficha no Layout de Monstros. Arredonde os PVs para o múltiplo de 5 mais próximo.
+    
+
+Regras de apoio:
+
+- Os Ataques do monstro não sofrem Penalidades de Ataque. A conta já considera isso.
+- Se o BA do monstro for maior que o da tabela, a chance de acerto sobe 0,05 por ponto (troque o 0,65 da fórmula). Cada ponto de BA vale cerca de 8% de dano.
+- Nenhuma instância de dano passa do teto por instância.
+- Um monstro conjurador tem os PMs da Tabela 1, e os custos de Mana de um Encontro não passam disso.
+- A razão entre PVs e dano nunca passa de 2 para cima nem para baixo do perfil equilibrado. Fora disso, o ritmo do combate muda (cai em uma Rodada, ou arrasta sem ameaça).
+
+### Papéis
+
+|Papel|Fator de PVs|Fator de dano|Descrição|
 |---|---|---|---|
-|1/8|12|0,12|até 0,18|
-|1/4|48|0,25|0,18 a 0,35|
-|1/2|194|0,50|0,35 a 0,71|
-|1|774|1,00|0,71 a 1,20|
-|2|1.605|1,44|1,20 a 1,66|
-|3|2.822|1,91|1,66 a 2,15|
-|4|4.502|2,41|2,15 a 2,71|
-|5|7.190|3,05|2,71 a 3,34|
-|6|10.345|3,65|3,34 a 3,97|
-|7|14.441|4,32|3,97 a 4,66|
-|8|19.565|5,03|4,66 a 5,39|
-|9|25.875|5,78|5,39 a 6,25|
-|10|35.398|6,76|6,25 a 7,18|
-|11|45.047|7,63|7,18 a 8,07|
-|12|56.502|8,54|8,07 a 9,01|
-|13|69.984|9,51|9,01 a 10,00|
-|14|85.728|10,52|10,00 a 11,17|
-|15|108.910|11,86|11,17 a 12,41|
-|16|130.811|13,00|12,41 a 13,58|
-|17|155.883|14,19|13,58 a 14,82|
-|18|185.331|15,47|14,82 a 16,14|
-|19|219.744|16,85|16,14 a 17,72|
-|20|269.259|18,65|17,72 a ∞|
+|Equilibrado|x1|x1|Cai em 4 Rodadas e bate na mesma medida.|
+|Canhão de Vidro|x0,5|x2|Cai rápido e bate forte. É o limite de fragilidade.|
+|Muralha|x2|x0,5|Demora para cair e bate pouco. É o limite de resistência.|
+|Enxame|x1|x1|Muitos Ataques pequenos. Use a mesma fórmula com mais Ataques por Rodada: o dano por acerto sobe sozinho por causa do R.|
+|Controlador|x1|x0,6|Parte do orçamento vai para Condições (seção 4).|
+|Conjurador|x0,8|x1|Usa Magias e Habilidades com Mana.|
 
-## 5. Medindo o Nível de um monstro
+## 4. Preço dos Extras
 
-O processo tem cinco passos. Ele serve para monstros novos e para conferir os que o Mestre improvisou.
+Cada extra multiplica o Poder do monstro por um fator. **Fator de Defesa** é o produto dos fatores de CA, Resistência, Fraqueza e outros PVs. **Fator de Extras** é 1 mais a soma das porcentagens de controle e de efeitos especiais.
 
-1. Escolha um NV de partida. Use as Tabelas 1 a 3 desse Nível como régua.
-2. Calcule os **PVs efetivos (PVe)**: os PVs do monstro multiplicados pelo que a defesa dele vale (seção 5.1).
-3. Calcule o **Dano Líquido Esperado por Rodada (DLE)** (seção 5.2).
-4. Poder = PVe × DLE × ajustes de controle e de efeitos qualitativos (seção 5.3).
-5. Veja em qual faixa da Tabela 4 o Poder cai. Se o NV encontrado for diferente do de partida, refaça a conta com ele, porque a régua muda com o Nível. Se a conta oscilar entre dois Níveis, o monstro vale o meio-termo. Arredonde para cima.
+### CA fora da tabela
 
-### 5.1 PVs efetivos
+|CA menos a da tabela|-4|-3|-2|-1|+1|+2|+3|+4|+5|+6|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Fator|0,76|0,81|0,87|0,93|1,08|1,18|1,30|1,44|1,62|1,86|
 
-**CA fora do padrão.** Cada ponto de CA acima da tabela tira 5 pontos percentuais da chance de acerto do PDJ. O multiplicador é 0,65 dividido pela nova chance de acerto, limitada entre 5% e 95%.
+### Resistências e Fraquezas
 
-|CA − CA da tabela|Multiplicador de PVe|
-|---|---|
-|-8|0,68|
-|-7|0,68|
-|-6|0,68|
-|-5|0,72|
-|-4|0,76|
-|-3|0,81|
-|-2|0,87|
-|-1|0,93|
-|+1|1,08|
-|+2|1,18|
-|+3|1,30|
-|+4|1,44|
-|+5|1,62|
-|+6|1,86|
-|+7|2,17|
-|+8|2,60|
+Escolha a faixa na Tabela 3 e leia o fator. Resistências de tipos diferentes se multiplicam entre si.
 
-**Resistência.** A Resistência é subtraída de cada instância de dano. Por isso ela vale em proporção ao dano por acerto (H) dos PDJs, e não em valor absoluto. A mesma Resistência 20 que praticamente anula um PDJ de NV 5 (H = 23) é só um desconto de 44% no NV 10 (H = 45). Cada Resistência afeta apenas a fatia do dano dos PDJs que tem aquele tipo, a **cobertura**.
+|Resistência|Leve|Média|Alta|Máxima|
+|---|---|---|---|---|
+|Dano Físico (Cortante, Perfurante e de Impacto juntos)|1,14|1,32|1,56|1,92|
+|Dano Mágico (todos os tipos)|1,08|1,16|1,27|1,39|
+|Um tipo de Dano Físico|1,05|1,11|1,18|1,25|
+|Todos os tipos|1,25|1,67|2,50|evite|
 
-|Tipo de dano|Cobertura|
-|---|---|
-|Todos os tipos|1,00|
-|Dano Físico (Cortante, Perfurante e de Impacto juntos)|0,60|
-|Dano Mágico (todos os tipos)|0,35|
-|Um tipo de Dano Físico|0,25|
-|Um Dano Elemental|0,08|
-|Luminoso ou Sombrio|0,05|
-|Ácido, Venenoso, Psíquico ou Sanguíneo|0,03|
+|Fraqueza|Leve|Média|Alta|Máxima|
+|---|---|---|---|---|
+|Dano Físico|0,89|0,81|0,74|0,68|
+|Dano Mágico|0,93|0,88|0,83|0,78|
+|Um tipo de Dano Físico|0,95|0,91|0,87|0,83|
+|Todos os tipos|0,83|0,71|0,63|0,56|
 
-Multiplicador de PVe por Resistência: **1 ÷ (1 − Σ cobertura × mín(R ÷ H; 0,9))**, somando os tipos. Os valores de cobertura são para um grupo desconhecido. Se o grupo for todo de fogo, o Mestre sobe a cobertura de Dano Ígneo para 0,8, por exemplo.
-
-- **Imunidade**: conta como R ÷ H = 0,9 (cobertura × 0,9).
-- **Fraqueza W**: divide o PVe por (1 + cobertura × W ÷ H).
-- **Regeneração g por Rodada**: soma 3 × g ao PVe. Cura única: soma o valor curado. PVs Temporários: soma o valor.
-- **Imunidade a todas as Condições Negativas**: multiplica por 1,1. É pouco porque a maior parte do dano dos PDJs não passa por Condições.
+- **Imunidade**: Dano Físico x2,2; Dano Mágico x1,5; um tipo de Dano Físico x1,3. Imunidade a todos os tipos não existe.
+- **Um tipo específico de Dano Mágico**: Resistência, Fraqueza ou Imunidade a um único tipo Elemental, Luminoso, Sombrio, Ácido, Venenoso, Psíquico ou Sanguíneo vale no máximo x1,08, então pode ser ignorada na conta (mas vale na ambientação). Se o grupo for todo de fogo, por exemplo, trate Dano Ígneo como Dano Mágico.
+- **Regeneração**: some 3 vezes o valor por Rodada aos PVs. Cura única e PVs Temporários: some o valor curado aos PVs.
+- **Imune a todas as Condições Negativas**: x1,1.
 - **Salvaguardas acima ou abaixo da média**: cerca de 1% por ponto em todas as Salvaguardas.
 
-Resistências acima de 80% do dano por acerto (R ÷ H > 0,8) devem ser evitadas. Elas travam o jogo e o multiplicador cresce rápido demais para ser confiável.
+### Controle
 
-### 5.2 Dano Líquido Esperado por Rodada (DLE)
+Cada Condição tem um custo em porcentagem do Poder. Some o custo por alvo, por Rodada de duração (no máximo 4 por alvo) e por uso no Encontro. O custo já considera que o alvo falha na Salvaguarda 55% das vezes. Se o efeito é automático, sem Salvaguarda, multiplique por 1,8.
 
-O DLE é o dano que realmente chega depois da CA e da Resistência. Usa-se o dano esperado de um Encontro de 4 Rodadas, dividido por 4.
-
-- **Ataque**: Σ chance de acerto × máx(1; dano − R). A chance é 0,65 mais 0,05 para cada ponto de BA acima do BA da tabela. O mínimo de uma instância é 1 (Capítulo 1.7).
-- **Área ou Salvaguarda**: alvos esperados (no máximo 4) × fator × máx(1; dano − R). O fator é 0,775 se o alvo sofre metade do dano no sucesso, e 0,55 se o efeito é negado.
-- **Dano Contínuo e Regeneração aplicados a outros**: conte cada instância que cai dentro das 4 Rodadas, cada uma subtraindo R. Dano Contínuo pequeno quase não vale nada contra Resistência.
-- **Habilidades com limite de uso**: conte só as vezes que serão usadas no Encontro.
-
-O mais importante é que **o dano é dividido em instâncias, e cada uma paga a Resistência separadamente**. Um monstro que bate pouco e muitas vezes perde muito mais valor que um que bate forte.
-
-### 5.3 Controle e efeitos qualitativos
-
-**Controle.** Em vez de transformar Condições em dano, medimos quanto da ação do grupo elas tiram. Cada Condição tem um peso, que é a fração de um PDJ que ela desabilita por Rodada.
-
-|Condição|Peso|
+|Condição|Custo (por alvo e por Rodada)|
 |---|---|
-|Incapacitado, Petrificado|1,0|
-|Encantado|0,7|
-|Debilitado (visão)|0,5|
-|Agarrado|0,4|
-|Amedrontado|0,25|
-|Atordoado|0,2|
-|Caído|0,15|
+|Incapacitado, Petrificado|3,4%|
+|Encantado|2,4%|
+|Debilitado (visão)|1,7%|
+|Agarrado|1,4%|
+|Amedrontado|0,9%|
+|Atordoado|0,7%|
+|Caído|0,5%|
 
-**PDJs-Rodada desabilitados (RPD)** = Σ peso × alvos × Rodadas × chance de falhar na Salvaguarda (0,55) × usos no Encontro. O limite é a duração do Encontro (4 Rodadas por alvo). O Poder é multiplicado por **1 ÷ (1 − RPD ÷ 16)**, com RPD máximo de 8 (16 é o total de PDJs-Rodada de 4 PDJs em 4 Rodadas). Exemplo: Incapacitado por 2 Rodadas em um alvo, uma vez por Encontro, dá RPD = 1,1 e multiplicador 1,07.
+Exemplo: Incapacitado por 2 Rodadas em 2 alvos, uma vez por Encontro, custa 3,4 x 2 x 2 = 13,6%, ou seja, +0,14 no Fator de Extras. O total de controle não passa de +50%.
 
-**Efeitos qualitativos.** São multiplicadores do Poder. Cada um é um palpite razoável para ser calibrado em mesa, e o Mestre deve limitar o total a ×1,3.
+### Efeitos especiais
 
-|Efeito|Multiplicador|
+Os valores são palpites razoáveis para calibrar em mesa. O total de efeitos especiais não passa de +30%.
+
+|Efeito|Custo|
 |---|---|
-|Voo ou Deslocamento muito superior (contra grupo sem Ataques à Distância)|×1,15|
-|Invisível ou Furtivo à vontade|×1,10|
-|Teletransporte curto sem custo|×1,05|
-|Reação extra por Rodada|×1,05|
-|Imune a Ataques Corpo a Corpo ou a Ataques à Distância|×1,25|
+|Voo ou Deslocamento muito superior (contra grupo sem Ataques à Distância)|+15%|
+|Invisível ou Furtivo à vontade|+10%|
+|Teletransporte curto sem custo|+5%|
+|Reação extra por Rodada|+5%|
+|Imune a Ataques Corpo a Corpo ou a Ataques à Distância|+25%|
 
-### 5.4 Exemplos
+## 5. Conferindo um Monstro
 
-Todos os monstros abaixo são avaliados contra a régua do NV 5 (CA 22, R 7, H 23, PVs de tabela 500, dano líquido 14,4, Poder 7.190, w 3,05).
+O **Índice de Poder** compara o monstro com a tabela do NV dele:
 
-**A) Brutamontes, o balanceado.** 500 PVs, CA 22, 2 ataques de 18 de dano. DLE = 2 × 0,65 × (18 − 7) = 14,3. Poder = 500 × 14,3 = 7.150, w = 3,04. É NV 5.
+**Índice = (PVs ÷ PVs da Tabela 1) x Fator de Defesa x (dano líquido ÷ N da Tabela 2) x Fator de Extras**
 
-**B) Guardião de Adamantina, poucos PVs e muita defesa.** 250 PVs (metade da tabela), Resistência Física 20, CA 26, o mesmo ataque do Brutamontes. Pergunta do rascunho: ele vale o mesmo NV?
+O dano líquido é o dano que realmente chega, depois da Resistência dos PDJs, em uma Rodada em que o monstro gasta as 3 Ações:
 
-- Resistência: 1 ÷ (1 − 0,6 × 20/23) = 2,09. CA +4: ×1,44. PVe = 250 × 2,09 × 1,44 = 755.
-- Poder = 755 × 14,3 = 10.800, w = 3,73. Isso é NV 6.
-- Ao refazer a conta no NV 6 (H 27, R 9, CA 23) o PVe cai para 585 e o Poder para 6.850, o que dá NV 5. A conta oscila entre 5 e 6, e o resultado é **NV 5 a 6, arredondado para 6**.
+- **Ataque**: 0,65 x (dano - R), para cada Ataque.
+- **Área com Salvaguarda que reduz à metade**: 3,1 x (dano por alvo - R). Se a Salvaguarda nega o efeito, use 2,2.
+- **Dano Contínuo**: cada instância dentro das 4 Rodadas conta (dano - R), sem chance de erro. Dano Contínuo pequeno quase não vale nada contra Resistência.
+- **Habilidades com limite de usos**: conte só as vezes em que elas serão usadas em um Encontro (4 Rodadas).
+- O dano mínimo de uma instância é 1 (Capítulo 1.7).
 
-Ou seja, ele tem metade dos PVs e vale praticamente o mesmo que o Brutamontes. A defesa compensa, mas só enquanto a Resistência for proporcional ao dano por acerto. Se o mesmo monstro fosse lançado contra um grupo de NV 10, a Resistência 20 já valeria menos da metade.
+O mais importante é que **cada instância de dano paga a Resistência separadamente**. Um monstro que bate pouco e muitas vezes vale muito menos do que parece.
 
-**C) Canhão de Vidro.** 250 PVs, CA 22, 1 ataque de 51 de dano (teto do NV 5 é 54). DLE = 0,65 × (51 − 7) = 28,6. Poder = 7.150, NV 5. Mesmo NV com metade dos PVs e o dobro do dano. Esse é o limite recomendado: a razão entre PVs e dano não deve passar de 2 para cima nem para baixo do perfil equilibrado, ou o ritmo do combate muda (cai em uma Rodada, ou arrasta sem ameaça).
+|Índice|O que fazer|
+|---|---|
+|0,8 a 1,25|Está no NV certo.|
+|Abaixo de 0,8|Está fraco. Aumente os PVs ou o dano, ou desça um NV.|
+|Acima de 1,25|Está forte. Reduza os PVs ou o dano, ou suba um NV.|
 
-**D) Enxame de golpes pequenos.** 500 PVs, CA 22, 6 ataques de 9 de dano. A soma bruta é a mesma do Brutamontes (6 × 9 = 54 contra 2 × 18 = 36, o enxame até bate mais), mas cada instância paga R = 7. DLE = 6 × 0,65 × (9 − 7) = 7,8. Poder = 3.900, NV 4. Vale um Nível menos, apesar de parecer mais perigoso no papel.
+Para achar o NV de um monstro que já existe, escolha um NV de partida e calcule o Índice. Se ele passar de 1,25 ou ficar abaixo de 0,8, troque o NV e refaça a conta com a linha do novo NV, porque a régua muda. Para saber quanto pular, cada NV a mais multiplica o Poder por cerca de 1,75 entre os NVs 1 e 5, 1,4 entre os 5 e 10, 1,25 entre os 10 e 15 e 1,2 entre os 15 e 20. Se a conta oscilar entre dois NVs, o monstro vale o meio-termo, e o NV final arredonda para cima.
 
-## 6. Montando Encontros
+## 6. Exemplos
 
-**Ameaça de um Encontro.** Some o w de todos os monstros (Tabela 4, relativo a um grupo de NV 1) e divida pelo w do Nível do grupo. O valor encontrado é o **Valor de Ameaça (W)**. A dificuldade cresce com o quadrado, porque um monstro a mais aumenta o dano e também o tempo para derrotar o conjunto:
+Todos os monstros a seguir são NV 5 (CA 22, BA 17, PVs 500, N 14,4, R 7).
 
-**T = W²**
+**A) Brutamontes, o equilibrado.** PVs 500. Ele ataca 3 vezes por Rodada com uma Maçada de Uma Ação, então o dano por acerto é o da Tabela 2 (14,4). Escrito em Grau, fica Grau 4 + 9 (14,5). O dano líquido é 3 x 0,65 x (14,5 - 7) = 14,6, e o Índice é 14,6 ÷ 14,4 = 1,0. É NV 5.
 
-|Dificuldade|T|Drenagem de recursos|
-|---|---|---|
-|Fácil|0,5|10%|
-|Mediano|1|20%|
-|Difícil|2|40%|
-|Mortal|4|80%|
+**B) Guardião de Adamantina, defesa pesada.** Resistência Física Máxima (18 pontos, x1,92) e CA 26 (+4, x1,44). O Fator de Defesa é 1,92 x 1,44 = 2,76, então os PVs são 500 ÷ 2,76 = 180. Com o mesmo ataque do Brutamontes, é NV 5. Se ele tivesse 250 PVs, o Índice seria 250 ÷ 500 x 2,76 = 1,38, e ele valeria NV 6. A defesa compensa a perda de PVs, mas só enquanto a Resistência for proporcional ao dano dos PDJs: lançado contra um grupo de NV 10, a mesma Resistência 18 já seria só a faixa Leve.
 
-O **orçamento do dia** é T total de 4. Quatro Encontros medianos, ou dois medianos, um difícil e um fácil, e assim por diante. Descansos Curtos devolvem recursos, e o Mestre pode somar mais T ao dia na mesma medida.
+**C) Canhão de Vidro.** PVs 250 (x0,5) e orçamento de dano 28,8 (x2). Com 1 Ataque por Rodada: 28,8 ÷ 0,65 + 7 = 51 de dano por acerto, que cabe no teto de 54. Em Grau, Grau 5 + 45. Mesmo NV com metade dos PVs e o dobro do dano, que é o limite recomendado.
 
-**Tamanho do grupo.** O rascunho assume 4 PDJs. Para k PDJs, o W alvo é k ÷ 4 (3 PDJs: 0,75; 5 PDJs: 1,25).
+**D) Enxame.** PVs 500 e 6 Ataques por Rodada. A fórmula dá 14,4 ÷ (0,65 x 6) + 7 = 10,7 por acerto. Se o Mestre improvisasse 6 Ataques de 9, o dano líquido seria 6 x 0,65 x (9 - 7) = 7,8, o Índice 0,54, e o monstro cairia um NV, apesar de parecer mais perigoso no papel.
 
-**Diferença de Nível.** Cada Nível de diferença vale 1 de BA e 1 de CA, ou 5 pontos percentuais. Se o monstro está ΔNV acima do grupo, multiplique o w dele pela última coluna:
+**E) Controle.** Um monstro NV 5 com Incapacitado por 2 Rodadas em 2 alvos, uma vez por Encontro, tem Fator de Extras 1,14. O orçamento de dano cai de 14,4 para 14,4 ÷ 1,14 = 12,6.
 
-|ΔNV (monstro − grupo)|Chance de o monstro acertar|Chance de ser acertado|Multiplicador de w|
+## 7. Montando Encontros
+
+Cada monstro tem um **Valor de Encontro** em relação ao NV do grupo. Um monstro do mesmo NV do grupo vale 1. Cada NV acima multiplica o valor por cerca de 1,25, e cada NV abaixo divide por 1,25. Isso já considera que um monstro de NV mais alto acerta mais e é acertado menos.
+
+|NV do monstro menos NV do grupo|-6|-5|-4|-3|-2|-1|0|+1|+2|+3|+4|+5|+6|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Valor do monstro|0,25|0,3|0,4|0,5|0,65|0,8|1|1,25|1,5|1,8|2,25|2,75|3,4|
+
+Monstros mais de 6 NVs abaixo do grupo praticamente não ameaçam, e servem de ambientação. Monstros de NV fracionário valem uma fração do valor de um monstro de NV 1 contra aquele grupo, e valem pouco para grupos de NV 4 ou mais:
+
+|NV do grupo|1/8|1/4|1/2|
 |---|---|---|---|
-|-6|35%|95%|0,61|
-|-5|40%|90%|0,67|
-|-4|45%|85%|0,73|
-|-3|50%|80%|0,79|
-|-2|55%|75%|0,86|
-|-1|60%|70%|0,93|
-|+1|70%|60%|1,08|
-|+2|75%|55%|1,17|
-|+3|80%|50%|1,26|
-|+4|85%|45%|1,37|
-|+5|90%|40%|1,50|
-|+6|95%|35%|1,65|
+|1|0,12|0,25|0,5|
+|2|0,08|0,16|0,32|
+|3|0,06|0,11|0,22|
+|5|0,03|0,06|0,12|
+|10|0,01|0,02|0,03|
 
-Exemplo: 4 PDJs de NV 5 contra um monstro de NV 7. O w dele (4,32) dividido pelo w do grupo (3,05) dá 1,42, e o multiplicador de +2 NV (1,23) leva a W = 1,74 e T = 3,0. É um Encontro entre difícil e mortal, e não mediano.
+**Valor do Encontro**: some o valor de todos os monstros. A dificuldade cresce com o quadrado, porque um monstro a mais aumenta o dano e também o tempo para derrotar o conjunto. Para 4 PDJs:
 
-## 6.1. Criaturas Lendárias
+|Dificuldade|Soma dos valores|Drenagem de recursos|Conta como|
+|---|---|---|---|
+|Fácil|0,7|10%|meio Encontro mediano|
+|Mediano|1|20%|1 Encontro mediano|
+|Difícil|1,4|40%|2 Encontros medianos|
+|Mortal|2|80%|4 Encontros medianos|
 
-Uma Criatura Lendária é pensada para ser um único desafio que vale por quatro encontros. A Criatura Lendária pode ser qualquer uma, e recebe as seguintes modificações: PVs dobrados, PMs dobrados, uma Reação a mais por rodada, e um Turno a mais após o Turno de qualquer um dos jogadores, à escolha do Mestre.
+O orçamento do dia é de 4 Encontros medianos, por exemplo 4 Medianos, ou 2 Medianos, 1 Difícil e 1 Fácil. Descansos Curtos devolvem recursos, e o Mestre pode somar mais Encontros ao dia na mesma medida.
 
-## 7. Sistemas consultados
+- **Tamanho do grupo**: para k PDJs, multiplique as somas da tabela por k ÷ 4 (3 PDJs: 0,75; 5 PDJs: 1,25).
+- **Exemplo**: 4 PDJs de NV 5 contra 1 monstro de NV 7 (+2, valor 1,5) é um Encontro um pouco acima do Difícil. Contra 2 monstros de NV 3 (-2, valor 0,65 cada, 1,3 no total), é um Encontro Mediano a Difícil.
+- **Criaturas Lendárias**: valem 2 (Mortal) para um grupo do mesmo NV.
+- **Chefes sozinhos**: um monstro único gasta só 3 Ações e 1 Reação por Rodada contra 4 PDJs. Para não ficar sem ameaça, dê a ele Reações extras, um Turno extra por Rodada ou vários Ataques pequenos (com a fórmula do passo 3, sem exagerar na quantidade de Ataques, por causa do R).
 
-Resumo do que foi aproveitado de outros sistemas. As descrições são de memória e vale conferir nos livros antes de citar.
+## 8. Pontos para Testar
 
-- **D&D 5e**: o Nível de Desafio é a média entre um CR defensivo e um ofensivo, e a Resistência vira PVs efetivos por multiplicador. Aproveitamos os PVs efetivos e o ajuste de CA, mas trocamos a média por um produto. Com a média, um monstro de PVs extremos e dano baixo ficaria em um Nível errado.
-- **Pathfinder 2e**: tabelas de estatísticas por Nível com faixas (extremo, alto, moderado, baixo), orçamento de Encontro por dificuldade para 4 PDJs (40, 60, 80, 120 e 160 XP) e valor por diferença de Nível, de −4 a +4. A ideia da diferença de Nível virou a tabela da seção 6, e o orçamento diário virou o T total de 4.
-- **Lanchester (modelo de atrito)**: em um combate, o dano total sofrido é proporcional ao produto do tempo que o grupo leva para vencer e do dano por Rodada do inimigo. Isso justifica Poder = PVs × dano e T = W².
+- **Níveis baixos**: o modelo gera um PDJ de NV 1 com 9 PVs e um monstro de NV 1 com 210 PVs. Isso vem das premissas do rascunho (Grau 5 e duas Armas já no NV 1). Se for demais, reduza o fator de BD das Armas no começo.
+- **Acertos por Rodada**: a progressão de 1,2 a 1,95 acertos do PDJ é uma estimativa de quando as Habilidades anulam as Penalidades de Ataque.
+- **Custos de controle e efeitos especiais**: são palpites. Vale jogar alguns Encontros e ajustar.
+- **Dano Mágico**: a cobertura de 0,35 do Dano Mágico deve ser revista quando o rascunho definir os valores típicos de Resistência Mágica.
+- **Acima do NV 20**: ainda não coberto. O BP e o LA continuam crescendo (Capítulo 2.1), então dá para estender as tabelas com o mesmo modelo.
 
-## 8. Pontos para testar
+## Apêndice - De Onde Vêm os Números
 
-- **Níveis baixos**: o modelo gera um PDJ de NV 1 com 9 PVs e um monstro de NV 1 com 210 PVs. Isso vem das premissas do rascunho (Grau 5 e duas Armas já no NV 1). Se for demais, reduza o fator 3 de BD no começo.
-- **Acertos por Rodada**: a progressão de 1,2 a 1,95 é uma estimativa de quando as Habilidades anulam as Penalidades de Ataque (requisitos de 5 e 10 em Destreza ou Força).
-- **Pesos de Condições e multiplicadores qualitativos**: são palpites. Valem a pena jogar uns Encontros e ajustar.
-- **Interpretação do rascunho**: li os valores de dano do rascunho (130 em alvo único, 280 em área) como dano esperado por Rodada, antes da Resistência. Por isso as colunas "Bruto" da Tabela 2 batem com eles (127 e 277 no NV 20), e as colunas "Por acerto" acrescentam o ajuste pela chance de acerto.
-- **Dano Mágico**: a Resistência a Dano Mágico não tem o mesmo cálculo que a Física. Quando o rascunho definir os valores típicos, a cobertura de 0,35 pode ser revisada.
-- **Acima do NV 20**: ainda não coberto. O BP e o LA continuam crescendo (Capítulo 2.1), então a curva pode ser estendida com o mesmo modelo.
+Esta parte serve apenas para refazer as tabelas caso uma premissa mude. Ela usa um PDJ típico, cujos valores no NV 20 batem com o rascunho de Balanceamento. Os números são médias suavizadas, sem os degraus dos Níveis em que se ganha 2 PAs.
 
-## Resumo dos valores no NV 20
+- **PAs**: PA = 6 + NV + ⌊NV/5⌋. No NV 20 são 30 PAs, divididos em três partes iguais (Constituição, Atributo da Arma e Atributo da Armadura). Cada Escala avança PA/6 degraus.
+- **Rank médio das Escalas**: r = 1 + 4 x (NV - 1) / 19, de D (1) a S (5).
+- **PVs do PDJ**: 8 + c + (NV - 1) x (4,5 + c), com c = PA/6.
+- **CA do PDJ**: 10 + BP + PA/4 + Armadura + 0,15 x NV, com Armadura = 4 + 3 x (NV - 1)/19.
+- **BA do PDJ**: BP + PA/3 + NV/2.
+- **Dano por acerto do PDJ (H)**: média do Grau + 3 x r x PA/6 + NV. O Grau segue o recomendado de Armas por Nível (5 + NV/4, teto 10), suavizado entre as faixas.
+- **Acertos por Rodada do PDJ**: 1,2 + 0,75 x (NV - 1)/19.
+- **R (Resistência Física típica)**: 2 x r x PA/6.
+- **N (dano líquido do monstro)**: 10% x 4 x PVs do PDJ. É o orçamento da Tabela 2.
+- **PVs do monstro**: 4 Rodadas x 4 PDJs x acertos por Rodada x H.
+- **CA do monstro**: BA do PDJ + 8. **BA do monstro**: CA do PDJ - 8. Assim os dois lados acertam 65% das vezes.
+- **CD**: 8 + BP + (3 + 0,15 x NV), que falha cerca de 55% das vezes contra as Salvaguardas dos PDJs. **Salvaguarda média**: BP + PA/6 - 4.
+- **Poder**: PVs efetivos x dano líquido esperado por Rodada. O Poder de referência de cada NV é PVs da Tabela 1 x N da Tabela 2.
+- **Cobertura das Resistências** (parte do dano dos PDJs que cada tipo atinge, usada na Tabela de fatores da seção 4): todos os tipos 1,00; Dano Físico 0,60; Dano Mágico 0,35; um tipo de Dano Físico 0,25; um Dano Elemental 0,08; Luminoso ou Sombrio 0,05; Ácido, Venenoso, Psíquico ou Sanguíneo 0,03. O fator de uma Resistência é 1 ÷ (1 - cobertura x R/H), e o de uma Fraqueza é 1 ÷ (1 + cobertura x W/H).
+- **Valor de Encontro (interno)**: a Ameaça é w = raiz quadrada de (Poder ÷ 774). O valor da seção 7 é w do monstro ÷ w do grupo x raiz de ((0,65 + 0,05 x Δ) ÷ (0,65 - 0,05 x Δ)), em que Δ é a diferença de NV, em média sobre os NVs 4 a 18. A Ameaça nunca é mostrada ao Mestre nem aos jogadores, e por isso não aparece em nenhuma tabela do Guia dos Monstros.
 
-|Valor|NV 20|
-|---|---|
-|PVs de um PDJ / do grupo|193,5 / 774|
-|Dano líquido do monstro por Rodada ao grupo|77|
-|Dano bruto por Rodada, alvo único / área|127 / 277|
-|Dano por acerto de um PDJ / por Rodada|111,5 / 217|
-|PVs do monstro mediano|3.480|
-|CA / BA do monstro|50 / 42|
-|CD típica / Salvaguarda média|36 / 23|
-|Ameaça (w)|18,65|
+### Tabela de referência do PDJ típico
+
+|NV|PVs|CA|BA|H|Acertos por Rodada|Dano por Rodada|R|
+|---|---|---|---|---|---|---|---|
+|1|9|19|6|11|1,20|13|2|
+|2|15|20|8|13|1,24|17|3|
+|3|20|22|10|16|1,28|21|4|
+|4|30|24|11|19|1,32|25|5|
+|5|35|25|14|23|1,36|31|7|
+|6|45|27|15|27|1,40|37|9|
+|7|50|28|17|31|1,44|44|11|
+|8|60|30|19|35|1,48|51|12|
+|9|70|32|21|39|1,52|59|14|
+|10|80|33|23|45|1,56|70|17|
+|11|90|35|25|50|1,59|80|20|
+|12|100|37|27|55|1,63|91|22|
+|13|110|38|29|61|1,67|102|25|
+|14|120|40|30|66|1,71|114|27|
+|15|130|41|33|74|1,75|130|32|
+|16|140|43|34|80|1,79|144|35|
+|17|150|45|36|87|1,83|159|38|
+|18|170|46|38|94|1,87|175|41|
+|19|180|48|40|101|1,91|193|45|
+|20|190|50|42|112|1,95|217|50|
+
+### Sistemas consultados
+
+As descrições são de memória e vale conferir nos livros antes de citar.
+
+- **D&D 5e**: o Nível de Desafio é a média entre um CR defensivo e um ofensivo, e a Resistência vira PVs efetivos por multiplicador. Aproveitamos os PVs efetivos e o ajuste de CA, mas trocamos a média por um produto, porque com a média um monstro de PVs extremos e dano baixo ficaria em um Nível errado.
+- **Pathfinder 2e**: orçamento de Encontro por dificuldade para 4 PDJs e valor por diferença de Nível, de -4 a +4. A ideia virou a tabela da seção 7.
+- **Lanchester (modelo de atrito)**: o dano total sofrido em um combate é proporcional ao produto do tempo que o grupo leva para vencer e do dano por Rodada do inimigo. Isso justifica Poder = PVs x dano e a soma ao quadrado da seção 7.
