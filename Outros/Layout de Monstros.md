@@ -113,6 +113,27 @@ As Habilidades do monstro usam o mesmo layout das Habilidades dos PDJs (Layout d
 
 Condições aplicadas a PDJs, voo, Invisibilidade, teletransporte, Reações extras e Imunidades a Ataques têm um preço em porcentagem (seção 4 do Balanceamento de Monstros). O Mestre limita o total de controle a +50% e o de efeitos especiais a +30%.
 
+## Espólios
+
+Os Espólios são o que o monstro deixa ao ser derrotado. A seção "#### Espólios" é omitida se o monstro não deixa nada, como um Zumbi, que não carrega nada de valor. Ela é dividida em dois itens: Materiais e Tesouros. Um dos dois pode ser omitido se o monstro não deixar aquele tipo. Os Espólios não entram na conferência de balanceamento.
+
+|Campo|Preenchimento|
+|---|---|
+|Materiais|Itens usados para criar outros itens. Podem ser **ingredientes**, que servem para preparar refeições (Capítulo 7), ou **materiais de confecção**, como Pedras de Aprimoramento e outros itens relevantes para criar equipamentos e itens consumíveis. Cada material é listado pelo nome, com a quantidade quando houver mais de um.|
+|Tesouros|Tudo o que não é um material: equipamentos, ouro, joias, itens consumíveis e o que mais fizer sentido para o monstro. Equipamentos listam o item do Capítulo 4, e moedas listam o valor. Um monstro que usa uma Arma ou Armadura na ficha costuma deixar aquele equipamento como Tesouro.|
+
+Quando um item não cai sempre, a condição é escrita ao lado do nome, como em "Arco Curto (se o Disparo Certeiro não foi usado)". Sem condição, o item sempre cai. O Mestre pode alterar os Espólios livremente.
+
+## Variantes
+
+Um monstro pode ter Variantes: versões diferentes do mesmo monstro, como um Esqueleto que usa espada e escudo em vez de arco. Elas ficam na seção "#### Variantes" da ficha do monstro base, cada uma com um título "##### Nome da Variante", e não aparecem na tabela-índice nem têm ficha própria.
+
+- Uma Variante só escreve o que muda. O resto é herdado do monstro base, incluindo o NV, o Papel e as Habilidades que não forem substituídas.
+- O campo **Mudanças** lista os campos da ficha que mudam, na mesma notação (CA, PVs, BA, Deslocamento, Resistências e outros).
+- Os efeitos novos ou alterados são listados como na seção "#### Habilidades". Um efeito que troca outro termina a descrição com "Substitui" e o nome do efeito base.
+- O campo **Espólios**, quando existir, substitui os Espólios do monstro base. Se for omitido, a Variante deixa os mesmos.
+- Cada Variante passa pela conferência de balanceamento como se fosse um monstro completo, e o Índice de Poder dela deve ficar entre 0,8 e 1,25. Se o NV mudar, ela deixa de ser uma Variante e passa a ser outro monstro.
+
 ## Criaturas Lendárias
 
 Ser Lendário não é uma característica da ficha, e sim uma regra geral: qualquer monstro pode ser uma Criatura Lendária, bastando que o Mestre queira. A ficha do monstro continua sendo a mesma, e o Mestre aplica o seguinte na hora do Encontro. Uma Criatura Lendária vale por quatro Encontros.
@@ -187,5 +208,6 @@ Antes de dar um monstro por terminado, confira:
 - Nenhuma Resistência passa da faixa Máxima da Tabela 3.
 - Controle soma no máximo +50% e efeitos especiais, no máximo +30%.
 - Os custos de Mana de um Encontro não passam dos PMs da ficha.
-- Os campos que o monstro não utiliza foram omitidos, e os valores estão escritos já somados (CA, BA, CD, PVs e PMs).
+- Cada Variante tem Índice de Poder entre 0,8 e 1,25, calculado como um monstro completo, e mantém o mesmo NV do monstro base.
+- Os campos que o monstro não utiliza foram omitidos (incluindo "#### Espólios" e "#### Variantes", quando não houver), e os valores estão escritos já somados (CA, BA, CD, PVs e PMs).
 - O monstro está no arquivo "Nível N" do NV da ficha (o NV fracionário vai para o "Nível 0"), e a tabela-índice do arquivo está atualizada, em ordem alfabética, sem nenhuma pontuação interna.

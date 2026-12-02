@@ -1,14 +1,55 @@
-| Monstro | Nível | Tamanho | Tipo       | Papel   |
-| ------- | ----- | ------- | ---------- | ------- |
-| Zumbi   | 1/2   | Médio   | Morto-Vivo | Muralha |
+|Monstro|Nível|Tamanho|Tipo|Papel|
+|---|---|---|---|---|
+|Esqueleto|1/4|Médio|Morto-Vivo|Canhão de Vidro|
+|Zumbi|1/2|Médio|Morto-Vivo|Equilibrado|
+
+### Esqueleto
+
+Ossos secos mantidos de pé por uma vontade que já não é deles. Frágil, mas dispara com precisão assustadora.
+
+**Nível**: 1/4 | **Tamanho**: Médio | **Tipo**: Morto-Vivo | **Papel**: Canhão de Vidro
+
+**CA**: 14 | **PVs**: 30 | **PMs**: - | **BA**: 11 | **Deslocamento**: 9 metros | **Iniciativa**: +2
+
+|Atributo|Constituição|Sabedoria|Força|Destreza|Arcano|Vínculo|Carisma|
+|---|---|---|---|---|---|---|---|
+|Valor|0|-2|2|4|-4|-2|-4|
+|Modificador|0|-1|+1|+2|-2|-1|-2|
+|Salvaguarda|+0|+0|+0|+0|+0|+0|+0|
+
+**Sentidos**: Visão no Escuro 18 metros | **Idiomas**: -
+
+**Resistências**: 4 de Resistência a Dano Venenoso | **Fraquezas**: 4 de Fraqueza a Dano Luminoso, 4 de Fraqueza a Dano de Impacto
+
+#### Habilidades
+
+- **Disparo Certeiro** (Ativa | Custo de Ações: Três Ações | Alcance: 18 metros | Alvo: uma criatura): você realiza um Ataque Físico à Distância. Se acertar, o alvo recebe Grau 2 + 1 de Dano Perfurante.
+
+#### Espólios
+
+- **Tesouros**: Arco Curto.
+
+#### Variantes
+
+##### Esqueleto Espadachim
+
+Um esqueleto armado com espada e escudo, que parte para cima em vez de atirar de longe.
+
+**Mudanças**: **CA**: 15
+
+- **Golpe de Espada** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 2 + 1 de Dano Cortante. Substitui "Disparo Certeiro".
+
+**Espólios**:
+
+- **Tesouros**: Espada Curta e Broquel.
 
 ### Zumbi
 
 Um cadáver que se recusa a cair. Lento e desengonçado, mas difícil de derrubar de vez.
 
-**Nível**: 1/2 | **Tamanho**: Médio | **Tipo**: Morto-Vivo | **Papel**: Muralha
+**Nível**: 1/2 | **Tamanho**: Médio | **Tipo**: Morto-Vivo | **Papel**: Equilibrado
 
-**CA**: 14 | **PVs**: 210 | **PMs**: - | **BA**: 11 | **Deslocamento**: 6 metros | **Iniciativa**: -1
+**CA**: 14 | **PVs**: 100 | **PMs**: - | **BA**: 11 | **Deslocamento**: 6 metros | **Iniciativa**: -1
 
 |Atributo|Constituição|Sabedoria|Força|Destreza|Arcano|Vínculo|Carisma|
 |---|---|---|---|---|---|---|---|
@@ -18,8 +59,8 @@ Um cadáver que se recusa a cair. Lento e desengonçado, mas difícil de derruba
 
 **Idiomas**: -
 
-**Resistências**: 4 de Resistência a Dano Venenoso, 2 de Resistência a Dano Perfurante | **Fraquezas**: 2 de Fraqueza a Dano Ígneo, 2 de Fraqueza a Dano Luminoso
+**Resistências**: 4 de Resistência a Dano Perfurante, 4 de Resistência a Dano Venenoso | **Fraquezas**: 4 de Fraqueza a Dano Luminoso, 4 de Fraqueza a Dano Ígneo
 
 #### Habilidades
 
-- **Pancada Lenta** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 1 + 1 de Dano de Impacto.
+- **Pancada Lenta** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 2 + 1 de Dano de Impacto.
