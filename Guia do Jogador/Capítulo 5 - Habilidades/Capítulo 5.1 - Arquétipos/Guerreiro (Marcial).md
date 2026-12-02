@@ -28,7 +28,7 @@ O Arquétipo do Guerreiro Marcial contém Habilidades relacionadas ao combate f�
 | Risco e Recompensa  | 2            | -                                    | -                                          | -                 |
 | Rajada de Estocadas | 2            | 3 de Força ou de Destreza            | -                                          | -                 |
 | Sangrar             | 2            | 7 de Destreza                        | -                                          | -                 |
-| Estilo de Luta      | 2            | 3 de Força e 3 de Destreza           | -                                          | -                 |
+| Estilo de Luta      | 2            | 3 de Força ou 3 de Destreza          | -                                          | -                 |
 | Golpe Triplo        | 2            | -                                    | "Golpe Duplo" de Custo 2                   | -                 |
 | Flanco Tático       | 3            | 5 de Força ou de Destreza            | -                                          | -                 |
 | Show do Imperador   | 3            | -                                    | -                                          | -                 |
@@ -196,7 +196,7 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 ### Estilo de Luta
 
-**Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Força e 3 de Destreza
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Força ou 3 de Destreza
 
 Escolha um dos seguintes estilos de luta. Essa escolha é permanente.
 

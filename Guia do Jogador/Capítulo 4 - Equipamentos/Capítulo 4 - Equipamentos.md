@@ -6,7 +6,7 @@ O valor que mede o quanto você pode carregar é chamado de Capacidade de Carga.
 
 A Capacidade de Carga é dada por:
 
-**Capacidade de Carga = 10 + Força × NV**
+**Capacidade de Carga = 20 + Força × NV**
 
 Onde Força é o seu valor de Força e NV é o seu Nível atual. Um valor de Força negativo é contado como 0. O cálculo sempre usa o valor e o Nível que você possui no momento.
 
@@ -34,12 +34,12 @@ Os bônus concedidos pelas Escalas são diferentes para Armaduras e Armas e est�
 
 Moedas ditam a economia do jogo e servem como tesouro básico. Preços variam por local e raridade do item. Há quatro tipos de moedas, sendo a principal PO (Peças de Ouro). As demais são múltiplos ou frações de PO, conforme mostra a tabela a seguir. Cada linha da tabela mostra quanto vale uma moeda daquele tipo em moedas de cada coluna. Por exemplo, 1 PO vale 100 PC.
 
-|Moeda|PC|PP|PO|PL|
-|---|---|---|---|---|
-|Peças de Cobre (PC)|1|1/10|1/100|1/1000|
-|Peças de Prata (PP)|10|1|1/10|1/100|
-|Peças de Ouro (PO)|100|10|1|1/10|
-|Peças de Platina (PL)|1000|100|10|1|
+| Moeda                 | PC   | PP   | PO    | PL     |
+| --------------------- | ---- | ---- | ----- | ------ |
+| Peças de Cobre (PC)   | 1    | 1/10 | 1/100 | 1/1000 |
+| Peças de Prata (PP)   | 10   | 1    | 1/10  | 1/100  |
+| Peças de Ouro (PO)    | 100  | 10   | 1     | 1/10   |
+| Peças de Platina (PL) | 1000 | 100  | 10    | 1      |
 
 Como regra geral, 100 moedas de qualquer tipo pesam 1 unidade de Peso. Seu Mestre pode optar por não contabilizar as moedas para o cálculo da Capacidade de Carga, ou considerar um número alto, como 1000 moedas no total, como sendo o máximo que um aventureiro pode carregar ao mesmo tempo.
 

@@ -6,16 +6,16 @@ Cada Atributo tem um valor que pode variar de -10 até 20. Normalmente, valores 
 
 Por padrão, o valor máximo que um Atributo pode assumir vai depender também do seu Nível, sendo 10 o teto superior. Esse valor máximo sobe conforme você avança de Nível e é chamado de Limite de Atributo (LA). A tabela a seguir mostra qual o valor do seu Limite de Atributo em um determinado Nível:
 
-|Nível|Limite de Atributo|
-|---|---|
-|1|3|
-|2-3|4|
-|4-5|5|
-|6-7|6|
-|8-9|7|
-|10-11|8|
-|12-13|9|
-|14+|10|
+| Nível | Limite de Atributo |
+| ----- | ------------------ |
+| 1     | 3                  |
+| 2-3   | 4                  |
+| 4-5   | 5                  |
+| 6-7   | 6                  |
+| 8-9   | 7                  |
+| 10-11 | 8                  |
+| 12-13 | 9                  |
+| 14+   | 10                 |
 
 Caso prefira uma fórmula, o LA é dado pelo seu Nível dividido por 2, acrescido de 3, com um teto de 10.
 

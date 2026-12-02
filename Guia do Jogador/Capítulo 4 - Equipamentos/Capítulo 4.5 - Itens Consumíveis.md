@@ -6,17 +6,17 @@ Caso queira construir seu personagem em volta desses itens, confira o Arquétipo
 
 Resinas são itens que podem ser aplicados em alguns equipamentos, concedendo uma característica adicional a eles. Todas as Resinas têm duração de 3 Rodadas e necessitam de uma Ação Bônus para serem aplicadas.
 
-|Nome|Itens Aplicáveis|Funcionalidade|Preço|
-|---|---|---|---|
-|Resina de Pinho Ardente|Armas|Adiciona Grau 6 de Dano Ígneo|5 PO|
-|Resina de Pinho Congelante|Armas|Adiciona Grau 6 de Dano Gélido|5 PO|
-|Resina de Pinho Elétrico|Armas|Adiciona Grau 6 de Dano Elétrico|5 PO|
-|Resina de Pinho Radiante|Armas|Adiciona Grau 6 de Dano Luminoso|5 PO|
-|Resina de Pinho Sombrio|Armas|Adiciona Grau 6 de Dano Sombrio|5 PO|
-|Resina de Pinho de Sangue|Armas|Adiciona Grau 6 de Dano Sanguíneo|5 PO|
-|Resina de Pinho Puro|Armas|Adiciona Grau 6 ao Dano Físico de uma Arma. Caso a Arma já cause algum tipo de Dano Físico, o dano adicional é do mesmo tipo da Arma. Caso não, você escolhe o tipo de Dano Físico adicional.|5 PO|
-|Resina de Escudo|Escudos|Aumenta a CA em 1|17 PO|
-|Resina Venenosa|Armas|Adiciona Grau 2 de Dano Venenoso Contínuo|18 PO|
+| Nome                       | Itens Aplicáveis | Funcionalidade                                                                                                                                                                                | Preço |
+| -------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
+| Resina de Pinho Ardente    | Armas            | Adiciona Grau 6 de Dano Ígneo                                                                                                                                                                 | 5 PO  |
+| Resina de Pinho Congelante | Armas            | Adiciona Grau 6 de Dano Gélido                                                                                                                                                                | 5 PO  |
+| Resina de Pinho Elétrico   | Armas            | Adiciona Grau 6 de Dano Elétrico                                                                                                                                                              | 5 PO  |
+| Resina de Pinho Radiante   | Armas            | Adiciona Grau 6 de Dano Luminoso                                                                                                                                                              | 5 PO  |
+| Resina de Pinho Sombrio    | Armas            | Adiciona Grau 6 de Dano Sombrio                                                                                                                                                               | 5 PO  |
+| Resina de Pinho de Sangue  | Armas            | Adiciona Grau 6 de Dano Sanguíneo                                                                                                                                                             | 5 PO  |
+| Resina de Pinho Puro       | Armas            | Adiciona Grau 6 ao Dano Físico de uma Arma. Caso a Arma já cause algum tipo de Dano Físico, o dano adicional é do mesmo tipo da Arma. Caso não, você escolhe o tipo de Dano Físico adicional. | 5 PO  |
+| Resina de Escudo           | Escudos          | Aumenta a CA em 1                                                                                                                                                                             | 17 PO |
+| Resina Venenosa            | Armas            | Adiciona Grau 2 de Dano Venenoso Contínuo                                                                                                                                                     | 18 PO |
 
 ## Itens Arremessáveis
 
