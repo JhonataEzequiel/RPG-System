@@ -53,7 +53,7 @@ O Arquétipo do Guerreiro Tanque contém Habilidades relacionadas à proteção 
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Constituição
 
-- **Motor em Chamas** (Passiva | Duração: 2 Rodadas): sempre que sofrer Dano Ígneo, você ignora quaisquer efeitos que diminuam o seu Deslocamento, com exceção de Terreno Difícil.
+- **Motor em Chamas** (Passiva | Duração: 2 Rodadas): sempre que sofrer Dano Ígneo, você diminui a eficácia de efeitos que diminuam o seu Deslocamento, com exceção de Terreno Difícil. Você recebe 6 metros a menos de penalidade. Por exemplo, se sofrer uma penalidade de 9 metros no seu Deslocamento, você sofrerá apenas uma de 3 metros agora.
 
 ### Motor Aprimorado
 
