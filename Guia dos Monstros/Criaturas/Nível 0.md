@@ -1,7 +1,32 @@
 |Monstro|Nível|Tamanho|Tipo|Papel|
 |---|---|---|---|---|
+|Goblin|1/8|Pequeno|Humanoide|Canhão de Vidro|
 |Esqueleto|1/4|Médio|Morto-Vivo|Canhão de Vidro|
 |Zumbi|1/2|Médio|Morto-Vivo|Equilibrado|
+
+### Goblin
+
+Um humanoide pequenino de pele verde e dentes tortos, que ataca em bando e foge quando a luta vira.
+
+**Nível**: 1/8 | **Tamanho**: Pequeno | **Tipo**: Humanoide | **Papel**: Canhão de Vidro
+
+**CA**: 14 | **PVs**: 15 | **PMs**: - | **BA**: 11 | **Deslocamento**: 9 metros | **Iniciativa**: +2
+
+|Atributo|Constituição|Sabedoria|Força|Destreza|Arcano|Vínculo|Carisma|
+|---|---|---|---|---|---|---|---|
+|Valor|0|-2|-4|4|-4|-2|-4|
+|Modificador|0|-1|-2|+2|-2|-1|-2|
+|Salvaguarda|+2|+1|0|+4|0|+1|0|
+
+**Perícias**: Furtividade +4 | **Sentidos**: Visão no Escuro 18 metros | **Idiomas**: Comum, Orquídeo
+
+#### Habilidades
+
+- **Adagada** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 2 + 0 de Dano Cortante.
+
+#### Espólios
+
+- **Tesouros**: Adaga.
 
 ### Esqueleto
 
@@ -15,7 +40,7 @@ Ossos secos mantidos de pé por uma vontade que já não é deles. Frágil, mas 
 |---|---|---|---|---|---|---|---|
 |Valor|0|-2|2|4|-4|-2|-4|
 |Modificador|0|-1|+1|+2|-2|-1|-2|
-|Salvaguarda|+0|+0|+0|+0|+0|+0|+0|
+|Salvaguarda|+2|+1|+3|+4|0|+1|0|
 
 **Sentidos**: Visão no Escuro 18 metros | **Idiomas**: -
 
@@ -55,7 +80,7 @@ Um cadáver que se recusa a cair. Lento e desengonçado, mas difícil de derruba
 |---|---|---|---|---|---|---|---|
 |Valor|4|-4|4|-2|-4|-2|-4|
 |Modificador|+2|-2|+2|-1|-2|-1|-2|
-|Salvaguarda|+0|+0|+0|+0|+0|+0|+0|
+|Salvaguarda|+4|0|+4|+1|0|+1|0|
 
 **Idiomas**: -
 

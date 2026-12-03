@@ -20,37 +20,39 @@ Um monstro de NV 1 vale 4 PDJs de NV 1. Os Níveis fracionários são frações 
 |1/2|dois PDJs de NV 1|
 |1|quatro PDJs de NV 1 (um Encontro mediano)|
 
-Nos Níveis fracionários, os PVs, os PMs e o dano líquido são multiplicados pela fração (as Tabelas 1 e 2 já trazem isso). A CA, o BA, a CD e as Salvaguardas são as do NV 1. O Mestre pode baixar a CA de criaturas frágeis em até 3 pontos, e o ajuste entra na conta do Fator de Defesa (seção 4).
+Nos Níveis fracionários, os PVs, os PMs e o dano líquido são multiplicados pela fração (as Tabelas 1 e 2 já trazem isso). A CA, o BA e a CD são as do NV 1, e o BP das Salvaguardas é 2 (Nível 0 + 2). O Mestre pode baixar a CA de criaturas frágeis em até 3 pontos, e o ajuste entra na conta do Fator de Defesa (seção 4).
 
 ### Tabela 1 - Estatísticas base
 
 Copie a linha do NV escolhido. Todos os valores são para um monstro sem Resistências, contra 4 PDJs típicos do mesmo NV.
 
-|NV|BP|CA|BA|PVs|PMs|CD|Salvaguarda média|
+As Salvaguardas do monstro seguem a regra dos PDJs (Capítulo 1.5): **Modificador do Atributo + BP**. O BP delas é o Nível + 2, ou seja, o da coluna BP, e 2 nos NVs fracionários. A coluna Mod. médio é a média dos sete Modificadores esperada para o NV, e serve de régua para o Fator de Defesa (seção 4).
+
+|NV|BP|CA|BA|PVs|PMs|CD|Mod. médio|
 |---|---|---|---|---|---|---|---|
-|1/8|3|14|11|25|2|14|0|
-|1/4|3|14|11|55|3|14|0|
-|1/2|3|14|11|110|5|14|0|
-|1|3|14|11|210|9|14|0|
-|2|4|16|12|260|15|15|1|
-|3|5|18|14|330|20|16|3|
-|4|6|19|16|400|30|18|4|
-|5|7|22|17|500|35|19|5|
-|6|8|23|19|590|45|20|6|
-|7|9|25|20|700|50|21|7|
-|8|10|27|22|820|60|22|9|
-|9|11|29|24|950|70|23|10|
-|10|12|31|25|1.130|80|25|11|
-|11|13|33|27|1.280|90|26|12|
-|12|14|35|29|1.450|100|27|13|
-|13|15|37|30|1.630|110|28|15|
-|14|16|38|32|1.820|120|29|16|
-|15|17|41|33|2.080|130|30|17|
-|16|18|42|35|2.300|140|31|18|
-|17|19|44|37|2.540|150|33|19|
-|18|20|46|38|2.800|170|34|21|
-|19|21|48|40|3.090|180|35|22|
-|20|22|50|42|3.480|190|36|23|
+|1/8|3|14|11|25|2|14|-2|
+|1/4|3|14|11|55|3|14|-2|
+|1/2|3|14|11|110|5|14|-2|
+|1|3|14|11|210|9|14|-3|
+|2|4|16|12|260|15|15|-3|
+|3|5|18|14|330|20|16|-2|
+|4|6|19|16|400|30|18|-2|
+|5|7|22|17|500|35|19|-2|
+|6|8|23|19|590|45|20|-2|
+|7|9|25|20|700|50|21|-2|
+|8|10|27|22|820|60|22|-1|
+|9|11|29|24|950|70|23|-1|
+|10|12|31|25|1.130|80|25|-1|
+|11|13|33|27|1.280|90|26|-1|
+|12|14|35|29|1.450|100|27|-1|
+|13|15|37|30|1.630|110|28|0|
+|14|16|38|32|1.820|120|29|0|
+|15|17|41|33|2.080|130|30|0|
+|16|18|42|35|2.300|140|31|0|
+|17|19|44|37|2.540|150|33|0|
+|18|20|46|38|2.800|170|34|+1|
+|19|21|48|40|3.090|180|35|+1|
+|20|22|50|42|3.480|190|36|+1|
 
 ### Tabela 2 - Dano
 
@@ -120,7 +122,7 @@ Resistências na faixa Máxima já são o limite: acima disso, o monstro trava o
 
 ## 3. Passo a Passo
 
-1. **NV e Papel**: escolha o NV e um Papel (tabela a seguir). Copie a linha da Tabela 1 (CA, BA, PVs, PMs, CD, Salvaguardas).
+1. **NV e Papel**: escolha o NV e um Papel (tabela a seguir). Copie a linha da Tabela 1 (CA, BA, PVs, PMs, CD e Mod. médio).
     
 2. **PVs**: multiplique os PVs da Tabela 1 pelo fator de PVs do Papel.
     
@@ -130,7 +132,7 @@ Resistências na faixa Máxima já são o limite: acima disso, o monstro trava o
     
     Para um dano em área com Salvaguarda que reduz à metade, o dano por alvo é **orçamento ÷ 3,1 + R**. Se a Salvaguarda nega o efeito, use ÷ 2,2.
     
-4. **Defesas e extras**: se o monstro tiver CA diferente da tabela, Resistências, Fraquezas, controle ou efeitos especiais, olhe a seção 4. Defesas reduzem os PVs, e controle e efeitos reduzem o dano. Ou seja, divida os PVs pelo Fator de Defesa e o orçamento de dano pelo Fator de Extras, e só depois refaça a fórmula do passo 3.
+4. **Defesas e extras**: se o monstro tiver CA diferente da tabela, Atributos que deixem a média dos Modificadores fora do Mod. médio, Resistências, Fraquezas, controle ou efeitos especiais, olhe a seção 4. Defesas reduzem os PVs, e controle e efeitos reduzem o dano. Ou seja, divida os PVs pelo Fator de Defesa e o orçamento de dano pelo Fator de Extras, e só depois refaça a fórmula do passo 3.
     
 5. **Conferência**: calcule o Índice de Poder (seção 5). Ele deve ficar entre 0,8 e 1,25.
     
@@ -158,7 +160,7 @@ Regras de apoio:
 
 ## 4. Preço dos Extras
 
-Cada extra multiplica o Poder do monstro por um fator. **Fator de Defesa** é o produto dos fatores de CA, Resistência, Fraqueza e outros PVs. **Fator de Extras** é 1 mais a soma das porcentagens de controle e de efeitos especiais.
+Cada extra multiplica o Poder do monstro por um fator. **Fator de Defesa** é o produto dos fatores de CA, Salvaguardas, Resistência, Fraqueza e outros PVs. **Fator de Extras** é 1 mais a soma das porcentagens de controle e de efeitos especiais.
 
 ### CA fora da tabela
 
@@ -188,7 +190,7 @@ Escolha a faixa na Tabela 3 e leia o fator. Resistências de tipos diferentes se
 - **Um tipo específico de Dano Mágico**: Resistência, Fraqueza ou Imunidade a um único tipo Elemental, Luminoso, Sombrio, Ácido, Venenoso, Psíquico ou Sanguíneo vale no máximo x1,08, então pode ser ignorada na conta (mas vale na ambientação). Se o grupo for todo de fogo, por exemplo, trate Dano Ígneo como Dano Mágico.
 - **Regeneração**: some 3 vezes o valor por Rodada aos PVs. Cura única e PVs Temporários: some o valor curado aos PVs.
 - **Imune a todas as Condições Negativas**: x1,1.
-- **Salvaguardas acima ou abaixo da média**: cerca de 1% por ponto em todas as Salvaguardas.
+- **Salvaguardas acima ou abaixo da média**: some os sete Modificadores do monstro, divida por 7 e compare com o Mod. médio da Tabela 1. Cada ponto de diferença (arredondado) vale cerca de 1% dos PVs, ou seja, o fator é 1 + 0,01 x diferença. Por exemplo, um monstro de NV 5 (Mod. médio -2) com média de Modificadores +0,14 está 2 pontos acima, e o fator é 1,02.
 
 ### Controle
 
@@ -244,9 +246,9 @@ Para achar o NV de um monstro que já existe, escolha um NV de partida e calcule
 
 ## 6. Exemplos
 
-Todos os monstros a seguir são NV 5 (CA 22, BA 17, PVs 500, N 14,4, R 7).
+Todos os monstros a seguir são NV 5 (CA 22, BA 17, PVs 500, N 14,4, R 7, BP 7). Os exemplos B a E têm a média dos Modificadores igual ao Mod. médio, então as Salvaguardas não mudam o Fator de Defesa deles.
 
-**A) Brutamontes, o equilibrado.** PVs 500. Ele ataca 3 vezes por Rodada com uma Maçada de Uma Ação, então o dano por acerto é o da Tabela 2 (14,4). Escrito em Grau, fica Grau 4 + 9 (14,5). O dano líquido é 3 x 0,65 x (14,5 - 7) = 14,6, e o Índice é 14,6 ÷ 14,4 = 1,0. É NV 5.
+**A) Brutamontes, o equilibrado.** PVs 500. Ele ataca 3 vezes por Rodada com uma Maçada de Uma Ação, então o dano por acerto é o da Tabela 2 (14,4). Escrito em Grau, fica Grau 4 + 9 (14,5). O dano líquido é 3 x 0,65 x (14,5 - 7) = 14,6. Os Modificadores dele (+2, -1, +3, 0, -2, 0, -1) dão as Salvaguardas +9, +6, +10, +7, +5, +7 e +6 (Modificador + BP 7). A média dos Modificadores é +0,14, 2 pontos acima do Mod. médio do NV 5 (-2), então o fator das Salvaguardas é 1,02. O Índice é (500 ÷ 500) x 1,02 x (14,6 ÷ 14,4) = 1,03. É NV 5.
 
 **B) Guardião de Adamantina, defesa pesada.** Resistência Física Máxima (18 pontos, x1,92) e CA 26 (+4, x1,44). O Fator de Defesa é 1,92 x 1,44 = 2,76, então os PVs são 500 ÷ 2,76 = 180. Com o mesmo ataque do Brutamontes, é NV 5. Se ele tivesse 250 PVs, o Índice seria 250 ÷ 500 x 2,76 = 1,38, e ele valeria NV 6. A defesa compensa a perda de PVs, mas só enquanto a Resistência for proporcional ao dano dos PDJs: lançado contra um grupo de NV 10, a mesma Resistência 18 já seria só a faixa Leve.
 
@@ -313,7 +315,7 @@ Esta parte serve apenas para refazer as tabelas caso uma premissa mude. Ela usa 
 - **N (dano líquido do monstro)**: 10% x 4 x PVs do PDJ. É o orçamento da Tabela 2.
 - **PVs do monstro**: 4 Rodadas x 4 PDJs x acertos por Rodada x H.
 - **CA do monstro**: BA do PDJ + 8. **BA do monstro**: CA do PDJ - 8. Assim os dois lados acertam 65% das vezes.
-- **CD**: 8 + BP + (3 + 0,15 x NV), que falha cerca de 55% das vezes contra as Salvaguardas dos PDJs. **Salvaguarda média**: BP + PA/6 - 4.
+- **CD**: 8 + BP + (3 + 0,15 x NV), que falha cerca de 55% das vezes contra as Salvaguardas dos PDJs. **Salvaguarda média dos PDJs**: BP + PA/6 - 4, arredondada. O **Mod. médio** da Tabela 1 é essa Salvaguarda menos o BP das Salvaguardas (Nível + 2, ou 2 nos NVs fracionários).
 - **Poder**: PVs efetivos x dano líquido esperado por Rodada. O Poder de referência de cada NV é PVs da Tabela 1 x N da Tabela 2.
 - **Cobertura das Resistências** (parte do dano dos PDJs que cada tipo atinge, usada na Tabela de fatores da seção 4): todos os tipos 1,00; Dano Físico 0,60; Dano Mágico 0,35; um tipo de Dano Físico 0,25; um Dano Elemental 0,08; Luminoso ou Sombrio 0,05; Ácido, Venenoso, Psíquico ou Sanguíneo 0,03. O fator de uma Resistência é 1 ÷ (1 - cobertura x R/H), e o de uma Fraqueza é 1 ÷ (1 + cobertura x W/H).
 - **Valor de Encontro (interno)**: a Ameaça é w = raiz quadrada de (Poder ÷ 774). O valor da seção 7 é w do monstro ÷ w do grupo x raiz de ((0,65 + 0,05 x Δ) ÷ (0,65 - 0,05 x Δ)), em que Δ é a diferença de NV, em média sobre os NVs 4 a 18. A Ameaça nunca é mostrada ao Mestre nem aos jogadores, e por isso não aparece em nenhuma tabela do Guia dos Monstros.

@@ -3,13 +3,13 @@ Este documento define como todo monstro é escrito e serve como ponto de partida
 ## Por Onde Começar
 
 1. **Ideia, NV e Papel**: decida o que o monstro é, escolha um NV (1/8, 1/4, 1/2 ou de 1 a 20) e um Papel (Equilibrado, Canhão de Vidro, Muralha, Enxame, Controlador ou Conjurador). Um monstro de NV X é um desafio mediano para 4 PDJs de NV X e leva 4 Rodadas para cair.
-2. **Estatísticas base e PVs**: copie da Tabela 1 do Balanceamento de Monstros a CA, o BA, a CD, as Salvaguardas e os PMs. Os PVs são os da tabela multiplicados pelo fator de PVs do Papel.
+2. **Estatísticas base e PVs**: copie da Tabela 1 do Balanceamento de Monstros a CA, o BA, a CD e os PMs. Os PVs são os da tabela multiplicados pelo fator de PVs do Papel. Escolha os Atributos e some o BP a cada Modificador para obter as Salvaguardas (veja "Atributos e Salvaguardas"), mirando a média dos Modificadores no Mod. médio da tabela.
 3. **Dano**: pegue o dano líquido (N) da Tabela 2, multiplique pelo fator de dano do Papel e use a fórmula do Balanceamento para achar o dano por acerto de cada Ataque e de cada Habilidade de área.
-4. **Defesas e extras**: acrescente CA diferente da tabela, Resistências, Fraquezas, Imunidades, Condições e efeitos especiais. Cada um tem um preço (seção 4 do Balanceamento de Monstros): defesas reduzem os PVs, e controle e efeitos reduzem o dano.
+4. **Defesas e extras**: acrescente CA diferente da tabela, Salvaguardas fora da média, Resistências, Fraquezas, Imunidades, Condições e efeitos especiais. Cada um tem um preço (seção 4 do Balanceamento de Monstros): defesas reduzem os PVs, e controle e efeitos reduzem o dano.
 5. **Conferência**: calcule o Índice de Poder (seção 5 do Balanceamento de Monstros). Ele deve ficar entre 0,8 e 1,25. Se não ficar, ajuste o monstro ou troque o NV e refaça a conta.
 6. **Ficha**: escreva a ficha no layout deste documento. O dano é escrito como Grau + BD: escolha o Grau (o recomendado de Armas por Nível é 5 + NV/4, com teto 10) e calcule o BD como o dano desejado menos a média do Grau (Capítulo 1.5). Arredonde os PVs para o múltiplo de 5 mais próximo.
 
-Os monstros de NV fracionário seguem os mesmos passos, com as estatísticas de NV 1 reduzidas pela fração (as tabelas já trazem os valores).
+Os monstros de NV fracionário seguem os mesmos passos, com as estatísticas de NV 1 reduzidas pela fração (as tabelas já trazem os valores). O BP das Salvaguardas deles é 2.
 
 ## Layout
 
@@ -26,7 +26,7 @@ Parágrafo curto de ambientação, opcional.
 | ------------ | ------------ | --------- | ----- | -------- | ------ | ------- | ------- |
 | Valor        | 0            | 0         | 0     | 0        | 0      | 0       | 0       |
 | Modificador  | +0           | +0        | +0    | +0       | +0     | +0      | +0      |
-| Salvaguarda  | +0           | +0        | +0    | +0       | +0     | +0      | +0      |
+| Salvaguarda  | +S           | +S        | +S    | +S       | +S     | +S      | +S      |
 
 **Perícias**: P | **Sentidos**: V | **Idiomas**: I
 
@@ -72,9 +72,11 @@ Os campos são sempre escritos na ordem do layout. Campos que o monstro não uti
 
 Os sete Atributos e as Salvaguardas entram em uma única tabela, na ordem Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma, com três linhas: o valor do Atributo, o Modificador e o BA da Salvaguarda correspondente.
 
-Os Atributos do monstro não alteram o BA, a CA, os PVs nem a CD, pois esses valores vêm da Tabela 1. Eles servem para Testes, Perícias, como Requisito de Magias e para tudo o que as regras pedirem. Quando o Atributo importar para um efeito (por exemplo, "Grau 3 + For"), o monstro usa o Modificador escrito na tabela.
+Os Atributos do monstro não alteram o BA, a CA, os PVs nem a CD, pois esses valores vêm da Tabela 1. Eles servem para Testes, Perícias, Salvaguardas, como Requisito de Magias e para tudo o que as regras pedirem. Quando o Atributo importar para um efeito (por exemplo, "Grau 3 + For"), o monstro usa o Modificador escrito na tabela.
 
-O BA da Salvaguarda é escrito já somado. Por padrão, todas as sete usam a Salvaguarda média da Tabela 1, e só as exceções diferem dela, como em Destreza +9 e Sabedoria +1 num monstro cuja média é +5. Cada ponto acima ou abaixo da média em todas as Salvaguardas vale cerca de 1% dos PVs.
+O BA de cada Salvaguarda segue a regra dos PDJs (Capítulo 1.5): **Modificador do Atributo + BP**, escrito já somado (o "+S" do layout). O BP é o Nível + 2, e nos NVs fracionários é 2. Por exemplo, um monstro de NV 5 (BP 7) com Destreza +3 tem Salvaguarda de Destreza +10. Bônus ou penalidades extras em uma Salvaguarda entram já somados na ficha e são contabilizados no Fator de Defesa.
+
+A média dos sete Modificadores deve ficar perto do Mod. médio da Tabela 1. Cada ponto acima ou abaixo dele vale cerca de 1% dos PVs (seção 4 do Balanceamento de Monstros).
 
 ### Defesas e Testes
 
@@ -173,7 +175,7 @@ Depois da tabela, as fichas seguem na mesma ordem dela, cada uma começando com 
 
 ## Exemplo
 
-O monstro a seguir é o "Brutamontes" do Balanceamento de Monstros (seção 6), escrito no layout. As estatísticas base são as do NV 5 da Tabela 1, e o Papel é Equilibrado. Como a Maçada é um Ataque de Uma Ação, ele ataca 3 vezes por Rodada, e o dano por acerto é o da coluna de 3 Ataques da Tabela 2 (14,4), escrito como Grau 4 + 9.
+O monstro a seguir é o "Brutamontes" do Balanceamento de Monstros (seção 6), escrito no layout. As estatísticas base são as do NV 5 da Tabela 1, e o Papel é Equilibrado. Como a Maçada é um Ataque de Uma Ação, ele ataca 3 vezes por Rodada, e o dano por acerto é o da coluna de 3 Ataques da Tabela 2 (14,4), escrito como Grau 4 + 9. As Salvaguardas são o Modificador + BP 7.
 
 ```
 ### Brutamontes
@@ -188,7 +190,7 @@ Um gigante de pele grossa, que arrasta uma maça maior que um homem.
 | ------------ | ------------ | --------- | ----- | -------- | ------ | ------- | ------- |
 | Valor        | 5            | -1        | 6     | 0        | -3     | 0       | -2      |
 | Modificador  | +2           | -1        | +3    | 0        | -2     | 0       | -1      |
-| Salvaguarda  | +5           | +5        | +5    | +5       | +5     | +5      | +5      |
+| Salvaguarda  | +9           | +6        | +10   | +7       | +5     | +7      | +6      |
 
 **Perícias**: Atletismo +10; Intimidação +6 | **Idiomas**: Comum, Orquídeo
 
@@ -202,7 +204,8 @@ Um gigante de pele grossa, que arrasta uma maça maior que um homem.
 Antes de dar um monstro por terminado, confira:
 
 - O NV da ficha é o NV final da conferência, e não o de partida, e o Índice de Poder está entre 0,8 e 1,25.
-- A CA, o BA, a CD, as Salvaguardas e os PVs batem com a Tabela 1 (e com o Papel), ou o desvio está contabilizado no Fator de Defesa ou no Fator de Extras.
+- A CA, o BA, a CD e os PVs batem com a Tabela 1 (e com o Papel), ou o desvio está contabilizado no Fator de Defesa ou no Fator de Extras.
+- Cada Salvaguarda é o Modificador do Atributo + BP (Nível + 2, ou 2 nos NVs fracionários), e a média dos Modificadores bate com o Mod. médio da Tabela 1, ou o desvio está no Fator de Defesa.
 - Imunidades a tipos de dano são raras e só aparecem quando a natureza do monstro exige. Na dúvida, o monstro tem uma Resistência.
 - Nenhuma instância de dano passa do teto por instância, e a razão entre PVs e dano não passa de 2 para cima nem para baixo.
 - Nenhuma Resistência passa da faixa Máxima da Tabela 3.
