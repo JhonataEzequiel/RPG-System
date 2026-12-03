@@ -42,7 +42,9 @@ Você pode optar por adicionar novos pontos de duas maneiras: rolando os dados o
 
 Você não adiciona Modificadores negativos. O ganho de PVs ou PMs só é feito ao terminar de alocar seus novos Pontos de Atributo, caso deseje alocá-los em Constituição ou Sabedoria. Ou seja, o Modificador já atualizado é o que é somado ao dado.
 
-Ao evoluir de Nível, você também ganha um Dado de Vida e um Dado de Mana, que passam a fazer parte da sua reserva máxima de dados (veja o Capítulo 1.11 - Descansos).
+Ao evoluir de Nível, você também ganha um Dado de Vida e um Dado de Mana, que passam a fazer parte da sua reserva máxima de dados (veja o Capítulo 1.11 - Descansos). 
+
+Ao aumentar seus PVs e PMs Máximos quando subir de Nível você também recupera PVs e PMs de acordo com os valores aumentados. Por exemplo, caso você tenha 30 PVs Máximos, esteja com 15 PVs Atuais ao Descansar para subir de Nível, e seus PVs Máximos tenham aumentado em 5, você curará 5 nos seus PVs Atuais gratuitamente.
 
 ## Pontos Retroativos
 

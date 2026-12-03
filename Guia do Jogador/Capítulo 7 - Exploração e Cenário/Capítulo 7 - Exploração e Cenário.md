@@ -1,0 +1,3 @@
+Durante sua jornada você explorará diversos locais, e conhecerá diversos personagens. Você poderá coletar Materiais e Ingredientes para confeccionar itens, além de criar refeições. Também poderá realizar verdadeiras expedições em busca de Criaturas Lendárias e seus Tesouros secretos.
+
+Este capítulo conterá regras para sobrevivência e exploração em locais fantásticos, além de maneiras diferentes de se relacionar com os PDMs. Conterá também descrições a respeito dos diversos planos de existência, dos deuses do cenário principal, e das religiões associadas a eles.

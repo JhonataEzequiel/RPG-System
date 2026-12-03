@@ -98,7 +98,7 @@ A sua pele se torna mais resistente à medida que você recebe dano e se cura, t
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Força e 1 de Constituição
 
-- **Linha de Frente** (Ativa | Custo de Ações: Ação Bônus | Alcance: 18 metros | Alvo: você | Requisitos de Uso: estar usando uma Armadura com Peso superior a 6): você planta seus pés em um local, agindo como uma parede protetora para seus aliados. Toda vez que um aliado estiver dentro do alcance, você recebe +2 de cura sempre que for curado de alguma maneira. Além disso, se a cura vier de um aliado, esse bônus passa a ser +5. No entanto, você não pode utilizar formas de Movimentação enquanto esta Habilidade estiver ativa.
+- **Linha de Frente** (Ativa | Custo de Ações: Ação Bônus | Alcance: 18 metros | Alvo: você | Requisitos de Uso: estar usando uma Armadura com Peso superior a 6): você planta seus pés em um local, agindo como uma parede protetora para seus aliados. Toda vez que um aliado estiver dentro do alcance, você recebe +3 de cura sempre que for curado de alguma maneira. Além disso, se a cura vier de um aliado, esse bônus passa a ser +6. No entanto, você não pode utilizar formas de Movimentação enquanto esta Habilidade estiver ativa.
 - **Desativar Linha de Frente** (Ativa | Custo de Ações: Ação Bônus): você encerra a Habilidade "Linha de Frente".
 
 ### Reinhardt
