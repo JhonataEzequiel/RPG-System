@@ -71,7 +71,7 @@ Atacar múltiplas vezes seguidas diminui o seu Bônus de Acerto. Cada Ataque no 
 
 Caso um inimigo esteja no alcance de seus Ataques Corpo a Corpo, e ele saia do alcance, você pode executar um Ataque como uma Reação. Esse Ataque é chamado de Ataque de Oportunidade e consome a sua Reação da Rodada, como qualquer outra Reação.
 
-## Fórmula de Dano
+## Fórmula de dano
 
 Ao causar uma instância de dano, ela tem um componente aleatório e também um bônus. Esse bônus é chamado de Bônus de Dano (BD). O componente aleatório é o dado de dano, definido por um Grau de Dado (veja o Capítulo 1.5 - Interações Com o Mundo). O BD é um número fixo, não variável. A fórmula para uma instância de dano é a seguinte:
 
@@ -79,7 +79,7 @@ Ao causar uma instância de dano, ela tem um componente aleatório e também um 
 
 Onde Grau é o dado correspondente ao Grau do dano. Dependendo da Arma ou Magia de Dano que você utilizar, o Grau varia. O BD também varia de acordo com a instância de dano. Em Ataques com Armas, o BD vem das Escalas da Arma, acrescido de outros bônus que você ganha através de outras regras (veja o Capítulo 4.2 - Armas). Danos vindos de outras fontes que não sejam equipamentos, como Habilidades, podem ter um cálculo diferente de BD, normalmente sendo um Modificador, acrescido de outros bônus menores que você ganha através de outras regras.
 
-### Dano Adicional
+### Dano adicional
 
 Sempre que um efeito conceder dano adicional a uma instância de dano, seja um valor fixo, um Grau, um Modificador ou um aumento no BD, e não especificar o tipo, você escolhe um dos tipos capazes de serem causados pela fonte do dano principal, como a Arma, a Magia ou o Item Arremessável utilizados. A escolha é feita a cada instância de dano.
 

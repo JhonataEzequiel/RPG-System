@@ -8,7 +8,7 @@ Você tem que escolher uma Raça dentre as disponíveis. Cada Raça tem caracter
 
 Você inicia no Nível 1, podendo chegar até o Nível 20. No Nível 1, você tem 7 Pontos de Atributo (PAs) para distribuir entre os 7 Atributos, que começam em 0. Lembre-se de respeitar o Limite de Atributo (LA), que no Nível 1 é 3. Você pode guardar quantos pontos quiser para utilizar em Níveis futuros, se assim desejar.
 
-### Limitação Inicial
+### Limitação inicial
 
 Você pode optar por tirar pontos de um ou mais Atributos, deixando-os abaixo de 0. Cada ponto retirado vira um PA extra, adicional aos 7 iniciais. Você pode alocar esses PAs extras em qualquer Atributo, respeitando o LA, ou guardá-los para utilizar em outros Níveis, quando o LA permitir. O máximo de pontos retirados no total é 10.
 
@@ -50,7 +50,7 @@ Você tem 7 Pontos de Origem. Cada ponto vale uma compra, e você pode distribu�
 |Pontos de Habilidade|1 ponto por PH|Você recebe 1 PH|
 |Pontos de Atributo|1 ponto por PA|Você recebe 1 PA|
 
-### Aumentar os Dados
+### Aumentar os dados
 
 Cada Pontos de Origem gasto aumenta em 1 o Grau de um dos dois dados. Como ambos começam no Grau 1 e o máximo é o Grau 5, você pode gastar até 4 pontos em cada um. Por exemplo, gastar 2 pontos no Dado de Vida o leva do Grau 1 (1d4) ao Grau 3 (1d8).
 
@@ -85,7 +85,7 @@ De maneira análoga, seus PMs Máximos iniciais são o maior valor do seu Dado d
 
 Por exemplo, com o Dado de Vida no Grau 3 (1d8) e 2 de Constituição (Modificador +1), seus PVs Máximos iniciais são 8 + 1 = 9.
 
-## Equipamento Inicial
+## Equipamento inicial
 
 Você começa com 150 Peças de Ouro (PO) que pode gastar da maneira que quiser com qualquer item listado no Capítulo 4 - Equipamentos. Lá também estão as explicações de como as moedas do jogo funcionam.
 
@@ -93,7 +93,7 @@ Você começa com 150 Peças de Ouro (PO) que pode gastar da maneira que quiser 
 
 Como iniciado em Magia, você pode conjurar Magias. A fonte dos seus poderes mágicos pode ser diversa. Você pode ser um Mago que passou anos estudando, alguém que acordou um dia sabendo usar Magias ou alguém que recebeu seus poderes de uma entidade externa, seja por um contrato, seja por devoção.
 
-### Requisito de Iniciação
+### Requisito de iniciação
 
 Você se torna iniciado em Magia quando a soma dos seus valores de Sabedoria, Arcano, Vínculo e Carisma for igual ou superior a 5, desde que o seu valor de Sabedoria não seja negativo. Valores negativos entram na soma. Por exemplo, 3 de Sabedoria e 2 de Arcano são suficientes.
 
@@ -101,7 +101,7 @@ A iniciação não custa Pontos de Origem nem PHs. O requisito é verificado uma
 
 **Justificativa Narrativa (opcional)**: o Mestre pode exigir que você apresente uma justificativa narrativa para a iniciação do personagem, como anos de estudo, um dom inato ou um pacto com uma entidade. Ela deve ser aprovada pelo Mestre. Caso a regra esteja em uso e a justificativa não seja aprovada, o personagem não é iniciado, ainda que cumpra o requisito de Atributos.
 
-### Benefícios da Iniciação
+### Benefícios da iniciação
 
 Ao se tornar iniciado, você é Proficiente em Magias: adiciona o seu BP ao BA das Magias conjuradas com Varinhas, Cajados ou mãos (veja o Capítulo 4.2 - Armas e o Capítulo 6 - Magias).
 

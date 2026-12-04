@@ -1,8 +1,8 @@
-|Monstro|Nível|Tamanho|Tipo|Papel|
-|---|---|---|---|---|
-|Goblin|1/8|Pequeno|Humanoide|Canhão de Vidro|
-|Esqueleto|1/4|Médio|Morto-Vivo|Canhão de Vidro|
-|Zumbi|1/2|Médio|Morto-Vivo|Equilibrado|
+| Monstro   | Nível | Tamanho | Tipo       | Papel           |
+| --------- | ----- | ------- | ---------- | --------------- |
+| Goblin    | 1/8   | Pequeno | Humanoide  | Canhão de Vidro |
+| Esqueleto | 1/4   | Médio   | Morto-Vivo | Canhão de Vidro |
+| Zumbi     | 1/2   | Médio   | Morto-Vivo | Equilibrado     |
 
 ### Goblin
 

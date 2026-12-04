@@ -21,7 +21,7 @@ Caso prefira uma fórmula, o LA é dado pelo seu Nível dividido por 2, acrescid
 
 Efeitos temporários que modifiquem o valor de um Atributo podem ultrapassar quaisquer limites, tanto positivos quanto negativos, incluindo o LA e os valores mínimo e máximo de -10 e 20.
 
-## Descrição Básica dos Atributos
+## Descrição básica dos Atributos
 
 ### Constituição
 

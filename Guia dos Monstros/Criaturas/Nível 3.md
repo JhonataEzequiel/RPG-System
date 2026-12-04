@@ -1,6 +1,6 @@
-|Monstro|Nível|Tamanho|Tipo|Papel|
-|---|---|---|---|---|
-|Ogro|3|Grande|Humanoide|Equilibrado|
+| Monstro | Nível | Tamanho | Tipo      | Papel       |
+| ------- | ----- | ------- | --------- | ----------- |
+| Ogro    | 3     | Grande  | Humanoide | Equilibrado |
 
 ### Ogro
 

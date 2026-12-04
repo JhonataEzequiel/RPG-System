@@ -16,6 +16,6 @@ Redução dos PVs causada por qualquer fonte. Instâncias de dano são ameaças 
 
 Restauração dos PVs causada por qualquer fonte. Instâncias de cura são o contrário das de dano, melhorando sua condição física atual. Cada instância de cura é contabilizada de maneira separada.
 
-## Morte Direta
+## Morte direta
 
 Caso você receba uma instância de dano maior ou igual ao dobro dos seus PVs Máximos, você morre instantaneamente. A explicação da Condição Morto se encontra no Capítulo 1.12 - Condições.

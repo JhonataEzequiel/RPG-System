@@ -2,11 +2,11 @@
 
 No capítulo inicial deste livro são explicados conceitos básicos para jogadores iniciantes em jogos de interpretação de papéis (RPG), assim como toda a motivação por trás da criação deste sistema em específico.
 
-### O Que É Um RPG?
+### O que é um RPG?
 
 RPG, do inglês, _Role Playing Game_, significa "jogo de interpretação de papéis". Trata-se de um jogo de mesa onde os jogadores se reúnem para se imaginar e agir como se estivessem em outros mundos ou cenários, como em fantasias medievais, mundos de ficção científica, dentre outros. Eles passam a existir nestes mundos e experienciam a vivência de um personagem naquele contexto. Normalmente, uma história contínua em um mundo de RPG é chamada de Campanha. Outrossim, o nome comumente utilizado para se referir a um coletivo de jogadores atualmente jogando RPG é Mesa de RPG. O momento em que se está jogando RPG é chamado de Sessão de RPG.
 
-### O Que É Necessário Para Jogar Este Jogo?
+### O que é necessário para jogar este Jogo?
 
 **Mestre**: o Mestre é a pessoa que narra a aventura. Ele é responsável por conectar a trama e dizer o resultado das decisões dos jogadores. Sempre que uma determinada ação tomada por um personagem do jogador acontecer, o Mestre a descreve, assim como suas consequências. Ele também é responsável pela história de fundo e por outros personagens não controlados pelos jogadores, os Personagens do Mestre (PDMs).
 
@@ -20,7 +20,7 @@ RPG, do inglês, _Role Playing Game_, significa "jogo de interpretação de pap�
 
 **Recursos do Mestre**: o Mestre pode fazer uso de alguns outros recursos que podem auxiliar na narração. Dentre eles, o Escudo do Mestre, as Miniaturas e o Grid de batalha se destacam. O Escudo é uma proteção que fica à frente do Mestre na Mesa e impede que os jogadores vejam o que o Mestre está planejando. As miniaturas são bonecos que representam os personagens dos jogadores e os PDMs. O Grid pode ser qualquer coisa marcada com pequenos quadrados de 2,5 centímetros de lado. Cada quadradinho normalmente equivale a 1,5 metro no mundo do jogo.
 
-### Qual a Motivação Para o Shattered Veil Existir?
+### Qual a motivação para o Shattered Veil existir?
 
 Esse sistema visa trazer a modularidade na hora de criar personagens para outro patamar. A ideia é poder alterar qualquer coisa desde que isso não atrapalhe o andamento do jogo. Aqui não existem restrições como classes ou atributos que não podem ser controlados totalmente pelo jogador na hora de criar os PDJs. Tudo neste sistema é feito para permitir a expressão máxima da criatividade.
 
@@ -28,7 +28,7 @@ Esse sistema visa trazer a modularidade na hora de criar personagens para outro 
 
 Existem muitas regras neste sistema, assim como qualquer outro, que visam ditar o andamento do jogo, tornando-o mais consistente e fazendo com que seja possível ter um jogo justo e divertido. No entanto, existe uma regra de ouro: uma regra só é boa se ela não atrapalhar o andamento da Mesa. Portanto, o Mestre é aconselhado a mudar ou remover regras de acordo com a necessidade dele e dos Jogadores.
 
-## Guia do Livro
+## Guia do livro
 
 O livro é subdividido em capítulos. Cada capítulo trata de algum aspecto relevante para o sistema e, em ordem, lhe explica todas as regras e como interagir com o sistema. Cada capítulo também tem subcapítulos, responsáveis por destrinchar o sistema tópico a tópico.
 
@@ -42,13 +42,13 @@ O livro é subdividido em capítulos. Cada capítulo trata de algum aspecto rele
 - **Capítulo 8 - Transformações**: algumas mecânicas opcionais caso queira jogar como uma criatura de natureza diferente.
 - **Capítulo 9 - Glossário**: os termos-chave originais das siglas e formas resumidas e uma curta explicação de cada. Também contém explicações gerais úteis para uma pesquisa rápida.
 
-### Nomenclatura Básica
+### Nomenclatura básica
 
 O sistema faz uso de certos termos-chave. Tais termos são acompanhados de suas siglas ou forma resumida entre parênteses na primeira vez que forem mencionados nas regras. Isso evita que um mesmo termo seja repetido por extenso diversas vezes, tornando a leitura mais fluida.
 
 Você já viu um exemplo antes, quando os PDMs (Personagens do Mestre) e os PDJs (Personagens dos Jogadores) foram mencionados na seção "O Que É Necessário Para Jogar Este Jogo?". Um termo está no plural quando for acompanhado de um "s" minúsculo no final. Por exemplo, PDM é Personagem do Mestre, enquanto PDMs são Personagens do Mestre.
 
-### Regras e Conceitos
+### Regras e conceitos
 
 Você é introduzido a conceitos básicos do sistema antes de ser introduzido às regras mais complexas. Muitos dos conceitos mais complexos são criados visando dar ao jogador mais opções para exercer sua criatividade.
 

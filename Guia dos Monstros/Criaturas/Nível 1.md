@@ -1,6 +1,6 @@
-|Monstro|Nível|Tamanho|Tipo|Papel|
-|---|---|---|---|---|
-|Lobo|1|Médio|Animal|Equilibrado|
+| Monstro | Nível | Tamanho | Tipo   | Papel       |
+| ------- | ----- | ------- | ------ | ----------- |
+| Lobo    | 1     | Médio   | Animal | Equilibrado |
 
 ### Lobo
 

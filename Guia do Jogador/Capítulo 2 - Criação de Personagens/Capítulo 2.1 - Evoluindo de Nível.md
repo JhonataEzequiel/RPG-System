@@ -16,7 +16,7 @@ Você recebe XP concedida pelo Mestre ao eliminar Monstros e superar obstáculos
 
 Os valores da tabela indicam a XP necessária para subir cada Nível, e não um total acumulado. Uma vez atingida a quantidade requisitada, seu Nível aumenta, e você ganha as recompensas cabíveis por isso, descritas no restante deste capítulo. A XP sobressalente conta para o próximo Nível. As recompensas por subir de Nível só têm efeito após qualquer Descanso.
 
-### Aprendendo com os Erros
+### Aprendendo com os erros
 
 Sempre que tiver uma Falha Crítica você recebe 100 de XP.
 
@@ -31,7 +31,7 @@ Você recebe Pontos de Atributo e Pontos de Habilidade para utilizar da maneira 
 
 Você pode optar por não gastar seus PAs ou PHs quando evoluir de Nível, guardando-os para outros Níveis. Você deve esperar até evoluir de Nível novamente para gastar os pontos guardados.
 
-## Pontos de Vida e Mana Adicionais
+## Pontos de Vida e Mana adicionais
 
 Ao evoluir de Nível você ganha mais Pontos de Vida e Pontos de Mana. As regras a seguir valem para ambos, utilizando o dado e Modificadores correspondentes para cada (Dado de Vida e Con para os PVs, e Dado de Mana e Sab para os PMs). Você adiciona o resultado final aos PVs Máximos e PMs Máximos.
 
@@ -46,7 +46,7 @@ Ao evoluir de Nível, você também ganha um Dado de Vida e um Dado de Mana, que
 
 Ao aumentar seus PVs e PMs Máximos quando subir de Nível você também recupera PVs e PMs de acordo com os valores aumentados. Por exemplo, caso você tenha 30 PVs Máximos, esteja com 15 PVs Atuais ao Descansar para subir de Nível, e seus PVs Máximos tenham aumentado em 5, você curará 5 nos seus PVs Atuais gratuitamente.
 
-## Pontos Retroativos
+## Pontos retroativos
 
 Ao aumentar seu Modificador de Constituição ou Sabedoria, adicione 1 PV Máximo ou 1 PM Máximo, respectivamente, para cada ponto aumentado no Modificador e para cada Nível abaixo do seu Nível atual. Por exemplo, caso você evolua sua Constituição de 9 para 10 no Nível 14, seu Modificador sobe de +4 para +5, e você adiciona +13 aos seus PVs Máximos. Se o seu Modificador subisse dois pontos, seriam +26.
 
@@ -54,7 +54,7 @@ Apenas os pontos acima de 0 são contabilizados, pois Modificadores negativos n�
 
 Efeitos temporários que aumentem o Modificador não surtem efeito nos PVs Máximos nem nos PMs Máximos.
 
-## Ganho de Perícias Adicionais
+## Ganho de Perícias adicionais
 
 Você pode trocar seus Pontos de Habilidade por novas Perícias, se tornando Perito nelas. O custo de cada Perícia é um Ponto de Habilidade.
 

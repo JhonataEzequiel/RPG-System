@@ -30,6 +30,6 @@ Um Descanso Longo inteiro conta como uma única instância de cura e uma única 
 
 Caso um Descanso Longo seja interrompido, as horas completas já descansadas contam como um Descanso Curto.
 
-## Temporários e Controle do Mestre
+## Temporários e controle do Mestre
 
 Ao fazer um Descanso, Curto ou Longo, seus PVs e PMs Temporários sem duração especificada acabam. Não há limite de Descansos Curtos, mas o Mestre controla quanto tempo os PDJs podem descansar.

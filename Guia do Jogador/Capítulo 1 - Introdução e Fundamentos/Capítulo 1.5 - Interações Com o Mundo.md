@@ -20,7 +20,7 @@ Reações são ações que precisam que um gatilho seja atendido para poderem se
 
 Você pode se mover pelo mundo. As regras de movimentação têm um capítulo separado para elas, o Capítulo 1.8 - Movimentação.
 
-## Funcionamento dos Dados
+## Funcionamento dos dados
 
 Na maioria das vezes que você quiser fazer algo, é necessário rolar dados. O resultado de uma rolagem de dados determina o quão bem-sucedida foi a sua tentativa. Existem diversas maneiras diferentes de se usar os dados. Além disso, qual dado deve ser usado pode variar de acordo com o que se deseja fazer.
 
