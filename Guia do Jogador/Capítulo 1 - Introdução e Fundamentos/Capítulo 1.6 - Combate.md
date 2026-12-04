@@ -8,7 +8,7 @@ Um Encontro é finalizado quando a situação conflituosa com combate se encerra
 
 Um Encontro é equivalente a 10 minutos no mundo do jogo. Então, caso um efeito tenha como duração um Encontro e seja iniciado fora de combate, ele dura 10 minutos.
 
-## Aliados e Inimigos
+## Aliados e inimigos
 
 Por definição, é impossível estar a sós em um Encontro, pois é necessário que pelo menos um inimigo esteja presente. Você sempre está enfrentando um inimigo e na maioria das vezes está acompanhado de um aliado. Um aliado é toda criatura que está lutando ao seu lado em um combate, enquanto um inimigo é seu opositor direto.
 

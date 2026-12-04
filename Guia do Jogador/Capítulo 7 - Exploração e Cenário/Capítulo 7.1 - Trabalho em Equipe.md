@@ -1,1 +1,19 @@
-Você e seu grupo podem se unir e se ajudar diretamente nas mais diversas tarefas possíveis relacionadas a exploração. 
+Você e seu grupo podem se unir e se ajudar diretamente nas mais diversas tarefas possíveis relacionadas à exploração. Algumas dessas maneiras não necessitam de regras, como a divisão de tarefas enquanto exploram. No entanto, existirão regras referentes a Testes realizados, principalmente de Perícias, que serão os mais comuns.
+
+## Divisão de tarefas
+
+É comum que um grupo de PDJs divida as tarefas que possui quando todos os integrantes estiverem participando da exploração de algum local. Essa divisão fica inteiramente a critério dos jogadores, sendo limitada apenas pela criatividade deles. Você e seu grupo podem, por exemplo, ser subdivididos em grupos menores que realizam atividades diferentes. Uma metade do grupo pode ir atrás de provisões, enquanto a outra metade pode preparar um Abrigo para passarem a noite.
+
+## Abrigos e vigília
+
+Além dos diversos perigos naturais que podem surgir em qualquer local, como detalhados no Capítulo 7.2 - Ambientes, o seu grupo ainda pode acabar sendo alvo de alguma emboscada, seja de monstros, de ladrões ou até mesmo de um pequeno animal tentando roubar algumas de suas provisões. Quando e como isso irá acontecer ficará a critério do Mestre, com algumas dicas disponíveis no Guia do Mestre.
+
+Você e seu grupo podem melhorar suas chances de sobrevivência ao construírem Abrigos e colocarem alguém como vigia, podendo escolher alternar os vigias com o tempo. Um Abrigo pode impedir parcial ou totalmente os efeitos causados por Ambientes particularmente inóspitos, e esses efeitos serão detalhados com mais afinco no Capítulo 7.2 - Ambientes. Cada Abrigo necessita de algumas atividades e talvez de Materiais para ser criado. A eficácia dele também dependerá de como é feito. Cada Ambiente possuirá um tipo de Abrigo, assim como suas próprias regras.
+
+Um mesmo personagem pode permanecer de vigia por até 4 horas e ainda receber os efeitos padrão dos Descansos, descritos no Capítulo 1.11 - Descansos. Ao passar disso, não recebe nenhum dos efeitos dos Descansos, podendo sofrer com Exaustão, como descrito no Capítulo 1.12 - Condições. Apenas as Percepções Passivas dos vigias são levadas em consideração para detectar emboscadas; ou seja, caso uma criatura esteja Furtiva e tente se aproximar do local onde o grupo esteja Descansando, seja um Abrigo ou não, o vigia poderá descobrir a localização dela caso o resultado do Teste de Furtividade da criatura seja menor que a Percepção Passiva do vigia. Para cada vigia adicional além do primeiro, a Percepção Passiva aumenta em 5 pontos, caso o vigia adicional possua uma Percepção Passiva maior ou igual a 10, ou diminui em 1, caso não possua.
+
+## Ajuda em testes
+
+Sempre que um aliado seu precisar realizar um Teste fora de combate, você pode ajudá-lo sem problema algum, desde que esteja presente e fisicamente apto para tal. O BA no Teste é modificado. Para cada PDJ que esteja tentando realizar aquela atividade, o BA aumentará em 2 em relação ao maior BA para aquele Teste em específico dentre todos os PDJs. Esse aumento no BA é cumulativo caso mais pessoas se disponham a ajudar. Um personagem com BA negativo naquele Teste subtrai o BA total em 1 ponto, atrapalhando toda a tentativa de ser bem-sucedido nele.
+
+Caso um PDM também queira ajudar no Teste e seja capaz disso (por exemplo, uma criatura senciente), a regra é a mesma. Caso o Mestre permita, uma criatura que normalmente não poderia ajudar em um Teste será capaz de fazê-lo. Um cão domesticado, por exemplo, pode acabar ajudando em um Teste de Natureza para rastrear um animal. Converse com seu Mestre para que ele tome uma decisão caso a caso, uma vez que oportunidades assim surjam.
