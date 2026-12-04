@@ -25,7 +25,7 @@ Com mais de um vigia, usa-se a maior Percepção Passiva entre eles. Cada vigia 
 - **+5**, caso a Percepção Passiva dele seja 10 ou superior (ou seja, Percepção 0 ou maior);
 - **-1**, caso a Percepção Passiva dele seja inferior a 10 (ou seja, Percepção negativa).
 
-Por exemplo, com três vigias de Percepção Passiva 14, 12 e 8, a Percepção Passiva do grupo é 14 + 5 - 1 = 18.
+Por exemplo, com três vigias de Percepção Passiva 14, 12 e 8, a Percepção Passiva do grupo é 14 + 5 - 1 = 18. A vantagem de manter um vigia que atrapalhe na Percepção Passiva que ele ainda poderá agir contra a emboscada caso ela ocorra. Uma vez iniciada uma emboscada que se transforme em um Encontro imediatamente, aqueles que não estiverem de vigia só poderão participar a partir da próxima Rodada.
 
 Ao detectar a criatura, o vigia descobre onde ela está e a criatura deixa de estar Furtiva, mesmo que ele não consiga vê-la, por estar no escuro, por exemplo. Ele também a identifica, desde que já tenha algum conhecimento prévio sobre ela, já que existem muitos monstros e animais que os PDJs não conhecem por padrão. O vigia então decide o que fazer. É comum que um Encontro se inicie, mas ele pode, com a permissão do Mestre, tentar espantar a criatura, como no caso de um lobo, ou fazer qualquer outra coisa, como negociar com goblins ou bandidos.
 
