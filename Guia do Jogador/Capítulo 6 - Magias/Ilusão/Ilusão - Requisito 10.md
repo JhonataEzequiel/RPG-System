@@ -9,7 +9,7 @@
 
 ### Controle Mental Completo
 
-**Requisitos de Atributos**: 10 de Arcano ou Carisma | **Custo de Mana**: 40 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 10 de Arcano ou Carisma | **Custo de Mana**: 40 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: a criatura alvo passa por uma Salvaguarda de Sabedoria.
 
@@ -21,7 +21,7 @@ A criatura tocada se torna Imune a conjurações adicionais desta Magia durante 
 
 ### Sumir
 
-**Requisitos de Atributos**: 10 de Arcano ou Carisma | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 10 de Arcano ou Carisma | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 2 Rodadas
 
 Descrição: o alvo desaparece de todos os sentidos completamente. Nenhuma criatura consegue ouvir o alvo, sentir o cheiro dele, vê-lo ou sequer sentir que o está tocando. O alvo ainda pode ser atingido por Ataques e Magias caso acabe sendo pego em um fogo cruzado, além de ser afetado normalmente por Magias em Área caso esteja dentro delas. No entanto, ele tem a Condição Furtivo e não pode ser descoberto por nenhum método.
 
@@ -39,7 +39,7 @@ Independentemente de quantas criaturas forem afetadas por esta Magia, elas fazem
 
 ### Espaço Branco
 
-**Requisitos de Atributos**: 10 de Arcano e 10 de Carisma | **Custo de Mana**: 18 PMs | **Tempo de Conjuração**: Três Ações | **Alvo**: você | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 10 de Arcano e 10 de Carisma | **Custo de Mana**: 18 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: você | **Duração**: 1 Encontro
 
 Descrição: o espaço branco é uma dimensão mental que muitas pessoas conseguem acessar, mas não controlar. Normalmente, quando se tenta fugir de um pensamento ou de um momento ruim, essa região da mente é acessada. Ela representa os seus melhores dias, sendo tanto nostálgica quanto um refúgio. No entanto, ficar nela por muito tempo tem efeitos negativos que impedem as pessoas de seguirem em frente. Você acessa essa região mental, que pode lhe trazer alguma memória feliz, mas que nada mais é do que uma fuga da realidade.
 
@@ -47,7 +47,7 @@ Você é Imune a todo Dano Mágico de qualquer fonte. No entanto, você faz uma 
 
 ### Espaço Negro
 
-**Requisitos de Atributos**: 10 de Arcano e 10 de Carisma | **Custo de Mana**: 23 PMs | **Tempo de Conjuração**: Três Ações | **Alvo**: você | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 10 de Arcano e 10 de Carisma | **Custo de Mana**: 23 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: você | **Duração**: 1 Encontro
 
 Descrição: o espaço negro é uma dimensão mental que pouquíssimas pessoas conseguem acessar e, quando conseguem, fogem dela o mais rápido possível. Ela representa tudo aquilo que as pessoas desejam reprimir, escondendo nas partes mais profundas da psiquê. Você acessa essa região mental, encarando as piores partes de você que não quer admitir e vendo seus traumas em primeira mão. Apesar disso, você volta de lá com uma força mental maior, amplificando o efeito das suas Magias.
 
@@ -55,7 +55,7 @@ Você faz três Salvaguardas, e a CD de cada uma é maior do que a da anterior. 
 
 ### Livro do Fim
 
-**Requisitos de Atributos**: 10 de Arcano e 10 de Carisma | **Custo de Mana**: 50 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: Permanente
+**Requisitos de Atributos**: 10 de Arcano e 10 de Carisma | **Custo de Mana**: 50 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: Permanente
 
 Descrição: você conjura um pequeno livro nas suas mãos, que toma a aparência que você desejar. Esse livro contém todas as informações sobre a vida da criatura alvo que você tocar. Você sabe tudo sobre ela, inclusive as estatísticas, as possíveis Ações, os trejeitos etc.
 

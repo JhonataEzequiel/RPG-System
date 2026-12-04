@@ -6,7 +6,7 @@
 
 ### Mansão Mental
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 20 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 20 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 3 Rodadas
 
 Descrição: a criatura alvo passa por uma Salvaguarda de Sabedoria.
 
@@ -16,7 +16,7 @@ Em caso de sucesso, a criatura recebe apenas Grau 5 de Dano Psíquico, sem sofre
 
 ### Psicose
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 30 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 30 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: a criatura alvo passa por uma Salvaguarda de Sabedoria.
 
@@ -28,6 +28,6 @@ Em caso de sucesso, o alvo recebe metade do dano e não fica Debilitado, apenas 
 
 ### Horror de Argila
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: Três Ações | **Alvo**: inimigos em uma Esfera de 12 metros de raio com origem em você | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: inimigos em uma Esfera de 12 metros de raio com origem em você | **Duração**: 1 Encontro
 
 Descrição: você cria uma ilusão de uma figura feita de argila que aparece em um local adjacente a você. Todos os inimigos na área fazem uma Salvaguarda de Vínculo. Em caso de falha, a ilusão os impede de sequer olhar na sua direção, anulando Ataques direcionados a você. Uma criatura afetada pode repetir a Salvaguarda no início de cada um dos Turnos dela, em troca de duas Ações.

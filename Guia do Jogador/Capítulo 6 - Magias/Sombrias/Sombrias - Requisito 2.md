@@ -6,7 +6,7 @@
 
 ### Animar os Mortos
 
-**Requisitos de Atributos**: 1 de Arcano e 2 de Vínculo | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 3 metros | **Alvo**: uma pilha de ossos ou um cadáver humanoide de Tamanho Médio | **Duração**: 1 Encontro | **Servo Invocado**: Esqueleto ou Zumbi
+**Requisitos de Atributos**: 1 de Arcano e 2 de Vínculo | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 3 metros | **Alvo**: uma pilha de ossos ou um cadáver humanoide de Tamanho Médio | **Duração**: 1 Encontro | **Servo Invocado**: Esqueleto ou Zumbi
 
 Descrição: você transforma uma pilha de ossos em um Esqueleto animado ou um cadáver em um Zumbi, que obedece aos seus comandos. Ele pode realizar uma Ação no Turno dele. As demais características estão na tabela abaixo.
 

@@ -7,7 +7,7 @@
 
 ### Éden
 
-**Requisitos de Atributos**: 10 de Vínculo ou Carisma | **Custo de Mana**: 79 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 120 metros | **Duração**: 1 Encontro | **Requisitos de Uso**: o local escolhido ser em céu aberto
+**Requisitos de Atributos**: 10 de Vínculo ou Carisma | **Custo de Mana**: 79 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 120 metros | **Duração**: 1 Encontro | **Requisitos de Uso**: o local escolhido ser em céu aberto
 
 Descrição: do chão, em um local escolhido desocupado, nasce uma árvore de 9 metros de altura, ocupando 3 metros. A aparência e os frutos dela são similares aos de uma macieira, porém os frutos são azuis. Ao redor da árvore, em uma Esfera de 30 metros de raio, plantas menores começam a nascer: a grama aumenta, samambaias nascem em diversos locais, entre outras formas de vida vegetais que florescem. Toda essa vegetação atrai também alguns animais silvestres pacíficos, como lebres, esquilos e cervos. No final da duração, a vegetação criada morre aos poucos, e os animais se dispersam. Caso não haja animais ao redor, eles simplesmente não chegam ao local desde o início, mas, ainda que seja um local inóspito, a vegetação floresce.
 
@@ -18,7 +18,7 @@ Os frutos da árvore podem ser consumidos para garantir benefícios. Existe, no 
 
 ### Ressurreição Completa
 
-**Requisitos de Atributos**: 10 de Vínculo | **Custo de Mana**: toda a sua Mana, com um mínimo de 150 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura Morta há no máximo 10 dias | **Duração**: Instantânea
+**Requisitos de Atributos**: 10 de Vínculo | **Custo de Mana**: toda a sua Mana, com um mínimo de 150 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura Morta há no máximo 10 dias | **Duração**: Instantânea
 
 Descrição: a criatura alvo volta à vida com todos os PVs recuperados. Caso o corpo já tenha sinais claros de decomposição, ele é completamente restaurado.
 
@@ -29,7 +29,7 @@ Ao conjurar esta Magia, você não pode conjurar Magias até ter um Descanso Lon
 
 ### Refazer
 
-**Requisitos de Atributos**: 10 de Vínculo | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Duas Ações, 1 hora, 24 horas ou 72 horas, a depender do Objeto | **Alcance**: Toque | **Alvo**: um Objeto destruído | **Duração**: Instantânea | **Requisitos de Uso**: ter ao menos um pequeno fragmento do item
+**Requisitos de Atributos**: 10 de Vínculo | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: duas Ações, 1 hora, 24 horas ou 72 horas, a depender do Objeto | **Alcance**: Toque | **Alvo**: um Objeto destruído | **Duração**: Instantânea | **Requisitos de Uso**: ter ao menos um pequeno fragmento do item
 
 Descrição: você recria um Objeto destruído do qual conheça as propriedades, como aparência, material, Patamar e efeito (caso seja um Item Especial) e Tamanho. O tempo para recriar um Objeto varia de acordo com o tipo, como mostra a tabela abaixo.
 
@@ -42,7 +42,7 @@ Descrição: você recria um Objeto destruído do qual conheça as propriedades,
 
 ### Alterar Forma (Completa)
 
-**Requisitos de Atributos**: 10 de Carisma | **Custo de Mana**: 21 PMs | **Tempo de Conjuração**: Duas Ações | **Alvo**: você | **Duração**: 1 hora | **Requisitos de Uso**: ter visto uma criatura do mesmo tipo da criatura em que você vai se transformar, e de Nível igual ou inferior ao seu -3
+**Requisitos de Atributos**: 10 de Carisma | **Custo de Mana**: 21 PMs | **Tempo de Conjuração**: duas Ações | **Alvo**: você | **Duração**: 1 hora | **Requisitos de Uso**: ter visto uma criatura do mesmo tipo da criatura em que você vai se transformar, e de Nível igual ou inferior ao seu -3
 
 Descrição: você se transforma em uma criatura que já tenha visto, substituindo as suas Habilidades e Atributos pelos da criatura, assim como os seus PVs e Magias. Caso você tenha sido ferido em batalha, os seus PVs se tornam iguais aos da criatura, mas, quando voltar à forma original, eles voltam ao que eram antes de você se transformar. Se os seus PVs chegarem a 0 na forma da criatura, você reverte a transformação e fica Morrendo. Os seus Atributos de Arcano, Sabedoria, Carisma e Vínculo são os maiores entre os seus e os da criatura.
 

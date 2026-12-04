@@ -101,7 +101,7 @@ Encantamento que pode ser colocado em qualquer Escudo. Com uma Ação Bônus voc
 
 Espada grande que emana uma luz verde-azulada. É composta em sua maior parte por uma energia mágica, mas possui uma lâmina por baixo de toda essa energia. Ela possui uma Habilidade única. Esse item não pode ser comprado, e deve ser uma recompensa de uma aventura épica.
 
-**Feixes de Luz** (Ativa | Custo de Ações: Duas Ações): todas as criaturas no alcance de 18 metros em cone terão que passar por uma Salvaguarda de Destreza CD 15 + Arc + BP para desviar do Ataque. Caso contrário, um feixe de luz que sai ao balançar a espada os atinge, causando Grau 10 + Arc de algum Dano Mágico que não seja Sombrio, à sua escolha.
+**Feixes de Luz** (Ativa | Custo de Ações: duas Ações): todas as criaturas no alcance de 18 metros em cone terão que passar por uma Salvaguarda de Destreza CD 15 + Arc + BP para desviar do Ataque. Caso contrário, um feixe de luz que sai ao balançar a espada os atinge, causando Grau 10 + Arc de algum Dano Mágico que não seja Sombrio, à sua escolha.
 
 |Arma|Preço|Dano|Requisitos|Escalas|Aumento de Alcance|Peso|
 |---|---|---|---|---|---|---|

@@ -19,7 +19,7 @@ Em troca, o alvo recebe Grau 3 de Dano Sanguíneo Contínuo. Você pode encerrar
 
 ### Chuva de Morcegos
 
-**Requisitos de Atributos**: 5 de Arcano e 5 de Vínculo | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 5 de Arcano e 5 de Vínculo | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: 3 Rodadas
 
 Descrição: você sacrifica Grau 8 de PVs para extrair um pouco do seu sangue e jogá-lo na criatura alvo. Após um tempo esse sangue se materializa em pequenos morcegos carmesins ao redor do alvo, que sugam o sangue dele e ficam maiores. O alvo faz uma Salvaguarda de Constituição. Em caso de falha, recebe Grau 10 de Dano Sanguíneo Contínuo. Em caso de sucesso, recebe o dano uma única vez.
 

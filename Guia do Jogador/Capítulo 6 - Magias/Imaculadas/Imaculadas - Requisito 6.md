@@ -7,7 +7,7 @@
 
 ### Nuvem Voadora
 
-**Requisitos de Atributos**: 6 de Arcano ou Carisma | **Custo de Mana**: 36 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 6 de Arcano ou Carisma | **Custo de Mana**: 36 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: uma nuvem aparece abaixo do alvo e se adapta ao Tamanho dele, concedendo 12 metros de Deslocamento Aéreo. A cor da nuvem é dourada e, se o alvo conhecer alguma Magia Sombria, a nuvem é intangível para ele, não o deixando subir nela.
 
@@ -23,7 +23,7 @@ Caso o alvo não queira ser afetado, ele faz uma Salvaguarda de Arcano ou de Car
 
 ### Azul
 
-**Requisitos de Atributos**: 6 de Arcano | **Custo de Mana**: 36 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma Magia escrita em um Grimório | **Duração**: Permanente | **Limite de Usos**: cinco vezes por Grimório | **Requisitos de Uso**: ter um Grimório
+**Requisitos de Atributos**: 6 de Arcano | **Custo de Mana**: 36 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma Magia escrita em um Grimório | **Duração**: Permanente | **Limite de Usos**: cinco vezes por Grimório | **Requisitos de Uso**: ter um Grimório
 
 Descrição: você escolhe uma Magia escrita no seu Grimório e a pinta de azul com uma tinta mágica. Até que a tinta seque, o que ocorre no próximo Descanso Longo, todas as Magias contidas naquele Grimório ficam inacessíveis, independentemente de como ele esteja sendo carregado.
 
@@ -31,6 +31,6 @@ O Grimório deve permanecer aberto durante esse período. Uma vez seca, a tinta 
 
 ### Estalo
 
-**Requisitos de Atributos**: 6 de Arcano | **Custo de Mana**: 33 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 6 de Arcano | **Custo de Mana**: 33 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 4 Rodadas
 
 Descrição: o Deslocamento do alvo aumenta em 18 metros.

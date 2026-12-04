@@ -69,7 +69,7 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 5 de Destreza
 
-- **Investida** (Ativa | Custo de Ações: Duas Ações | Alcance: Deslocamento | Alvo: um inimigo que você possa ver | Duração: até o início do seu próximo Turno): você avança contra o alvo, dobrando o seu Deslocamento para isso, e o Ataca com Vantagem. Você também tem +2 de CA contra Ataques à Distância pela duração. Você ainda pode ser alvo de Ataques de Oportunidade.
+- **Investida** (Ativa | Custo de Ações: duas Ações | Alcance: Deslocamento | Alvo: um inimigo que você possa ver | Duração: até o início do seu próximo Turno): você avança contra o alvo, dobrando o seu Deslocamento para isso, e o Ataca com Vantagem. Você também tem +2 de CA contra Ataques à Distância pela duração. Você ainda pode ser alvo de Ataques de Oportunidade.
     
     Se você estiver Furtivo, já tem Vantagem para acertar Ataques. Neste caso, em vez de receber Vantagem por meio desta Habilidade, você tem +5 no BA do Ataque e +5 de dano caso acerte. Isso só tem efeito se a Vantagem prévia advir da Condição Furtivo.
     
@@ -108,7 +108,7 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Destreza
 
-- **Intocável** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 25 PMs | Alvo: você | Duração: 4 Rodadas): você se move tão rápido, e com tanta ferocidade, que recebe os seguintes bônus:
+- **Intocável** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 25 PMs | Alvo: você | Duração: 4 Rodadas): você se move tão rápido, e com tanta ferocidade, que recebe os seguintes bônus:
     - Seu Deslocamento aumenta em 6 metros.
     - Todos os Ataques contra você têm Desvantagem para acertar.
     - Você tem Vantagem em Salvaguardas de Destreza contra Magias.
@@ -118,7 +118,7 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Destreza
 
-- **Blitzkrieg** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 25 PMs | Alcance: Deslocamento | Alvo: uma criatura | Duração: 4 Rodadas): você escolhe um alvo dentro do alcance. Caso você esteja Furtivo ou com pelo menos 2 aliados adjacentes ao alvo, role um Teste de Investigação ou de Percepção para identificar algum ponto cego do alvo. A CD é a CA do alvo. O Teste faz parte das Três Ações desta Habilidade e não custa uma Ação Bônus. Se for bem-sucedido, você se move rapidamente em direção ao alvo, o Ataca e volta ao seu ponto de origem. Esse Ataque é considerado um Ataque Crítico. O alvo tem a Condição Caído até o fim da duração ou até se levantar. Ele também tem a Condição Debilitado em todos os sentidos e Desvantagem para acertar Ataques. Esta Habilidade não provoca Ataques de Oportunidade e ignora Terreno Difícil.
+- **Blitzkrieg** (Ativa | Custo de Ações: três Ações | Custo de Mana: 25 PMs | Alcance: Deslocamento | Alvo: uma criatura | Duração: 4 Rodadas): você escolhe um alvo dentro do alcance. Caso você esteja Furtivo ou com pelo menos 2 aliados adjacentes ao alvo, role um Teste de Investigação ou de Percepção para identificar algum ponto cego do alvo. A CD é a CA do alvo. O Teste faz parte das Três Ações desta Habilidade e não custa uma Ação Bônus. Se for bem-sucedido, você se move rapidamente em direção ao alvo, o Ataca e volta ao seu ponto de origem. Esse Ataque é considerado um Ataque Crítico. O alvo tem a Condição Caído até o fim da duração ou até se levantar. Ele também tem a Condição Debilitado em todos os sentidos e Desvantagem para acertar Ataques. Esta Habilidade não provoca Ataques de Oportunidade e ignora Terreno Difícil.
     
     Caso você falhe em identificar o ponto cego do alvo, perde as três Ações, mas não gasta a Mana.
     
@@ -127,12 +127,12 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 
 **Custo de PHs**: 3
 
-- **Relâmpago de Plasma** (Ativa | Custo de Ações: Três Ações | Custo de Mana: toda a sua Mana, com um mínimo de 20 PMs | Alcance: Deslocamento | Alvo: todos os inimigos | Requisitos de Uso: ter pelo menos 48 metros de Deslocamento restante no Turno): você se move tão rápido, e golpeia os inimigos com tanta ferocidade, que seus golpes parecem feixes de luz. Você ataca todos os alvos ao mesmo tempo, causando o dano de três Ataques Corpo a Corpo em cada um deles. Você retorna à sua posição inicial ao fim do seu Turno, e esta Habilidade não provoca Ataques de Oportunidade. Ela sempre acerta.
+- **Relâmpago de Plasma** (Ativa | Custo de Ações: três Ações | Custo de Mana: toda a sua Mana, com um mínimo de 20 PMs | Alcance: Deslocamento | Alvo: todos os inimigos | Requisitos de Uso: ter pelo menos 48 metros de Deslocamento restante no Turno): você se move tão rápido, e golpeia os inimigos com tanta ferocidade, que seus golpes parecem feixes de luz. Você ataca todos os alvos ao mesmo tempo, causando o dano de três Ataques Corpo a Corpo em cada um deles. Você retorna à sua posição inicial ao fim do seu Turno, e esta Habilidade não provoca Ataques de Oportunidade. Ela sempre acerta.
 
 ### Monarca do Movimento
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Destreza
 
-- **Monarca do Movimento** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 30 PMs | Alvo: você | Duração: até o início do seu próximo Turno): você se concentra internamente, se preparando para arrancar. Seus reflexos também melhoram significativamente. Você recebe +3 de CA, +5 no BA de Salvaguardas de Destreza e +9 metros de Deslocamento. Você ignora quaisquer penalidades de Deslocamento, independentemente da origem.
+- **Monarca do Movimento** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 30 PMs | Alvo: você | Duração: até o início do seu próximo Turno): você se concentra internamente, se preparando para arrancar. Seus reflexos também melhoram significativamente. Você recebe +3 de CA, +5 no BA de Salvaguardas de Destreza e +9 metros de Deslocamento. Você ignora quaisquer penalidades de Deslocamento, independentemente da origem.
     
     Por último, caso você não sofra dano até o início do seu próximo Turno, a duração é estendida por mais um Turno. Ela continua sendo estendida enquanto você cumprir essa condição.

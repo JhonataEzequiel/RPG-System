@@ -31,7 +31,7 @@ O seu corpo se adapta o suficiente para sobreviver um pouco melhor do que a maio
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 5 de Arcano
 
-- **Sopro de Gelo** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 1 PM | Alvo: criaturas em um Cone de 4,5 metros | Duração: 3 Rodadas): você sopra um vento congelante em um Cone de 4,5 metros de tamanho. As criaturas dentro da área precisam passar em uma Salvaguarda de Destreza. Em caso de falha, recebem Grau 6 + BP de Dano Gélido. Em caso de sucesso, recebem metade do dano.
+- **Sopro de Gelo** (Ativa | Custo de Ações: três Ações | Custo de Mana: 1 PM | Alvo: criaturas em um Cone de 4,5 metros | Duração: 3 Rodadas): você sopra um vento congelante em um Cone de 4,5 metros de tamanho. As criaturas dentro da área precisam passar em uma Salvaguarda de Destreza. Em caso de falha, recebem Grau 6 + BP de Dano Gélido. Em caso de sucesso, recebem metade do dano.
     
     Pela duração, as suas Magias que causem Dano Gélido causam um adicional de Grau 4 de Dano Gélido.
     
@@ -52,7 +52,7 @@ O seu corpo se adapta o suficiente para sobreviver um pouco melhor do que a maio
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Arcano
 
-- **Patinação no Gelo** (Ativa | Custo de Ações: Duas Ações | Alvo: você | Duração: 1 Encontro): você desliza sobre superfícies sólidas, aumentando o seu Deslocamento em 3 metros e deixando um rastro de gelo por um breve período, que logo derrete. Você também tem +1 no BA de Salvaguardas de Destreza.
+- **Patinação no Gelo** (Ativa | Custo de Ações: duas Ações | Alvo: você | Duração: 1 Encontro): você desliza sobre superfícies sólidas, aumentando o seu Deslocamento em 3 metros e deixando um rastro de gelo por um breve período, que logo derrete. Você também tem +1 no BA de Salvaguardas de Destreza.
 
 ### Era do Gelo
 

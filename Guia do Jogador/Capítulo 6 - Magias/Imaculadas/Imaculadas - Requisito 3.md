@@ -6,7 +6,7 @@
 
 ### Fortificar Flora
 
-**Requisitos de Atributos**: 3 de Carisma | **Custo de Mana**: 16 PMs | **Tempo de Conjuração**: Duas Ações ou 8 horas | **Alcance**: 45 metros | **Alvo**: plantas em uma Esfera de 18 metros de raio | **Duração**: 1 Encontro ou 1 ano | **Requisitos de Uso**: haver flora no alcance da Magia
+**Requisitos de Atributos**: 3 de Carisma | **Custo de Mana**: 16 PMs | **Tempo de Conjuração**: duas Ações ou 8 horas | **Alcance**: 45 metros | **Alvo**: plantas em uma Esfera de 18 metros de raio | **Duração**: 1 Encontro ou 1 ano | **Requisitos de Uso**: haver flora no alcance da Magia
 
 Descrição: você fortifica a vegetação do local.
 
@@ -16,12 +16,12 @@ Caso você escolha utilizar 8 horas para conjurar a Magia, as plantas na área f
 
 ### Teletransporte
 
-**Requisitos de Atributos**: 3 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 18 metros | **Alvo**: você | **Duração**: Instantânea
+**Requisitos de Atributos**: 3 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Alvo**: você | **Duração**: Instantânea
 
 Descrição: você se teletransporta para um local que possa ver dentro do alcance.
 
 ### Arma Incorpórea
 
-**Requisitos de Atributos**: 3 de Arcano ou Vínculo | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: uma Arma | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 3 de Arcano ou Vínculo | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma Arma | **Duração**: 1 Encontro
 
 Descrição: você imbui a Arma alvo de Magia. Você ignora Imunidades a Dano Físico com aquela Arma.

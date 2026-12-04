@@ -7,7 +7,7 @@
 
 ### Lança de Raio
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 48 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 48 metros | **Alvo**: uma criatura | **Duração**: Instantânea
 
 Descrição: você canaliza um raio na palma da sua mão e o arremessa contra uma criatura alvo. Você realiza um Ataque Mágico contra ela. Caso o Ataque acerte, o alvo faz uma Salvaguarda de Destreza. Em caso de falha, recebe Grau 5 de Dano Elétrico e Grau 3 de Dano Perfurante. Em caso de sucesso, recebe apenas metade do Dano Elétrico e nenhuma parte do Dano Perfurante.
 
@@ -16,7 +16,7 @@ Descrição: você canaliza um raio na palma da sua mão e o arremessa contra um
 
 ### Terremoto
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: Três Ações | **Alvo**: criaturas em contato com o solo em uma Esfera de 600 metros de raio com origem em você | **Duração**: Instantânea
+**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em contato com o solo em uma Esfera de 600 metros de raio com origem em você | **Duração**: Instantânea
 
 Descrição: um pequeno terremoto toma conta da área. Todas as criaturas afetadas fazem uma Salvaguarda de Destreza. Em caso de falha, recebem Grau 10 de Dano de Impacto e têm a Condição Caído. Em caso de sucesso, recebem apenas o dano. Esta Magia não soma o seu BD ao dano. Você é Imune aos efeitos desta Magia, mas seus aliados não são.
 
@@ -24,12 +24,12 @@ Estruturas recebem seis instâncias de Grau 10 de Dano de Impacto.
 
 ### Domo de Gelo
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 13 PMs | **Tempo de Conjuração**: Duas Ações | **Alvo**: criaturas em uma Esfera de 9 metros de raio com origem em você | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 13 PMs | **Tempo de Conjuração**: duas Ações | **Alvo**: criaturas em uma Esfera de 9 metros de raio com origem em você | **Duração**: 4 Rodadas
 
 Descrição: um domo de gelo é erguido ao seu redor, cobrindo a área da Magia. Enquanto estiverem dentro do domo, as criaturas não podem sair sem quebrá-lo. O domo possui PVs Máximos iguais a 4 vezes o seu valor de Arcano, e Ataques contra ele sempre acertam. Você pode desfazê-lo quando quiser com uma Ação Livre. Criaturas maiores do que o domo o ignoram e não podem ser afetadas por quaisquer efeitos desta Magia.
 
 ### Geoforça
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: pequenas pedras surgem ao redor da criatura alvo e se juntam aos membros dela. Pela duração, os Ataques Desarmados do alvo causam um adicional de Grau 4 de Dano de Impacto.

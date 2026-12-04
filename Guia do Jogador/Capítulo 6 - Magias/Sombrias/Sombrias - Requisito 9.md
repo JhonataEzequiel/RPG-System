@@ -6,7 +6,7 @@
 
 ### Contaminação
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: criaturas em um Cubo de 30 metros | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 9 de Arcano e 9 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: criaturas em um Cubo de 30 metros | **Duração**: 1 Encontro
 
 Descrição: você toca um local, e a área ao redor dele começa a emanar um ar tóxico para todos que estiverem na região. As criaturas na área tem -1 para acertar Ataques, e -1 em todos os Testes de Perícia.
 
@@ -16,12 +16,12 @@ Você e até três criaturas ou plantas, à sua escolha, são Imunes ao ar tóxi
 
 ### Quebra Ossos
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Vínculo | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: Instantânea | **Requisitos de Uso**: a criatura alvo ter um esqueleto
+**Requisitos de Atributos**: 9 de Arcano e 9 de Vínculo | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: Instantânea | **Requisitos de Uso**: a criatura alvo ter um esqueleto
 
 Descrição: você controla os ossos da criatura alvo, quebrando-os. Ela faz uma Salvaguarda de Constituição. Em caso de falha, recebe Grau 8 de Dano Sombrio e tem a Condição Atordoado enquanto não se curar completamente, estando com os PVs totalmente recuperados. Em caso de sucesso, não recebe dano e fica Imune a esta Magia pelo resto do Encontro.
 
 ### Melancolia Sombria
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Vínculo | **Custo de Mana**: 18 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 18 metros | **Alvo**: até três criaturas | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 9 de Arcano e 9 de Vínculo | **Custo de Mana**: 18 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros | **Alvo**: até três criaturas | **Duração**: 4 Rodadas
 
 Descrição: pequenas caveiras flutuantes aparecem e começam a sobrevoar os alvos. Elas são intangíveis, mas sussurram maldições que somente os alvos conseguem ouvir. Pela duração, cada alvo tem -2 de CA e -2 no BA de Ataques, e toda a cura recebida por ele é reduzida pela metade.

@@ -99,7 +99,7 @@ O Arquétipo do Parágono diz respeito ao indivíduo que atingiu o ápice de sua
 
 Você só pode engolir uma criatura por vez.
 
-- **Engolir** (Ativa | Custo de Ações: Duas Ações | Alvo: uma criatura | Requisitos de Uso: estar agarrando uma criatura de Tamanho igual ou inferior ao seu): você tenta engolir o alvo, que precisa passar por uma Salvaguarda de Força. Em caso de sucesso, ele tem Vantagem para se soltar da sua língua. Em caso de falha, você o engole.
+- **Engolir** (Ativa | Custo de Ações: duas Ações | Alvo: uma criatura | Requisitos de Uso: estar agarrando uma criatura de Tamanho igual ou inferior ao seu): você tenta engolir o alvo, que precisa passar por uma Salvaguarda de Força. Em caso de sucesso, ele tem Vantagem para se soltar da sua língua. Em caso de falha, você o engole.
     
     Uma criatura engolida continua com a Condição Agarrado, tem a Condição Incapacitado e sofre Grau 9 de Dano Ácido Contínuo. Ela pode repetir a Salvaguarda no início de cada um dos Turnos dela e, em caso de sucesso, você é forçado a cuspi-la. Caso seja Imune a Dano Ácido, ela não fica Incapacitada e tem Vantagem em Ataques contra você enquanto estiver engolida.
     

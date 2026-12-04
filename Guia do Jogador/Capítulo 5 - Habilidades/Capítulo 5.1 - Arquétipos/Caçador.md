@@ -38,7 +38,7 @@ O Arquétipo do Caçador representa o patrulheiro das florestas, especialista em
 
 Você se concentra, fazendo com que o seu próximo disparo seja mais veloz e tenha maior poder de perfuração, adicionando parte da sua Mana para isso.
 
-- **Disparo Poderoso** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 1 PM | Alvo: uma criatura | Requisitos de Uso: estar com uma Arma à Distância equipada): você realiza um Ataque à Distância que causa o dano de um Ataque normal, mas ignora Resistências e Imunidades a Dano Perfurante. O alvo atingido precisa passar em uma Salvaguarda de Constituição. Em caso de falha, ele tem Fraqueza 5 a Dano Perfurante até o início do próximo Turno dele. Caso o alvo seja inicialmente Imune a Dano Perfurante, ele não precisa passar pela Salvaguarda, pois não pode receber a Fraqueza. Ademais, ele recebe o dano normalmente caso o Ataque acerte.
+- **Disparo Poderoso** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 1 PM | Alvo: uma criatura | Requisitos de Uso: estar com uma Arma à Distância equipada): você realiza um Ataque à Distância que causa o dano de um Ataque normal, mas ignora Resistências e Imunidades a Dano Perfurante. O alvo atingido precisa passar em uma Salvaguarda de Constituição. Em caso de falha, ele tem Fraqueza 5 a Dano Perfurante até o início do próximo Turno dele. Caso o alvo seja inicialmente Imune a Dano Perfurante, ele não precisa passar pela Salvaguarda, pois não pode receber a Fraqueza. Ademais, ele recebe o dano normalmente caso o Ataque acerte.
     
     Por fim, este Ataque não é afetado pelas Penalidades de Ataque, e você não pode mais Atacar neste Turno.
     
@@ -66,8 +66,8 @@ Os seus sentidos bem treinados garantem uma chance maior de sucesso ao se concen
 Com uma pequena observação do ambiente, de um objeto ou de um inimigo, você consegue extrair mais informações a respeito dele.
 
 - **Descrição Avançada** (Passiva): você tem +1 no BA de Testes de Erudição e de Linguística.
-- **Revelar Fraquezas** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 3 PMs | Alcance: 90 metros | Alvo: uma criatura que você possa ver): você revela todas as Fraquezas do alvo.
-- **Revelar Forças** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 3 PMs | Alcance: 90 metros | Alvo: uma criatura que você possa ver): você revela todas as Resistências e Imunidades do alvo.
+- **Revelar Fraquezas** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 3 PMs | Alcance: 90 metros | Alvo: uma criatura que você possa ver): você revela todas as Fraquezas do alvo.
+- **Revelar Forças** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 3 PMs | Alcance: 90 metros | Alvo: uma criatura que você possa ver): você revela todas as Resistências e Imunidades do alvo.
 
 ### Mira Melhorada
 
@@ -99,7 +99,7 @@ A sua pontaria é incrementada devido à sua experiência com Armas à Distânci
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Sabedoria | **Requisitos de Habilidades**: "Presa Ato II" de Custo 1
 
-- **Presa Ato III** (Ativa | Custo de Ações: Duas Ações | Alvo: você | Duração: 3 Rodadas): você pode acertar a si mesmo com um Ataque que seria considerado um Ataque à Distância. Fazendo isso, você recebe Grau 1 + Des de dano do tipo da Arma e Grau 1 de Dano Psíquico. Em troca, você ganha +10 de Resistência a Dano Físico e +5 de Resistência aos outros tipos de dano.
+- **Presa Ato III** (Ativa | Custo de Ações: duas Ações | Alvo: você | Duração: 3 Rodadas): você pode acertar a si mesmo com um Ataque que seria considerado um Ataque à Distância. Fazendo isso, você recebe Grau 1 + Des de dano do tipo da Arma e Grau 1 de Dano Psíquico. Em troca, você ganha +10 de Resistência a Dano Físico e +5 de Resistência aos outros tipos de dano.
     
     Caso um inimigo falhe em um Ataque contra você enquanto esta Habilidade estiver ativa, você aumenta em 1 ponto a Resistência a Dano Físico concedida por ela, com um máximo de +5 pontos adicionais. O aumento vale imediatamente e também permanentemente, para os próximos usos da Habilidade.
     
@@ -137,14 +137,14 @@ A sua pontaria é incrementada devido à sua experiência com Armas à Distânci
 
 O projétil parece ter vida própria, perseguindo o alvo mesmo que ele fuja.
 
-- **Presa Ato IV** (Ativa | Custo de Ações: Três Ações | Alcance: o alcance normal do seu Ataque à Distância + 48 metros | Alvo: uma criatura | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso Longo): você realiza um Ataque à Distância que sempre acerta o alvo. O alvo pode realizar uma Salvaguarda de Constituição para diminuir o dano recebido pelo Ataque pela metade. Ainda que o alvo seja Imune ou, de alguma maneira, consiga escapar do Ataque, ele sempre acerta e causa dano. Você também consegue acertar um Ataque à Distância ainda que o alvo fuja para outro plano de existência ou seja teletransportado para qualquer lugar. Além disso, o alvo recebe Grau 1 de Dano Perfurante Contínuo, que aumenta em 1 Grau por Rodada, por até 4 Rodadas. Esse Dano Contínuo é especial: ele não causa uma instância imediata e só começa a fazer efeito a partir do próximo Turno do alvo, como se o projétil o perseguisse, mesmo que ele fuja.
+- **Presa Ato IV** (Ativa | Custo de Ações: três Ações | Alcance: o alcance normal do seu Ataque à Distância + 48 metros | Alvo: uma criatura | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso Longo): você realiza um Ataque à Distância que sempre acerta o alvo. O alvo pode realizar uma Salvaguarda de Constituição para diminuir o dano recebido pelo Ataque pela metade. Ainda que o alvo seja Imune ou, de alguma maneira, consiga escapar do Ataque, ele sempre acerta e causa dano. Você também consegue acertar um Ataque à Distância ainda que o alvo fuja para outro plano de existência ou seja teletransportado para qualquer lugar. Além disso, o alvo recebe Grau 1 de Dano Perfurante Contínuo, que aumenta em 1 Grau por Rodada, por até 4 Rodadas. Esse Dano Contínuo é especial: ele não causa uma instância imediata e só começa a fazer efeito a partir do próximo Turno do alvo, como se o projétil o perseguisse, mesmo que ele fuja.
 - **Maior Resultado** (Passiva): você sempre pode rolar novamente o dano de Ataques à Distância, escolhendo o maior valor entre os resultados. Isso não se aplica ao Dano Contínuo do uso principal de Presa Ato IV.
 
 ### Chuva de Flechas
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Destreza | **Requisitos de Habilidades**: "Tambor Rápido" de Custo 2
 
-- **Chuva de Flechas** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 6 PMs | Requisitos de Uso: estar com uma Arma à Distância equipada e, caso ela precise de recarga, completamente recarregada): você realiza 3 Ataques rápidos em seguida com uma Arma à Distância, e eles sofrem as Penalidades de Ataque normalmente. Para Armas que precisam de recarga, você recarrega extremamente rápido entre os tiros, anulando o custo de Ações para recarregar. Ao finalizar os 3 Ataques, a Arma já fica recarregada. Você não pode mais Atacar no Turno em que usar esta Habilidade.
+- **Chuva de Flechas** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 6 PMs | Requisitos de Uso: estar com uma Arma à Distância equipada e, caso ela precise de recarga, completamente recarregada): você realiza 3 Ataques rápidos em seguida com uma Arma à Distância, e eles sofrem as Penalidades de Ataque normalmente. Para Armas que precisam de recarga, você recarrega extremamente rápido entre os tiros, anulando o custo de Ações para recarregar. Ao finalizar os 3 Ataques, a Arma já fica recarregada. Você não pode mais Atacar no Turno em que usar esta Habilidade.
 - **Tambor Aprimorado** (Passiva): o custo de Mana de Tambor Rápido é diminuído em 1 permanentemente.
 
 ### Morte Branca

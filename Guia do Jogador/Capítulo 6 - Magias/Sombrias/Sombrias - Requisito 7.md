@@ -7,13 +7,13 @@
 
 ### Tempestade Negra
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: Três Ações | **Alvo**: criaturas em um Cilindro de 3 metros de raio e 9 metros de altura com origem em você | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em um Cilindro de 3 metros de raio e 9 metros de altura com origem em você | **Duração**: 3 Rodadas
 
 Descrição: uma tempestade de fogo negro circula ao seu redor, queimando as criaturas que se aproximarem de você. Caso uma criatura termine o Turno dela na área ou faça contato físico com você, ela faz uma Salvaguarda de Destreza. Em caso de falha, recebe Grau 7 de Dano Sombrio. Em caso de sucesso, recebe metade do dano.
 
 ### Floresta de Ossos
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 48 metros | **Alvo**: criaturas em um Cubo de 9 metros | **Duração**: Instantânea
+**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 48 metros | **Alvo**: criaturas em um Cubo de 9 metros | **Duração**: Instantânea
 
 Descrição: a área é tomada por diversas árvores finas de ossos que se estendem a uma altura de 60 metros. Cada criatura na área tem a energia vital sugada, além de ser perfurada pelas árvores que surgem do chão, e faz uma Salvaguarda de Constituição. Em caso de falha, recebe Grau 4 de Dano Perfurante e Grau 7 de Dano Sombrio pela energia vital sugada, e você se cura em metade do Dano Sombrio causado.
 
@@ -25,7 +25,7 @@ Descrição: você cria um pequeno buraco negro nas suas mãos, capaz de absorve
 
 ### Zumbi Conjurador
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 25 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 18 metros | **Duração**: 1 Encontro | **Servo Invocado**: Zumbi Conjurador
+**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 25 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Duração**: 1 Encontro | **Servo Invocado**: Zumbi Conjurador
 
 Descrição: você conjura um Golem Zumbi capaz de conjurar Magias. Ele tem as mesmas estatísticas do Golem Zumbi, com exceção dos PVs, e pode realizar duas Ações no Turno dele. Você escolhe quatro Magias Sombrias de custo base 12 ou inferior para que o Zumbi Conjurador possa utilizar. Ele ainda pode Atacar normalmente. As demais características estão na tabela abaixo.
 

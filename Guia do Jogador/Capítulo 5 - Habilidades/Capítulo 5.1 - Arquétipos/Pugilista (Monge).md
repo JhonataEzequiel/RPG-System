@@ -59,14 +59,14 @@ O Arquétipo do Pugilista Monge contém Habilidades relacionadas à luta desarma
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 2 de Sabedoria | **Requisitos de Habilidades**: "Ki" de Custo 1
 
-- **Explosão de Ki** (Ativa | Custo de Ações: Uma Ação | Alcance: Deslocamento | Alvo: uma criatura): você concentra parte da sua energia vital e a dispara em um Ataque Desarmado à Distância feito de Ki. O Ataque usa o BA e causa o dano de um Ataque Desarmado.
+- **Explosão de Ki** (Ativa | Custo de Ações: uma Ação | Alcance: Deslocamento | Alvo: uma criatura): você concentra parte da sua energia vital e a dispara em um Ataque Desarmado à Distância feito de Ki. O Ataque usa o BA e causa o dano de um Ataque Desarmado.
     - **Aprimoramento** (Custo de Mana adicional: quantidade à sua escolha de PMs): cada PM gasto aumenta o alcance em 3 metros.
 
 ### Punho do Sol
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Sabedoria | **Requisitos de Habilidades**: "Ki" de Custo 1
 
-- **Punho do Sol** (Ativa | Custo de Ações: Duas Ações | Alvo: inimigos em um Cone de 9 metros | Duração: 3 Rodadas): você concentra o seu Ki nas palmas das mãos, fecha os olhos e solta uma luz cegante, com um efeito semelhante ao de olhar diretamente para o sol. Os alvos precisam passar por uma Salvaguarda de Constituição. Em caso de falha, eles têm a Condição Debilitado (visão) e a Condição Atordoado pela duração. Em caso de sucesso, eles têm -1 no BA de Ataques pela duração.
+- **Punho do Sol** (Ativa | Custo de Ações: duas Ações | Alvo: inimigos em um Cone de 9 metros | Duração: 3 Rodadas): você concentra o seu Ki nas palmas das mãos, fecha os olhos e solta uma luz cegante, com um efeito semelhante ao de olhar diretamente para o sol. Os alvos precisam passar por uma Salvaguarda de Constituição. Em caso de falha, eles têm a Condição Debilitado (visão) e a Condição Atordoado pela duração. Em caso de sucesso, eles têm -1 no BA de Ataques pela duração.
 
 ### Fusão
 
@@ -74,7 +74,7 @@ O Arquétipo do Pugilista Monge contém Habilidades relacionadas à luta desarma
 
 Caso você e um aliado possuam esta Habilidade, vocês podem unir seus corpos e multiplicar suas forças, criando uma nova pessoa que herda características suas e de seu aliado. Vocês devem decidir em conjunto o que fazer em cada uma das vezes que puderem agir. Em caso de sucesso ou de fracasso, o BP do personagem resultante é o maior entre os dois, e as Proficiências de ambos se somam: se um for Proficiente em algo e o outro não, o personagem resultante é Proficiente.
 
-- **Fundir** (Ativa | Custo de Ações: Duas Ações | Alcance: Toque | Alvo: você e um aliado que possua esta Habilidade | Duração: 30 minutos, ou 3 Encontros caso eles ocorram com um intervalo inferior a 5 minutos entre cada um): vocês escolhem um Gesto de Equilíbrio para realizar juntos. Esse gesto tem uma condição de falha, como um dos dois errar o ângulo ou os movimentos, ou os dois ficarem dessincronizados em algum momento. Para se fundirem, ambos precisam passar em um Teste de Destreza de CD 16, usando apenas o Modificador de Destreza no BA. Se qualquer um dos dois falhar, a Fusão ainda ocorre, mas é considerada um fracasso completo. A duração é a mesma em caso de sucesso ou de fracasso, e a Fusão não pode ser encerrada antes do fim dela.
+- **Fundir** (Ativa | Custo de Ações: duas Ações | Alcance: Toque | Alvo: você e um aliado que possua esta Habilidade | Duração: 30 minutos, ou 3 Encontros caso eles ocorram com um intervalo inferior a 5 minutos entre cada um): vocês escolhem um Gesto de Equilíbrio para realizar juntos. Esse gesto tem uma condição de falha, como um dos dois errar o ângulo ou os movimentos, ou os dois ficarem dessincronizados em algum momento. Para se fundirem, ambos precisam passar em um Teste de Destreza de CD 16, usando apenas o Modificador de Destreza no BA. Se qualquer um dos dois falhar, a Fusão ainda ocorre, mas é considerada um fracasso completo. A duração é a mesma em caso de sucesso ou de fracasso, e a Fusão não pode ser encerrada antes do fim dela.
 - **Fusão Fracassada** (Passiva | Alvo: o personagem resultante | Requisitos de Uso: a Fusão ter fracassado): o personagem resultante tem as seguintes características:
     - O Deslocamento é de 3 metros.
     - A CA é a menor entre as dos dois, menos 10.

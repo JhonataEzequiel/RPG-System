@@ -17,7 +17,7 @@ O Arquétipo do Especialista contém Habilidades características daqueles que d
 
 Conhecer a si mesmo é tão importante quanto conhecer o seu oponente.
 
-- **Divergente** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 2 PMs | Alvo: você | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso Longo): o seu valor de Sabedoria permite que você troque entre si os valores de dois Atributos, à sua escolha. Você tem +2 no BA de Testes relacionados ao Atributo que originalmente tinha o menor valor. Você não pode trocar Atributos de mesmo valor.
+- **Divergente** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 2 PMs | Alvo: você | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso Longo): o seu valor de Sabedoria permite que você troque entre si os valores de dois Atributos, à sua escolha. Você tem +2 no BA de Testes relacionados ao Atributo que originalmente tinha o menor valor. Você não pode trocar Atributos de mesmo valor.
     
     Por exemplo, se você tiver 6 em Destreza e 2 em Carisma e desejar trocá-los para tentar intimidar um oponente, passa a ter 6 em Carisma, ou seja, Modificador +3, mais +2 da Habilidade, totalizando +5 no BA do Teste de Intimidação.
     

@@ -23,8 +23,8 @@ O Arquétipo do Hemomante diz respeito a Habilidades que impactam Magias Sanguí
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Arcano e 2 de Vínculo
 
-- **Sacrifício** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 5 PMs | Alvo: você | Duração: 3 Rodadas | Limite de Usos: uma vez por Encontro): você faz seu sangue borbulhar, tornando seu corpo completamente instável por um tempo e ficando com 1 PV. Todo Ataque seu é considerado um Ataque Crítico. Quando a duração acabar, os efeitos de "Encerrar Sacrifício" são aplicados.
-- **Encerrar Sacrifício** (Ativa | Custo de Ações: Três Ações | Alvo: você | Requisitos de Uso: a Habilidade "Sacrifício" estar ativa): você restaura os PVs perdidos ao ativar o Sacrifício e encerra a Habilidade, mas tem Desvantagem em Ataques na próxima Rodada.
+- **Sacrifício** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 5 PMs | Alvo: você | Duração: 3 Rodadas | Limite de Usos: uma vez por Encontro): você faz seu sangue borbulhar, tornando seu corpo completamente instável por um tempo e ficando com 1 PV. Todo Ataque seu é considerado um Ataque Crítico. Quando a duração acabar, os efeitos de "Encerrar Sacrifício" são aplicados.
+- **Encerrar Sacrifício** (Ativa | Custo de Ações: três Ações | Alvo: você | Requisitos de Uso: a Habilidade "Sacrifício" estar ativa): você restaura os PVs perdidos ao ativar o Sacrifício e encerra a Habilidade, mas tem Desvantagem em Ataques na próxima Rodada.
 
 ### Hemomancia Venenosa
 
@@ -42,7 +42,7 @@ O Arquétipo do Hemomante diz respeito a Habilidades que impactam Magias Sanguí
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 1 de Arcano e 5 de Vínculo | **Outros Requisitos**: não ter adquirido a Habilidade "Tipo AB" de Custo 1
 
-- **Tipo O** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 1 PM | Alvo: um aliado | Alcance: Deslocamento): você doa parte do seu sangue ao alvo. Você gasta uma quantidade de PVs à sua escolha, e o alvo é curado pelo dobro da quantidade gasta. Ao atingir o valor 7 de Vínculo, ele é curado pelo triplo. Ao atingir o valor 10 de Vínculo e de Arcano, ele é curado pelo quádruplo.
+- **Tipo O** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 1 PM | Alvo: um aliado | Alcance: Deslocamento): você doa parte do seu sangue ao alvo. Você gasta uma quantidade de PVs à sua escolha, e o alvo é curado pelo dobro da quantidade gasta. Ao atingir o valor 7 de Vínculo, ele é curado pelo triplo. Ao atingir o valor 10 de Vínculo e de Arcano, ele é curado pelo quádruplo.
 
 ### Oferenda
 

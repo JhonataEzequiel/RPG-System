@@ -38,7 +38,7 @@ As Escalas dos Ataques Desarmados concedem os mesmos bônus das Escalas de Armas
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força ou Destreza | **Requisitos de Habilidades**: "Força Natural" de Custo 1
 
-- **Pontos de Pressão** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 5 PMs | Alvo: uma criatura): você ataca o alvo em seus pontos de pressão, causando danos significativos. Você realiza até três Testes consecutivos, usando o Modificador de Força ou o de Destreza, à sua escolha. A CD é 10 no primeiro Teste, 13 no segundo e 15 no terceiro. Somente Ataques Desarmados têm efeito com esta Habilidade. Se você falhar em qualquer um dos Testes, o seu Turno se encerra, juntamente com a ativação desta Habilidade. Os efeitos de cada sucesso estão na tabela a seguir.
+- **Pontos de Pressão** (Ativa | Custo de Ações: três Ações | Custo de Mana: 5 PMs | Alvo: uma criatura): você ataca o alvo em seus pontos de pressão, causando danos significativos. Você realiza até três Testes consecutivos, usando o Modificador de Força ou o de Destreza, à sua escolha. A CD é 10 no primeiro Teste, 13 no segundo e 15 no terceiro. Somente Ataques Desarmados têm efeito com esta Habilidade. Se você falhar em qualquer um dos Testes, o seu Turno se encerra, juntamente com a ativação desta Habilidade. Os efeitos de cada sucesso estão na tabela a seguir.
 
 |Teste|Efeito|
 |---|---|
@@ -83,30 +83,30 @@ As Escalas dos Ataques Desarmados concedem os mesmos bônus das Escalas de Armas
 Seu cérebro funciona mais rapidamente que o das outras pessoas, e você processa informações de combate mais rápido que todas elas. Além disso, você é capaz de trazer à tona elementos da sua mente, como uma luta imaginária que de fato tem efeito no mundo real.
 
 - **Endorfina** (Passiva): o tempo que um sinal enviado pelo seu cérebro leva para ter efeito no seu corpo é cortado completamente. Sua CA aumenta em 1, e você tem +1 no BA de Ataques Desarmados.
-- **Revelar** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 3 PMs | Alvo: suas ilusões | Duração: 1 hora | Limite de Usos: uma vez por Descanso Longo): quaisquer ilusões que você criar e que não visem fazer mal a uma criatura, seja por Dano Psíquico, seja por um efeito negativo, podem ser manifestadas na realidade pela duração. Você pode interagir com elas como se existissem, e elas têm efeito no plano material.
+- **Revelar** (Ativa | Custo de Ações: três Ações | Custo de Mana: 3 PMs | Alvo: suas ilusões | Duração: 1 hora | Limite de Usos: uma vez por Descanso Longo): quaisquer ilusões que você criar e que não visem fazer mal a uma criatura, seja por Dano Psíquico, seja por um efeito negativo, podem ser manifestadas na realidade pela duração. Você pode interagir com elas como se existissem, e elas têm efeito no plano material.
 
 ### Costas do Demônio
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Constituição
 
-- **Costas do Demônio** (Ativa | Custo de Ações: Duas Ações | Alvo: você | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso Longo): você contrai as costas, que ficam tão definidas que é possível enxergar uma figura demoníaca em seus músculos. Seu Deslocamento aumenta em 3 metros, sua CA aumenta em 1 ponto, seus Ataques Desarmados causam um adicional de Grau 5 de dano, e você ganha 15 PVs Temporários.
+- **Costas do Demônio** (Ativa | Custo de Ações: duas Ações | Alvo: você | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso Longo): você contrai as costas, que ficam tão definidas que é possível enxergar uma figura demoníaca em seus músculos. Seu Deslocamento aumenta em 3 metros, sua CA aumenta em 1 ponto, seus Ataques Desarmados causam um adicional de Grau 5 de dano, e você ganha 15 PVs Temporários.
 
 ### Mandíbula do Demônio
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Força
 
-- **Mandíbula do Demônio** (Ativa | Custo de Ações: Duas Ações | Alvo: uma criatura): você ataca o seu oponente com a mandíbula, mordendo-o, e seus dentes brilham como a luz refletida em um metal. Esta Habilidade é considerada um Ataque Desarmado, e o dano continua sendo calculado da mesma maneira. Caso o Ataque acerte, o alvo fica Atordoado até o início do próximo Turno dele.
+- **Mandíbula do Demônio** (Ativa | Custo de Ações: duas Ações | Alvo: uma criatura): você ataca o seu oponente com a mandíbula, mordendo-o, e seus dentes brilham como a luz refletida em um metal. Esta Habilidade é considerada um Ataque Desarmado, e o dano continua sendo calculado da mesma maneira. Caso o Ataque acerte, o alvo fica Atordoado até o início do próximo Turno dele.
 
 ### Assassino Instantâneo do Inferno
 
 **Custo de PHs**: 3 | **Requisitos de Habilidades**: "Cérebro do Demônio" de Custo 3, "Costas do Demônio" de Custo 3, "Mandíbula do Demônio" de Custo 3
 
-- **Assassino Instantâneo do Inferno** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 20 PMs | Alvo: uma criatura | Duração: 2 Rodadas): você avança contra o alvo, golpeando-o com extrema velocidade e força. O alvo fica Incapacitado pela duração caso falhe em uma Salvaguarda de Constituição. A CD dessa Salvaguarda é 8 + BP + Sab + Con + For. Independentemente do resultado da Salvaguarda, o alvo recebe o dano de três Ataques Desarmados ao mesmo tempo. Esta Habilidade sempre acerta.
+- **Assassino Instantâneo do Inferno** (Ativa | Custo de Ações: três Ações | Custo de Mana: 20 PMs | Alvo: uma criatura | Duração: 2 Rodadas): você avança contra o alvo, golpeando-o com extrema velocidade e força. O alvo fica Incapacitado pela duração caso falhe em uma Salvaguarda de Constituição. A CD dessa Salvaguarda é 8 + BP + Sab + Con + For. Independentemente do resultado da Salvaguarda, o alvo recebe o dano de três Ataques Desarmados ao mesmo tempo. Esta Habilidade sempre acerta.
 
 ### Poder Absurdo
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Força
 
-- **Poder Absurdo** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 10 PMs | Alcance: 18 metros | Alvo: múltiplas criaturas): você coleta toda a sua energia vital em um único golpe, acertando o chão e criando uma cratera. Todas as criaturas em uma área circular com origem em você e raio igual ao alcance desta Habilidade devem realizar uma Salvaguarda de Destreza. Em caso de falha, recebem o dano de dez Ataques Desarmados seus de uma só vez, como Dano de Impacto. Em caso de sucesso, recebem metade do dano total.
+- **Poder Absurdo** (Ativa | Custo de Ações: três Ações | Custo de Mana: 10 PMs | Alcance: 18 metros | Alvo: múltiplas criaturas): você coleta toda a sua energia vital em um único golpe, acertando o chão e criando uma cratera. Todas as criaturas em uma área circular com origem em você e raio igual ao alcance desta Habilidade devem realizar uma Salvaguarda de Destreza. Em caso de falha, recebem o dano de dez Ataques Desarmados seus de uma só vez, como Dano de Impacto. Em caso de sucesso, recebem metade do dano total.
     
     Ao usar esta Habilidade, você passa a ter a Condição Exausto com Valor de Exaustão 4, mas diminui um Valor de Exaustão no início de cada um dos seus Turnos, até estar completamente curado. Você recupera quaisquer PVs perdidos pelo Valor de Exaustão 4 quando diminuir um Valor.

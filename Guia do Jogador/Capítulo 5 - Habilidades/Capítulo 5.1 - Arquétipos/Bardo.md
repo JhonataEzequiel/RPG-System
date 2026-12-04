@@ -32,7 +32,7 @@ Você pode optar por uma das especializações disponíveis. Cada uma concede ca
 
 **Custo de PHs**: 1
 
-- **Hino da Coragem** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 2 PMs | Alcance: Deslocamento | Alvo: até duas criaturas | Duração: 1 Encontro | Requisitos de Uso: ter um Instrumento Musical): você seleciona os alvos no alcance e toca uma música que os enche de força de vontade, fazendo-os ter +2 no BA do próximo Ataque e +2 no dano, caso acertem. Caso errem o Ataque, mantêm os bônus até acertar.
+- **Hino da Coragem** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 2 PMs | Alcance: Deslocamento | Alvo: até duas criaturas | Duração: 1 Encontro | Requisitos de Uso: ter um Instrumento Musical): você seleciona os alvos no alcance e toca uma música que os enche de força de vontade, fazendo-os ter +2 no BA do próximo Ataque e +2 no dano, caso acertem. Caso errem o Ataque, mantêm os bônus até acertar.
 
 ### Charme
 
@@ -57,7 +57,7 @@ Você pode optar por uma das especializações disponíveis. Cada uma concede ca
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Carisma
 
-- **Canção Heroica** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 4 PMs por alvo | Alvo: até três criaturas | Duração: 1 Rodada | Requisitos de Uso: ter um Instrumento Musical): você toca uma música capaz de conceder coragem aos seus companheiros. Você elimina completamente as Penalidades de Ataque dos alvos, à sua escolha, durante a Rodada em que a música iniciar. Caso um alvo já não tenha Penalidades de Ataque, por ter alguma Habilidade que as retire ou efeito similar, você concede +5 no BA dele.
+- **Canção Heroica** (Ativa | Custo de Ações: três Ações | Custo de Mana: 4 PMs por alvo | Alvo: até três criaturas | Duração: 1 Rodada | Requisitos de Uso: ter um Instrumento Musical): você toca uma música capaz de conceder coragem aos seus companheiros. Você elimina completamente as Penalidades de Ataque dos alvos, à sua escolha, durante a Rodada em que a música iniciar. Caso um alvo já não tenha Penalidades de Ataque, por ter alguma Habilidade que as retire ou efeito similar, você concede +5 no BA dele.
     
     Para continuar com esta canção após o fim da duração, é necessário manter a melodia. Quando a canção estiver prestes a acabar, mesmo fora do seu Turno, escolha um número de 1 a 4 e role 1d4. Por exemplo, como a canção dura uma Rodada, a rolagem é feita assim que a Rodada atual acabar. Você não pode escolher o mesmo número duas vezes seguidas.
     
@@ -90,7 +90,7 @@ Você pode optar por uma das especializações disponíveis. Cada uma concede ca
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 5 de Carisma
 
-- **Pas de Deux** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 5 PMs | Alcance: Deslocamento | Alvo: um aliado | Duração: 1 Encontro | Requisitos de Uso: ter um Instrumento Musical): você toca uma valsa serena, unindo a sua frequência de vida à do alvo. Os PVs Atuais de vocês são somados, assim como os PVs Máximos. Ou seja, tanto você quanto o alvo passam a ter uma única fonte de vida. Quando a Habilidade se encerra, cada um de vocês fica com o menor valor entre os seus PVs Atuais antes de ativá-la e os PVs Atuais do momento em que ela se encerrar.
+- **Pas de Deux** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 5 PMs | Alcance: Deslocamento | Alvo: um aliado | Duração: 1 Encontro | Requisitos de Uso: ter um Instrumento Musical): você toca uma valsa serena, unindo a sua frequência de vida à do alvo. Os PVs Atuais de vocês são somados, assim como os PVs Máximos. Ou seja, tanto você quanto o alvo passam a ter uma única fonte de vida. Quando a Habilidade se encerra, cada um de vocês fica com o menor valor entre os seus PVs Atuais antes de ativá-la e os PVs Atuais do momento em que ela se encerrar.
     
     As Resistências, Fraquezas e Imunidades são aplicadas individualmente. Ou seja, se um de vocês tiver alguma dessas características em relação a um tipo de dano e o outro não, os cálculos de dano devem levar em conta quem foi o alvo.
     
@@ -143,4 +143,4 @@ Se duas das condições listadas em Rendição forem cumpridas dentro de uma hor
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 8 de Carisma
 
-- **Espinho Raro** (Ativa | Custo de Ações: Duas Ações | Alcance: Deslocamento | Alvo: uma criatura | Duração: 3 Rodadas | Requisitos de Uso: ter um Instrumento Musical): você toca uma música focada no alvo. A música toca o coração dele, acalmando-o. A melodia é serena e única, sendo extremamente rara de se ouvir. O alvo é curado da Condição Amedrontado, mas baixa a guarda, tendo -3 de CA e Desvantagem em todas as Salvaguardas. Esta Habilidade funciona mesmo se ele não estiver Amedrontado.
+- **Espinho Raro** (Ativa | Custo de Ações: duas Ações | Alcance: Deslocamento | Alvo: uma criatura | Duração: 3 Rodadas | Requisitos de Uso: ter um Instrumento Musical): você toca uma música focada no alvo. A música toca o coração dele, acalmando-o. A melodia é serena e única, sendo extremamente rara de se ouvir. O alvo é curado da Condição Amedrontado, mas baixa a guarda, tendo -3 de CA e Desvantagem em todas as Salvaguardas. Esta Habilidade funciona mesmo se ele não estiver Amedrontado.

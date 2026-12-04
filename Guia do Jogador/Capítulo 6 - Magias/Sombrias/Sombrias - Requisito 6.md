@@ -6,7 +6,7 @@
 
 ### Reanimação Parcial
 
-**Requisitos de Atributos**: 5 de Arcano e 6 de Vínculo | **Custo de Mana**: 25 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura Morta há no máximo 2 dias | **Duração**: Instantânea | **Requisitos de Uso**: ter uma oferenda, que pode ser um item de valor mínimo de 300 PO ou 300 PO
+**Requisitos de Atributos**: 5 de Arcano e 6 de Vínculo | **Custo de Mana**: 25 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura Morta há no máximo 2 dias | **Duração**: Instantânea | **Requisitos de Uso**: ter uma oferenda, que pode ser um item de valor mínimo de 300 PO ou 300 PO
 
 Descrição: a criatura alvo volta à vida com 1 PV. A oferenda desaparece, como se evaporasse, após o uso da Magia.
 
@@ -14,7 +14,7 @@ Descrição: a criatura alvo volta à vida com 1 PV. A oferenda desaparece, como
 
 ### Toque Necrótico
 
-**Requisitos de Atributos**: 6 de Arcano e 6 de Vínculo | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 6 de Arcano e 6 de Vínculo | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: Instantânea
 
 Descrição: você toca a criatura alvo, que faz uma Salvaguarda de Constituição. Em caso de falha, recebe Grau 6 de Dano Sombrio e Grau 6 de Dano Venenoso. Em caso de sucesso, recebe apenas o Dano Sombrio.
 

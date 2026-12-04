@@ -30,7 +30,7 @@ O Arquétipo do Druida representa o habitante e defensor das florestas e matas, 
 
 Você convoca os espíritos da natureza, que o fortalecem com a força de diversos animais poderosos.
 
-- **Força Animal** (Ativa | Custo de Ações: Uma Ação | Alvo: você | Duração: 4 Rodadas | Limite de Usos: uma vez por Encontro): você tem +3 no BA de Testes de Atletismo e +1 no valor de Força.
+- **Força Animal** (Ativa | Custo de Ações: uma Ação | Alvo: você | Duração: 4 Rodadas | Limite de Usos: uma vez por Encontro): você tem +3 no BA de Testes de Atletismo e +1 no valor de Força.
 
 ### Vida em Abundância
 

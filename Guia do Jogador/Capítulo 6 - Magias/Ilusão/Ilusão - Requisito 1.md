@@ -12,7 +12,7 @@
 
 ### Amizade
 
-**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 4 Rodadas | **Requisitos de Uso**: a criatura alvo não ser hostil inicialmente
+**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 4 Rodadas | **Requisitos de Uso**: a criatura alvo não ser hostil inicialmente
 
 Descrição: você tem +1 no BA de Testes de Carisma contra a criatura alvo. Quando a duração da Magia acaba, a criatura percebe que você utilizou a Magia nela e pode escolher se ficará hostil.
 
@@ -28,7 +28,7 @@ Você pode conjurar esta Magia para falar com qualquer criatura marcada por ela 
 
 ### Sons Fantasmas
 
-**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 15 metros | **Alvo**: criaturas em uma Esfera de 3 metros de raio | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 15 metros | **Alvo**: criaturas em uma Esfera de 3 metros de raio | **Duração**: 4 Rodadas
 
 Descrição: você escolhe um local dentro do alcance, que será a origem da área. Qualquer criatura capaz de ouvir na área começa a escutar um som à sua escolha. As criaturas com valor de Arcano 0 ou superior sabem automaticamente que se trata de uma ilusão. As que têm valor de Arcano inferior a 0 são levadas a crer que o som é real e se distraem com ele, concedendo Vantagem para Atacá-las.
 
@@ -42,7 +42,7 @@ Esta Magia não tem efeito em criaturas com valor de Arcano inferior a -2.
 
 ### Acalmar
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Carisma | **Custo de Mana**: 7 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 18 metros | **Alvo**: criaturas em uma Esfera de 6 metros de raio | **Duração**: 1 minuto
+**Requisitos de Atributos**: 1 de Arcano e 1 de Carisma | **Custo de Mana**: 7 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Alvo**: criaturas em uma Esfera de 6 metros de raio | **Duração**: 1 minuto
 
 Descrição: você tenta suprimir emoções fortes em um grupo de pessoas. Você escolhe um ponto dentro do alcance como origem da área, e cada criatura na área com valor de Arcano igual ou superior a -1 faz uma Salvaguarda de Carisma. Uma criatura pode escolher falhar nessa Salvaguarda, se desejar, inclusive criaturas com 0 ou mais de Arcano. Para cada criatura que falhar, você escolhe um dos dois efeitos a seguir:
 
@@ -51,24 +51,24 @@ Descrição: você tenta suprimir emoções fortes em um grupo de pessoas. Você
 
 ### Anular Cheiro
 
-**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 9 metros + Deslocamento | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 9 metros + Deslocamento | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: você conjura uma cortina de fumaça que engana o nariz da criatura alvo. Você realiza um Ataque Mágico contra ela. Caso o Ataque acerte, a criatura não consegue ver a fumaça em si, mas o olfato dela fica caótico pela duração, e ela tem a Condição Debilitado (olfato).
 
 ### Aura Mágica
 
-**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: um Item Especial | **Duração**: 1 hora
+**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: um Item Especial | **Duração**: 1 hora
 
 Descrição: você toca um Item Especial e escolhe qual Patamar e qual efeito serão revelados por Magias de detecção de Magias, escondendo o Patamar e o efeito reais do item.
 
 ### Disfarce Ilusório
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Carisma | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 hora
+**Requisitos de Atributos**: 1 de Arcano e 1 de Carisma | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 hora
 
 Descrição: o alvo assume a aparência de outra criatura de mesmo Tamanho, imitando os trejeitos e a voz dela. Caso alguém tenha visto o alvo se disfarçar, essa pessoa sabe que ele está sob efeito de uma ilusão. O alvo tem Vantagem em Testes de Atuação para enganar outras criaturas e fazê-las pensar que ele é a criatura original que tinha aquela aparência. Eventualmente, é possível que o alvo falhe em algum Teste desse tipo, o que causa suspeitas sobre a real identidade por trás do disfarce. Caso alguém esteja suspeito de algo a priori, essa pessoa percebe o disfarce ao passar em uma Salvaguarda de Arcano.
 
 ### Caleidoscópio
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Carisma | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 1 de Arcano e 1 de Carisma | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
 
 Descrição: você faz a criatura alvo enxergar como no interior de um caleidoscópio quando olha para qualquer lugar. Ela passa por uma Salvaguarda de Sabedoria. Em caso de falha, a criatura tem a Condição Atordoado até o fim da duração da Magia.

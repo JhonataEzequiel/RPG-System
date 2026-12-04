@@ -123,7 +123,7 @@ Monstros não conjuram Magias da lista do Capítulo 6. Cada Magia que um monstro
 Exemplo, uma Bola de Fogo de um monstro de NV 10 com Aumento de Grau e Aumento de Área já aplicados (5 + 1 + 3 = 9 PMs):
 
 ```
-- **Bola de Fogo** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 9 PMs | Alcance: 45 metros | Alvo: criaturas em uma Esfera de 7,5 metros de raio | Duração: Instantânea): você arremessa uma bola de fogo que explode no local do impacto, causando Grau 6 + 20 de Dano Ígneo a todas as criaturas na área. Elas fazem uma Salvaguarda de Destreza. Em caso de sucesso, recebem metade do dano.
+- **Bola de Fogo** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 9 PMs | Alcance: 45 metros | Alvo: criaturas em uma Esfera de 7,5 metros de raio | Duração: Instantânea): você arremessa uma bola de fogo que explode no local do impacto, causando Grau 6 + 20 de Dano Ígneo a todas as criaturas na área. Elas fazem uma Salvaguarda de Destreza. Em caso de sucesso, recebem metade do dano.
 ```
 
 ### Controle e Efeitos Especiais
@@ -211,7 +211,7 @@ Um gigante de pele grossa, que arrasta uma maça maior que um homem.
 
 #### Habilidades
 
-- **Maçada** (Ativa | Custo de Ações: Uma Ação | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 6 + 12 de Dano de Impacto.
+- **Maçada** (Ativa | Custo de Ações: uma Ação | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 6 + 12 de Dano de Impacto.
 ```
 
 ## Lista de Conferência

@@ -6,13 +6,13 @@
 
 ### Devorar Pesadelos
 
-**Requisitos de Atributos**: 2 de Arcano e 1 de Carisma | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 18 metros | **Alvo**: uma criatura viva | **Duração**: Instantânea
+**Requisitos de Atributos**: 2 de Arcano e 1 de Carisma | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Alvo**: uma criatura viva | **Duração**: Instantânea
 
 Descrição: você se alimenta dos medos mais profundos do alvo, causando Grau 3 de Dano Psíquico e se curando em Grau 1.
 
 ### Ilusão Menor
 
-**Requisitos de Atributos**: 2 de Arcano e 2 de Carisma | **Custo de Mana**: 7 PMs | **Tempo de Conjuração**: Duas Ações | **Alvo**: criaturas em uma Esfera de 6 metros de raio com origem em você | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 2 de Arcano e 2 de Carisma | **Custo de Mana**: 7 PMs | **Tempo de Conjuração**: duas Ações | **Alvo**: criaturas em uma Esfera de 6 metros de raio com origem em você | **Duração**: 2 Rodadas
 
 Descrição: fora de combate, esta Magia custa 0 PMs para ser conjurada.
 
@@ -26,6 +26,6 @@ Outros efeitos podem ser criados. Converse com o Mestre para decidir se o que vo
 
 ### Ensurdecer
 
-**Requisitos de Atributos**: 2 de Arcano e 2 de Carisma | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 15 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 2 de Arcano e 2 de Carisma | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 15 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
 
 Descrição: você projeta na criatura alvo um campo que impede que qualquer som seja emitido por ela. O alvo passa por uma Salvaguarda de Sabedoria. Em caso de falha, ele não consegue escutar nada, tendo a Condição Debilitado (audição) pela duração. Caso a criatura tenha uma Falha Crítica na Salvaguarda, ela fica ainda mais desnorteada e perde uma de suas Ações pela duração da Magia.

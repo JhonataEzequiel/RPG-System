@@ -13,13 +13,13 @@ Descrição: você conjura uma aljava ou uma bolsa pequena, à sua escolha, que 
 
 ### Esmagamento de Rochas
 
-**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 9 metros + Deslocamento | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 9 metros + Deslocamento | **Alvo**: uma criatura | **Duração**: Instantânea
 
 Descrição: você comanda o solo ao redor para se reunir e formar duas pilastras que saem do chão e pressionam o alvo, causando Grau 6 de Dano de Impacto.
 
 ### Águas Dançantes
 
-**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 14 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 18 metros | **Alvo**: até duas criaturas | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 14 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Alvo**: até duas criaturas | **Duração**: 3 Rodadas
 
 Descrição: uma pequena corrente de água começa a serpentear pelo campo de batalha e se divide entre os alvos, os atingindo e se mesclando ao corpo deles, o que diminui a potência de ataques direcionados a eles. A CA dos alvos aumenta em 2 pontos pela duração. Quando a Magia acabar, eles ganham +1,5 metros de Deslocamento pelo resto do Encontro.
 

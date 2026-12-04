@@ -6,7 +6,7 @@
 
 ### Bola de Fogo Sagrada
 
-**Requisitos de Atributos**: 4 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 45 metros | **Alvo**: criaturas em uma Esfera de 6 metros de raio | **Duração**: Instantânea
+**Requisitos de Atributos**: 4 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 45 metros | **Alvo**: criaturas em uma Esfera de 6 metros de raio | **Duração**: Instantânea
 
 Descrição: você concentra uma quantidade grande de energia sagrada e forma uma espécie de bola de fogo com ela, que cai em um local dentro do alcance. Você escolhe se vai curar aliados ou causar dano a inimigos.
 
@@ -22,6 +22,6 @@ Descrição: o seu próximo Ataque causa um adicional de Dano Luminoso que aumen
 
 ### Palma da Mão
 
-**Requisitos de Atributos**: 4 de Vínculo | **Custo de Mana**: 11 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Deslocamento | **Alvo**: uma criatura | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 4 de Vínculo | **Custo de Mana**: 11 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Deslocamento | **Alvo**: uma criatura | **Duração**: 4 Rodadas
 
 Descrição: apenas na mente da criatura alvo, uma palma dourada gigante a segura. Ela passa por uma Salvaguarda de Vínculo. Em caso de falha, tem a Condição Agarrado. No início de cada Turno dela, a criatura pode repetir a Salvaguarda ao custo de Três Ações, até se libertar. Esta Magia ignora Imunidade à Condição Agarrado, assim como Vantagens contra essa Condição.

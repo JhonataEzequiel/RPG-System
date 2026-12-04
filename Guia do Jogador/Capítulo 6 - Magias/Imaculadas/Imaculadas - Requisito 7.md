@@ -7,7 +7,7 @@
 
 ### Convocar Ajuda
 
-**Requisitos de Atributos**: 7 de Arcano, Vínculo ou Carisma | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 18 metros | **Duração**: Instantânea
+**Requisitos de Atributos**: 7 de Arcano, Vínculo ou Carisma | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Duração**: Instantânea
 
 Descrição: você clama por ajuda de um ser de outro plano, que envia um de seus lacaios para o seu auxílio. Esse lacaio aparece em um local desocupado dentro do alcance.
 
@@ -17,7 +17,7 @@ Caso o lacaio venha a ajudá-lo em combate, você o controla e decide as Ações
 
 ### Sonho de Fogo
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Carisma | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 7 de Arcano e 7 de Carisma | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: Instantânea
 
 Descrição: a alma da criatura alvo é teletransportada para um local desconhecido coberto por chamas e calor. O corpo físico dela continua no plano material, no local onde ela estava. Apenas a alma é levada até esse local, que é um local real em algum lugar do plano material, escolhido aleatoriamente, como o topo de um vulcão.
 
@@ -25,7 +25,7 @@ A criatura passa por uma Salvaguarda de Constituição. Em caso de falha, recebe
 
 ### Ouro no Lixo
 
-**Requisitos de Atributos**: 7 de Arcano | **Custo de Mana**: o dobro do peso do item | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: um Objeto de, no mínimo, 1 quilo | **Duração**: Instantânea
+**Requisitos de Atributos**: 7 de Arcano | **Custo de Mana**: o dobro do peso do item | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: um Objeto de, no mínimo, 1 quilo | **Duração**: Instantânea
 
 Descrição: você transmuta o Objeto alvo em um item do Capítulo 4.1 - Armaduras ao Capítulo 4.8 - Outros Itens. O item escolhido para ser o resultante não tem limitação de Peso. Cada vez que você usa esta Magia, ela custa 3 PMs a mais, até que você tenha um Descanso Longo, fazendo o custo voltar ao normal. Você não pode criar Pedras de Aprimoramento ou de Infusão.
 

@@ -90,7 +90,7 @@ Caso a descrição de uma Magia mencione especificamente que seus aliados també
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Sabedoria
 
-- **Transferência Arcana** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: metade dos seus PMs Atuais | Alcance: Deslocamento | Alvo: uma criatura): você extrai uma pequena esfera de Mana do seu corpo, composta por metade dos seus PMs Atuais. Ela é azulada e intangível, mas segue o movimento das suas mãos. Ao encostar a esfera no alvo, ele a absorve, recebendo a Mana extraída. A Mana recebida não pode aumentar os PMs Máximos do alvo, nem temporariamente.
+- **Transferência Arcana** (Ativa | Custo de Ações: uma Ação | Custo de Mana: metade dos seus PMs Atuais | Alcance: Deslocamento | Alvo: uma criatura): você extrai uma pequena esfera de Mana do seu corpo, composta por metade dos seus PMs Atuais. Ela é azulada e intangível, mas segue o movimento das suas mãos. Ao encostar a esfera no alvo, ele a absorve, recebendo a Mana extraída. A Mana recebida não pode aumentar os PMs Máximos do alvo, nem temporariamente.
 
 ### Base Três
 
@@ -186,7 +186,7 @@ Você deve fazer as suas escolhas no momento em que adquirir esta Habilidade, e 
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Arcano e 10 de Sabedoria
 
-- **Noite Estrelada** (Ativa | Custo de Ações: Três Ações | Custo de Mana: toda a sua Mana, com um mínimo de 30 PMs | Alcance: 18 metros | Alvo: todas as criaturas, exceto você | Duração: 1 Encontro | Requisitos de Uso: ter ao menos uma mão livre): você desenha no ar utilizando um de seus dedos e toda a sua reserva de Mana. O desenho pode ser visto a olho nu, independentemente da aptidão mágica dos que estiverem ao seu redor. Após um tempo, a aparência do céu é trocada, refletindo uma pintura de uma noite cheia de estrelas brilhantes, em um tom melancólico. Todos no alcance enxergam o céu assim, mas os de fora veem um céu normal.
+- **Noite Estrelada** (Ativa | Custo de Ações: três Ações | Custo de Mana: toda a sua Mana, com um mínimo de 30 PMs | Alcance: 18 metros | Alvo: todas as criaturas, exceto você | Duração: 1 Encontro | Requisitos de Uso: ter ao menos uma mão livre): você desenha no ar utilizando um de seus dedos e toda a sua reserva de Mana. O desenho pode ser visto a olho nu, independentemente da aptidão mágica dos que estiverem ao seu redor. Após um tempo, a aparência do céu é trocada, refletindo uma pintura de uma noite cheia de estrelas brilhantes, em um tom melancólico. Todos no alcance enxergam o céu assim, mas os de fora veem um céu normal.
     
     O custo de Mana de qualquer coisa é reduzido pela metade, arredondando para cima, o que inclui Habilidades, Magias, Habilidades de Raça etc. Todos os participantes do Encontro são afetados (caso você esteja em combate), ou todos os que estiverem no alcance (caso você esteja fora de combate).
     

@@ -6,7 +6,7 @@
 
 ### Aprimorar Atributos
 
-**Requisitos de Atributos**: 2 de Carisma | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 hora
+**Requisitos de Atributos**: 2 de Carisma | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 hora
 
 Descrição: você concede um dos bônus a seguir ao alvo:
 
@@ -20,12 +20,12 @@ Descrição: você concede um dos bônus a seguir ao alvo:
 
 ### Preservar
 
-**Requisitos de Atributos**: 2 de Arcano | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: um Objeto | **Duração**: 24 horas
+**Requisitos de Atributos**: 2 de Arcano | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: um Objeto | **Duração**: 24 horas
 
 Descrição: o Objeto alvo pausa o processo de deterioração dele pela duração da Magia. Por exemplo, se você tocar em uma Armadura, ela não enferruja mais do que já está pela duração, e, após isso, o processo de ferrugem continua normalmente. Caso a Magia seja utilizada em um cadáver, você impede a decomposição dele temporariamente.
 
 ### Línguas
 
-**Requisitos de Atributos**: 2 de Arcano ou Carisma | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura com valor de Arcano igual ou superior a 0 | **Duração**: 1 hora
+**Requisitos de Atributos**: 2 de Arcano ou Carisma | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura com valor de Arcano igual ou superior a 0 | **Duração**: 1 hora
 
 Descrição: o alvo se torna capaz de falar e ler qualquer Idioma listado no Capítulo 2.2 - Idiomas por toda a duração. Uma vez que a Magia acabe, a criatura não consegue mais se comunicar nem entender outras línguas.

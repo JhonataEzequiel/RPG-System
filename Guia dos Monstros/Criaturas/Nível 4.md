@@ -21,7 +21,7 @@ Uma aranha do tamanho de um cavalo, que prende a presa na teia e a paralisa com 
 #### Habilidades
 
 - **Teia** (Ativa | Custo de Ações: Ação Bônus | Alcance: 12 metros | Alvo: uma criatura | Duração: 2 Rodadas | Limite de Usos: uma vez por alvo): o alvo faz uma Salvaguarda de Destreza. Em caso de falha, ele tem a Condição Agarrado pela duração. Ele pode repetir a Salvaguarda no início de cada um dos Turnos dele, em troca de uma Ação.
-- **Mordida Venenosa** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 6 + 12 de Dano Perfurante e faz uma Salvaguarda de Constituição. Em caso de falha, ele tem a Condição Atordoado. Cada criatura só faz essa Salvaguarda uma vez por Encontro.
+- **Mordida Venenosa** (Ativa | Custo de Ações: três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 6 + 12 de Dano Perfurante e faz uma Salvaguarda de Constituição. Em caso de falha, ele tem a Condição Atordoado. Cada criatura só faz essa Salvaguarda uma vez por Encontro.
 
 #### Espólios
 

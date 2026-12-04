@@ -6,7 +6,7 @@
 
 ### Tumba Aberta
 
-**Requisitos de Atributos**: 5 de Arcano e 5 de Vínculo | **Custo de Mana**: 20 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 18 metros | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 5 de Arcano e 5 de Vínculo | **Custo de Mana**: 20 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros | **Duração**: 1 Encontro
 
 Descrição: você estende o braço em direção a um local desocupado dentro do alcance, e uma Tumba aparece nele. Dela saem pequenos Mortos-Vivos que atacam uma criatura alvo indicada por você. Um novo Morto-Vivo sai da Tumba ao final de cada um dos seus Turnos.
 
@@ -22,7 +22,7 @@ Os pequenos Mortos-Vivos têm aparência de zumbi, mas com a cabeça pegando fog
 
 ### Raio da Morte
 
-**Requisitos de Atributos**: 5 de Arcano e 5 de Vínculo | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 9 metros | **Alvo**: uma criatura viva | **Duração**: Instantânea
+**Requisitos de Atributos**: 5 de Arcano e 5 de Vínculo | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 9 metros | **Alvo**: uma criatura viva | **Duração**: Instantânea
 
 Descrição: você dispara um raio de energia sombria contra a criatura alvo. Você realiza um Ataque Mágico contra ela. Caso o Ataque acerte e ela tenha 30 PVs ou menos, ela morre instantaneamente. Caso tenha mais de 30 PVs, ela faz uma Salvaguarda de Constituição. Em caso de falha, ela tem a Condição Exausto com Valor de Exaustão 1, que aumenta em um no início de cada Turno dela, até o Valor 5. Em caso de sucesso, a Magia é anulada.
 
@@ -30,7 +30,7 @@ A Condição Exausto causada por esta Magia pode ser curada por qualquer meio ca
 
 ### Ordem e Caos
 
-**Requisitos de Atributos**: 5 de Arcano e 5 de Vínculo | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 18 metros | **Alvo**: duas criaturas | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 5 de Arcano e 5 de Vínculo | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Alvo**: duas criaturas | **Duração**: 4 Rodadas
 
 Descrição: você conjura duas esferas de 1 metro de diâmetro, uma dourada e outra roxa. Cada esfera circunda uma criatura diferente durante toda a duração da Magia. A esfera dourada concede ao alvo +5 no valor de Vínculo e Vantagem em Testes de Natureza. A esfera roxa concede ao alvo 15 de Fraqueza a todos os tipos de Dano Mágico, com exceção dos tipos aos quais ele já seja Imune. Nesses casos específicos, a Fraqueza não se aplica.
 

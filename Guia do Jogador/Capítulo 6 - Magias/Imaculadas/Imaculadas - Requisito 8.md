@@ -16,12 +16,12 @@ Se você estiver dentro da área afetada, também não pode conjurar Magias, mas
 
 ### Meteorito
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 37 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 150 metros | **Alvo**: criaturas em uma Esfera de 18 metros de raio | **Duração**: Instantânea | **Requisitos de Uso**: estar em um local aberto
+**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 37 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 150 metros | **Alvo**: criaturas em uma Esfera de 18 metros de raio | **Duração**: Instantânea | **Requisitos de Uso**: estar em um local aberto
 
 Descrição: você traz um meteoro da atmosfera que se quebra em pequenos meteoritos. Um deles sobrevive à resistência da atmosfera e atinge um local dentro do alcance, gerando uma explosão na área. O meteorito só cai no início do seu próximo Turno. Toda criatura na área faz uma Salvaguarda de Destreza. Em caso de falha, recebe Grau 10 de Dano Ígneo e Grau 10 de Dano de Impacto. Em caso de sucesso, recebe apenas o Dano Ígneo. Você pode convocar vários meteoritos em um único Turno, caso conjure esta Magia múltiplas vezes.
 
 ### Devorar Matéria
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: Toque | **Alvo**: um item | **Duração**: Instantânea | **Requisitos de Uso**: possuir o item alvo, que deve estar entre o Capítulo 4.1 - Armaduras e o Capítulo 4.8 - Outros Itens
+**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: Toque | **Alvo**: um item | **Duração**: Instantânea | **Requisitos de Uso**: possuir o item alvo, que deve estar entre o Capítulo 4.1 - Armaduras e o Capítulo 4.8 - Outros Itens
 
 Descrição: você transforma o item alvo em energia pura e a devora, recuperando Grau 10 + Arc de PVs. Caso o item transformado seja um Grimório, você recupera todos os seus PMs em vez de se curar, com exceção dos PMs gastos por esta Magia.

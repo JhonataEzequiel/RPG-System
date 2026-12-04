@@ -15,13 +15,13 @@
 
 ### Conjurar Luz
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: uma criatura ou um Objeto | **Duração**: 24 horas
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura ou um Objeto | **Duração**: 24 horas
 
 Descrição: você cria uma esfera de luz sobre o alvo, iluminando uma Esfera de 12 metros de raio ao redor dele. Você pode desfazer a Magia quando quiser com uma Ação Livre.
 
 ### Detectar Magia
 
-**Requisitos de Atributos**: 1 de Arcano, Vínculo ou Carisma | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: um Objeto de Tamanho Grande ou menor | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Arcano, Vínculo ou Carisma | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: um Objeto de Tamanho Grande ou menor | **Duração**: Instantânea
 
 Descrição: você toca o Objeto alvo. Caso ele seja um Item Especial, você sabe disso e, se for de Patamar 1, também sabe o efeito dele. Para Itens Especiais de Patamar 2 e 3, você sabe que se trata de um Item Especial, mas só descobre o efeito com a Metamagia exclusiva Revelar Efeito do Item.
 
@@ -32,7 +32,7 @@ Caso o alvo seja parte do cenário e esteja sob efeito de alguma Magia em Área,
 
 ### Mão Espectral
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 24 metros | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 24 metros | **Duração**: 1 Encontro
 
 Descrição: você conjura uma pequena mão espectral do tamanho da mão de um Humano. Ela tem uma aparência azul translúcida e é capaz de interagir fisicamente com o ambiente. A mão tem Deslocamento de 24 metros, 1 PV e 10 de CA. Ela não pode carregar você nem outras criaturas. Apenas uma Mão Espectral pode estar ativa por vez. Você pode comandá-la a realizar as seguintes Ações:
 
@@ -56,13 +56,13 @@ Caso a Magia sorteada não tenha um alvo válido disponível no momento da conju
 
 ### Marcação
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: um Objeto | **Duração**: Permanente
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: um Objeto | **Duração**: Permanente
 
 Descrição: você deixa uma marca invisível, que apenas você pode ver, no Objeto alvo. Você escolhe o estilo da marca, desde que ela tenha mais ou menos o tamanho da palma da sua mão. Você pode desfazer a Magia a qualquer momento.
 
 ### Ajuda
 
-**Requisitos de Atributos**: 1 de Vínculo ou Carisma | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: Deslocamento | **Alvo**: até três criaturas | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 1 de Vínculo ou Carisma | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: Deslocamento | **Alvo**: até três criaturas | **Duração**: 1 Encontro
 
 Descrição: cada alvo recebe 5 PVs Temporários, que desaparecem quando a Magia termina.
 
@@ -70,7 +70,7 @@ Descrição: cada alvo recebe 5 PVs Temporários, que desaparecem quando a Magia
 
 ### Alarme
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: um Objeto de até 6 metros cúbicos | **Duração**: 8 horas
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: um Objeto de até 6 metros cúbicos | **Duração**: 8 horas
 
 Descrição: você põe um alarme no Objeto alvo. Caso uma criatura toque nele durante a duração da Magia, você é avisado telepaticamente. Você escolhe quais criaturas não acionam o alarme. O alarme se dissipa uma vez acionado.
 
@@ -91,19 +91,19 @@ Descrição: você lê todos os livros e escritos que estiverem no alcance, aces
 
 ### Emendar
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: um item comum | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: um item comum | **Duração**: Instantânea
 
 Descrição: você restaura a durabilidade do item alvo, que fica novo em folha. Esta Magia não se aplica a qualquer Objeto, apenas a itens comuns listados no Capítulo 4 - Equipamentos.
 
 ### Golpe Certo
 
-**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: o próximo Ataque realizado pelo alvo tem +4 no BA. Você pode escolher alvos adicionais, ao custo de uma Ação adicional por alvo.
 
 ### Mísseis Mágicos
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 24 metros | **Alvo**: uma criatura por míssil | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 24 metros | **Alvo**: uma criatura por míssil | **Duração**: Instantânea
 
 Descrição: você dispara um pequeno foguete mágico no alvo, causando Grau 3 de Dano Ígneo ou de Impacto, à sua escolha.
 

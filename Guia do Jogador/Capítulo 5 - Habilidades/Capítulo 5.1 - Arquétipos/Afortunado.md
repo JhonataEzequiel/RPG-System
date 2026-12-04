@@ -54,7 +54,7 @@ Você tem acesso a um baralho de cartas que, a princípio, estão em branco. A o
 |3 - Paus|Você reduz pela metade o Deslocamento de uma criatura alvo dentro do alcance do seu Deslocamento. Além disso, ela não pode usar nenhuma forma de Movimentação além de Andar. Caso o alvo seja bem-sucedido em uma Salvaguarda de Destreza, o Deslocamento dele diminui em apenas 1,5 metros, e ele pode usar outras formas de Movimentação normalmente. Dura 4 Rodadas.|
 |4 - Espadas|Você adiciona o valor de um Atributo entre Arcano, Vínculo e Carisma, à sua escolha, ao dano do seu próximo Ataque que acertar. Você não pode puxar outra carta até que tenha causado dano ou que o Encontro se encerre.|
 
-- **Puxar Carta** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 2 PMs | Requisitos de Uso: estar em combate): você puxa uma carta desse baralho sem ver qual é, podendo ser de um dos quatro naipes disponíveis: Copas, Ouros, Paus e Espadas. Os efeitos de cada naipe estão descritos na tabela acima.
+- **Puxar Carta** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 2 PMs | Requisitos de Uso: estar em combate): você puxa uma carta desse baralho sem ver qual é, podendo ser de um dos quatro naipes disponíveis: Copas, Ouros, Paus e Espadas. Os efeitos de cada naipe estão descritos na tabela acima.
     
     Para puxar uma carta, você deve rolar 1d4, e o número correspondente será o da carta. Após ter puxado uma carta, você não poderá puxá-la novamente até que todas as outras tenham sido puxadas. Caso o resultado do 1d4 seja o de uma carta que você já puxou, role novamente o dado.
     
@@ -67,7 +67,7 @@ Você tem acesso a um baralho de cartas que, a princípio, estão em branco. A o
 
 **Custo de PHs**: 2
 
-- **Jackpot** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 1 PM | Duração: 4 Rodadas | Requisitos de Uso: estar em combate): você rola 3 dados de 6 lados. Se você tirar números iguais nos 3, você tem um Jackpot, ganhando os seguintes benefícios: ao final do seu Turno, você cura todos os seus PVs de uma vez, ignorando efeitos que possam te impedir de se curar, e também regenera partes do corpo perdidas, como um braço amputado; ao final do seu Turno, você recupera todos os seus PMs de uma vez, ignorando qualquer restrição que o impeça de recuperar PMs.
+- **Jackpot** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 1 PM | Duração: 4 Rodadas | Requisitos de Uso: estar em combate): você rola 3 dados de 6 lados. Se você tirar números iguais nos 3, você tem um Jackpot, ganhando os seguintes benefícios: ao final do seu Turno, você cura todos os seus PVs de uma vez, ignorando efeitos que possam te impedir de se curar, e também regenera partes do corpo perdidas, como um braço amputado; ao final do seu Turno, você recupera todos os seus PMs de uma vez, ignorando qualquer restrição que o impeça de recuperar PMs.
     
     Se, após 7 tentativas, você não conseguir um Jackpot, você precisará apenas tirar 2 números iguais dos 3 dados. Depois de 12 tentativas no total, você tem um Jackpot garantido na décima terceira tentativa.
     

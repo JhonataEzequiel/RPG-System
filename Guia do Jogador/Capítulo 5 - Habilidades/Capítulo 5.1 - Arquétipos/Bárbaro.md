@@ -45,13 +45,13 @@ O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalh
 **Custo de PHs**: 1 | **Requisitos de Habilidades**: "Força Intimidadora" de Custo 1
 
 - **Cheiro do Medo** (Passiva): sempre que uma criatura tiver a Condição Amedrontado, você anula completamente as Penalidades de Ataque contra ela.
-- **Rugido Atormentador** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 6 PMs | Alcance: 9 metros | Alvo: múltiplas criaturas | Duração: 2 Rodadas): você pode bradar em alta voz, rugindo e intimidando qualquer criatura no alcance que falhar em uma Salvaguarda de Sabedoria. A criatura que falhar tem a Condição Amedrontado. Os alvos podem repetir a Salvaguarda no início de cada um de seus Turnos, visando se livrar da Condição, em troca de uma Ação.
+- **Rugido Atormentador** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 6 PMs | Alcance: 9 metros | Alvo: múltiplas criaturas | Duração: 2 Rodadas): você pode bradar em alta voz, rugindo e intimidando qualquer criatura no alcance que falhar em uma Salvaguarda de Sabedoria. A criatura que falhar tem a Condição Amedrontado. Os alvos podem repetir a Salvaguarda no início de cada um de seus Turnos, visando se livrar da Condição, em troca de uma Ação.
 
 ### Rachadura Celestial
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força
 
-- **Rachadura Celestial** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 3 PMs | Alvo: uma criatura | Limite de Usos: três vezes por Descanso Longo): você realiza um golpe vertical com sua Arma, Atacando uma criatura alvo. O golpe é concentrado e muito mais poderoso do que o normal, causando o dano de três Ataques ao mesmo tempo. Seu Valor de Exaustão aumenta em um até o início do seu próximo Turno.
+- **Rachadura Celestial** (Ativa | Custo de Ações: três Ações | Custo de Mana: 3 PMs | Alvo: uma criatura | Limite de Usos: três vezes por Descanso Longo): você realiza um golpe vertical com sua Arma, Atacando uma criatura alvo. O golpe é concentrado e muito mais poderoso do que o normal, causando o dano de três Ataques ao mesmo tempo. Seu Valor de Exaustão aumenta em um até o início do seu próximo Turno.
 
 ### Marcas de Guerra
 
@@ -115,7 +115,7 @@ O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalh
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 6 de Força
 
-- **Ataque Descontrolado** (Ativa | Custo de Ações: Três Ações | Alvo: inimigos em uma área esférica de 3 metros de raio com origem em você): você ataca todos os inimigos na área. Eles precisam passar em uma Salvaguarda de Destreza para desviar do Ataque. O dano é o de um Ataque seu, acrescido do seu BP. Todos os inimigos afetados (que falharem na Salvaguarda) têm a Condição Amedrontado até o início do próximo Turno deles.
+- **Ataque Descontrolado** (Ativa | Custo de Ações: três Ações | Alvo: inimigos em uma área esférica de 3 metros de raio com origem em você): você ataca todos os inimigos na área. Eles precisam passar em uma Salvaguarda de Destreza para desviar do Ataque. O dano é o de um Ataque seu, acrescido do seu BP. Todos os inimigos afetados (que falharem na Salvaguarda) têm a Condição Amedrontado até o início do próximo Turno deles.
 
 ### Marcas de Guerra Melhorada
 
@@ -152,13 +152,13 @@ O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalh
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Força ou de Destreza
 
-- **Crítico Garantido** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 50 PMs | Duração: 1 Encontro): sua concentração aumenta drasticamente, focando apenas nos seus Ataques, não podendo mais conjurar Magias ou usar outras Habilidades Ativas enquanto esta Habilidade estiver ativa. Todos os seus Ataques agora são considerados Ataques Críticos.
+- **Crítico Garantido** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 50 PMs | Duração: 1 Encontro): sua concentração aumenta drasticamente, focando apenas nos seus Ataques, não podendo mais conjurar Magias ou usar outras Habilidades Ativas enquanto esta Habilidade estiver ativa. Todos os seus Ataques agora são considerados Ataques Críticos.
 
 ### Violência
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Força
 
-- **Violência** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 10 PMs | Alvo: uma criatura): você golpeia um alvo com toda a sua Força, afetando o psicológico dele além do corpo físico, causando 4 instâncias do dano que um Ataque seu normalmente causaria. O alvo tem Desvantagem no próximo Ataque dele.
+- **Violência** (Ativa | Custo de Ações: três Ações | Custo de Mana: 10 PMs | Alvo: uma criatura): você golpeia um alvo com toda a sua Força, afetando o psicológico dele além do corpo físico, causando 4 instâncias do dano que um Ataque seu normalmente causaria. O alvo tem Desvantagem no próximo Ataque dele.
 
 ### Potência Pura
 
@@ -187,4 +187,4 @@ O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalh
     
     Esses PVs Máximos só podem ser recuperados através da Magia Sagrada "Cura Suprema". Você não recupera PVs ao ser alvo dessa Magia, apenas restaura seus PVs Máximos ao valor anterior. Você só pode ter seus PVs Máximos restaurados dessa forma quando estiver fora de combate. O conjurador que conjurar essa Magia em você com este intuito gasta toda a Mana dele para isso. Caso o conjurador decida, ele pode não recuperar seus PVs Máximos, mas sim curá-lo normalmente com a Magia.
     
-- **Desativar Guiado Por Ódio** (Ativa | Custo de Ações: Três Ações): você encerra a Habilidade Guiado Por Ódio.
+- **Desativar Guiado Por Ódio** (Ativa | Custo de Ações: três Ações): você encerra a Habilidade Guiado Por Ódio.

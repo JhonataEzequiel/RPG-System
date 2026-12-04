@@ -6,7 +6,7 @@
 
 ### Pulo Suave
 
-**Requisitos de Atributos**: 4 de Arcano ou Carisma | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: Duas Ações | **Alcance**: Toque | **Alvo**: até três criaturas | **Duração**: 1 Rodada
+**Requisitos de Atributos**: 4 de Arcano ou Carisma | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: duas Ações | **Alcance**: Toque | **Alvo**: até três criaturas | **Duração**: 1 Rodada
 
 Descrição: pequenas nuvens aparecem abaixo dos pés dos alvos. A distância de pulo deles é dobrada. Além disso, todos se tornam Imunes a dano de Queda Livre. No entanto, esta Magia não desacelera a queda.
 
@@ -14,13 +14,13 @@ Descrição: pequenas nuvens aparecem abaixo dos pés dos alvos. A distância de
 
 ### Imparável
 
-**Requisitos de Atributos**: 4 de Carisma | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 24 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 4 de Carisma | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 24 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: quaisquer penalidades à movimentação do alvo, com exceção das ocasionadas por Condições, são anuladas. Fora de combate, você pode selecionar até quatro alvos ao mesmo tempo.
 
 ### Voo
 
-**Requisitos de Atributos**: 4 de Carisma | **Custo de Mana**: 27 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 4 de Carisma | **Custo de Mana**: 27 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: o alvo recebe Deslocamento Aéreo igual ao Deslocamento padrão dele. Caso o alvo já seja capaz de voar, o Deslocamento Aéreo dele aumenta em 3 metros.
 

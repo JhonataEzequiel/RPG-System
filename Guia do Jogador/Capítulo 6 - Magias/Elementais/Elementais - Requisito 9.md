@@ -4,7 +4,7 @@
 
 ### Espírito Elemental
 
-**Requisitos de Atributos**: 9 de Arcano | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: uma criatura ou um Objeto usado para conjurar Magias | **Duração**: 1 Encontro | **Limite de Usos**: uma vez por elemento por Descanso Longo | **Requisitos de Uso**: ter o material do elemento escolhido: um pequeno graveto ou pedaço de madeira (Ígneo), 1 litro de água (Elétrico) ou uma bola de neve que caiba na palma da sua mão (Gélido)
+**Requisitos de Atributos**: 9 de Arcano | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura ou um Objeto usado para conjurar Magias | **Duração**: 1 Encontro | **Limite de Usos**: uma vez por elemento por Descanso Longo | **Requisitos de Uso**: ter o material do elemento escolhido: um pequeno graveto ou pedaço de madeira (Ígneo), 1 litro de água (Elétrico) ou uma bola de neve que caiba na palma da sua mão (Gélido)
 
 Descrição: você escolhe um dos três elementos (Ígneo, Elétrico ou Gélido) e toca o alvo, manifestando um espírito do elemento escolhido. A manifestação depende do elemento:
 

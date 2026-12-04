@@ -6,7 +6,7 @@
 
 ### Troca
 
-**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: Instantânea
 
 Descrição: você troca de lugar com a criatura alvo. Caso não queira ser afetada pela Magia, a criatura pode fazer uma Salvaguarda de Arcano para evitá-la. A criatura deve ser de um Tamanho igual ou inferior ao seu.
 

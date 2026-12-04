@@ -6,13 +6,13 @@
 
 ### Presciência
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Deslocamento | **Alvo**: uma criatura | **Duração**: 1 Rodada
+**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Deslocamento | **Alvo**: uma criatura | **Duração**: 1 Rodada
 
 Descrição: você escuta a voz do próprio mundo ao seu redor, que fala com você em sussurros. Você faz com que a criatura alvo saiba um futuro próximo e evite o pior que poderia acontecer. Ela tem Sucesso Crítico em qualquer Teste que realizar até o início do próximo Turno dela.
 
 ### Trio da Mana
 
-**Requisitos de Atributos**: 9 de Arcano, 9 de Vínculo e 9 de Carisma | **Custo de Mana**: 37 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 36 metros | **Alvo**: uma ou mais criaturas | **Duração**: Instantânea
+**Requisitos de Atributos**: 9 de Arcano, 9 de Vínculo e 9 de Carisma | **Custo de Mana**: 37 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 36 metros | **Alvo**: uma ou mais criaturas | **Duração**: Instantânea
 
 Descrição: você é completamente tocado pela Mana, sendo possuído por ela como um avatar. Seu corpo flutua no ar enquanto a Mana vaza de você para o exterior. Você dispara uma sequência de raios contra uma ou mais criaturas alvo. Os raios sempre acertam, e uma mesma criatura não pode ser alvo de mais de três raios. Os raios são:
 
@@ -28,7 +28,7 @@ Os raios não somam o seu BD, mas ignoram Resistências. Criaturas Imunes contin
 
 ### Estátua de Ouro
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: toda a sua Mana, com um mínimo de 150 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: Toque | **Alvo**: uma criatura ou um Objeto | **Duração**: Instantânea
+**Requisitos de Atributos**: 9 de Arcano e 9 de Carisma | **Custo de Mana**: toda a sua Mana, com um mínimo de 150 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura ou um Objeto | **Duração**: Instantânea
 
 Descrição: o alvo se torna uma estátua de ouro. Pode ser um Objeto ou uma criatura, e o Tamanho não importa. Se você quiser alterar um cenário inteiro, uma Esfera de 1020 metros de raio é transformada em ouro, mas criaturas são Imunes à transformação do cenário, e você demorará 24 horas para conjurar a Magia.
 

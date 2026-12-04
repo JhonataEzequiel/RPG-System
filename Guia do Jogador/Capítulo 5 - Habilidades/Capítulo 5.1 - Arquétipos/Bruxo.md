@@ -30,7 +30,7 @@ O Arquétipo do Bruxo governa o oculto e seus poderes perigosos e desconhecidos.
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Arcano e 3 de Vínculo
 
-- **Desordem Estrutural** (Ativa | Custo de Ações: Duas Ações | Alcance: 4,5 metros | Alvo: todas as criaturas | Duração: 4 Rodadas): você emana uma aura de terror e desordem. Aliados têm +2 de CA, enquanto inimigos têm +1. Opcionalmente, todo o dano causado por ambos os lados recebe um adicional de Grau 4 de Dano Sombrio.
+- **Desordem Estrutural** (Ativa | Custo de Ações: duas Ações | Alcance: 4,5 metros | Alvo: todas as criaturas | Duração: 4 Rodadas): você emana uma aura de terror e desordem. Aliados têm +2 de CA, enquanto inimigos têm +1. Opcionalmente, todo o dano causado por ambos os lados recebe um adicional de Grau 4 de Dano Sombrio.
 
 ### Amor ao Pecado
 
@@ -59,7 +59,7 @@ Você só pode adquirir esta Habilidade caso o seu valor de Sabedoria seja 0 ou 
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Arcano e 3 de Vínculo
 
-- **Impulso Sinistro** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 5 | Alcance: Deslocamento | Alvo: um aliado e uma criatura hostil, à sua escolha | Duração: 4 Rodadas): você conecta o aliado à criatura hostil, fazendo um poder necrótico fluir entre ambos. No final do seu Turno, as Condições Negativas de ambos são removidas, e eles têm +3 de BA no próximo Ataque. Por último, ambos têm Fraqueza 7 a qualquer Dano Mágico, ainda que sejam inicialmente Imunes.
+- **Impulso Sinistro** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 5 | Alcance: Deslocamento | Alvo: um aliado e uma criatura hostil, à sua escolha | Duração: 4 Rodadas): você conecta o aliado à criatura hostil, fazendo um poder necrótico fluir entre ambos. No final do seu Turno, as Condições Negativas de ambos são removidas, e eles têm +3 de BA no próximo Ataque. Por último, ambos têm Fraqueza 7 a qualquer Dano Mágico, ainda que sejam inicialmente Imunes.
 
 ### Culto ao Desconhecido
 
@@ -79,7 +79,7 @@ Você só pode adquirir esta Habilidade caso o seu valor de Sabedoria seja 0 ou 
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Arcano e 10 de Vínculo
 
-- **Dia das Bruxas** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 10 | Duração: 1 Encontro): o céu toma uma coloração escura, como em tempos de tempestade, e todos em um raio de 120 metros conseguem ver isso. Suas próximas 3 Magias Sombrias conjuradas dentro da duração desta Habilidade não custam PMs. Alternativamente, você dobra todas as estatísticas de um servo conjurado ou reanimado, o que inclui PVs, PMs, Atributos, Salvaguardas e CA. Caso algum Atributo seja negativo, o valor dele é invertido. Por exemplo, -4 passa a ser 4.
+- **Dia das Bruxas** (Ativa | Custo de Ações: três Ações | Custo de Mana: 10 | Duração: 1 Encontro): o céu toma uma coloração escura, como em tempos de tempestade, e todos em um raio de 120 metros conseguem ver isso. Suas próximas 3 Magias Sombrias conjuradas dentro da duração desta Habilidade não custam PMs. Alternativamente, você dobra todas as estatísticas de um servo conjurado ou reanimado, o que inclui PVs, PMs, Atributos, Salvaguardas e CA. Caso algum Atributo seja negativo, o valor dele é invertido. Por exemplo, -4 passa a ser 4.
     
     Após a duração, seu Valor de Exaustão aumenta em 2. Esse aumento só se acumula caso você use a Habilidade novamente. Cada vez que você conjurar uma Magia Sombria com os benefícios desta Habilidade, recebe Fraqueza 10 a Dano Físico, que dura até você ter um Descanso Longo. As Fraquezas se acumulam entre si.
     

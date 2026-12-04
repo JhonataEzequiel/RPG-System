@@ -48,13 +48,13 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 **Custo de PHs**: 1
 
-- **Puxar Alvo** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 1 PM | Alvo: uma criatura | Requisitos de Uso: uma Arma com o Traço Haste): você realiza um Ataque contra o alvo e, em caso de sucesso, puxa-o com a Haste da sua Arma, trazendo-o 1,5 metro mais próximo de você.
+- **Puxar Alvo** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 1 PM | Alvo: uma criatura | Requisitos de Uso: uma Arma com o Traço Haste): você realiza um Ataque contra o alvo e, em caso de sucesso, puxa-o com a Haste da sua Arma, trazendo-o 1,5 metro mais próximo de você.
 
 ### Riposta
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Destreza
 
-- **Riposta** (Ativa | Custo de Ações: Três Ações | Alvo: você | Duração: 1 Rodada): você se põe em uma postura preparada para realizar contra-ataques, sendo capaz de desviar e atacar o inimigo ao mesmo tempo. Você encerra seu Turno para poder usar três Reações nesta Rodada. Os inimigos têm -5 no BA de Ataques contra você enquanto esta Habilidade estiver ativa. Caso falhem em um Ataque, você pode realizar um Ataque de Oportunidade com Vantagem.
+- **Riposta** (Ativa | Custo de Ações: três Ações | Alvo: você | Duração: 1 Rodada): você se põe em uma postura preparada para realizar contra-ataques, sendo capaz de desviar e atacar o inimigo ao mesmo tempo. Você encerra seu Turno para poder usar três Reações nesta Rodada. Os inimigos têm -5 no BA de Ataques contra você enquanto esta Habilidade estiver ativa. Caso falhem em um Ataque, você pode realizar um Ataque de Oportunidade com Vantagem.
 
 ### Dor Pontiaguda
 
@@ -72,7 +72,7 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 **Custo de PHs**: 1
 
-- **Ataque Carregado** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 5 PMs | Alvo: uma criatura): você carrega seu próximo Ataque Corpo a Corpo, fazendo com que ele cause mais dano e deixe o alvo Atordoado caso ele falhe em uma Salvaguarda de Constituição. Você realiza o Ataque e, se acertar, rola o dano normal e adiciona Grau 5 + seu Nível a mais ao dano. O alvo faz a Salvaguarda apenas se o Ataque acertar.
+- **Ataque Carregado** (Ativa | Custo de Ações: três Ações | Custo de Mana: 5 PMs | Alvo: uma criatura): você carrega seu próximo Ataque Corpo a Corpo, fazendo com que ele cause mais dano e deixe o alvo Atordoado caso ele falhe em uma Salvaguarda de Constituição. Você realiza o Ataque e, se acertar, rola o dano normal e adiciona Grau 5 + seu Nível a mais ao dano. O alvo faz a Salvaguarda apenas se o Ataque acertar.
 
 ### Dualidade Militar
 
@@ -108,7 +108,7 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Sabedoria
 
-- **Mente Calma** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 2 PMs | Alvo: você | Duração: 1 Encontro): você se concentra, aumentando seus reflexos e ferocidade por um tempo. Você se cura da Condição Amedrontado, sua CA aumenta em 1 ponto, e você tem +1 no BA de Ataques. Esses bônus se acumulam a cada novo uso da Habilidade.
+- **Mente Calma** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 2 PMs | Alvo: você | Duração: 1 Encontro): você se concentra, aumentando seus reflexos e ferocidade por um tempo. Você se cura da Condição Amedrontado, sua CA aumenta em 1 ponto, e você tem +1 no BA de Ataques. Esses bônus se acumulam a cada novo uso da Habilidade.
 
 ### Ataque Afortunado
 
@@ -144,7 +144,7 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Força ou de Destreza
 
-- **Foco de Ataque** (Ativa | Custo de Ações: Uma Ação ou Duas Ações | Alvo: você | Duração: até o fim do seu Turno): você sacrifica uma de suas Ações neste Turno para ganhar +3 no BA de Ataques. Alternativamente, você pode sacrificar a Ação para causar um adicional de Grau 6 de dano no próximo Ataque. Você também pode sacrificar duas Ações para obter ambos os bônus.
+- **Foco de Ataque** (Ativa | Custo de Ações: uma Ação ou Duas Ações | Alvo: você | Duração: até o fim do seu Turno): você sacrifica uma de suas Ações neste Turno para ganhar +3 no BA de Ataques. Alternativamente, você pode sacrificar a Ação para causar um adicional de Grau 6 de dano no próximo Ataque. Você também pode sacrificar duas Ações para obter ambos os bônus.
 
 ### Infiltrador
 
@@ -186,13 +186,13 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Força ou de Destreza
 
-- **Rajada de Estocadas** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 3 PMs | Alvo: uma criatura | Requisitos de Uso: uma Arma com o Traço Estocada): você ataca várias vezes em estocada, causando o dano de um Ataque normal, sempre como Dano Perfurante, e adicionando seu BP ao dano. Esta Habilidade sempre acerta. O alvo fica Caído caso falhe em uma Salvaguarda de Constituição.
+- **Rajada de Estocadas** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 3 PMs | Alvo: uma criatura | Requisitos de Uso: uma Arma com o Traço Estocada): você ataca várias vezes em estocada, causando o dano de um Ataque normal, sempre como Dano Perfurante, e adicionando seu BP ao dano. Esta Habilidade sempre acerta. O alvo fica Caído caso falhe em uma Salvaguarda de Constituição.
 
 ### Sangrar
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 7 de Destreza
 
-- **Sangrar** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 8 PMs | Alvo: uma criatura | Requisitos de Uso: uma Arma com o Traço Lâmina): você Ataca o alvo. Caso o Ataque acerte, ele tem a Condição Sangramento.
+- **Sangrar** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 8 PMs | Alvo: uma criatura | Requisitos de Uso: uma Arma com o Traço Lâmina): você Ataca o alvo. Caso o Ataque acerte, ele tem a Condição Sangramento.
 
 ### Estilo de Luta
 

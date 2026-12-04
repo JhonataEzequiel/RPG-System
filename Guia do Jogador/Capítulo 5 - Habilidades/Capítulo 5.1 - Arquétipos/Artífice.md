@@ -63,7 +63,7 @@ Qualquer coisa que seja considerada um Objeto pode ser guardada na gaiola. O tem
     
     Ao utilizar uma Bateria criada pela Habilidade "Baterias" de Custo 3, você pode utilizar uma mesma engenhoca dessas três vezes antes de precisar recarregar, mas ainda precisará guardar a Magia todas as vezes. A invenção pesa 2 e custa 15 PO para ser feita.
     
-- **Acionar Engenhoca** (Ativa | Custo de Ações: Uma Ação): você aciona a engenhoca, liberando a Magia guardada nela.
+- **Acionar Engenhoca** (Ativa | Custo de Ações: uma Ação): você aciona a engenhoca, liberando a Magia guardada nela.
     
 
 ### Mestre das Gaiolas
@@ -100,6 +100,6 @@ Qualquer coisa que seja considerada um Objeto pode ser guardada na gaiola. O tem
     
     Para construir uma bateria, é necessário gastar 30 PO em materiais e 4 horas.
     
-- **Colocar ou Trocar Bateria** (Ativa | Custo de Ações: Três Ações | Alvo: uma invenção que precise de energia): você coloca uma bateria na invenção ou a troca por outra.
+- **Colocar ou Trocar Bateria** (Ativa | Custo de Ações: três Ações | Alvo: uma invenção que precise de energia): você coloca uma bateria na invenção ou a troca por outra.
     
-- **Recarregar com Mana** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: Grau 10 + 10 PMs | Alvo: uma bateria): você recarrega a bateria instantaneamente.
+- **Recarregar com Mana** (Ativa | Custo de Ações: uma Ação | Custo de Mana: Grau 10 + 10 PMs | Alvo: uma bateria): você recarrega a bateria instantaneamente.

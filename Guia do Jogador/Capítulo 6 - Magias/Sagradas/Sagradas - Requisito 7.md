@@ -14,12 +14,12 @@ Pequenas marcações circulares, que parecem círculos mágicos, surgem no seu c
 
 ### Sutra
 
-**Requisitos de Atributos**: 7 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: Instantânea | **Requisitos de Uso**: ter um Símbolo Sagrado
+**Requisitos de Atributos**: 7 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: Instantânea | **Requisitos de Uso**: ter um Símbolo Sagrado
 
 Descrição: você recita um sutra contra a criatura alvo, realizando um Ataque Mágico contra ela. Caso o Ataque acerte, ela recebe Grau 10 de Dano Luminoso. Mortos-Vivos acertados por esta Magia têm -1 de CA pelo resto do Encontro. Cada vez que você conjurar esta Magia em um Encontro, o custo dela diminui em 2 PMs durante aquele Encontro. Se o custo chegar a 0, o Tempo de Conjuração passa a ser apenas uma Ação Bônus.
 
 ### Bestas Selvagens
 
-**Requisitos de Atributos**: 7 de Carisma | **Custo de Mana**: 13 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 36 metros + Deslocamento | **Alvo**: até três criaturas | **Duração**: Instantânea
+**Requisitos de Atributos**: 7 de Carisma | **Custo de Mana**: 13 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 36 metros + Deslocamento | **Alvo**: até três criaturas | **Duração**: Instantânea
 
 Descrição: você extrai energia da Natureza ao seu redor e a condensa em três feras selvagens, à sua escolha, materializando-as. Cada uma delas pode Atacar um único inimigo, ou inimigos diferentes. Você escolhe quem elas atacam e realiza um Ataque Mágico com cada uma. Cada Ataque que acerta causa Grau 5 de Dano Cortante e Grau 1 de Dano Luminoso. Os Ataques não têm Penalidades de Ataque. Eles acontecem logo após você conjurar a Magia, e as bestas se dissipam ao finalizá-los.

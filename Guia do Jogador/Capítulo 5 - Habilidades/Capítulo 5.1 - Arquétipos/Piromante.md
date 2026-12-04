@@ -29,7 +29,7 @@ O Arquétipo do Piromante contém Habilidades relacionadas ao controle do fogo e
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 5 de Arcano
 
-- **Temperatura Ambiente** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 1 PM | Alcance: 15 metros | Alvo: todas as criaturas | Duração: 3 Rodadas): você aumenta a temperatura ao seu redor, dificultando a movimentação. O Deslocamento de todas as criaturas no alcance é reduzido em 1,5 metro. Além disso, Ataques feitos de fora do alcance contra criaturas afetadas têm +1 no BA.
+- **Temperatura Ambiente** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 1 PM | Alcance: 15 metros | Alvo: todas as criaturas | Duração: 3 Rodadas): você aumenta a temperatura ao seu redor, dificultando a movimentação. O Deslocamento de todas as criaturas no alcance é reduzido em 1,5 metro. Além disso, Ataques feitos de fora do alcance contra criaturas afetadas têm +1 no BA.
 
 ### Fogo Aplicado
 

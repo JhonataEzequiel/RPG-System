@@ -14,25 +14,25 @@ O Arquétipo do Pugilista Constritor contém Habilidades relacionadas à luta de
 
 **Custo de PHs**: 1 | **Requisitos de Habilidades**: "Agarrar" de Custo 2
 
-- **Submissão** (Ativa | Custo de Ações: Duas Ações | Alvo: uma criatura | Requisitos de Uso: estar agarrando o alvo com a Habilidade "Agarrar"): você leva o alvo ao chão. Ele tem a Condição Caído juntamente com a Condição Agarrado, e os efeitos se somam. O alvo só deixa de estar Caído por esta Habilidade caso consiga se soltar, o que também encerra a Condição Agarrado, como descrito na Habilidade "Agarrar".
+- **Submissão** (Ativa | Custo de Ações: duas Ações | Alvo: uma criatura | Requisitos de Uso: estar agarrando o alvo com a Habilidade "Agarrar"): você leva o alvo ao chão. Ele tem a Condição Caído juntamente com a Condição Agarrado, e os efeitos se somam. O alvo só deixa de estar Caído por esta Habilidade caso consiga se soltar, o que também encerra a Condição Agarrado, como descrito na Habilidade "Agarrar".
 
 ### Danificar Tímpanos
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força
 
-- **Danificar Tímpanos** (Ativa | Custo de Ações: Duas Ações | Alvo: uma criatura | Duração: 3 Rodadas): caso a criatura possua orelhas, você as Ataca de ambos os lados, causando o dano de um Ataque Desarmado. Se ela falhar em uma Salvaguarda de Constituição, tem a Condição Debilitado (audição) pela duração. Caso não possua orelhas, ela recebe o dano de um Ataque Desarmado, além de um adicional de Grau 3.
+- **Danificar Tímpanos** (Ativa | Custo de Ações: duas Ações | Alvo: uma criatura | Duração: 3 Rodadas): caso a criatura possua orelhas, você as Ataca de ambos os lados, causando o dano de um Ataque Desarmado. Se ela falhar em uma Salvaguarda de Constituição, tem a Condição Debilitado (audição) pela duração. Caso não possua orelhas, ela recebe o dano de um Ataque Desarmado, além de um adicional de Grau 3.
 
 ### Estremecer
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 6 de Força
 
-- **Estremecer** (Ativa | Custo de Ações: Duas Ações | Alvo: criaturas vivas em um Cone de tamanho igual à metade do seu Deslocamento): você pisa no chão e o faz estremecer, derrubando todas as criaturas vivas à sua frente. Todas as criaturas dentro da área devem passar em uma Salvaguarda de Destreza. Em caso de falha, elas têm a Condição Caído e sofrem o dano de um Ataque Desarmado. Em caso de sucesso, recebem apenas o dano do Ataque Desarmado.
+- **Estremecer** (Ativa | Custo de Ações: duas Ações | Alvo: criaturas vivas em um Cone de tamanho igual à metade do seu Deslocamento): você pisa no chão e o faz estremecer, derrubando todas as criaturas vivas à sua frente. Todas as criaturas dentro da área devem passar em uma Salvaguarda de Destreza. Em caso de falha, elas têm a Condição Caído e sofrem o dano de um Ataque Desarmado. Em caso de sucesso, recebem apenas o dano do Ataque Desarmado.
 
 ### Agarrar
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Força
 
-- **Agarrar** (Ativa | Custo de Ações: Uma Ação | Alvo: uma criatura): você executa um golpe no alvo a fim de agarrá-lo. Se ele falhar em uma Salvaguarda de Força, tem a Condição Agarrado até que você o solte ou ele passe na Salvaguarda. Ele pode repetir a Salvaguarda no início de cada um dos Turnos dele, ao custo de uma Ação.
+- **Agarrar** (Ativa | Custo de Ações: uma Ação | Alvo: uma criatura): você executa um golpe no alvo a fim de agarrá-lo. Se ele falhar em uma Salvaguarda de Força, tem a Condição Agarrado até que você o solte ou ele passe na Salvaguarda. Ele pode repetir a Salvaguarda no início de cada um dos Turnos dele, ao custo de uma Ação.
     
     Você pode agarrar criaturas do seu Tamanho, menores ou de um Tamanho acima. Você não pode Atacar nem utilizar Magias enquanto agarra a criatura. No entanto, você pode se mover junto com ela, tendo o seu Deslocamento cortado pela metade.
     
@@ -53,6 +53,6 @@ O Arquétipo do Pugilista Constritor contém Habilidades relacionadas à luta de
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Força
 
-- **Corta-Fôlego** (Ativa | Custo de Ações: Três Ações | Alvo: uma criatura | Duração: 1 Encontro): você Ataca a garganta do alvo, causando o dano de um Ataque Desarmado. Se ele falhar em uma Salvaguarda de Força, tem a Condição Debilitado (não pode falar) pela duração e causa metade do dano em qualquer instância de dano que causar até o fim do próximo Turno dele.
+- **Corta-Fôlego** (Ativa | Custo de Ações: três Ações | Alvo: uma criatura | Duração: 1 Encontro): você Ataca a garganta do alvo, causando o dano de um Ataque Desarmado. Se ele falhar em uma Salvaguarda de Força, tem a Condição Debilitado (não pode falar) pela duração e causa metade do dano em qualquer instância de dano que causar até o fim do próximo Turno dele.
     
     Esta Habilidade não tem esse efeito adicional em criaturas que não precisam respirar ou que respiram de uma forma diferente, como as aquáticas. No entanto, elas recebem o dano de dois Ataques Desarmados caso sejam acertadas.

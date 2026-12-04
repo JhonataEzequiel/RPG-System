@@ -20,7 +20,7 @@ Um caçador de matilha, esguio e faminto, que derruba a presa antes de devorá-l
 
 #### Habilidades
 
-- **Mordida** (Ativa | Custo de Ações: Uma Ação | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 2 + 1 de Dano Perfurante e faz uma Salvaguarda de Força. Em caso de falha, ele tem a Condição Caído. Cada criatura só faz essa Salvaguarda uma vez por Encontro.
+- **Mordida** (Ativa | Custo de Ações: uma Ação | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 2 + 1 de Dano Perfurante e faz uma Salvaguarda de Força. Em caso de falha, ele tem a Condição Caído. Cada criatura só faz essa Salvaguarda uma vez por Encontro.
 
 #### Espólios
 

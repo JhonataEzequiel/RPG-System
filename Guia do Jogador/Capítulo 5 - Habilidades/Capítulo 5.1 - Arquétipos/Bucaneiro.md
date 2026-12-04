@@ -32,7 +32,7 @@ O Arquétipo do Bucaneiro domina as Armas de Fogo e Bestas, criando modificaçõ
 
 Você cria miras para acoplar nas suas Armas de Fogo e Bestas. A mira simples custa 30 PO em materiais e leva 30 minutos para ser criada. Você pode fazer miras melhores conforme avança de Nível, listadas na tabela a seguir. Elas levam o mesmo tempo para serem fabricadas e acopladas, e apenas uma mira pode estar ativa por vez.
 
-- **Mira Acoplada** (Ativa | Custo de Ações: Uma Ação): você acopla uma mira em uma Arma de Fogo ou Besta, aumentando o BA de Ataques com ela enquanto estiver acoplada. A mira simples aumenta o BA em 1.
+- **Mira Acoplada** (Ativa | Custo de Ações: uma Ação): você acopla uma mira em uma Arma de Fogo ou Besta, aumentando o BA de Ataques com ela enquanto estiver acoplada. A mira simples aumenta o BA em 1.
 
 |Mira|Nível|Custo|Efeito|
 |---|---|---|---|

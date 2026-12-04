@@ -6,7 +6,7 @@
 
 ### Perseguidores
 
-**Requisitos de Atributos**: 8 de Arcano e 8 de Vínculo | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: Duas Ações | **Alvo**: inimigos em uma Esfera de 9 metros de raio com origem em você | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 8 de Arcano e 8 de Vínculo | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: duas Ações | **Alvo**: inimigos em uma Esfera de 9 metros de raio com origem em você | **Duração**: 1 Encontro
 
 Descrição: você conjura cinco esferas negras acima da sua cabeça. Quando um inimigo terminar o Turno dele na área, uma dessas esferas o acerta. O alvo faz uma Salvaguarda de Destreza para desviar. Em caso de falha, recebe Grau 7 de Dano Sombrio. Em caso de sucesso, não recebe dano. Apenas uma esfera pode atacar um mesmo inimigo por vez.
 
@@ -14,7 +14,7 @@ Descrição: você conjura cinco esferas negras acima da sua cabeça. Quando um 
 
 ### Ruína
 
-**Requisitos de Atributos**: 8 de Arcano e 8 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: 24 metros | **Alvo**: uma criatura | **Duração**: 1 Rodada
+**Requisitos de Atributos**: 8 de Arcano e 8 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 24 metros | **Alvo**: uma criatura | **Duração**: 1 Rodada
 
 Descrição: você dispara um raio capaz de corroer equipamentos contra a criatura alvo. Ela faz uma Salvaguarda de Destreza. Em caso de falha, qualquer Armadura que o alvo esteja vestindo é inutilizada pela duração, assim como qualquer Arma, e ele recebe Grau 8 de Dano Ácido. Em caso de sucesso, recebe apenas metade do dano e nenhum outro efeito negativo.
 

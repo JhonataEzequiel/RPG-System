@@ -103,7 +103,7 @@ Você só pode guardar a cura de uma única fonte, seja uma Magia, uma Habilidad
 
 - **Estocar Cura** (Passiva | Alvo: você | Requisitos de Uso: estar fora de combate e com os PVs cheios): você pode conjurar Magias de Cura em si mesmo. Ao fazer isso, você mantém essa cura em estoque. A cura em si é calculada como o resultado depois de conjurar a Magia, rolar os dados e somar os bônus cabíveis.
 - **Usar Cura Guardada** (Ativa | Custo de Ações: Ação Livre | Alvo: uma criatura): você utiliza a cura em estoque para curar um alvo por metade do total. A outra metade é perdida.
-- **Usar Cura Restante** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 5 PMs | Alvo: uma criatura | Requisitos de Uso: ter usado Usar Cura Guardada em outro alvo): você utiliza a outra metade da cura guardada em um alvo diferente.
+- **Usar Cura Restante** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 5 PMs | Alvo: uma criatura | Requisitos de Uso: ter usado Usar Cura Guardada em outro alvo): você utiliza a outra metade da cura guardada em um alvo diferente.
 
 ### Pacto Derradeiro
 
@@ -127,7 +127,7 @@ Os bônus de Querido Deus seguem a tabela a seguir:
 | 3                | Você tem Vantagem em qualquer Salvaguarda.                                          |
 | 4                | Você tem Vantagem em Ataques e causa Grau 4 de Dano Luminoso adicional caso acerte. |
 
-- **Querido Deus** (Ativa | Custo de Ações: Uma Ação | Alvo: você | Duração: 3 Rodadas | Requisitos de Uso: ter um Símbolo Sagrado): você se ajoelha por um momento no combate, rezando e pedindo por auxílio. Role 1d4, e o resultado corresponde ao bônus recebido, conforme a tabela. Você pode ter múltiplos desses bônus ao mesmo tempo.
+- **Querido Deus** (Ativa | Custo de Ações: uma Ação | Alvo: você | Duração: 3 Rodadas | Requisitos de Uso: ter um Símbolo Sagrado): você se ajoelha por um momento no combate, rezando e pedindo por auxílio. Role 1d4, e o resultado corresponde ao bônus recebido, conforme a tabela. Você pode ter múltiplos desses bônus ao mesmo tempo.
     - **Rolar Novamente** (Custo de Mana adicional: 3 PMs): você rola novamente o dado e obtém um novo bônus, sem gastar Ações adicionais. Um bônus já obtido pode ser o resultado novamente, sendo adicionado de novo. A cada nova rolagem a partir de então, o custo de Mana dobra.
 
 ### Santidade

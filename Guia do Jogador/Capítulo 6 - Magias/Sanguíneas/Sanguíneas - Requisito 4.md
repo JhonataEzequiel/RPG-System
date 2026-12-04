@@ -6,7 +6,7 @@
 
 ### Lâmina de Sangue
 
-**Requisitos de Atributos**: 4 de Arcano e 4 de Vínculo | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: Uma Ação | **Alvo**: você | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 4 de Arcano e 4 de Vínculo | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: uma Ação | **Alvo**: você | **Duração**: 1 Encontro
 
 Descrição: você brande o próprio sangue para conjurar uma espada feita de sangue coagulado. Ela é tão afiada quanto qualquer outra espada. Você sacrifica Grau 3 de PVs para conjurar a lâmina, que é uma Arma com as características da tabela abaixo.
 
@@ -18,7 +18,7 @@ Descrição: você brande o próprio sangue para conjurar uma espada feita de sa
 
 ### Golem de Sangue
 
-**Requisitos de Atributos**: 4 de Arcano e 4 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 18 metros | **Duração**: 1 Encontro | **Servo Invocado**: Golem de Sangue
+**Requisitos de Atributos**: 4 de Arcano e 4 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Duração**: 1 Encontro | **Servo Invocado**: Golem de Sangue
 
 Descrição: você conjura um golem de sangue criado completamente a partir do seu sangue. Dependendo da quantidade de sangue gasta, a força do golem pode variar. Você pode gastar 0,5 litro, 1 litro ou 2 litros de sangue na conjuração. Ao fim da Magia, o golem se dissolve, e o sangue é perdido. O sangue precisa ser seu para a Magia ter efeito. As estatísticas do golem conjurado estão na tabela abaixo. O golem tem um Turno imediatamente após o seu. Os Atributos do golem são os mesmos que os seus. Algumas das Ações possíveis de se fazer com o golem são as seguintes:
 

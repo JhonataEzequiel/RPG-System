@@ -45,7 +45,7 @@ O Arquétipo do Suporte se dedica apenas a auxiliar seus companheiros.
 
 **Custo de PHs**: 1
 
-- **Inspiração** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 1 PM | Alcance: Deslocamento | Alvo: seus aliados | Duração: 1 Encontro): você inspira seus aliados, concedendo o seu valor de Carisma como PVs Temporários.
+- **Inspiração** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 1 PM | Alcance: Deslocamento | Alvo: seus aliados | Duração: 1 Encontro): você inspira seus aliados, concedendo o seu valor de Carisma como PVs Temporários.
 
 ### Inspiração Melhorada
 
@@ -99,7 +99,7 @@ Toda vez que você utilizar a Habilidade "Inspiração", os efeitos a seguir sã
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 6 de Arcano
 
-- **Matemático** (Ativa | Custo de Ações: Uma Ação | Alvo: até quatro criaturas | Limite de Usos: uma vez por dia | Requisitos de Uso: estar em um Encontro): você analisa a situação atual do Encontro e rola 1d100. Caso tire um número primo, você descobre as Resistências, Fraquezas, Imunidades e a CA de até quatro alvos à sua escolha. O uso não é gasto caso você não tire um número primo.
+- **Matemático** (Ativa | Custo de Ações: uma Ação | Alvo: até quatro criaturas | Limite de Usos: uma vez por dia | Requisitos de Uso: estar em um Encontro): você analisa a situação atual do Encontro e rola 1d100. Caso tire um número primo, você descobre as Resistências, Fraquezas, Imunidades e a CA de até quatro alvos à sua escolha. O uso não é gasto caso você não tire um número primo.
 
 ### Saúdem o Rei
 
@@ -109,7 +109,7 @@ Você é visto como líder por aqueles ao seu redor. Cativar os corações dos s
 
 - **Saúdem o Rei** (Passiva | Limite de Usos: uma vez por Descanso Longo): você pode ser bem-sucedido em um Teste de Carisma no qual tenha falhado.
 - **Monarca** (Passiva): ao entrar em combate, você ativa automaticamente a sua Inspiração, sem gastar Ações nem PMs.
-- **Pontífice** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 20 PMs | Alcance: Deslocamento | Alvo: seus aliados e mortos-vivos | Duração: 1 Encontro): você cria uma aura curativa ao seu redor. Ao final do Turno de cada criatura, caso ela o termine na aura, ela é afetada. Aliados no alcance são curados em Grau 6 + Vin de PVs. Mortos-vivos a até 18 metros de você recebem Grau 10 + Vin de Dano Luminoso. As curas concedidas por esta Habilidade contam como instância de cura para a Condição Morrendo.
+- **Pontífice** (Ativa | Custo de Ações: três Ações | Custo de Mana: 20 PMs | Alcance: Deslocamento | Alvo: seus aliados e mortos-vivos | Duração: 1 Encontro): você cria uma aura curativa ao seu redor. Ao final do Turno de cada criatura, caso ela o termine na aura, ela é afetada. Aliados no alcance são curados em Grau 6 + Vin de PVs. Mortos-vivos a até 18 metros de você recebem Grau 10 + Vin de Dano Luminoso. As curas concedidas por esta Habilidade contam como instância de cura para a Condição Morrendo.
 
 ### Rei Oculto
 
@@ -121,7 +121,7 @@ Você é visto como líder por aqueles ao seu redor. Cativar os corações dos s
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 5 de Arcano | **Requisitos de Habilidades**: "Saúdem o Rei" de Custo 3
 
-- **Arqui-mãe** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 25 PMs | Alcance: Deslocamento | Alvo: seus aliados | Duração: 1 Encontro): você emana uma aura abençoada ao seu redor. Pela duração, todos os seus aliados no alcance utilizam o valor do Atributo, em vez do Modificador, em qualquer Teste que fizerem. Além disso, você concede a todos os seus aliados, menos a você mesmo, PVs Temporários iguais aos seus PVs Atuais. Esta Habilidade ignora a ordem de Iniciativa, caso você opte por utilizá-la no início da Rodada.
+- **Arqui-mãe** (Ativa | Custo de Ações: três Ações | Custo de Mana: 25 PMs | Alcance: Deslocamento | Alvo: seus aliados | Duração: 1 Encontro): você emana uma aura abençoada ao seu redor. Pela duração, todos os seus aliados no alcance utilizam o valor do Atributo, em vez do Modificador, em qualquer Teste que fizerem. Além disso, você concede a todos os seus aliados, menos a você mesmo, PVs Temporários iguais aos seus PVs Atuais. Esta Habilidade ignora a ordem de Iniciativa, caso você opte por utilizá-la no início da Rodada.
 
 ### Tripulante
 
@@ -130,7 +130,7 @@ Você é visto como líder por aqueles ao seu redor. Cativar os corações dos s
 Você e seus companheiros de grupo aprofundaram seus laços de equipe, fazendo com que certas ações em conjunto sejam possíveis.
 
 - **Ajuda de Amigo** (Ativa | Custo de Ações: Reação | Custo de Mana: 1 PM | Alcance: Deslocamento | Alvo: um aliado): você ajuda o alvo a realizar outra Ação, concedendo a ele o seu Modificador de Carisma como bônus para realizá-la. Por exemplo, se o seu aliado for rolar um Teste para acertar um inimigo em um Ataque, você adiciona o seu Modificador de Carisma à rolagem.
-- **Auxílio Garantido** (Ativa | Custo de Ações: Duas Ações | Alcance: Deslocamento | Alvo: uma criatura | Limite de Usos: três vezes por Descanso Longo): você concede Vantagem ao alvo em um Teste qualquer que ele for fazer.
+- **Auxílio Garantido** (Ativa | Custo de Ações: duas Ações | Alcance: Deslocamento | Alvo: uma criatura | Limite de Usos: três vezes por Descanso Longo): você concede Vantagem ao alvo em um Teste qualquer que ele for fazer.
 
 ### Descanso Rápido
 
@@ -142,7 +142,7 @@ Você e seus companheiros de grupo aprofundaram seus laços de equipe, fazendo c
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 8 de Vínculo ou Carisma
 
-- **Vazio** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 25 PMs | Alcance: 36 metros | Alvo: até quatro criaturas | Duração: 1 Encontro): você entra em um estado de vazio mental, ficando Incapacitado até o início do seu próximo Turno. Nesse momento, você deixa de estar Incapacitado e escolhe até quatro criaturas no alcance. Pela duração, elas são consideradas Proficientes em tudo em que se pode ser Proficiente, como Magias, Armaduras, Armas e Perícias, e têm +4 no BA de todas as Salvaguardas.
+- **Vazio** (Ativa | Custo de Ações: três Ações | Custo de Mana: 25 PMs | Alcance: 36 metros | Alvo: até quatro criaturas | Duração: 1 Encontro): você entra em um estado de vazio mental, ficando Incapacitado até o início do seu próximo Turno. Nesse momento, você deixa de estar Incapacitado e escolhe até quatro criaturas no alcance. Pela duração, elas são consideradas Proficientes em tudo em que se pode ser Proficiente, como Magias, Armaduras, Armas e Perícias, e têm +4 no BA de todas as Salvaguardas.
 
 ### Numerólogo
 

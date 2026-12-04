@@ -12,7 +12,7 @@ Seu Deslocamento natural é de 15 metros, mas o Casco impõe uma penalidade a el
 
 - **Casco Equipado** (Passiva | Alvo: você | Duração: enquanto estiver com o Casco): você tem uma penalidade de 10,5 metros no Deslocamento e tem +2 de CA. Ao atingir o Nível 20, caso seu Modificador de Força seja 0 ou superior, você perde a penalidade do Deslocamento.
 - **Soltar Casco** (Ativa | Custo de Ações: Ação Bônus | Alvo: você | Duração: até colocar o Casco novamente): você retira o Casco de suas costas, jogando-o no chão. Sua CA diminui em 2 pontos, e seu Deslocamento base volta ao normal até que coloque seu Casco novamente.
-- **Colocar Casco** (Ativa | Custo de Ações: Três Ações | Alvo: você): vestir o Casco novamente é um processo similar a vestir uma armadura, portanto exige um certo tempo para fazê-lo. No entanto, é mais rápido e menos burocrático.
+- **Colocar Casco** (Ativa | Custo de Ações: três Ações | Alvo: você): vestir o Casco novamente é um processo similar a vestir uma armadura, portanto exige um certo tempo para fazê-lo. No entanto, é mais rápido e menos burocrático.
 - **Casco como Escudo** (Passiva | Alvo: o Casco): caso outra criatura queira segurar seu Casco, ele pesa 3 unidades e tem as mesmas estatísticas de um Escudo de Aço, disponível no Capítulo 4.3 - Escudos. Você também pode utilizar seu Casco como Escudo. Fazendo isso, ele não pesa nada, você sofre a penalidade no Deslocamento e não recebe bônus na CA, mas tem quaisquer características de um Escudo padrão. Você não precisa atender aos requisitos do Escudo de Aço para utilizar seu Casco como Escudo, mas outras criaturas, sim.
 
 #### Escola da Tartaruga

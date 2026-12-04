@@ -57,7 +57,7 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Arcano | **Requisitos de Habilidades**: "Artesão de Consumíveis" de Custo 1
 
-- **Bomba Benéfica** (Ativa | Custo de Ações: Uma Ação | Alcance: igual ao seu alcance de arremesso | Alvo: uma área esférica de 1,5 metros de raio): você agora pode arremessar as Poções que você cria. Elas caem em um local no alcance da sua distância de arremesso, afetando uma área esférica de 1,5 metros de raio. Poções de Restauração podem afetar múltiplos alvos, curando ou restaurando a Mana deles pela metade do valor, após rolar os dados e calcular o resultado. A restauração por alvo não pode exceder 10 PVs e 10 PMs. Outras Poções são de alvo único, e a duração delas é de uma Rodada, mesmo que na descrição o item diga que é maior.
+- **Bomba Benéfica** (Ativa | Custo de Ações: uma Ação | Alcance: igual ao seu alcance de arremesso | Alvo: uma área esférica de 1,5 metros de raio): você agora pode arremessar as Poções que você cria. Elas caem em um local no alcance da sua distância de arremesso, afetando uma área esférica de 1,5 metros de raio. Poções de Restauração podem afetar múltiplos alvos, curando ou restaurando a Mana deles pela metade do valor, após rolar os dados e calcular o resultado. A restauração por alvo não pode exceder 10 PVs e 10 PMs. Outras Poções são de alvo único, e a duração delas é de uma Rodada, mesmo que na descrição o item diga que é maior.
 
 ### Calcinação
 
@@ -94,7 +94,7 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 
 - **Resina Ácida** (Passiva): você agora pode criar uma nova Resina, a Resina Ácida. O preço dos materiais necessários, caso você não os colete naturalmente, como descrito no Capítulo 7.4 - Ingredientes, é de 10 PO, e você poderá adquiri-los em qualquer loja de produtos alquímicos. O máximo de Resinas Ácidas carregadas ao mesmo tempo é 3. O peso dela é igual ao das outras Resinas, e ela pode ser vendida caso você convença alguém a comprar. O preço de venda é de 5 PO.
     
-- **Aplicar Resina Ácida** (Ativa | Custo de Ações: Uma Ação | Alcance: Toque | Alvo: uma Armadura | Duração: 1 Encontro): ao aplicá-la em uma Armadura, ela começa a derreter. Você diminui 1 na CA do alvo ao final de cada um de seus Turnos, até um máximo de 5. Qualquer armadura utilizada pelo alvo serve, inclusive armaduras naturais, como escamas.
+- **Aplicar Resina Ácida** (Ativa | Custo de Ações: uma Ação | Alcance: Toque | Alvo: uma Armadura | Duração: 1 Encontro): ao aplicá-la em uma Armadura, ela começa a derreter. Você diminui 1 na CA do alvo ao final de cada um de seus Turnos, até um máximo de 5. Qualquer armadura utilizada pelo alvo serve, inclusive armaduras naturais, como escamas.
     
     Para aplicar a Resina em um alvo, você precisa passar por uma Salvaguarda de Destreza autoimposta. Em caso de falha, você fica sujeito a um Ataque de Oportunidade. Você não pode aplicar duas Resinas Ácidas no mesmo item, ao mesmo tempo.
     
@@ -103,7 +103,7 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 
 **Custo de PHs**: 2
 
-- **Peçonha Instantânea** (Ativa | Custo de Ações: Três Ações | Custo de Mana: 10 PMs | Alvo: uma criatura que esteja Envenenada | Requisitos de Uso: a duração restante do Veneno no alvo ser de pelo menos 2 Rodadas): você Ataca o alvo e, caso acerte, faz com que o Veneno dentro do corpo dele corra de forma acelerada, causando muito dano de uma vez e encerrando o Dano Venenoso Contínuo. Além do dano do seu Ataque, o alvo recebe três instâncias de Grau 10 de Dano Venenoso. O alvo se torna Imune a Dano Venenoso até o início do próximo Turno dele após ser atingido por esta Habilidade.
+- **Peçonha Instantânea** (Ativa | Custo de Ações: três Ações | Custo de Mana: 10 PMs | Alvo: uma criatura que esteja Envenenada | Requisitos de Uso: a duração restante do Veneno no alvo ser de pelo menos 2 Rodadas): você Ataca o alvo e, caso acerte, faz com que o Veneno dentro do corpo dele corra de forma acelerada, causando muito dano de uma vez e encerrando o Dano Venenoso Contínuo. Além do dano do seu Ataque, o alvo recebe três instâncias de Grau 10 de Dano Venenoso. O alvo se torna Imune a Dano Venenoso até o início do próximo Turno dele após ser atingido por esta Habilidade.
 
 ### Alquimista Supremo
 
@@ -138,7 +138,7 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 **Custo de PHs**: 3 | **Requisitos de Habilidades**: "Bomba Benéfica" de Custo 1
 
 - **Chuva de Bênçãos** (Passiva): sempre que arremessar uma Poção de Restauração, você cura ou restaura o valor padrão da Poção, removendo o teto anterior de 10 pontos máximos curados.
-- **Arremesso Maximizado** (Ativa | Custo de Ações: Três Ações): você pode gastar três Ações para curar o valor máximo da Poção, independentemente da quantidade de alvos.
+- **Arremesso Maximizado** (Ativa | Custo de Ações: três Ações): você pode gastar três Ações para curar o valor máximo da Poção, independentemente da quantidade de alvos.
 
 ### Podridão
 
@@ -158,7 +158,7 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Arcano | **Requisitos de Habilidades**: "Químico Destruidor" de Custo 2
 
 - **Limite Radioativo** (Passiva): o limite de CA diminuída da Resina Ácida aumenta para 7.
-- **Resina em Armas** (Ativa | Custo de Ações: Uma Ação | Alcance: Toque | Alvo: uma Arma): você também pode passar a Resina Ácida em Armas dos seus oponentes. Ao fazer isso, você diminui o dano causado pelo alvo com aquela Arma em Grau 6, ou seja, a Arma se torna menos eficiente. Você também precisa passar pela Salvaguarda de Destreza autoimposta para isso.
+- **Resina em Armas** (Ativa | Custo de Ações: uma Ação | Alcance: Toque | Alvo: uma Arma): você também pode passar a Resina Ácida em Armas dos seus oponentes. Ao fazer isso, você diminui o dano causado pelo alvo com aquela Arma em Grau 6, ou seja, a Arma se torna menos eficiente. Você também precisa passar pela Salvaguarda de Destreza autoimposta para isso.
 
 ### Transmutar
 

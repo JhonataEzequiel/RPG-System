@@ -71,7 +71,7 @@ O Arquétipo do Guerreiro Tanque contém Habilidades relacionadas à proteção 
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Constituição
 
-- **Ombro Direto** (Ativa | Custo de Ações: Uma Ação | Alvo: uma criatura adjacente): esta Habilidade substitui a Ação Empurrar. Você dá uma ombrada no alvo ao empurrá-lo. A CD da Salvaguarda de Força para resistir ao seu empurrão passa a ser 8 + BP + Con + For, e o alcance do empurrão passa a ser de 1,5 metros para cada ponto na soma dos seus Modificadores de Constituição e de Força.
+- **Ombro Direto** (Ativa | Custo de Ações: uma Ação | Alvo: uma criatura adjacente): esta Habilidade substitui a Ação Empurrar. Você dá uma ombrada no alvo ao empurrá-lo. A CD da Salvaguarda de Força para resistir ao seu empurrão passa a ser 8 + BP + Con + For, e o alcance do empurrão passa a ser de 1,5 metros para cada ponto na soma dos seus Modificadores de Constituição e de Força.
 
 ### Pele Dura
 
@@ -211,7 +211,7 @@ A sua resiliência acima do normal é notória.
 
 **Custo de PHs**: 2
 
-- **Defesa de Ferro** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 3 PMs | Alvo: você | Duração: até o início do seu próximo Turno | Requisitos de Uso: estar com um Escudo equipado): você encerra o seu Turno, levantando o Escudo à sua frente e entrando em uma posição defensiva. Você não pode mais se mover até o início do seu próximo Turno. Você tem Desvantagem em Salvaguardas de Destreza, mas tem Vantagem nas de Força e de Constituição. Adicione +3 de CA enquanto esta Habilidade estiver ativa. Se você estiver utilizando um Escudo com a Habilidade "Parede de Escudo", ela também é ativada gratuitamente ao usar esta Habilidade.
+- **Defesa de Ferro** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 3 PMs | Alvo: você | Duração: até o início do seu próximo Turno | Requisitos de Uso: estar com um Escudo equipado): você encerra o seu Turno, levantando o Escudo à sua frente e entrando em uma posição defensiva. Você não pode mais se mover até o início do seu próximo Turno. Você tem Desvantagem em Salvaguardas de Destreza, mas tem Vantagem nas de Força e de Constituição. Adicione +3 de CA enquanto esta Habilidade estiver ativa. Se você estiver utilizando um Escudo com a Habilidade "Parede de Escudo", ela também é ativada gratuitamente ao usar esta Habilidade.
 
 ### General
 
@@ -221,7 +221,7 @@ A sua resiliência acima do normal é notória.
     
     Além disso, duas vezes por Descanso Longo, você pode escolher ter sucesso em qualquer Teste de Constituição ou de Carisma no qual tenha falhado.
     
-- **Ordem** (Ativa | Custo de Ações: Três Ações | Alvo: um aliado Morrendo | Limite de Usos: uma vez por aliado por Descanso Longo): sempre que um aliado seu estiver Morrendo em um Encontro de que você participe, você dá um comando com a sua voz, que o faz ficar estável automaticamente, como se tivesse recebido duas instâncias de cura. No entanto, nem você nem ele podem ficar Furtivos pelo resto do dia.
+- **Ordem** (Ativa | Custo de Ações: três Ações | Alvo: um aliado Morrendo | Limite de Usos: uma vez por aliado por Descanso Longo): sempre que um aliado seu estiver Morrendo em um Encontro de que você participe, você dá um comando com a sua voz, que o faz ficar estável automaticamente, como se tivesse recebido duas instâncias de cura. No entanto, nem você nem ele podem ficar Furtivos pelo resto do dia.
     
 
 ### Com Ferro Será Ferido

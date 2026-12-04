@@ -32,7 +32,7 @@ Seu corpo produz uma tensão altíssima com a corrente que você absorve. Ao abs
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 4 de Arcano
 
-- **Campo Elétrico** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 2 PMs | Alvo: inimigos com Armas de metal | Duração: 2 Rodadas): seu próprio corpo começa a produzir eletricidade, que não afeta os itens de metal que você carrega nem o seu corpo. Ela atrai as Armas de metal dos inimigos, como espadas de ferro ou aço, concedendo a eles +1 no BA de Ataques contra você.
+- **Campo Elétrico** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 2 PMs | Alvo: inimigos com Armas de metal | Duração: 2 Rodadas): seu próprio corpo começa a produzir eletricidade, que não afeta os itens de metal que você carrega nem o seu corpo. Ela atrai as Armas de metal dos inimigos, como espadas de ferro ou aço, concedendo a eles +1 no BA de Ataques contra você.
     
     Em troca, se o inimigo falhar no Ataque, a Arma dele fica presa em um ponto encostado no seu corpo, como a lateral da sua perna. Ele precisa passar por uma Salvaguarda de Força para retirá-la.
     
@@ -43,7 +43,7 @@ Seu corpo produz uma tensão altíssima com a corrente que você absorve. Ao abs
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Arcano
 
-- **Apressado** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 1 PM | Alvo: você | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso): você faz a eletricidade correr pelo seu corpo, aumentando seu Deslocamento em 1,5 metro para cada ponto no seu Modificador de Arcano. Ao final do Encontro, caso você não tenha caído a 0 PVs, a eletricidade é reabsorvida, e você recupera 1 PM.
+- **Apressado** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 1 PM | Alvo: você | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso): você faz a eletricidade correr pelo seu corpo, aumentando seu Deslocamento em 1,5 metro para cada ponto no seu Modificador de Arcano. Ao final do Encontro, caso você não tenha caído a 0 PVs, a eletricidade é reabsorvida, e você recupera 1 PM.
 
 ### Nuvem Carregada
 
@@ -63,7 +63,7 @@ Seu corpo produz uma tensão altíssima com a corrente que você absorve. Ao abs
 
 Você muda o foco das suas Magias Elementais que causem Dano Elétrico, escolhendo uma das duas correntes a seguir ao ativar a Habilidade.
 
-- **Escolher Corrente** (Ativa | Custo de Ações: Uma Ação | Custo de Mana: 1 PM | Alvo: você | Duração: 1 Encontro): você se concentra e escolhe entre a Corrente Alternada e a Corrente Contínua.
+- **Escolher Corrente** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 1 PM | Alvo: você | Duração: 1 Encontro): você se concentra e escolhe entre a Corrente Alternada e a Corrente Contínua.
 - **Corrente Alternada** (Passiva | Duração: 1 Encontro): o alcance das suas Magias Elementais que causem Dano Elétrico aumenta em uma quantidade de metros igual ao seu Deslocamento, acrescida de 1,5 metro para cada ponto no seu Modificador de Arcano.
 - **Corrente Contínua** (Passiva | Duração: 1 Encontro): parte da eletricidade flui para fora, como excesso. Você pode escolher um alvo adicional para as suas Magias de alvo único, que causa Grau 2 + Arc de Dano Elétrico a ele.
 
@@ -71,7 +71,7 @@ Você muda o foco das suas Magias Elementais que causem Dano Elétrico, escolhen
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Arcano
 
-- **Conversão Elétrica** (Ativa | Custo de Ações: Duas Ações | Custo de Mana: 6 PMs | Alvo: você | Duração: 1 Encontro): você sacrifica um Item Especial de Patamar 1 ou maior, transformando-o em eletricidade, que é absorvida pelo seu corpo. Você recebe os seguintes benefícios:
+- **Conversão Elétrica** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 6 PMs | Alvo: você | Duração: 1 Encontro): você sacrifica um Item Especial de Patamar 1 ou maior, transformando-o em eletricidade, que é absorvida pelo seu corpo. Você recebe os seguintes benefícios:
     - Seu Deslocamento aumenta em 10,5 metros;
     - Todo Ataque Corpo a Corpo feito contra você reflete Grau 3 de Dano Elétrico no atacante;
     - Você tem Vantagem em Salvaguardas de Destreza;

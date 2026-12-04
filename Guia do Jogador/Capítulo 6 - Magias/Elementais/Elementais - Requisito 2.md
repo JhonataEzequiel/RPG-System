@@ -6,7 +6,7 @@
 
 ### Lâmina D'água
 
-**Requisitos de Atributos**: 2 de Arcano | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: Duas Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro | **Requisitos de Uso**: o alvo ter uma mão livre
+**Requisitos de Atributos**: 2 de Arcano | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro | **Requisitos de Uso**: o alvo ter uma mão livre
 
 Descrição: você faz surgir uma espada longa feita de água em constante movimento, tão rápida que é capaz de cortar. A espada já surge equipada na mão do alvo e é uma Arma que conta como Ataque Mágico Corpo a Corpo. As características dela estão na tabela abaixo.
 
@@ -18,7 +18,7 @@ Caso haja uma fonte de água próxima com, no mínimo, 10 litros, você pode uti
 
 ### Pele de Pedra
 
-**Requisitos de Atributos**: 2 de Arcano | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 2 de Arcano | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: você adiciona uma camada de pedra por cima da superfície da pele do alvo, aumentando a CA dele em Grau 1, mas diminuindo o Deslocamento dele pela metade.
 
@@ -26,6 +26,6 @@ Descrição: você adiciona uma camada de pedra por cima da superfície da pele 
 
 ### Proteção Elemental
 
-**Requisitos de Atributos**: 2 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 hora
+**Requisitos de Atributos**: 2 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 hora
 
 Descrição: você toca o alvo, que é revestido por uma proteção mágica. Ele recebe 5 de Resistência a um dos seguintes tipos de dano, à sua escolha: Ígneo, Gélido ou Elétrico.

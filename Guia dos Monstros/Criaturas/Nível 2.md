@@ -20,7 +20,7 @@ Um guerreiro de pele cinzenta e presas à mostra, que vive para a pilhagem e par
 
 #### Habilidades
 
-- **Machadada** (Ativa | Custo de Ações: Uma Ação | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 4 + 2 de Dano Cortante.
+- **Machadada** (Ativa | Custo de Ações: uma Ação | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 4 + 2 de Dano Cortante.
 - **Grito de Guerra** (Ativa | Custo de Ações: Ação Bônus | Alcance: 9 metros | Alvo: uma criatura | Duração: 1 Rodada | Limite de Usos: uma vez por Encontro): o alvo faz uma Salvaguarda de Sabedoria. Em caso de falha, ele tem a Condição Amedrontado pela duração.
 
 #### Espólios

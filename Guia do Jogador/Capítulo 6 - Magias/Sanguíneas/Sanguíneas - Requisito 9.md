@@ -6,7 +6,7 @@
 
 ### Nihil
 
-**Requisitos de Atributos**: 8 de Arcano e 9 de Vínculo | **Custo de Mana**: 16 PMs | **Tempo de Conjuração**: Três Ações | **Alvo**: criaturas em uma Esfera de 9 metros de raio com origem em você | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 8 de Arcano e 9 de Vínculo | **Custo de Mana**: 16 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em uma Esfera de 9 metros de raio com origem em você | **Duração**: 3 Rodadas
 
 Descrição: você clama pelo sangue de todos ao seu redor, sem discriminar se são aliados ou inimigos. Todas as criaturas na área fazem uma Salvaguarda de Constituição. Em caso de falha, parte do sangue é retirada à força do corpo da criatura, causando Grau 10 de Dano Sanguíneo. Você absorve parte desse sangue, curando-se em metade de todo o sangue absorvido. Em caso de sucesso, a criatura recebe apenas Grau 5 de Dano Sombrio, e você não se cura pelo dano causado a ela.
 
@@ -14,7 +14,7 @@ Uma vez conjurada, você pode executar esta Magia até 3 vezes seguidas, enquant
 
 ### Rosa Sangrenta
 
-**Requisitos de Atributos**: 10 de Arcano e 8 de Vínculo | **Custo de Mana**: 29 PMs | **Tempo de Conjuração**: Uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 10 de Arcano e 8 de Vínculo | **Custo de Mana**: 29 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: você cria uma pequena rosa a partir do seu sangue e a transmuta em uma substância venenosa que torna a cor da flor branca. Após isso, você a arremessa contra a criatura alvo, realizando um Ataque Mágico contra ela. Caso o Ataque falhe, o custo desta Magia é de apenas 2 PMs.
 
@@ -24,6 +24,6 @@ O alvo pode escolher se livrar da rosa gastando três Ações. Fazendo isso, ele
 
 ### Peão
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Vínculo | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: Três Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 9 de Arcano e 9 de Vínculo | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
 
 Descrição: o sangue da criatura alvo escuta você como se fosse seu vassalo. Ela faz uma Salvaguarda de Constituição. Em caso de falha, você controla completamente a criatura, tornando-a uma marionete. Você não pode fazê-la conjurar Magias ou realizar qualquer tipo de manipulação mental, pois controla apenas os movimentos físicos dela, mas pode Atacar com ela ou realizar outras Ações físicas.

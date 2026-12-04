@@ -20,7 +20,7 @@ Um gigante barrigudo e desajeitado, que resolve tudo com uma clava e muito peso.
 
 #### Habilidades
 
-- **Clavada** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 5 + 8 de Dano de Impacto e faz uma Salvaguarda de Força. Em caso de falha, ele tem a Condição Caído. Cada criatura só faz essa Salvaguarda uma vez por Encontro.
+- **Clavada** (Ativa | Custo de Ações: três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 5 + 8 de Dano de Impacto e faz uma Salvaguarda de Força. Em caso de falha, ele tem a Condição Caído. Cada criatura só faz essa Salvaguarda uma vez por Encontro.
 
 #### Espólios
 
