@@ -14,7 +14,7 @@ Descrição: você se alimenta dos medos mais profundos do alvo, causando Grau 3
 
 **Requisitos de Atributos**: 2 de Arcano e 2 de Carisma | **Custo de Mana**: 7 PMs | **Tempo de Conjuração**: duas Ações | **Alvo**: criaturas em uma Esfera de 6 metros de raio com origem em você | **Duração**: 2 Rodadas
 
-Descrição: fora de combate, esta Magia custa 0 PMs para ser conjurada.
+Descrição: fora de combate, esta Magia custa 0 PM para ser conjurada.
 
 Você cria uma pequena ilusão nas suas mãos, podendo representar qualquer coisa ou criatura que você já tenha visto pelo menos uma vez. A ilusão pode emitir sons. Todas as criaturas na área são afetadas pelos efeitos que ela pode causar em um combate e fazem uma Salvaguarda de Sabedoria para evitar algum efeito negativo. Todas as que falharem nessa Salvaguarda são afetadas, aliadas ou não. As criaturas que você escolher como alvo têm Vantagem na Salvaguarda. Alguns efeitos práticos de combate são:
 

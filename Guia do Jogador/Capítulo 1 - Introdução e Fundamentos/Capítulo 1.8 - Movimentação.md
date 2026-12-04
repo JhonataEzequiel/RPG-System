@@ -2,7 +2,7 @@ Mover-se pelo mundo é parte essencial de qualquer aventura, seja para alcançar
 
 ## Deslocamento
 
-O Deslocamento é a medida, em metros, de quanto você consegue andar em uma Rodada. Você só pode se mover no seu Turno, a não ser que seja especificado o contrário. Há cinco tipos de Deslocamento: Terrestre, Aéreo, Aquático, Vertical e Subterrâneo. O mínimo que um Deslocamento qualquer pode atingir é 0 metros.
+O Deslocamento é a medida, em metros, de quanto você consegue andar em uma Rodada. Você só pode se mover no seu Turno, a não ser que seja especificado o contrário. Há cinco tipos de Deslocamento: Terrestre, Aéreo, Aquático, Vertical e Subterrâneo. O mínimo que um Deslocamento qualquer pode atingir é 0 metro.
 
 Quando mais de um multiplicador afetar o seu Deslocamento, eles se multiplicam entre si. A exceção é quando mais de um efeito de Terreno Difícil esteja ativo ao mesmo tempo. Apenas um é contabilizado.
 
@@ -40,7 +40,7 @@ Você pode se Esgueirar por um espaço grande o bastante para uma criatura de um
 
 ## Pular
 
-Você pode Pular uma distância igual à soma dos seus Modificadores de Força e de Destreza vezes 1,5 metro. Ou seja, para cada ponto no Modificador de Força ou no de Destreza, você pula 1,5 metro. O mínimo da distância de pulo é 0 metros, e o limite é de 15 metros. Ao Correr, esse limite é removido. Alguns efeitos podem aumentar a distância máxima de pulo, e isso é especificado quando ocorrer.
+Você pode Pular uma distância igual à soma dos seus Modificadores de Força e de Destreza vezes 1,5 metro. Ou seja, para cada ponto no Modificador de Força ou no de Destreza, você pula 1,5 metro. O mínimo da distância de pulo é 0 metro, e o limite é de 15 metros. Ao Correr, esse limite é removido. Alguns efeitos podem aumentar a distância máxima de pulo, e isso é especificado quando ocorrer.
 
 Ao Pular verticalmente, a distância do pulo é igual à metade da distância do pulo normal, menos 1,5 metro.
 

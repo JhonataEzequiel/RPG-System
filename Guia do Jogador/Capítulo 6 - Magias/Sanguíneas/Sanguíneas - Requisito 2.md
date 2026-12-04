@@ -1,12 +1,12 @@
 |Magia|Custo Base de Mana|Requisitos de Atributos|
 |---|---|---|
-|Equilibrar Opostos|0 PMs|2 de Arcano e 2 de Vínculo|
+|Equilibrar Opostos|0 PM|2 de Arcano e 2 de Vínculo|
 |Tornado das Pestes|14 PMs|1 de Arcano e 2 de Vínculo|
 |Quebra Crânios|10 PMs|2 de Arcano e 2 de Vínculo|
 
 ### Equilibrar Opostos
 
-**Requisitos de Atributos**: 2 de Arcano e 2 de Vínculo | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: você | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 2 de Arcano e 2 de Vínculo | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: três Ações | **Alvo**: você | **Duração**: 1 Encontro
 
 Descrição: você pode escolher gastar PMs em troca de PVs ou PVs em troca de PMs. A conversão é feita em escala 1:1, ou seja, um PM equivale a um PV. Cada PV convertido em Mana não pode ser curado por Poções de Cura, mas pode ser curado com Magias e Descansos, além de outras fontes. É possível morrer utilizando esta Magia. Caso você chegue a 0 PVs, você morre sem ficar Morrendo.
 

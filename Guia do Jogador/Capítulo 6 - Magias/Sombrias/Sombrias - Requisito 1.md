@@ -2,7 +2,7 @@
 | ----------------------- | ------------------ | -------------------------- |
 | Dispensar Servos        | 1 PM               | 1 de Arcano e 1 de Vínculo |
 | Sombra Agente           | 8 PMs              | 1 de Arcano e 1 de Vínculo |
-| Orbe Negro              | 0 PMs              | 1 de Arcano e 1 de Vínculo |
+| Orbe Negro              | 0 PM              | 1 de Arcano e 1 de Vínculo |
 | Raio de Enfraquecimento | 4 PMs              | 1 de Arcano e 1 de Vínculo |
 | Dose Letal              | 2 PMs              | 1 de Arcano e 1 de Vínculo |
 | Cria das Trevas         | 6 PMs              | 1 de Arcano e 1 de Vínculo |
@@ -23,7 +23,7 @@ Isso permite que, no mesmo Turno, você use duas Ações Bônus sem gastar uma A
 
 ### Orbe Negro
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Vínculo | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 9 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Arcano e 1 de Vínculo | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: 9 metros | **Alvo**: uma criatura | **Duração**: Instantânea
 
 Descrição: uma esfera de energia sombria persegue a criatura alvo. Causa Grau 2 de Dano Sombrio.
 

@@ -1,7 +1,7 @@
 | Magia              | Custo Base de Mana | Requisitos de Atributos |
 | ------------------ | ------------------ | ----------------------- |
 | Lâmina D'água      | 2 PMs              | 2 de Arcano             |
-| Pele de Pedra      | 0 PMs              | 2 de Arcano             |
+| Pele de Pedra      | 0 PM              | 2 de Arcano             |
 | Proteção Elemental | 3 PMs              | 2 de Arcano             |
 
 ### Lâmina D'água
@@ -18,7 +18,7 @@ Caso haja uma fonte de água próxima com, no mínimo, 10 litros, você pode uti
 
 ### Pele de Pedra
 
-**Requisitos de Atributos**: 2 de Arcano | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 2 de Arcano | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
 Descrição: você adiciona uma camada de pedra por cima da superfície da pele do alvo, aumentando a CA dele em Grau 1, mas diminuindo o Deslocamento dele pela metade.
 

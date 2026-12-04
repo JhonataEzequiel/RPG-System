@@ -1,6 +1,6 @@
 | Magia                    | Custo Base de Mana | Requisitos de Atributos    |
 | ------------------------ | ------------------ | -------------------------- |
-| Espalhar Sangue Fervente | 0 PM               | 1 de Arcano e 1 de Vínculo |
+| Espalhar Sangue Fervente | 0 PM              | 1 de Arcano e 1 de Vínculo |
 | Sangue de Fera           | 4 PMs              | 1 de Arcano e 1 de Vínculo |
 | Corte de Papel           | 1 PM               | 1 de Arcano e 1 de Vínculo |
 | Dreno Vital              | 2 PMs              | 1 de Arcano e 1 de Vínculo |

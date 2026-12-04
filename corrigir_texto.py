@@ -12,14 +12,14 @@ O que o script faz:
      começam com "Uma Ação" ficam intactos.
   2. "metro"/"metros" concordando com o valor: singular para 0,x e 1,x
      ("1,5 metro"), plural para 2 ou mais ("2 metros", "2,5 metros").
-  3. "PM"/"PMs" com a mesma regra: "1 PM", "1,5 PM", "0,25 PM", "4 PMs", "2,5 PMs".
+  3. "PM"/"PMs" e "Ponto de Mana"/"Pontos de Mana" com a mesma regra:
+     "0 PM", "1 PM", "1,5 PM", "0,25 PM", "4 PMs", "2,5 PMs", "0 Ponto de Mana".
 
 O que o script NÃO altera (de propósito):
   - Valores de Duração (Instantânea, Permanente) e de Alcance (Toque, Deslocamento,
     Ilimitado): são termos do sistema nesse contexto.
   - Campos do Layout de Monstros e demais termos do sistema (Tipo, Papel, Tamanho,
     Sentidos, Idiomas, Perícias etc.): nenhum padrão abaixo chega perto deles.
-  - "0 PM" / "0 metros": só aparecem como aviso, sem alteração.
 
 Os arquivos são lidos e gravados em bytes, então as quebras de linha (CRLF/LF)
 originais são preservadas.
@@ -42,8 +42,8 @@ RE_QTD = re.compile(
 RE_ROTULO = re.compile(rf"\s+{ACAO}\**\s*(?:\||$)")  # "Uma Ação" sozinho na célula
 
 RE_PM = re.compile(rf"(?<![\d.,])({NUM}) (PMs?)\b")
+RE_PONTO_MANA = re.compile(rf"(?<![\d.,])({NUM}) ([Pp]ontos? de [Mm]ana)\b")
 RE_METRO = re.compile(rf"(?<![\d.,])({NUM}) (metros?)\b")
-RE_ZERO_PM = re.compile(r"(?<![\d.,])0 PM\b")
 
 
 # ---------------------------------------------------------------------------
@@ -67,14 +67,12 @@ def inicio_de_frase(texto, pos, depois):
 
 
 def singular(num):
-    """True/False para singular/plural; None se for 0 inteiro (não mexe)."""
+    """True/False para singular/plural (0 e 1 usam singular)."""
     if "," in num:
         parte_inteira = int(num.split(",")[0].replace(".", ""))
         return parte_inteira in (0, 1)
     n = int(num.replace(".", ""))
-    if n == 0:
-        return None
-    return n == 1
+    return n in (0, 1)
 
 
 # ---------------------------------------------------------------------------
@@ -97,8 +95,6 @@ def corrigir_unidade(texto, regex, tipo, sing, plur, relatorio):
     def troca(m):
         num, unidade = m.group(1), m.group(2)
         eh_sing = singular(num)
-        if eh_sing is None:
-            return m.group(0)
         certo = sing if eh_sing else plur
         if unidade == certo:
             return m.group(0)
@@ -109,11 +105,26 @@ def corrigir_unidade(texto, regex, tipo, sing, plur, relatorio):
     return regex.sub(troca, texto)
 
 
+def corrigir_ponto_mana(texto, relatorio):
+    def troca(m):
+        num, unidade = m.group(1), m.group(2)
+        eh_sing = singular(num)
+        certo = re.sub(r"^[Pp]ontos?", lambda u: u.group(0)[0] + ("onto" if eh_sing else "ontos"), unidade)
+        if unidade == certo:
+            return m.group(0)
+        novo = f"{num} {certo}"
+        relatorio.append(("Ponto de Mana", linha_de(texto, m.start()), m.group(0), novo))
+        return novo
+
+    return RE_PONTO_MANA.sub(troca, texto)
+
+
 def corrigir(texto):
     relatorio = []
     texto = corrigir_acoes(texto, relatorio)
     texto = corrigir_unidade(texto, RE_METRO, "metro", "metro", "metros", relatorio)
     texto = corrigir_unidade(texto, RE_PM, "PM", "PM", "PMs", relatorio)
+    texto = corrigir_ponto_mana(texto, relatorio)
     return texto, relatorio
 
 
@@ -128,7 +139,6 @@ def main():
 
     total = 0
     por_tipo = {}
-    avisos = []
     for arq in sorted(Path(args[0]).rglob("*.md")):
         try:
             texto = arq.read_bytes().decode("utf-8")
@@ -137,9 +147,6 @@ def main():
             continue
 
         novo, relatorio = corrigir(texto)
-
-        for m in RE_ZERO_PM.finditer(novo):
-            avisos.append(f"{arq.name}:{linha_de(novo, m.start())}  \"0 PM\"")
 
         if not relatorio:
             continue
@@ -155,11 +162,6 @@ def main():
     print(f"\n{total} correção(ões)" + (" (simulação, nada foi alterado)" if simular else ""))
     for tipo, n in sorted(por_tipo.items()):
         print(f"  {tipo}: {n}")
-    if avisos:
-        print(f"\nAviso: {len(avisos)} ocorrência(s) de \"0 PM\" no singular "
-              "(o livro usa \"0 PMs\"; não alterado):")
-        for a in avisos:
-            print("  " + a)
 
 
 if __name__ == "__main__":

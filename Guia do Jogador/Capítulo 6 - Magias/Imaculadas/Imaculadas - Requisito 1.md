@@ -1,10 +1,10 @@
 | Magia            | Custo Base de Mana | Requisitos de Atributos          |
 | ---------------- | ------------------ | -------------------------------- |
-| Conjurar Luz     | 0 PMs              | 1 de Arcano                      |
+| Conjurar Luz     | 0 PM              | 1 de Arcano                      |
 | Detectar Magia   | 1 PM               | 1 de Arcano, Vínculo ou Carisma  |
 | Mão Espectral    | 5 PMs              | 1 de Arcano                      |
-| Aposta           | 0 PMs              | 1 de Arcano, Vínculo ou Carisma  |
-| Marcação         | 0 PMs              | 1 de Arcano                      |
+| Aposta           | 0 PM              | 1 de Arcano, Vínculo ou Carisma  |
+| Marcação         | 0 PM              | 1 de Arcano                      |
 | Ajuda            | 6 PMs              | 1 de Vínculo ou Carisma          |
 | Alarme           | 2 PMs              | 1 de Arcano                      |
 | Armadura Arcana  | 3 PMs              | 1 de Arcano, Vínculo, ou Carisma |
@@ -15,7 +15,7 @@
 
 ### Conjurar Luz
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura ou um Objeto | **Duração**: 24 horas
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura ou um Objeto | **Duração**: 24 horas
 
 Descrição: você cria uma esfera de luz sobre o alvo, iluminando uma Esfera de 12 metros de raio ao redor dele. Você pode desfazer a Magia quando quiser com uma Ação Livre.
 
@@ -46,7 +46,7 @@ Descrição: você conjura uma pequena mão espectral do tamanho da mão de um H
 
 ### Aposta
 
-**Requisitos de Atributos**: 1 de Arcano, Vínculo ou Carisma | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: Ação Livre | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Arcano, Vínculo ou Carisma | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: Ação Livre | **Duração**: Instantânea
 
 Descrição: ao adquirir esta Magia, você escolhe 6 Magias de custo base 0 de qualquer categoria, ainda que não atenda aos requisitos delas, e atribui a elas números de 1 a 6, sem repetir. Essa lista é permanente e não pode ser alterada após a aquisição.
 
@@ -56,7 +56,7 @@ Caso a Magia sorteada não tenha um alvo válido disponível no momento da conju
 
 ### Marcação
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: um Objeto | **Duração**: Permanente
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: um Objeto | **Duração**: Permanente
 
 Descrição: você deixa uma marca invisível, que apenas você pode ver, no Objeto alvo. Você escolhe o estilo da marca, desde que ela tenha mais ou menos o tamanho da palma da sua mão. Você pode desfazer a Magia a qualquer momento.
 

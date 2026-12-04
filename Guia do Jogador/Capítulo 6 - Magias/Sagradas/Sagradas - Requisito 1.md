@@ -1,11 +1,11 @@
 | Magia            | Custo Base de Mana | Requisitos de Atributos |
 | ---------------- | ------------------ | ----------------------- |
-| Força Divina     | 0 PM               | 1 de Vínculo            |
+| Força Divina     | 0 PM              | 1 de Vínculo            |
 | Emaranhar        | 4 PMs              | 1 de Carisma            |
 | Cura Menor       | 4 PMs              | 1 de Vínculo ou Carisma |
 | Bênção           | 5 PMs              | 1 de Vínculo            |
 | Carga de Formiga | 1 PM               | 1 de Carisma            |
-| Conjurar Animal  | 0 PMs              | 1 de Carisma            |
+| Conjurar Animal  | 0 PM              | 1 de Carisma            |
 | Domo Protetor    | 10 PMs             | 1 de Vínculo ou Carisma |
 
 ### Força Divina
@@ -40,7 +40,7 @@ Descrição: a Capacidade de Carga do alvo é temporariamente dobrada.
 
 ### Conjurar Animal
 
-**Requisitos de Atributos**: 1 de Carisma | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Duração**: 1 Encontro | **Servo Invocado**: um animal de Nível inferior a 1, à sua escolha
+**Requisitos de Atributos**: 1 de Carisma | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Duração**: 1 Encontro | **Servo Invocado**: um animal de Nível inferior a 1, à sua escolha
 
 Descrição: você escolhe um local desocupado dentro do alcance e materializa nele um animal à sua escolha. Ele obedece completamente a você e desaparece quando a Magia termina.
 

@@ -19,7 +19,7 @@ Descrição: o chão abaixo dos seus pés é temporariamente congelado, o que to
 
 Ao atingir o valor 10 de Arcano, a Magia causa Grau 2 de Dano Gélido a qualquer inimigo que terminar o Turno no caminho. Esse dano não soma o seu BD.
 
-- **Trilha Estendida** (Custo de Mana adicional: 0 PMs): a espessura do caminho aumenta em 3 metros.
+- **Trilha Estendida** (Custo de Mana adicional: 0 PM): a espessura do caminho aumenta em 3 metros.
 
 ### Ventania
 

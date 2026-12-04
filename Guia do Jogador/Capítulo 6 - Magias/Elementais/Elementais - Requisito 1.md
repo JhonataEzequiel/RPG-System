@@ -1,26 +1,26 @@
 | Magia                | Custo Base de Mana | Requisitos de Atributos |
 | -------------------- | ------------------ | ----------------------- |
-| Raio de Fogo         | 0 PMs              | 1 de Arcano             |
-| Relâmpago Gêmeo      | 0 PMs              | 1 de Arcano             |
+| Raio de Fogo         | 0 PM              | 1 de Arcano             |
+| Relâmpago Gêmeo      | 0 PM              | 1 de Arcano             |
 | Bolha Ácida          | 1 PM               | 1 de Arcano             |
 | Toque Gélido         | 3 PMs              | 1 de Arcano             |
 | Esquentar Metal      | 14 PMs             | 1 de Arcano             |
 | Bolha de Ar          | 1 PM               | 1 de Arcano             |
 | Conjurar Golem Menor | 7 PMs              | 1 de Arcano             |
-| Criar Água           | 0 PMs              | 1 de Arcano             |
+| Criar Água           | 0 PM              | 1 de Arcano             |
 | Jato D'água          | 2 PMs              | 1 de Arcano             |
 | Mãos Flamejantes     | 3 PMs              | 1 de Arcano             |
 | Jato Ácido           | 3 PMs              | 1 de Arcano             |
 
 ### Raio de Fogo
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 9 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: 9 metros | **Alvo**: uma criatura | **Duração**: Instantânea
 
 Descrição: você conjura um projétil de fogo que deixa um rastro pelo caminho até atingir o alvo, dando a aparência de um raio. O alvo recebe Grau 1 de Dano Ígneo.
 
 ### Relâmpago Gêmeo
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 9 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: duas Ações | **Alcance**: 9 metros | **Alvo**: uma criatura | **Duração**: Instantânea
 
 Descrição: você conjura dois relâmpagos que acertam um único alvo, causando Grau 1 de Dano Elétrico cada.
 
@@ -72,7 +72,7 @@ O golem é um autômato, portanto é Imune a efeitos que afetem apenas criaturas
 
 ### Criar Água
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 3 metros | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: 3 metros | **Duração**: Instantânea
 
 Descrição: você faz com que saia água das suas mãos, até um total de 8 litros.
 

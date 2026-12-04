@@ -1,9 +1,9 @@
 |Magia|Custo Base de Mana|Requisitos de Atributos|
 |---|---|---|
-|Amizade|0 PMs|1 de Arcano ou Carisma|
-|Mensagem|0 PMs|1 de Arcano ou Carisma|
+|Amizade|0 PM|1 de Arcano ou Carisma|
+|Mensagem|0 PM|1 de Arcano ou Carisma|
 |Sons Fantasmas|3 PMs|1 de Arcano ou Carisma|
-|Batalha Mental|0 PMs|1 de Arcano ou Carisma|
+|Batalha Mental|0 PM|1 de Arcano ou Carisma|
 |Acalmar|7 PMs|1 de Arcano e 1 de Carisma|
 |Anular Cheiro|5 PMs|1 de Arcano ou Carisma|
 |Aura Mágica|1 PM|1 de Arcano ou Carisma|
@@ -12,19 +12,19 @@
 
 ### Amizade
 
-**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 4 Rodadas | **Requisitos de Uso**: a criatura alvo não ser hostil inicialmente
+**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 4 Rodadas | **Requisitos de Uso**: a criatura alvo não ser hostil inicialmente
 
 Descrição: você tem +1 no BA de Testes de Carisma contra a criatura alvo. Quando a duração da Magia acaba, a criatura percebe que você utilizou a Magia nela e pode escolher se ficará hostil.
 
 ### Mensagem
 
-**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: Ação Bônus | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: Ação Bônus | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: 4 Rodadas
 
 Descrição: você se comunica telepaticamente com a criatura alvo, que se torna marcada. Ouvir e responder são Ações Livres, e somente você e o alvo se escutam.
 
 Você pode conjurar esta Magia para falar com qualquer criatura marcada por ela anteriormente, ignorando o limite de alcance, desde que vocês estejam no mesmo plano de existência e o alvo esteja vivo. A marcação dura 3 dias.
 
-- **Conversa Coletiva** (Custo de Mana adicional: 0 PMs): você escolhe até duas criaturas adicionais para participarem da conversa. Elas não se tornam marcadas.
+- **Conversa Coletiva** (Custo de Mana adicional: 0 PM): você escolhe até duas criaturas adicionais para participarem da conversa. Elas não se tornam marcadas.
 
 ### Sons Fantasmas
 
@@ -34,7 +34,7 @@ Descrição: você escolhe um local dentro do alcance, que será a origem da ár
 
 ### Batalha Mental
 
-**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 0 PMs | **Tempo de Conjuração**: Ação Livre | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: até um dos dois cair a 0 PVs
+**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: Ação Livre | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: até um dos dois cair a 0 PVs
 
 Descrição: você cria um cenário de batalha na sua mente e na da criatura alvo. O cenário deve ser neutro, sem favorecer você ou o seu adversário, e o adversário deve concordar em participar da luta. Uma vez aceito o duelo, nenhum dos dois pode abandoná-lo voluntariamente. A mente de vocês dois é transportada para essa dimensão ilusória, e os corpos ficam Incapacitados. Vocês lutam até que um dos dois caia a 0 PVs. Após a batalha, o perdedor recebe os seus PVs Atuais como Dano Psíquico e fica Morrendo.
 
