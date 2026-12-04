@@ -18,9 +18,9 @@ O BA de um Ataque com uma Arma é dado por:
 
 Ao equipar uma Arma em duas mãos, você dobrará a sua Força. Isso se aplica tanto às Escalas — ou seja, você poderá atingir patamares mais altos das Escalas mais cedo — quanto aos requisitos — ou seja, você talvez possa utilizar uma Arma que exige mais Força do que você tem atualmente ao empunhá-la em duas mãos. Para esses efeitos, a Força dobrada é limitada a 10.
 
-O valor que ultrapassar 10 após a dobra é chamado de Força excedente e não conta para Escalas nem para requisitos. Em vez disso, ele é somado ao BD e ao BA de Ataques com a Arma, sem limites para o BD, mas com um limite de +5 para o BA. Por exemplo, com 8 de Força, você tem 16 ao empunhar uma Arma em duas mãos: 10 valem para Escalas e requisitos, e os 6 pontos excedentes somam +6 ao BD e +5 ao BA.
+O valor que ultrapassar 10 após a dobra é chamado de Força Excedente e não conta para Escalas nem para requisitos. Em vez disso, ele é somado ao BD e ao BA de Ataques com a Arma, sem limites, mas os valores que o BD e o BA ganham são diferentes. É adicionado ao BD todo o valor da Força Excedente, mas apenas metade dele é adicionado ao BA. Por exemplo, com 8 de Força, você tem 16 ao empunhar uma Arma em duas mãos: 10 valem para Escalas e requisitos, e os 6 pontos excedentes somam +6 ao BD e +3 ao BA.
 
-Ter mais de 10 de Força é raro, pois só é possível através de certas Habilidades ou ao ir além do Nível 20 (veja o Capítulo 2.1 - Evoluindo de Nível). Nesses casos, o valor acima de 10 também conta como Força excedente. Por exemplo, com 12 de Força, você tem 24 ao empunhar uma Arma em duas mãos: 10 valem para Escalas e requisitos, e os 14 pontos excedentes somam +14 ao BD e +5 ao BA.
+Ter mais de 10 de Força é raro, pois só é possível através de certas Habilidades ou ao ir além do Nível 20 (veja o Capítulo 2.1 - Evoluindo de Nível). Nesses casos, o valor acima de 10 também conta como Força excedente. Por exemplo, com 12 de Força, você tem 24 ao empunhar uma Arma em duas mãos: 10 valem para Escalas e requisitos, e os 14 pontos excedentes somam +14 ao BD e +7 ao BA.
 
 ## Duas Armas ao Mesmo Tempo
 
