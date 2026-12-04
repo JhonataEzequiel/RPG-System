@@ -26,7 +26,7 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Arcano
 
-- **Artesão de Consumíveis** (Passiva | Requisitos de Uso: ter um Almofariz e um Frasco de Poção para cada Poção ou Veneno criado): você agora consegue fabricar um item qualquer do Capítulo 4.5 - Itens Consumíveis. Para cada item criado, você dedica 10 minutos fora de combate. Ademais, será necessária uma quantia de moedas que simbolizam os materiais perdidos na fabricação, caso você não tenha os ingredientes adequados (confira o Capítulo 7.4 - Ingredientes). A quantidade gasta é metade do custo sugerido para esses itens.
+- **Artesão de Consumíveis** (Passiva | Requisitos de Uso: ter um Almofariz e um Frasco de Poção para cada Poção ou Veneno criado): você agora consegue fabricar um item qualquer do Capítulo 4.5 - Itens Consumíveis. Para cada item criado, você dedica 10 minutos fora de combate. Ademais, será necessária uma quantia de moedas que simbolizam os materiais perdidos na fabricação, caso você não tenha os ingredientes adequados (confira o Capítulo 7.4 - Ingredientes e Refeições). A quantidade gasta é metade do custo sugerido para esses itens.
     
     O Almofariz e o Frasco de Poção estão disponíveis no Capítulo 4.8 - Outros Itens. Ao criar qualquer Poção ou Veneno, o Frasco de Poção é gasto. Ele não é recuperado após o uso, pois conterá impurezas que impedirão a confecção de novas Poções.
     
@@ -57,7 +57,7 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Arcano | **Requisitos de Habilidades**: "Artesão de Consumíveis" de Custo 1
 
-- **Bomba Benéfica** (Ativa | Custo de Ações: uma Ação | Alcance: igual ao seu alcance de arremesso | Alvo: uma área esférica de 1,5 metro de raio): você agora pode arremessar as Poções que você cria. Elas caem em um local no alcance da sua distância de arremesso, afetando uma área esférica de 1,5 metro de raio. Poções de Restauração podem afetar múltiplos alvos, curando ou restaurando a Mana deles pela metade do valor, após rolar os dados e calcular o resultado. A restauração por alvo não pode exceder 10 PVs e 10 PMs. Outras Poções são de alvo único, e a duração delas é de uma Rodada, mesmo que na descrição o item diga que é maior.
+- **Bomba Benéfica** (Ativa | Custo de Ações: uma Ação | Alcance: igual ao seu alcance de arremesso | Alvo: uma área esférica de 1,5 metros de raio): você agora pode arremessar as Poções que você cria. Elas caem em um local no alcance da sua distância de arremesso, afetando uma área esférica de 1,5 metros de raio. Poções de Restauração podem afetar múltiplos alvos, curando ou restaurando a Mana deles pela metade do valor, após rolar os dados e calcular o resultado. A restauração por alvo não pode exceder 10 PVs e 10 PMs. Outras Poções são de alvo único, e a duração delas é de uma Rodada, mesmo que na descrição o item diga que é maior.
 
 ### Calcinação
 
@@ -92,7 +92,7 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 4 de Arcano | **Requisitos de Habilidades**: "Artesão de Consumíveis" de Custo 1
 
-- **Resina Ácida** (Passiva): você agora pode criar uma nova Resina, a Resina Ácida. O preço dos materiais necessários, caso você não os colete naturalmente, como descrito no Capítulo 7.4 - Ingredientes, é de 10 PO, e você poderá adquiri-los em qualquer loja de produtos alquímicos. O máximo de Resinas Ácidas carregadas ao mesmo tempo é 3. O peso dela é igual ao das outras Resinas, e ela pode ser vendida caso você convença alguém a comprar. O preço de venda é de 5 PO.
+- **Resina Ácida** (Passiva): você agora pode criar uma nova Resina, a Resina Ácida. O preço dos materiais necessários, caso você não os colete naturalmente, como descrito no Capítulo 7.4 - Ingredientes e Refeições, é de 10 PO, e você poderá adquiri-los em qualquer loja de produtos alquímicos. O máximo de Resinas Ácidas carregadas ao mesmo tempo é 3. O peso dela é igual ao das outras Resinas, e ela pode ser vendida caso você convença alguém a comprar. O preço de venda é de 5 PO.
     
 - **Aplicar Resina Ácida** (Ativa | Custo de Ações: uma Ação | Alcance: Toque | Alvo: uma Armadura | Duração: 1 Encontro): ao aplicá-la em uma Armadura, ela começa a derreter. Você diminui 1 na CA do alvo ao final de cada um de seus Turnos, até um máximo de 5. Qualquer armadura utilizada pelo alvo serve, inclusive armaduras naturais, como escamas.
     

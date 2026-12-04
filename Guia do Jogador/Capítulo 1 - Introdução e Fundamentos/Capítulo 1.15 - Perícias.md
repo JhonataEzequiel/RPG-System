@@ -2,6 +2,8 @@ Perícias são competências básicas em que um personagem se destaca. Cada Per�
 
 Por padrão, o BA de um Teste de Perícia é o Modificador do Atributo ao qual ela pertence, e ele é somado mesmo quando negativo. Quem é Proficiente em uma Perícia é chamado de Perito e adiciona também seu BP ao BA. O BA de uma Perícia herda o nome dela. Por exemplo, o BA dos Testes de Percepção é chamado de Percepção.
 
+Um aliado pode ajudar em um Teste de Perícia fora de combate, aumentando o BA do Teste. Confira o Capítulo 7.1 - Trabalho em equipe.
+
 A dificuldade de um Teste de Perícia deve variar de acordo com o que o jogador tem para ajudá-lo previamente. Por exemplo, caso possua conhecimento prévio sobre um cenário que deseja investigar, o Teste de Investigação é mais fácil. O Mestre tem a palavra final sobre a CD, e alguns exemplos de dificuldade no primeiro Nível seriam:
 
 |Dificuldade|CD Recomendada|

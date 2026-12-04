@@ -49,24 +49,24 @@ Os campos são sempre escritos na ordem do layout. Campos que o monstro não uti
 
 ### Primeira Linha
 
-| Campo   | Preenchimento                                                                                                                                                                                                                                                                       |
-| ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Nível   | O NV do monstro: 1/8, 1/4, 1/2 ou um número de 1 a 30. É o NV final da conferência, e não o de partida.                                                                                                                                                                             |
-| Tamanho | Minúsculo, Pequeno, Médio, Grande, Enorme ou Colossal (Capítulo 1.13).                                                                                                                                                                                                              |
-| Tipo    | O que o monstro é, como Animal, Autômato, Celestial, Dracônico, Fada, Humanoide, Ínfero, Monstruosidade, Morto-Vivo ou Planta. O Tipo serve como Requisito de Uso de Habilidades e Magias, e não altera nada por si só. Um monstro pode ter mais de um Tipo, separados por vírgula. |
-| Papel   | Equilibrado, Canhão de Vidro, Muralha, Enxame, Controlador ou Conjurador. Documenta a intenção do monstro, não tem efeito mecânico.                                                                                                                                                 |
+|Campo|Preenchimento|
+|---|---|
+|Nível|O NV do monstro: 1/8, 1/4, 1/2 ou um número de 1 a 30. É o NV final da conferência, e não o de partida.|
+|Tamanho|Minúsculo, Pequeno, Médio, Grande, Enorme ou Colossal (Capítulo 1.13).|
+|Tipo|O que o monstro é, como Animal, Autômato, Celestial, Dracônico, Fada, Humanoide, Ínfero, Monstruosidade, Morto-Vivo ou Planta. O Tipo serve como Requisito de Uso de Habilidades e Magias, e não altera nada por si só. Um monstro pode ter mais de um Tipo, separados por vírgula.|
+|Papel|Equilibrado, Canhão de Vidro, Muralha, Enxame, Controlador ou Conjurador. Documenta a intenção do monstro, não tem efeito mecânico.|
 
 ### Segunda Linha
 
-| Campo        | Preenchimento                                                                                                                                                                                                                     |
-| ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| CA           | A CA total do monstro, já somando tudo (10 + BP + Treino de CA + degraus de Escala + outros bônus). Segue a Tabela 1, e cada ponto acima ou abaixo dela entra no Fator de Defesa.                                                 |
-| PVs          | Os PVs Máximos.                                                                                                                                                                                                                   |
-| PMs          | Os PMs Máximos, ou "-" se o monstro não gasta Mana.                                                                                                                                                                               |
-| BA           | O BA dos Ataques do monstro, já somando tudo (BP + Treino de BA + degraus de Escala). Segue a Tabela 1. Um Ataque com BA diferente declara o próprio valor no efeito, e a chance de acerto da conferência muda em 0,05 por ponto. |
-| CD           | A CD das Salvaguardas causadas pelo monstro, já somando tudo (8 + BP + um Modificador). Segue a Tabela 1.                                                                                                                         |
-| Deslocamento | O Deslocamento Terrestre em metros, múltiplo de 1,5. Outros tipos de Deslocamento vêm depois, como em "9 metros; Aéreo 12 metros; Aquático 9 metros".                                                                             |
-| Iniciativa   | O BA do Teste de Iniciativa, normalmente o Modificador de Destreza.                                                                                                                                                               |
+|Campo|Preenchimento|
+|---|---|
+|CA|A CA total do monstro, já somando tudo (10 + BP + Treino de CA + degraus de Escala + outros bônus). Segue a Tabela 1, e cada ponto acima ou abaixo dela entra no Fator de Defesa.|
+|PVs|Os PVs Máximos.|
+|PMs|Os PMs Máximos, ou "-" se o monstro não gasta Mana.|
+|BA|O BA dos Ataques do monstro, já somando tudo (BP + Treino de BA + degraus de Escala). Segue a Tabela 1. Um Ataque com BA diferente declara o próprio valor no efeito, e a chance de acerto da conferência muda em 0,05 por ponto.|
+|CD|A CD das Salvaguardas causadas pelo monstro, já somando tudo (8 + BP + um Modificador). Segue a Tabela 1.|
+|Deslocamento|O Deslocamento Terrestre em metros, múltiplo de 1,5. Outros tipos de Deslocamento vêm depois, como em "9 metros; Aéreo 12 metros; Aquático 9 metros".|
+|Iniciativa|O BA do Teste de Iniciativa, normalmente o Modificador de Destreza.|
 
 ### Atributos e Salvaguardas
 
@@ -102,7 +102,7 @@ As Habilidades do monstro usam o mesmo layout das Habilidades dos PDJs (Layout d
 - Todo Ataque é um efeito ativo. Um Ataque diz se é Físico ou Mágico e se é Corpo a Corpo ou à Distância, e diz o dano de uma só vez, como em "Grau 4 + 12 de Dano de Impacto".
 - Salvaguardas são escritas como "Salvaguarda de Atributo", sem a CD, que é a do campo CD da ficha, e a descrição diz o que acontece em caso de falha e de sucesso.
 - Um monstro tem 3 Ações, uma Ação Bônus e uma Reação por Rodada, como um PDJ, a não ser que a ficha diga o contrário. Os Ataques dele sofrem as Penalidades de Ataque (Capítulo 1.6): a primeira (-5) deixa de valer no NV 14, e a segunda (-10) é reduzida para -5 no NV 17. Um Conjurador puro mantém as duas Penalidades em qualquer NV. A Tabela 2 e a conferência do Balanceamento já consideram essa progressão.
-- Uma Habilidade pode causar várias instâncias de dano com um único Teste de Ataque, como em "causa 3 instâncias de Grau 6 + 20 de Dano Cortante". Todas acertam ou erram juntas, e cada uma paga a Resistência. Do NV 26 em diante, espera-se que o monstro cause 4 instâncias por Turno, por exemplo, uma Habilidade de duas Ações com 3 instâncias e uma de uma Ação com 1 instância.
+- Uma Habilidade pode causar várias instâncias de dano com um único Teste de Ataque, como em "causa 3 instâncias de Grau 6 + 20 de Dano Cortante". Todas acertam ou erram juntas, e cada uma paga a Resistência. Do NV 26 em diante, espera-se que o monstro cause 4 instâncias por Turno, por exemplo, uma Habilidade de Duas Ações com 3 instâncias e uma de Uma Ação com 1 instância.
 - O Limite de Usos de um efeito é medido apenas pelas vezes que ele será usado em um Encontro (4 Rodadas). Efeitos que gastam Mana não passam dos PMs da ficha.
 - Magias do monstro são Habilidades próprias (veja "Magias como Habilidades").
 
@@ -136,7 +136,7 @@ Os Espólios são o que o monstro deixa ao ser derrotado. A seção "#### Espól
 
 |Campo|Preenchimento|
 |---|---|
-|Materiais|Itens usados para criar outros itens. Podem ser ingredientes, que servem para preparar refeições (Capítulo 7), ou materiais de confecção, como Pedras de Aprimoramento e outros itens relevantes para criar equipamentos e itens consumíveis. Cada material é listado pelo nome, com a quantidade quando houver mais de um.|
+|Materiais|Itens usados para criar outros itens. Podem ser ingredientes, que servem para preparar refeições (Capítulo 7.4 - Ingredientes e Refeições), ou materiais de confecção, como Pedras de Aprimoramento e outros itens relevantes para criar equipamentos e itens consumíveis. Cada material é listado pelo nome, com a quantidade quando houver mais de um.|
 |Tesouros|Tudo o que não é um material: equipamentos, ouro, joias, itens consumíveis e o que mais fizer sentido para o monstro. Equipamentos listam o item do Capítulo 4, e moedas listam o valor. Um monstro que usa uma Arma ou Armadura na ficha costuma deixar aquele equipamento como Tesouro.|
 
 Quando um item não cai sempre, a condição é escrita ao lado do nome, como em "Arco Curto (se o Disparo Certeiro não foi usado)". Sem condição, o item sempre cai. O Mestre pode alterar os Espólios livremente.
@@ -190,7 +190,7 @@ Depois da tabela, as fichas seguem na mesma ordem dela, cada uma começando com 
 
 ## Exemplo
 
-O monstro a seguir é o "Brutamontes" do Balanceamento de PDJs e Monstros (seção 7), escrito no layout. As estatísticas base são as do NV 5 da Tabela 1, e o Papel é Equilibrado. Como a Maçada é um Ataque de uma Ação, ele ataca 3 vezes por Rodada, e o dano por instância é o da coluna de 3 Ataques da Tabela 3 (19), escrito como Grau 6 + 12. O BD 12 vem de uma Escala A oculta em Força 6, que também dá o BA 17 e a CA 21 da tabela. As Escalas não aparecem na ficha. As Salvaguardas são o Modificador + BP 7.
+O monstro a seguir é o "Brutamontes" do Balanceamento de PDJs e Monstros (seção 7), escrito no layout. As estatísticas base são as do NV 5 da Tabela 1, e o Papel é Equilibrado. Como a Maçada é um Ataque de Uma Ação, ele ataca 3 vezes por Rodada, e o dano por instância é o da coluna de 3 Ataques da Tabela 3 (19), escrito como Grau 6 + 12. O BD 12 vem de uma Escala A oculta em Força 6, que também dá o BA 17 e a CA 21 da tabela. As Escalas não aparecem na ficha. As Salvaguardas são o Modificador + BP 7.
 
 ```
 ### Brutamontes
@@ -211,7 +211,7 @@ Um gigante de pele grossa, que arrasta uma maça maior que um homem.
 
 #### Habilidades
 
-- **Maçada** (Ativa | Custo de Ações: uma Ação | Alcance: 1,5 metro | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 6 + 12 de Dano de Impacto.
+- **Maçada** (Ativa | Custo de Ações: uma Ação | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 6 + 12 de Dano de Impacto.
 ```
 
 ## Lista de Conferência

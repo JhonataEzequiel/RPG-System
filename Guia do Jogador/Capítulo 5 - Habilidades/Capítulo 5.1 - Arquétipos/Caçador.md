@@ -81,7 +81,7 @@ A sua pontaria é incrementada devido à sua experiência com Armas à Distânci
 
 **Custo de PHs**: 1
 
-- **Sobrevivente Sadio** (Passiva | Duração: até o fim do próximo Encontro): ao se alimentar, você recebe Grau 3 de PVs Temporários. Você precisa consumir uma refeição do Capítulo 7.5 - Refeições para que esta Habilidade tenha efeito. Esse efeito é cumulativo até um máximo de três instâncias. Uma vez atingido esse máximo, é necessário ter um Descanso Longo para receber novos PVs Temporários.
+- **Sobrevivente Sadio** (Passiva | Duração: até o fim do próximo Encontro): ao se alimentar, você recebe Grau 3 de PVs Temporários. Você precisa consumir uma refeição do Capítulo 7.4 - Ingredientes e Refeições para que esta Habilidade tenha efeito. Esse efeito é cumulativo até um máximo de três instâncias. Uma vez atingido esse máximo, é necessário ter um Descanso Longo para receber novos PVs Temporários.
 
 ### Preparar Terreno
 

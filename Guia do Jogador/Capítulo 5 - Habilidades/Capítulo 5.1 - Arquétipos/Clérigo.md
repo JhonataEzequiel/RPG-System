@@ -27,7 +27,7 @@ O Arquétipo do Clérigo contém Habilidades relacionadas a poderes e deveres sa
 
 ### Devoção
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 1 de Vínculo | **Outros Requisitos**: seguir uma divindade ou um ideal (confira o Capítulo 7.7 - Religião)
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 1 de Vínculo | **Outros Requisitos**: seguir uma divindade ou um ideal (confira o Capítulo 7.7 - Religião e planos)
 
 - **Devoção** (Passiva | Limite de Usos: uma vez por Descanso Longo): ao ter um Descanso Longo, você pode fazer uma oração. Você rola Grau 3, e o resultado define o efeito:
     
@@ -120,12 +120,12 @@ Você só pode guardar a cura de uma única fonte, seja uma Magia, uma Habilidad
 
 Os bônus de Querido Deus seguem a tabela a seguir:
 
-| Valor Resultante | Bônus                                                                               |
-| ---------------- | ----------------------------------------------------------------------------------- |
-| 1                | Sua CA aumenta em 3 pontos.                                                         |
-| 2                | Seu Deslocamento dobra.                                                             |
-| 3                | Você tem Vantagem em qualquer Salvaguarda.                                          |
-| 4                | Você tem Vantagem em Ataques e causa Grau 4 de Dano Luminoso adicional caso acerte. |
+|Valor Resultante|Bônus|
+|---|---|
+|1|Sua CA aumenta em 3 pontos.|
+|2|Seu Deslocamento dobra.|
+|3|Você tem Vantagem em qualquer Salvaguarda.|
+|4|Você tem Vantagem em Ataques e causa Grau 4 de Dano Luminoso adicional caso acerte.|
 
 - **Querido Deus** (Ativa | Custo de Ações: uma Ação | Alvo: você | Duração: 3 Rodadas | Requisitos de Uso: ter um Símbolo Sagrado): você se ajoelha por um momento no combate, rezando e pedindo por auxílio. Role 1d4, e o resultado corresponde ao bônus recebido, conforme a tabela. Você pode ter múltiplos desses bônus ao mesmo tempo.
     - **Rolar Novamente** (Custo de Mana adicional: 3 PMs): você rola novamente o dado e obtém um novo bônus, sem gastar Ações adicionais. Um bônus já obtido pode ser o resultado novamente, sendo adicionado de novo. A cada nova rolagem a partir de então, o custo de Mana dobra.
