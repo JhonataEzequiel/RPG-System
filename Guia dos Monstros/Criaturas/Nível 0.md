@@ -22,7 +22,7 @@ Um humanoide pequenino de pele verde e dentes tortos, que ataca em bando e foge 
 
 #### Habilidades
 
-- **Adagada** (Ativa | Custo de Ações: três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 3 + 0 de Dano Cortante.
+- **Adagada** (Ativa | Custo de Ações: três Ações | Alcance: 1,5 metro | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 3 + 0 de Dano Cortante.
 
 #### Espólios
 
@@ -62,7 +62,7 @@ Um esqueleto armado com espada e escudo, que parte para cima em vez de atirar de
 
 **Mudanças**: **CA**: 14
 
-- **Golpe de Espada** (Ativa | Custo de Ações: três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 3 + 0 de Dano Cortante. Substitui "Disparo Certeiro".
+- **Golpe de Espada** (Ativa | Custo de Ações: três Ações | Alcance: 1,5 metro | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 3 + 0 de Dano Cortante. Substitui "Disparo Certeiro".
 
 **Espólios**:
 
@@ -88,4 +88,4 @@ Um cadáver que se recusa a cair. Lento e desengonçado, mas difícil de derruba
 
 #### Habilidades
 
-- **Pancada Lenta** (Ativa | Custo de Ações: três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 3 + 0 de Dano de Impacto.
+- **Pancada Lenta** (Ativa | Custo de Ações: três Ações | Alcance: 1,5 metro | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 3 + 0 de Dano de Impacto.

@@ -34,7 +34,7 @@ Descrição: você conjura uma bolha de ácido de meio metro de raio e a lança 
 
 **Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
 
-Descrição: a palma da sua mão se torna congelante, afetando qualquer um que você tocar. O alvo recebe Grau 1 de Dano Gélido e tem -1,5 metros de Deslocamento pela duração. Caso o alvo tenha Resistência ou Imunidade a Dano Gélido, ele não sofre a penalidade de Deslocamento.
+Descrição: a palma da sua mão se torna congelante, afetando qualquer um que você tocar. O alvo recebe Grau 1 de Dano Gélido e tem -1,5 metro de Deslocamento pela duração. Caso o alvo tenha Resistência ou Imunidade a Dano Gélido, ele não sofre a penalidade de Deslocamento.
 
 ### Esquentar Metal
 
@@ -76,7 +76,7 @@ O golem é um autômato, portanto é Imune a efeitos que afetem apenas criaturas
 
 Descrição: você faz com que saia água das suas mãos, até um total de 8 litros.
 
-- **Fonte Abundante** (Custo de Mana adicional: 1 PMs): você cria outros 8 litros de água.
+- **Fonte Abundante** (Custo de Mana adicional: 1 PM): você cria outros 8 litros de água.
 
 ### Jato D'água
 

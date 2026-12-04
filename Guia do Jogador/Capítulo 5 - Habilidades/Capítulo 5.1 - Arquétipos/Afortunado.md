@@ -51,7 +51,7 @@ Você tem acesso a um baralho de cartas que, a princípio, estão em branco. A o
 |---|---|
 |1 - Copas|Você se cura em um valor igual a Grau 5 + Arc, Vin ou Car. Se você estiver com a Condição Exausto, seu Valor de Exaustão diminui em um.|
 |2 - Ouros|Você aplica Fraqueza 10 a um tipo de dano, à sua escolha, em uma criatura alvo dentro do alcance do seu Deslocamento. Dura 4 Rodadas.|
-|3 - Paus|Você reduz pela metade o Deslocamento de uma criatura alvo dentro do alcance do seu Deslocamento. Além disso, ela não pode usar nenhuma forma de Movimentação além de Andar. Caso o alvo seja bem-sucedido em uma Salvaguarda de Destreza, o Deslocamento dele diminui em apenas 1,5 metros, e ele pode usar outras formas de Movimentação normalmente. Dura 4 Rodadas.|
+|3 - Paus|Você reduz pela metade o Deslocamento de uma criatura alvo dentro do alcance do seu Deslocamento. Além disso, ela não pode usar nenhuma forma de Movimentação além de Andar. Caso o alvo seja bem-sucedido em uma Salvaguarda de Destreza, o Deslocamento dele diminui em apenas 1,5 metro, e ele pode usar outras formas de Movimentação normalmente. Dura 4 Rodadas.|
 |4 - Espadas|Você adiciona o valor de um Atributo entre Arcano, Vínculo e Carisma, à sua escolha, ao dano do seu próximo Ataque que acertar. Você não pode puxar outra carta até que tenha causado dano ou que o Encontro se encerre.|
 
 - **Puxar Carta** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 2 PMs | Requisitos de Uso: estar em combate): você puxa uma carta desse baralho sem ver qual é, podendo ser de um dos quatro naipes disponíveis: Copas, Ouros, Paus e Espadas. Os efeitos de cada naipe estão descritos na tabela acima.

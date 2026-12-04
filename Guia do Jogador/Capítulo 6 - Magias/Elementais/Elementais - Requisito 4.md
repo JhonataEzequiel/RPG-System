@@ -18,6 +18,6 @@ Descrição: você conjura um escudo de fogo em uma mão livre do alvo. Ele é e
 
 ### Lastro Cromático
 
-**Requisitos de Atributos**: 4 de Arcano | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em uma Linha de 18 metros de comprimento e 1,5 metros de largura a partir de você | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 4 de Arcano | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em uma Linha de 18 metros de comprimento e 1,5 metro de largura a partir de você | **Duração**: 3 Rodadas
 
 Descrição: você traça uma linha reta partindo de você e se estendendo pelo comprimento da Magia. Um lastro de um dos três elementos, à sua escolha (Ígneo, Gélido ou Elétrico), toma conta da área designada, causando Grau 5 de dano do elemento escolhido. As criaturas na área fazem uma Salvaguarda de Destreza. Em caso de falha, recebem o dano total. Em caso de sucesso, recebem metade do dano. Criaturas que terminarem o Turno dentro da área recebem o dano novamente até o fim da duração da Magia.

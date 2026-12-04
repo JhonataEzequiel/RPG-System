@@ -102,11 +102,11 @@ Sem PMs suficientes, é impossível aplicar qualquer efeito metamágico. Você p
 - **Aumento de Grau de Dano**: você aumenta o Grau de dano de uma Magia de Dano em 1, respeitando o limite de Grau 10 (veja o Capítulo 1.5 - Interações Com o Mundo).
 - **Aumento de BD**: você adiciona +2 ao BD de uma Magia de Dano. Esse aumento não vale para instâncias de Dano Contínuo.
 - **Aumento de Resistência**: caso uma Magia conceda alguma Resistência a um tipo de dano, você a aumenta em 2.
-- **Aumento de Alcance de Ataques Mágicos**: você adiciona +1,5 metros de alcance aos seus Ataques Mágicos, sejam eles Corpo a Corpo ou à Distância. Um Ataque Mágico Corpo a Corpo que receba esse aumento se torna um Ataque à Distância com 3 metros de alcance (os 1,5 metros padrão mais os 1,5 metros adicionais).
+- **Aumento de Alcance de Ataques Mágicos**: você adiciona +1,5 metro de alcance aos seus Ataques Mágicos, sejam eles Corpo a Corpo ou à Distância. Um Ataque Mágico Corpo a Corpo que receba esse aumento se torna um Ataque à Distância com 3 metros de alcance (os 1,5 metro padrão mais os 1,5 metro adicionais).
 - **Aumento de Dano Contínuo**: você adiciona +1 fixo ao Dano Contínuo de uma Magia que cause Dano Contínuo. O aumento vale para o dano como um todo, ou seja, para cada instância de Dano Contínuo, e não para o Grau.
 - **Aumento de PV de Servos**: algumas Magias permitem que você invoque criaturas e as controle. Você aumenta os PVs Máximos delas em +5.
-- **Aumento de Deslocamento**: se a Magia aumentar o Deslocamento do alvo, você pode aumentá-lo em 1,5 metros a mais.
-- **Diminuição de Deslocamento**: se a Magia diminuir o Deslocamento do alvo, você pode diminuí-lo em 1,5 metros a mais, até um mínimo de 0.
+- **Aumento de Deslocamento**: se a Magia aumentar o Deslocamento do alvo, você pode aumentá-lo em 1,5 metro a mais.
+- **Diminuição de Deslocamento**: se a Magia diminuir o Deslocamento do alvo, você pode diminuí-lo em 1,5 metro a mais, até um mínimo de 0.
 
 ### Metamagia Média
 
@@ -119,4 +119,4 @@ Sem PMs suficientes, é impossível aplicar qualquer efeito metamágico. Você p
 
 - **Aumento de CA**: você adiciona +1 de CA a Magias que concedem CA.
 - **Aumento de BA**: você adiciona +1 de BA a Magias que concedem BA.
-- **Aumento de Área**: você aumenta em 1,5 metros a Área de Efeito de uma Magia com algum efeito em área. O aumento se adapta ao formato da Área: o comprimento de um Cone ou de uma Linha, o lado de um Cubo, ou o raio de uma Esfera ou de um Cilindro.
+- **Aumento de Área**: você aumenta em 1,5 metro a Área de Efeito de uma Magia com algum efeito em área. O aumento se adapta ao formato da Área: o comprimento de um Cone ou de uma Linha, o lado de um Cubo, ou o raio de uma Esfera ou de um Cilindro.

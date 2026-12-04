@@ -22,11 +22,11 @@ Descrição: você brande o próprio sangue para conjurar uma espada feita de sa
 
 Descrição: você conjura um golem de sangue criado completamente a partir do seu sangue. Dependendo da quantidade de sangue gasta, a força do golem pode variar. Você pode gastar 0,5 litro, 1 litro ou 2 litros de sangue na conjuração. Ao fim da Magia, o golem se dissolve, e o sangue é perdido. O sangue precisa ser seu para a Magia ter efeito. As estatísticas do golem conjurado estão na tabela abaixo. O golem tem um Turno imediatamente após o seu. Os Atributos do golem são os mesmos que os seus. Algumas das Ações possíveis de se fazer com o golem são as seguintes:
 
-**Atacar** (Uma Ação): o golem molda o corpo dele na hora do Ataque, fazendo com que as mãos tenham a aparência e a funcionalidade de uma Espada Longa, uma Maça ou uma Maça-Estrela (confira o Capítulo 4.2 - Armas). O dano é de Grau 10, sem Escalas, e o tipo é igual ao da Arma escolhida.
+**Atacar** (uma Ação): o golem molda o corpo dele na hora do Ataque, fazendo com que as mãos tenham a aparência e a funcionalidade de uma Espada Longa, uma Maça ou uma Maça-Estrela (confira o Capítulo 4.2 - Armas). O dano é de Grau 10, sem Escalas, e o tipo é igual ao da Arma escolhida.
 
 **Defender** (Reação): o golem pula para a frente de uma criatura no alcance do Deslocamento dele, concedendo a ela +1 de CA. O golem só pode fazer isso quando a criatura estiver prestes a ser Atacada. Caso o Ataque acerte mesmo com o bônus na CA, ele é direcionado ao golem.
 
-**Agarrar** (Três Ações): o golem planta os pés em um local, e parte do sangue na composição dele se infiltra no solo. Após um tempo, ele surge abaixo dos pés dos inimigos. O golem pode selecionar até 3 criaturas dentro do Deslocamento dele. Qualquer uma que falhar em uma Salvaguarda de Força tem a Condição Agarrado. As criaturas alvo podem repetir a Salvaguarda no início do Turno delas, ao custo de Uma Ação.
+**Agarrar** (três Ações): o golem planta os pés em um local, e parte do sangue na composição dele se infiltra no solo. Após um tempo, ele surge abaixo dos pés dos inimigos. O golem pode selecionar até 3 criaturas dentro do Deslocamento dele. Qualquer uma que falhar em uma Salvaguarda de Força tem a Condição Agarrado. As criaturas alvo podem repetir a Salvaguarda no início do Turno delas, ao custo de uma Ação.
 
 |Quantidade de Sangue|Penalidades Necessárias|PVs do Golem|CA do Golem|Deslocamento|
 |---|---|---|---|---|

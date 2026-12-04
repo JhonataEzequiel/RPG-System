@@ -40,11 +40,11 @@ Você pode se Esgueirar por um espaço grande o bastante para uma criatura de um
 
 ## Pular
 
-Você pode Pular uma distância igual à soma dos seus Modificadores de Força e de Destreza vezes 1,5 metros. Ou seja, para cada ponto no Modificador de Força ou no de Destreza, você pula 1,5 metros. O mínimo da distância de pulo é 0 metros, e o limite é de 15 metros. Ao Correr, esse limite é removido. Alguns efeitos podem aumentar a distância máxima de pulo, e isso é especificado quando ocorrer.
+Você pode Pular uma distância igual à soma dos seus Modificadores de Força e de Destreza vezes 1,5 metro. Ou seja, para cada ponto no Modificador de Força ou no de Destreza, você pula 1,5 metro. O mínimo da distância de pulo é 0 metros, e o limite é de 15 metros. Ao Correr, esse limite é removido. Alguns efeitos podem aumentar a distância máxima de pulo, e isso é especificado quando ocorrer.
 
-Ao Pular verticalmente, a distância do pulo é igual à metade da distância do pulo normal, menos 1,5 metros.
+Ao Pular verticalmente, a distância do pulo é igual à metade da distância do pulo normal, menos 1,5 metro.
 
-A distância pulada, seja horizontal ou vertical, é descontada do seu Deslocamento, ou seja, Pular 1,5 metros diminui 1,5 metros do seu Deslocamento restante na Rodada. Por exemplo, com 9 metros de Deslocamento, caso você Pule 4,5 metros, só pode Andar mais 4,5 metros. Pular ignora Terreno Difícil: como ele reduz o seu Deslocamento pela metade, a distância pulada nele é descontada pela metade. Não é possível Pular sem estar com os pés no chão. Pular é uma forma de Movimentação, mas custa uma Ação.
+A distância pulada, seja horizontal ou vertical, é descontada do seu Deslocamento, ou seja, Pular 1,5 metro diminui 1,5 metro do seu Deslocamento restante na Rodada. Por exemplo, com 9 metros de Deslocamento, caso você Pule 4,5 metros, só pode Andar mais 4,5 metros. Pular ignora Terreno Difícil: como ele reduz o seu Deslocamento pela metade, a distância pulada nele é descontada pela metade. Não é possível Pular sem estar com os pés no chão. Pular é uma forma de Movimentação, mas custa uma Ação.
 
 ## Queda Livre
 

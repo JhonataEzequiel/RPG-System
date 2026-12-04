@@ -144,7 +144,7 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Força ou de Destreza
 
-- **Foco de Ataque** (Ativa | Custo de Ações: uma Ação ou Duas Ações | Alvo: você | Duração: até o fim do seu Turno): você sacrifica uma de suas Ações neste Turno para ganhar +3 no BA de Ataques. Alternativamente, você pode sacrificar a Ação para causar um adicional de Grau 6 de dano no próximo Ataque. Você também pode sacrificar duas Ações para obter ambos os bônus.
+- **Foco de Ataque** (Ativa | Custo de Ações: uma Ação ou duas Ações | Alvo: você | Duração: até o fim do seu Turno): você sacrifica uma de suas Ações neste Turno para ganhar +3 no BA de Ataques. Alternativamente, você pode sacrificar a Ação para causar um adicional de Grau 6 de dano no próximo Ataque. Você também pode sacrificar duas Ações para obter ambos os bônus.
 
 ### Infiltrador
 

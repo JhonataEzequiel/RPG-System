@@ -219,7 +219,7 @@ O NV continua significando o mesmo: um monstro de NV X é um desafio mediano par
 - O Poder cresce só cerca de 1,09 por Nível (contra 1,2 do NV 15 ao 20). A cada 8 NVs, o Poder dobra.
 - Os valores são os de um PDJ típico. Um PDJ que ponha os PAs novos em um só Atributo de Escala passa muito da tabela (seção 9).
 - As Penalidades de Ataque já não pesam: a partir do NV 17, os três Testes de um monstro têm chance 0,65 (Tabela 2). Só o Conjurador puro continua com as Penalidades.
-- A partir do NV 26, espera-se 4 instâncias de dano por Turno. Uma instância é uma aplicação de dano, e uma Habilidade pode causar várias com um único Teste (Layout de Monstros). Por exemplo, uma Habilidade de Duas Ações com 3 instâncias e uma de Uma Ação com 1 instância. A coluna 4 instâncias da Tabela 3 já dá o dano de cada uma.
+- A partir do NV 26, espera-se 4 instâncias de dano por Turno. Uma instância é uma aplicação de dano, e uma Habilidade pode causar várias com um único Teste (Layout de Monstros). Por exemplo, uma Habilidade de duas Ações com 3 instâncias e uma de uma Ação com 1 instância. A coluna 4 instâncias da Tabela 3 já dá o dano de cada uma.
 - Monstros de NV 21 a 30 podem ter uma quarta Escala oculta (seção 4). Com Atributo 20, três Escalas S dão BD 150 e quatro dão BD 200, que é o BD máximo desses Níveis.
 - Os valores de Atributo de um monstro podem chegar a 20.
 - A faixa do Índice de Poder é mais estreita (seção 6), porque um Nível passa a valer só cerca de 9% de Poder.
@@ -279,7 +279,7 @@ Cada Teste de Ataque do monstro sofre as Penalidades de Ataque do Capítulo 1.6,
 |14 a 16|0,65|0,65|0,40|1,70|
 |17 ou mais|0,65|0,65|0,65|1,95|
 
-- Um monstro tem 3 Ações, então faz no máximo 3 Testes por Rodada (um Ataque de Uma Ação por Teste).
+- Um monstro tem 3 Ações, então faz no máximo 3 Testes por Rodada (um Ataque de uma Ação por Teste).
 - Uma instância é uma aplicação de dano. Uma Habilidade pode causar várias instâncias com um único Teste, como em "causa 3 instâncias de dano": todas acertam ou erram juntas, e cada uma paga a Resistência. Acertos esperados = chance dos Testes x instâncias de cada Teste. Duas instâncias em um Teste valem 0,65 x 2 = 1,30, sem Penalidade.
 - Um Conjurador puro (Papel Conjurador, que só ataca com Habilidades de Magia) usa sempre a linha 1/8 a 13, em qualquer NV. Ele tem uma variedade de Habilidades que supre o que as Penalidades tirariam.
 - Cada ponto de BA acima ou abaixo da Tabela 1 soma ou subtrai 0,05 da chance de cada Teste (de 0,05 a 1,00).
@@ -288,7 +288,7 @@ Cada Teste de Ataque do monstro sofre as Penalidades de Ataque do Capítulo 1.6,
 
 - N: o dano líquido que o monstro deve causar ao grupo por Rodada, depois de subtrair a Resistência. É 10% dos PVs de 4 PDJs.
 - R: a Resistência Física típica dos PDJs. Cada instância de dano paga R separadamente. O dano bruto por Rodada é cerca de N + R em alvo único e N + 4R em área.
-- Dano por instância: o dano de cada instância para entregar N com 1, 2 ou 3 Ataques por Rodada, ou com 4 instâncias em um Teste só (Papel Equilibrado). É N ÷ total de acertos da Tabela 2 + R. Um Ataque de Uma Ação são 3 Ataques por Rodada.
+- Dano por instância: o dano de cada instância para entregar N com 1, 2 ou 3 Ataques por Rodada, ou com 4 instâncias em um Teste só (Papel Equilibrado). É N ÷ total de acertos da Tabela 2 + R. Um Ataque de uma Ação são 3 Ataques por Rodada.
 - Por alvo em área: o dano em cada alvo de uma Habilidade de área, em que a Salvaguarda reduz o dano à metade no sucesso e o monstro atinge 4 alvos.
 - Teto: nenhuma instância de dano passa disso, para não chegar perto da Morte Direta (o dobro dos PVs Máximos).
 - Os valores marcados com (*) pedem BD acima de 200 (Grau 10 + 200 = 216,5): use outra coluna, ou aceite um dano um pouco abaixo do orçamento. Até o NV 20, o limite de BD é 150 (Tabela 4).
@@ -587,13 +587,13 @@ Para achar o NV de um monstro que já existe, escolha um NV de partida e calcule
 
 Os exemplos A a E são NV 5 (CA 21, BA 17, PVs 420, N 14,1, R 7, BP 7, Atributo típico 6, Treino de BA 7 e de CA 1). Com 3 Ataques, a soma das chances é 1,20, e o dano por instância é 14,1 ÷ 1,20 + 7 = 18,75, ou seja, 19. Os exemplos B a E têm a média dos Modificadores igual ao Mod. médio, então as Salvaguardas não mudam o Fator de Defesa deles. O exemplo F mostra a quarta Escala.
 
-A) Brutamontes, o equilibrado. PVs 420. Ele ataca 3 vezes por Rodada com uma Maçada de Uma Ação, então o dano por instância é 19. O Grau recomendado é 6 (média 7), e o BD é 19 - 7 = 12. Pela Tabela 5, Força 6 com Escala A dá BD 12 (3 degraus x 4). A Força 6 dá 3 degraus de Escala de BA e CA: BA = 7 + 7 + 3 = 17 e CA = 10 + 7 + 1 + 3 = 21, os da tabela. A ficha diz "Grau 6 + 12". O dano líquido é 1,20 x (19 - 7) = 14,4. Os Modificadores dele (+2, -1, +3, 0, -2, 0, -1) dão as Salvaguardas +9, +6, +10, +7, +5, +7 e +6 (Modificador + BP 7). A média dos Modificadores é +0,14, 2 pontos acima do Mod. médio do NV 5 (-2), então o fator das Salvaguardas é 1,02. O Índice é (420 ÷ 420) x 1,02 x (14,4 ÷ 14,1) = 1,04. É NV 5.
+A) Brutamontes, o equilibrado. PVs 420. Ele ataca 3 vezes por Rodada com uma Maçada de uma Ação, então o dano por instância é 19. O Grau recomendado é 6 (média 7), e o BD é 19 - 7 = 12. Pela Tabela 5, Força 6 com Escala A dá BD 12 (3 degraus x 4). A Força 6 dá 3 degraus de Escala de BA e CA: BA = 7 + 7 + 3 = 17 e CA = 10 + 7 + 1 + 3 = 21, os da tabela. A ficha diz "Grau 6 + 12". O dano líquido é 1,20 x (19 - 7) = 14,4. Os Modificadores dele (+2, -1, +3, 0, -2, 0, -1) dão as Salvaguardas +9, +6, +10, +7, +5, +7 e +6 (Modificador + BP 7). A média dos Modificadores é +0,14, 2 pontos acima do Mod. médio do NV 5 (-2), então o fator das Salvaguardas é 1,02. O Índice é (420 ÷ 420) x 1,02 x (14,4 ÷ 14,1) = 1,04. É NV 5.
 
 B) Guardião, defesa pesada. Resistência Física Média (8 pontos, x1,32) e CA 25 por armadura natural (+4, x1,44). O Fator de Defesa é 1,32 x 1,44 = 1,90, então os PVs são 420 ÷ 1,90 = 221, ou 220. Com o mesmo ataque do Brutamontes (dano líquido 14,4), o Índice é 220 ÷ 420 x 1,90 x (14,4 ÷ 14,1) = 1,02, e é NV 5. Se ele tivesse 300 PVs, o Índice seria 300 ÷ 420 x 1,90 x (14,4 ÷ 14,1) = 1,39, e ele valeria NV 6. A Resistência só vai até a Média: uma defesa maior vem de PVs e CA. Lançado contra um grupo de NV 10, a mesma Resistência 8 já seria só a faixa Leve.
 
 C) Canhão de Vidro. PVs 210 (x0,5) e orçamento de dano 28,2 (x2). Com 2 Ataques por Rodada, o total de acertos é 1,05, e o dano por instância é 28,2 ÷ 1,05 + 7 = 33,9, ou seja, 34. Grau 6 + 27, com Escalas A e S em Força 6 e Destreza 6 (12 + 15 = 27). O dano líquido é 1,05 x (34 - 7) = 28,4, e o Índice é 210 ÷ 420 x (28,4 ÷ 14,1) = 1,01. Mesmo NV com metade dos PVs e o dobro do dano, que é o limite recomendado. Com 1 Ataque, o dano seria 50 e o BD 43, quase no BD máximo do NV 5 (45): nessa altura prefira 2 Ataques.
 
-D) Enxame. PVs 420. Ele usa 3 Ataques de Uma Ação, cada um com 2 instâncias, então os acertos esperados são 1,20 x 2 = 2,4. O dano por instância é 14,1 ÷ 2,4 + 7 = 12,9, escrito como Grau 4 + 8 (13,5). O dano líquido é 2,4 x (13,5 - 7) = 15,6, e o Índice é 1,11. Se o Mestre improvisasse 2 instâncias de 9, o dano líquido seria 2,4 x 2 = 4,8, o Índice 0,34, e o monstro cairia vários NVs, apesar de parecer mais perigoso no papel.
+D) Enxame. PVs 420. Ele usa 3 Ataques de uma Ação, cada um com 2 instâncias, então os acertos esperados são 1,20 x 2 = 2,4. O dano por instância é 14,1 ÷ 2,4 + 7 = 12,9, escrito como Grau 4 + 8 (13,5). O dano líquido é 2,4 x (13,5 - 7) = 15,6, e o Índice é 1,11. Se o Mestre improvisasse 2 instâncias de 9, o dano líquido seria 2,4 x 2 = 4,8, o Índice 0,34, e o monstro cairia vários NVs, apesar de parecer mais perigoso no papel.
 
 E) Controle. Um monstro NV 5 com Incapacitado por 2 Rodadas em 2 alvos, uma vez por Encontro, tem Fator de Extras 1,14. O orçamento de dano cai de 14,1 para 14,1 ÷ 1,14 = 12,4, e com 3 Ataques o dano por instância é 12,4 ÷ 1,20 + 7 = 17,3.
 

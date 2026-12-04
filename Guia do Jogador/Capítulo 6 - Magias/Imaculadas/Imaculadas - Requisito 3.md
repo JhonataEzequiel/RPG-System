@@ -10,7 +10,7 @@
 
 Descrição: você fortifica a vegetação do local.
 
-Se você escolher usar Duas Ações para conjurar a Magia, as plantas na área, a partir do local escolhido no alcance, crescem de maneira abrupta e se mantêm assim por 1 Encontro. O Deslocamento das criaturas na área é reduzido em 1,5 metros, exceto o seu.
+Se você escolher usar duas Ações para conjurar a Magia, as plantas na área, a partir do local escolhido no alcance, crescem de maneira abrupta e se mantêm assim por 1 Encontro. O Deslocamento das criaturas na área é reduzido em 1,5 metro, exceto o seu.
 
 Caso você escolha utilizar 8 horas para conjurar a Magia, as plantas na área ficam mais energéticas, vivas e fortes por 1 ano. Nesse tempo, produzem mais frutos, verduras, legumes ou qualquer produto de origem vegetal, e esses produtos têm qualidade maior. Caso a vegetação seja bem cuidada nesse tempo, é possível estender o efeito desta Magia indefinidamente.
 

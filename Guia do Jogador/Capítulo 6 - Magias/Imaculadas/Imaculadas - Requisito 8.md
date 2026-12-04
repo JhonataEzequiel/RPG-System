@@ -6,11 +6,11 @@
 
 ### Campo Anti-Magia
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 28 PMs | **Tempo de Conjuração**: Uma, Duas ou Três Ações | **Alcance**: 18 metros + Deslocamento | **Alvo**: criaturas em uma Esfera de 3, 6 ou 12 metros de raio | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 28 PMs | **Tempo de Conjuração**: uma, duas ou três Ações | **Alcance**: 18 metros + Deslocamento | **Alvo**: criaturas em uma Esfera de 3, 6 ou 12 metros de raio | **Duração**: 1 Encontro
 
 Descrição: você aponta para um local vazio dentro do alcance, e uma área é cercada por uma espécie de gás branco semitransparente e sem cheiro. Todas as criaturas dentro da área não podem conjurar quaisquer Magias. Qualquer criatura pode sair ou entrar na área livremente, mas, ao sair dela, tem -3 no BA de Testes de Arcano enquanto a Magia durar. Caso uma criatura saia e entre várias vezes na área, a penalidade se acumula, adicionando -3 em todas as vezes. Caso uma Magia já esteja ativa na área, como uma Magia que altere o terreno, ela é desfeita, desde que a duração dela seja menor que uma hora.
 
-A área é decidida pela quantidade de Ações que você gasta ao conjurar a Magia. Com Uma Ação, a Esfera tem 3 metros de raio. Com Duas Ações, 6 metros. Com Três Ações, 12 metros.
+A área é decidida pela quantidade de Ações que você gasta ao conjurar a Magia. Com uma Ação, a Esfera tem 3 metros de raio. Com duas Ações, 6 metros. Com três Ações, 12 metros.
 
 Se você estiver dentro da área afetada, também não pode conjurar Magias, mas não sofre a penalidade de -3 no BA de Testes de Arcano ao sair dela. Você também pode encerrar esta Magia mais cedo, se assim desejar, com uma Ação Livre.
 

@@ -28,16 +28,16 @@ A tabela a seguir mostra quanto cada Grau de dano, cura e restauração de Mana 
 
 | Grau | Média | Custo do Dano | Custo da Cura | Custo de PMs Restaurados |
 | ---- | ----- | ------------- | ------------- | ------------------------ |
-| 1    | 2,5   | 0 PM          | 0 PM          | 4 PM                     |
-| 2    | 3,5   | 0 PM          | 0 PM          | 5 PM                     |
-| 3    | 4,5   | 1 PM          | 2 PM          | 7 PM                     |
-| 4    | 5,5   | 1,5 PM        | 3 PM          | 8 PM                     |
-| 5    | 6,5   | 2 PM          | 4 PM          | 10 PM                    |
-| 6    | 7,0   | 2,5 PM        | 5 PM          | 11 PM                    |
-| 7    | 9,0   | 3 PM          | 6 PM          | 14 PM                    |
-| 8    | 11,0  | 3,5 PM        | 7 PM          | 17 PM                    |
-| 9    | 13,0  | 4 PM          | 8 PM          | 20 PM                    |
-| 10   | 16,5  | 5 PM          | 10 PM         | 25 PM                    |
+| 1    | 2,5   | 0 PM          | 0 PM          | 4 PMs                     |
+| 2    | 3,5   | 0 PM          | 0 PM          | 5 PMs                     |
+| 3    | 4,5   | 1 PM          | 2 PMs          | 7 PMs                     |
+| 4    | 5,5   | 1,5 PM        | 3 PMs          | 8 PMs                     |
+| 5    | 6,5   | 2 PMs          | 4 PMs          | 10 PMs                    |
+| 6    | 7,0   | 2,5 PMs        | 5 PMs          | 11 PMs                    |
+| 7    | 9,0   | 3 PMs          | 6 PMs          | 14 PMs                    |
+| 8    | 11,0  | 3,5 PMs        | 7 PMs          | 17 PMs                    |
+| 9    | 13,0  | 4 PMs          | 8 PMs          | 20 PMs                    |
+| 10   | 16,5  | 5 PMs          | 10 PMs         | 25 PMs                    |
 
 Uma Magia de dano que não soma o BD do conjurador paga apenas 1 PM, independente do Grau.
 
@@ -59,7 +59,7 @@ O multiplicador depende do Peso de Área de cada efeito, que mede o quanto ele p
 
 |Raio equivalente|Pleno|Reduzido|Mínimo|
 |---|---|---|---|
-|1,5 metros|1,5x|1,25x|1,15x|
+|1,5 metro|1,5x|1,25x|1,15x|
 |3 metros|1,75x|1,5x|1,3x|
 |4,5 metros|2x|1,75x|1,4x|
 |6 metros|2,25x|2x|1,5x|
@@ -73,8 +73,8 @@ O multiplicador depende do Peso de Área de cada efeito, que mede o quanto ele p
 |18 metros|4,25x|4x|2,5x|
 
 - **Esfera e Cilindro**: o raio equivalente é o próprio raio.
-- **Cone e Cubo**: o raio equivalente é metade do comprimento (Cone) ou do lado (Cubo), arredondado para cima ao múltiplo de 1,5 metros mais próximo, com mínimo de 1,5 metros.
-- **Linha**: o raio equivalente é 1,5 metros para cada 9 metros de comprimento (arredondando para cima), mais 1,5 metros caso a largura seja de 3 metros ou mais.
+- **Cone e Cubo**: o raio equivalente é metade do comprimento (Cone) ou do lado (Cubo), arredondado para cima ao múltiplo de 1,5 metro mais próximo, com mínimo de 1,5 metro.
+- **Linha**: o raio equivalente é 1,5 metro para cada 9 metros de comprimento (arredondando para cima), mais 1,5 metro caso a largura seja de 3 metros ou mais.
 
 O custo de Área para de ser multiplicado a partir de 18 metros de raio equivalente.
 
@@ -89,9 +89,9 @@ Considere que, quando uma Magia tiver como alcance o Deslocamento, ele é 9 metr
 |Alcance|Custo|
 |---|---|
 |Toque, até 9 metros ou Deslocamento|Gratuito|
-|Cada 1,5 metros além de 9 metros, até 36|0,2 PM|
-|Cada 1,5 metros além de 36 metros, até 48|0,02 PM|
-|Cada 1,5 metros além de 48 metros|Gratuito|
+|Cada 1,5 metro além de 9 metros, até 36|0,2 PM|
+|Cada 1,5 metro além de 36 metros, até 48|0,02 PM|
+|Cada 1,5 metro além de 48 metros|Gratuito|
 
 Efeitos utilitários de Patamar Trivial têm o Alcance gratuito até 36 metros. Acima disso, vale a tabela normalmente.
 
@@ -166,17 +166,17 @@ Desconto fixo, aplicado depois dos percentuais:
 |1 de dano|0,25 PM|
 |1 de cura|0,5 PM|
 |1 PM restaurado|1,5 PM|
-|Empurrar ou puxar o alvo (1,5 metros)|0,25 PM|
-|Teletransporte (1,5 metros)|0,25 PM|
+|Empurrar ou puxar o alvo (1,5 metro)|0,25 PM|
+|Teletransporte (1,5 metro)|0,25 PM|
 |Remover uma Condição negativa|Metade do preço da Condição por 1 Encontro|
-|Condição Morto aplicada|200 PM|
-|Reviver uma criatura Morta|100 PM|
+|Condição Morto aplicada|200 PMs|
+|Reviver uma criatura Morta|100 PMs|
 |1 de PV em um servo invocado|0,1 PM|
 |1 de CA acima de 10 em um servo invocado|0,25 PM|
 |1 de dano em um servo invocado|0,1 PM|
 |1 de BA em um servo invocado|0,25 PM|
-|1,5 metros de Deslocamento em um servo invocado|0,25 PM|
-|1 Ação de um servo invocado por Rodada (até 3)|3 PM|
+|1,5 metro de Deslocamento em um servo invocado|0,25 PM|
+|1 Ação de um servo invocado por Rodada (até 3)|3 PMs|
 
 Servos invocados sempre duram 1 Encontro e sempre agem logo após o mestre deles na Iniciativa.
 
@@ -187,48 +187,48 @@ Servos invocados sempre duram 1 Encontro e sempre agem logo após o mestre deles
 |+1 de BD|0,1 PM|0,15 PM|0,2 PM|0,25 PM|0,5 PM|
 |+1 de Resistência (por tipo de dano)|0,1 PM|0,15 PM|0,2 PM|0,25 PM|0,5 PM|
 |+1 de Fraqueza aplicada (por tipo de dano)|0,1 PM|0,15 PM|0,2 PM|0,25 PM|0,5 PM|
-|+1,5 metros de Alcance Corpo a Corpo|2 PM|2,5 PM|3 PM|4 PM|5 PM|
-|+1,5 metros de Alcance de Ataques Mágicos|2 PM|2,5 PM|3 PM|4 PM|5 PM|
-|+1,5 metros de Deslocamento / -1,5 metros no alvo|1 PM|2 PM|2,5 PM|3 PM|4 PM|
-|Deslocamento do alvo reduzido pela metade|3 PM|6 PM|8 PM|9 PM|12 PM|
-|Deslocamento de Voo (1,5 metros)|1 PM|2,5 PM|3 PM|3,5 PM|5 PM|
+|+1,5 metro de Alcance Corpo a Corpo|2 PMs|2,5 PMs|3 PMs|4 PMs|5 PMs|
+|+1,5 metro de Alcance de Ataques Mágicos|2 PMs|2,5 PMs|3 PMs|4 PMs|5 PMs|
+|+1,5 metro de Deslocamento / -1,5 metro no alvo|1 PM|2 PMs|2,5 PMs|3 PMs|4 PMs|
+|Deslocamento do alvo reduzido pela metade|3 PMs|6 PMs|8 PMs|9 PMs|12 PMs|
+|Deslocamento de Voo (1,5 metro)|1 PM|2,5 PMs|3 PMs|3,5 PMs|5 PMs|
 |+1 em Teste de Perícia|0,25 PM|0,3 PM|0,35 PM|0,4 PM|0,5 PM|
-|+1 em um Atributo|0,5 PM|0,9 PM|1,3 PM|1,6 PM|2,5 PM|
-|+1 de BA / retirar 1 de BA do alvo|1 PM|1,5 PM|2 PM|3 PM|3 PM|
-|+1 de CA / retirar 1 de CA do alvo|1 PM|1,5 PM|2 PM|3 PM|3 PM|
+|+1 em um Atributo|0,5 PM|0,9 PM|1,3 PM|1,6 PM|2,5 PMs|
+|+1 de BA / retirar 1 de BA do alvo|1 PM|1,5 PM|2 PMs|3 PMs|3 PMs|
+|+1 de CA / retirar 1 de CA do alvo|1 PM|1,5 PM|2 PMs|3 PMs|3 PMs|
 |+1 na Margem de Ameaça|0,3 PM|0,45 PM|0,6 PM|0,75 PM|1,5 PM|
 |1 PV Temporário|0,3 PM|0,35 PM|0,4 PM|0,45 PM|0,5 PM|
 |1 PM Temporário|0,75 PM|0,9 PM|1 PM|1,1 PM|1,25 PM|
-|1 de Regeneração de PV|0,5 PM|1,1 PM|1,8 PM|2,5 PM|6 PM|
-|1 de Regeneração de PM|1,5 PM|3,3 PM|5,4 PM|7,5 PM|18 PM|
-|1 de Dano Contínuo|0,25 PM|0,55 PM|0,9 PM|1,25 PM|3 PM|
-|1 de Dano Persistente em Área (multiplica pela Área)|0,25 PM|0,5 PM|0,75 PM|1 PM|2 PM|
+|1 de Regeneração de PV|0,5 PM|1,1 PM|1,8 PM|2,5 PMs|6 PMs|
+|1 de Regeneração de PM|1,5 PM|3,3 PMs|5,4 PMs|7,5 PMs|18 PMs|
+|1 de Dano Contínuo|0,25 PM|0,55 PM|0,9 PM|1,25 PM|3 PMs|
+|1 de Dano Persistente em Área (multiplica pela Área)|0,25 PM|0,5 PM|0,75 PM|1 PM|2 PMs|
 
 ### 2.3 Condições
 
 | Condição aplicada  | 1 Rodada | 2 Rodadas | 3 Rodadas | 4 Rodadas | 1 Encontro |
 | ------------------ | -------- | --------- | --------- | --------- | ---------- |
-| Caído              | 2 PM     | 3 PM      | 5 PM      | 6 PM      | 10 PM      |
-| Agarrado           | 3 PM     | 5 PM      | 10 PM     | 20 PM     | 30 PM      |
-| Amedrontado        | 4 PM     | 7 PM      | 9 PM      | 12 PM     | 14 PM      |
-| Atordoado          | 3 PM     | 5 PM      | 12 PM     | 14 PM     | 18 PM      |
-| Debilitado (visão) | 3 PM     | 5 PM      | 7 PM      | 9 PM      | 12 PM      |
-| Encantado          | 7 PM     | 15 PM     | 22 PM     | 25 PM     | 30 PM      |
-| Incapacitado       | 15 PM    | 25 PM     | 35 PM     | 45 PM     | 60 PM      |
-| Petrificado        | 15 PM    | 25 PM     | 35 PM     | 50 PM     | 75 PM      |
-| Furtivo            | 2 PM     | 3 PM      | 4 PM      | 5 PM      | 6 PM       |
-| Invisível          | 3 PM     | 4 PM      | 5 PM      | 6 PM      | 8 PM       |
+| Caído              | 2 PMs     | 3 PMs      | 5 PMs      | 6 PMs      | 10 PMs      |
+| Agarrado           | 3 PMs     | 5 PMs      | 10 PMs     | 20 PMs     | 30 PMs      |
+| Amedrontado        | 4 PMs     | 7 PMs      | 9 PMs      | 12 PMs     | 14 PMs      |
+| Atordoado          | 3 PMs     | 5 PMs      | 12 PMs     | 14 PMs     | 18 PMs      |
+| Debilitado (visão) | 3 PMs     | 5 PMs      | 7 PMs      | 9 PMs      | 12 PMs      |
+| Encantado          | 7 PMs     | 15 PMs     | 22 PMs     | 25 PMs     | 30 PMs      |
+| Incapacitado       | 15 PMs    | 25 PMs     | 35 PMs     | 45 PMs     | 60 PMs      |
+| Petrificado        | 15 PMs    | 25 PMs     | 35 PMs     | 50 PMs     | 75 PMs      |
+| Furtivo            | 2 PMs     | 3 PMs      | 4 PMs      | 5 PMs      | 6 PMs       |
+| Invisível          | 3 PMs     | 4 PMs      | 5 PMs      | 6 PMs      | 8 PMs       |
 
 A Condição Exausto dura até um Descanso Longo. O preço é pelo Valor de Exaustão aplicado, já incluindo os efeitos dos Valores anteriores.
 
 | Valor de Exaustão | Custo  |
 | ----------------- | ------ |
-| 1                 | 10 PM  |
-| 2                 | 20 PM  |
-| 3                 | 35 PM  |
-| 4                 | 45 PM  |
-| 5                 | 100 PM |
-| 6                 | 200 PM |
+| 1                 | 10 PMs  |
+| 2                 | 20 PMs  |
+| 3                 | 35 PMs  |
+| 4                 | 45 PMs  |
+| 5                 | 100 PMs |
+| 6                 | 200 PMs |
 
 ### 2.4 Durações Longas
 
@@ -262,9 +262,9 @@ Efeitos situacionais, narrativos ou de informação não têm uma linha própria
 |---|---|---|---|---|---|
 |Trivial|0 PM|0 PM|0 PM|0 PM|0 PM|
 |Menor|0,25 PM|0,4 PM|0,5 PM|0,6 PM|1 PM|
-|Moderado|0,75 PM|1,2 PM|1,5 PM|1,8 PM|3 PM|
-|Maior|2 PM|3,2 PM|4 PM|4,8 PM|8 PM|
-|Superior|5 PM|8 PM|10 PM|12 PM|20 PM|
+|Moderado|0,75 PM|1,2 PM|1,5 PM|1,8 PM|3 PMs|
+|Maior|2 PMs|3,2 PMs|4 PMs|4,8 PMs|8 PMs|
+|Superior|5 PMs|8 PMs|10 PMs|12 PMs|20 PMs|
 
 Efeitos instantâneos usam a coluna de 1 Rodada. Durações maiores que 1 Encontro seguem a seção 2.4. Em Magias com Área, efeitos utilitários usam o Peso de Área Mínimo.
 
@@ -292,16 +292,16 @@ A tabela mostra o intervalo esperado de custo base para cada valor de Requisito.
 
 |Requisito|Piso|Teto|
 |---|---|---|
-|1|0 PM|8 PM|
-|2|0 PM|12 PM|
-|3|1 PM|16 PM|
-|4|2 PM|22 PM|
-|5|2 PM|28 PM|
-|6|3 PM|36 PM|
-|7|4 PM|44 PM|
-|8|5 PM|54 PM|
-|9|6 PM|64 PM|
-|10|8 PM|80 PM|
+|1|0 PM|8 PMs|
+|2|0 PM|12 PMs|
+|3|1 PM|16 PMs|
+|4|2 PMs|22 PMs|
+|5|2 PMs|28 PMs|
+|6|3 PMs|36 PMs|
+|7|4 PMs|44 PMs|
+|8|5 PMs|54 PMs|
+|9|6 PMs|64 PMs|
+|10|8 PMs|80 PMs|
 
 ### 4.2 Coerência por Patamar
 

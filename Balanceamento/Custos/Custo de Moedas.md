@@ -23,7 +23,7 @@ Alguns efeitos ruins conferem descontos aos itens:
 |Efeito|Desconto|
 |---|---|
 |Desvantagem em uma Perícia|reduz 1/4 do custo total|
-|-1,5 metros de Deslocamento|reduz 1/8 do custo total|
+|-1,5 metro de Deslocamento|reduz 1/8 do custo total|
 |Requer uma Ação e não é um Ataque/Arma|reduz 1/4 do custo total|
 |Requer uma Reação e não é um Ataque/Arma|reduz 1/4 do custo total|
 |Requer uma Ação Bônus e não é um Ataque/Arma|reduz 1/8 do custo total|
@@ -33,7 +33,7 @@ Alguns efeitos ruins conferem descontos aos itens:
 |Uma vez por Encontro|reduz 1/8 do custo total|
 |Uma vez por Alvo|reduz 1/8 do custo total|
 
-Sempre aplique os descontos percentuais acima antes dos descontos fixos que vêm a seguir. Caso um Desconto apareça mais de uma vez, por exemplo, -3 metros de Deslocamento, o equivalente é o Desconto de -1,5 metros aplicado duas vezes, ou seja, 1/4. Divide-se o denominador por 2 a cada repetição, até o máximo de 1/2 do custo total reduzido.
+Sempre aplique os descontos percentuais acima antes dos descontos fixos que vêm a seguir. Caso um Desconto apareça mais de uma vez, por exemplo, -3 metros de Deslocamento, o equivalente é o Desconto de -1,5 metro aplicado duas vezes, ou seja, 1/4. Divide-se o denominador por 2 a cada repetição, até o máximo de 1/2 do custo total reduzido.
 
 ### 1.1.1 Requisitos
 
@@ -67,7 +67,7 @@ Efeitos que duram apenas um instante, por exemplo, no momento em que se consome 
 |1 de Cura (alvo único)|2 PO|2x dano em alvo único|
 |1 PM restaurado|5 PO|Mana tem mais implicações do que apenas 1 PV|
 |1 de Dano causado (alvo único)|1 PO|Preço base|
-|1 de Dano causado (por 1,5 metros de área)|1 PO 5 PP|1,5x o dano em alvo único|
+|1 de Dano causado (por 1,5 metro de área)|1 PO 5 PP|1,5x o dano em alvo único|
 |1 de PV Temporário|188 PO|mesmo preço de um efeito desses que dure mais de uma hora|
 |1 de PM Temporário|470 PO|2.5x PV Temporário|
 
@@ -86,7 +86,7 @@ Caso um item conceda graus de cura, dano, ou restauração de PMs:
 |9|13,0|26 PO|13 PO|65 PO|
 |10|16,5|33 PO|16 PO 5 PP|82 PO 5 PP|
 
-Aumentar em 1,5 m o raio da Área dos danos em área causados por um item multiplica o preço base por 1,5. Por exemplo: 3 metros de raio seria 1,5x o preço de 1,5 metros (2,25x o preço do alvo único), e 4,5 metros seria 2,25x o preço de 1,5 metros (3,375x o do alvo único). Para precificar um dano em área, multiplique o Preço de Dano da tabela acima por esse fator. Itens arremessados que causam dano em área exigem uma Salvaguarda de Destreza em vez de um Ataque, então os descontos de Ação e de Salvaguarda se aplicam a eles.
+Aumentar em 1,5 m o raio da Área dos danos em área causados por um item multiplica o preço base por 1,5. Por exemplo: 3 metros de raio seria 1,5x o preço de 1,5 metro (2,25x o preço do alvo único), e 4,5 metros seria 2,25x o preço de 1,5 metro (3,375x o do alvo único). Para precificar um dano em área, multiplique o Preço de Dano da tabela acima por esse fator. Itens arremessados que causam dano em área exigem uma Salvaguarda de Destreza em vez de um Ataque, então os descontos de Ação e de Salvaguarda se aplicam a eles.
 
 ### 2.3 Efeitos Duradouros, mas Não Permanentes
 
@@ -108,7 +108,7 @@ Dano Contínuo é particularmente mais forte que dano normal. Uma vez atingido p
 |+1 na CA|5 PO|10 PO|20 PO|25 PO|40 PO|240 PO|500 PO|
 |+1 de Resistência|5 PP|8 PP|1 PO|1 PO 5 PP|3 PO|3 PO|3 PO|
 |Aumenta em 1 o valor de um Atributo|1 PO|2 PO|3 PO|4 PO|5 PO|30 PO|50 PO|
-|+1,5 metros de Deslocamento|10 PO|20 PO|35 PO|50 PO|75 PO|250 PO|250 PO|
+|+1,5 metro de Deslocamento|10 PO|20 PO|35 PO|50 PO|75 PO|250 PO|250 PO|
 |Recebe uma Condição positiva|10 PO|15 PO|20 PO|25 PO|40 PO|240 PO|500 PO|
 |Outros efeitos menores|4 PP|6 PP|8 PP|1 PO|1 PO 6 PP|9 PO 6 PP|20 PO|
 

@@ -21,7 +21,7 @@ Descrição: você comanda o solo ao redor para se reunir e formar duas pilastra
 
 **Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 14 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Alvo**: até duas criaturas | **Duração**: 3 Rodadas
 
-Descrição: uma pequena corrente de água começa a serpentear pelo campo de batalha e se divide entre os alvos, os atingindo e se mesclando ao corpo deles, o que diminui a potência de ataques direcionados a eles. A CA dos alvos aumenta em 2 pontos pela duração. Quando a Magia acabar, eles ganham +1,5 metros de Deslocamento pelo resto do Encontro.
+Descrição: uma pequena corrente de água começa a serpentear pelo campo de batalha e se divide entre os alvos, os atingindo e se mesclando ao corpo deles, o que diminui a potência de ataques direcionados a eles. A CA dos alvos aumenta em 2 pontos pela duração. Quando a Magia acabar, eles ganham +1,5 metro de Deslocamento pelo resto do Encontro.
 
 ### Corpo Elemental
 

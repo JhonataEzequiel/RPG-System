@@ -46,7 +46,7 @@ Valor que define a CD do Teste necessário para que um Ataque acerte. A CA é ca
 
 ## Adjacência
 
-Uma criatura é considerada adjacente à outra caso esteja em até 1,5 metros de distância. Caso esteja utilizando um Grid, uma criatura é considerada adjacente à outra caso esteja em um dos quadradinhos que a circundam.
+Uma criatura é considerada adjacente à outra caso esteja em até 1,5 metro de distância. Caso esteja utilizando um Grid, uma criatura é considerada adjacente à outra caso esteja em um dos quadradinhos que a circundam.
 
 ## Tipos de Ataque
 
@@ -59,7 +59,7 @@ Existem dois tipos de Ataque: os Ataques Mágicos e os Ataques Físicos. Ambos s
 
 ## Alcance de Ataques
 
-O alcance de um Ataque varia de acordo com o tipo. Sendo Corpo a Corpo, o padrão é de 1,5 metros, ou seja, adjacente. Algumas Armas e efeitos podem aumentar esse alcance.
+O alcance de um Ataque varia de acordo com o tipo. Sendo Corpo a Corpo, o padrão é de 1,5 metro, ou seja, adjacente. Algumas Armas e efeitos podem aumentar esse alcance.
 
 Para um Ataque à Distância, isso depende da fonte do Ataque. Certas Armas e Magias possuem um alcance maior ou menor do que outras.
 
@@ -123,7 +123,7 @@ Você pode tentar Desviar de um Ataque. Desviar requer que você encerre seu Tur
 
 ## Empurrar
 
-Você pode Empurrar uma criatura alvo que esteja adjacente a você. Ela passa por uma Salvaguarda de Força. Em caso de falha, é empurrada 1,5 metros de distância por ponto no seu Modificador de Força. Você gasta uma Ação para Empurrar. A CD da Salvaguarda é dada por "CD = 8 + BP + For", ou seja, seu Modificador de Força impacta a dificuldade do Teste.
+Você pode Empurrar uma criatura alvo que esteja adjacente a você. Ela passa por uma Salvaguarda de Força. Em caso de falha, é empurrada 1,5 metro de distância por ponto no seu Modificador de Força. Você gasta uma Ação para Empurrar. A CD da Salvaguarda é dada por "CD = 8 + BP + For", ou seja, seu Modificador de Força impacta a dificuldade do Teste.
 
 ## Arremessar
 
@@ -131,7 +131,7 @@ Qualquer item pode ser Arremessado. Arremessar um item com o intuito de ferir um
 
 O BD de um Ataque com um item arremessado é definido pelo próprio item. Por padrão, o dano é de Grau 1, sem BD. Os Itens Arremessáveis possuem regras próprias de dano e de efeitos, descritas em cada item. Aqueles que afetam uma Área não são Ataques: em vez de superar a CA, as criaturas na Área fazem uma Salvaguarda de Destreza, e Arremessá-los custa uma Ação do mesmo jeito.
 
-O alcance de um arremesso é de 1,5 metros para cada ponto no seu Modificador de Força ou no de Destreza, com mínimo de 1,5 metros, acrescidos de 1,5 metros. Modificadores negativos não entram no cálculo, ou seja, a distância mínima de arremesso é de 1,5 metros. Não é possível Arremessar um item além desse alcance naturalmente.
+O alcance de um arremesso é de 1,5 metro para cada ponto no seu Modificador de Força ou no de Destreza, com mínimo de 1,5 metro, acrescidos de 1,5 metro. Modificadores negativos não entram no cálculo, ou seja, a distância mínima de arremesso é de 1,5 metro. Não é possível Arremessar um item além desse alcance naturalmente.
 
 Arremessar custa uma Ação, causando dano ou não.
 

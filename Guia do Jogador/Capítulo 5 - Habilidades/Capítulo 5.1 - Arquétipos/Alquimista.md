@@ -57,7 +57,7 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Arcano | **Requisitos de Habilidades**: "Artesão de Consumíveis" de Custo 1
 
-- **Bomba Benéfica** (Ativa | Custo de Ações: uma Ação | Alcance: igual ao seu alcance de arremesso | Alvo: uma área esférica de 1,5 metros de raio): você agora pode arremessar as Poções que você cria. Elas caem em um local no alcance da sua distância de arremesso, afetando uma área esférica de 1,5 metros de raio. Poções de Restauração podem afetar múltiplos alvos, curando ou restaurando a Mana deles pela metade do valor, após rolar os dados e calcular o resultado. A restauração por alvo não pode exceder 10 PVs e 10 PMs. Outras Poções são de alvo único, e a duração delas é de uma Rodada, mesmo que na descrição o item diga que é maior.
+- **Bomba Benéfica** (Ativa | Custo de Ações: uma Ação | Alcance: igual ao seu alcance de arremesso | Alvo: uma área esférica de 1,5 metro de raio): você agora pode arremessar as Poções que você cria. Elas caem em um local no alcance da sua distância de arremesso, afetando uma área esférica de 1,5 metro de raio. Poções de Restauração podem afetar múltiplos alvos, curando ou restaurando a Mana deles pela metade do valor, após rolar os dados e calcular o resultado. A restauração por alvo não pode exceder 10 PVs e 10 PMs. Outras Poções são de alvo único, e a duração delas é de uma Rodada, mesmo que na descrição o item diga que é maior.
 
 ### Calcinação
 

@@ -71,7 +71,7 @@ O Arquétipo do Guerreiro Tanque contém Habilidades relacionadas à proteção 
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Constituição
 
-- **Ombro Direto** (Ativa | Custo de Ações: uma Ação | Alvo: uma criatura adjacente): esta Habilidade substitui a Ação Empurrar. Você dá uma ombrada no alvo ao empurrá-lo. A CD da Salvaguarda de Força para resistir ao seu empurrão passa a ser 8 + BP + Con + For, e o alcance do empurrão passa a ser de 1,5 metros para cada ponto na soma dos seus Modificadores de Constituição e de Força.
+- **Ombro Direto** (Ativa | Custo de Ações: uma Ação | Alvo: uma criatura adjacente): esta Habilidade substitui a Ação Empurrar. Você dá uma ombrada no alvo ao empurrá-lo. A CD da Salvaguarda de Força para resistir ao seu empurrão passa a ser 8 + BP + Con + For, e o alcance do empurrão passa a ser de 1,5 metro para cada ponto na soma dos seus Modificadores de Constituição e de Força.
 
 ### Pele Dura
 

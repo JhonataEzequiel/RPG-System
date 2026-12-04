@@ -40,10 +40,10 @@ Vestimentas normais não são consideradas Armaduras, não concedem CA base (Esc
 | Cota de Anéis                 | 44 PO      | +5  | D em Força, D em Destreza     | 1 de Destreza, 2 de Força | Desvantagem em Furtividade                              | -                  | 5    |
 | Cota de Malha                 | 54 PO      | +5  | C em Força, D em Destreza     | 1 de Destreza, 3 de Força | Desvantagem em Furtividade                              | -                  | 5    |
 | Armadura Lamelar              | 65 PO      | +5  | C em Força, C em Destreza     | 2 de Destreza, 2 de Força | Desvantagem em Furtividade                              | -                  | 6    |
-| Armadura de Tiras             | 67 PO      | +7  | D em Força, D em Constituição | 2 de Força                | Desvantagem em Furtividade, -1,5 metros de Deslocamento | -                  | 7    |
+| Armadura de Tiras             | 67 PO      | +7  | D em Força, D em Constituição | 2 de Força                | Desvantagem em Furtividade, -1,5 metro de Deslocamento | -                  | 7    |
 | Armadura Parcial de Placas    | 71 PO      | +6  | C em Força, D em Destreza     | 2 de Destreza, 3 de Força | Desvantagem em Furtividade                              | -                  | 7    |
 | Brigantina                    | 72 PO      | +6  | C em Destreza, D em Força     | 3 de Destreza, 2 de Força | Desvantagem em Furtividade                              | -                  | 6    |
-| Catafractário                 | 74 PO      | +7  | C em Força, D em Constituição | 3 de Força                | Desvantagem em Furtividade, -1,5 metros de Deslocamento | -                  | 10   |
-| Peitoral de Aço               | 84 PO      | +7  | C em Força, C em Constituição | 3 de Força                | Desvantagem em Furtividade, -1,5 metros de Deslocamento | -                  | 8    |
-| Armadura Completa de Aço      | 10 PL 4 PO | +8  | C em Força, D em Constituição | 3 de Força                | Desvantagem em Furtividade, -1,5 metros de Deslocamento | -                  | 12   |
-| Armadura Completa de Placas   | 11 PL 2 PO | +8  | C em Força, C em Constituição | 3 de Força                | Desvantagem em Furtividade, -1,5 metros de Deslocamento | -                  | 15   |
+| Catafractário                 | 74 PO      | +7  | C em Força, D em Constituição | 3 de Força                | Desvantagem em Furtividade, -1,5 metro de Deslocamento | -                  | 10   |
+| Peitoral de Aço               | 84 PO      | +7  | C em Força, C em Constituição | 3 de Força                | Desvantagem em Furtividade, -1,5 metro de Deslocamento | -                  | 8    |
+| Armadura Completa de Aço      | 10 PL 4 PO | +8  | C em Força, D em Constituição | 3 de Força                | Desvantagem em Furtividade, -1,5 metro de Deslocamento | -                  | 12   |
+| Armadura Completa de Placas   | 11 PL 2 PO | +8  | C em Força, C em Constituição | 3 de Força                | Desvantagem em Furtividade, -1,5 metro de Deslocamento | -                  | 15   |

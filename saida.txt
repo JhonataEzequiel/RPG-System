@@ -1,0 +1,282 @@
+== Maiúscula após ':' (campo -> palavra: ocorrências) ==
+ PAs novos vai para cada parte -> Constituição: 1  (ex.: Apêndice do Balanceamento.md:21)
+ dos quatro naipes disponíveis -> Copas: 1  (ex.: Afortunado.md:57)
+ em que normalmente são feitas -> Raça: 1  (ex.: Capítulo 2 - Criação de Personagens.md:1)
+ passa a ter uma nova Condição -> Friagem: 1  (ex.: Criomante.md:67)
+ usam os valores de referência -> BP: 1  (ex.: Custo de PHs.md:17)
+Alcance -> Toque: 71  (ex.: Elementais - Requisito 1.md:35, Elementais - Requisito 2.md:9)
+Alcance -> Deslocamento: 43  (ex.: Elementais - Requisito 1.md:97, Imaculadas - Requisito 1.md:65)
+Alcance -> Ilimitado: 5  (ex.: Ilusão - Requisito 6.md:23, Imaculadas - Requisito 10.md:20)
+Alcance -> Z: 3  (ex.: Layout de Habilidades.md:12, Layout de Habilidades.md:14)
+Alcance -> V: 1  (ex.: Layout de Magias.md:8)
+Alvo -> W: 4  (ex.: Layout de Habilidades.md:12, Layout de Habilidades.md:15)
+Alvo -> U: 1  (ex.: Layout de Magias.md:8)
+Alvo -> Armaduras: 1  (ex.: Anão.md:11)
+Alvo -> Armas: 1  (ex.: Anão.md:12)
+BA -> D: 1  (ex.: Layout de Monstros.md:24)
+BA do PDJ -> BP: 2  (ex.: Apêndice do Balanceamento.md:12, Apêndice do Balanceamento.md:26)
+BA do monstro -> CA: 1  (ex.: Apêndice do Balanceamento.md:38)
+BA e CA -> BA: 1  (ex.: Balanceamento de PDJs e Monstros.md:453)
+CA -> A: 1  (ex.: Layout de Monstros.md:24)
+CA do monstro -> BA: 1  (ex.: Apêndice do Balanceamento.md:38)
+CD -> E: 1  (ex.: Layout de Monstros.md:24)
+Custo de Ações -> Ação: 94  (ex.: Layout de Habilidades.md:71, Layout de Habilidades.md:72)
+Custo de Ações -> Reação: 36  (ex.: Layout de Habilidades.md:89, Capítulo 4.3 - Escudos.md:7)
+Custo de Ações -> X: 3  (ex.: Layout de Habilidades.md:12, Layout de Habilidades.md:14)
+Custo de Mana -> Y: 2  (ex.: Layout de Habilidades.md:12, Layout de Monstros.md:41)
+Custo de Mana -> Z: 1  (ex.: Layout de Magias.md:8)
+Custo de Mana -> Grau: 1  (ex.: Artífice.md:105)
+Custo de Mana adicional -> Y: 3  (ex.: Layout de Habilidades.md:13, Layout de Magias.md:13)
+Custo de Mana adicional -> X: 1  (ex.: Layout de Magias.md:12)
+Custo de PHs -> X: 1  (ex.: Layout de Habilidades.md:8)
+Deslocamento -> G: 1  (ex.: Layout de Monstros.md:24)
+Duração -> Instantânea: 68  (ex.: Layout de Monstros.md:126, Elementais - Requisito 1.md:17)
+Duração -> V: 4  (ex.: Layout de Habilidades.md:12, Layout de Habilidades.md:15)
+Duração -> Permanente: 3  (ex.: Ilusão - Requisito 10.md:58, Imaculadas - Requisito 1.md:59)
+Duração -> T: 1  (ex.: Layout de Magias.md:8)
+Ela é dividida em dois itens -> Materiais: 1  (ex.: Layout de Monstros.md:135)
+Exemplo -> Incapacitado: 1  (ex.: Balanceamento de PDJs e Monstros.md:546)
+Existem dois tipos de Descanso -> Descanso: 1  (ex.: Capítulo 1.11 - Descansos.md:3)
+Fraquezas -> W: 1  (ex.: Layout de Monstros.md:34)
+Há cinco tipos de Deslocamento -> Terrestre: 1  (ex.: Capítulo 1.8 - Movimentação.md:5)
+Idiomas -> Comum: 4  (ex.: Layout de Monstros.md:210, Nível 0.md:21)
+Idiomas -> I: 1  (ex.: Layout de Monstros.md:32)
+Idiomas -> Orquídeo: 1  (ex.: Nível 5.md:19)
+Imunidade -> Dano: 1  (ex.: Balanceamento de PDJs e Monstros.md:526)
+Imunidades -> M: 1  (ex.: Layout de Monstros.md:34)
+Imunidades a Condições -> C: 1  (ex.: Layout de Monstros.md:34)
+Iniciativa -> H: 1  (ex.: Layout de Monstros.md:24)
+Limite de Usos -> U: 2  (ex.: Layout de Habilidades.md:12, Layout de Monstros.md:41)
+Limite de Usos -> L: 1  (ex.: Layout de Magias.md:8)
+Magias em Área -> Magias: 1  (ex.: Capítulo 1.6 - Combate.md:58)
+Materiais -> Pedra: 3  (ex.: Nível 2.md:28, Nível 3.md:27)
+Materiais -> Pele: 1  (ex.: Nível 1.md:27)
+Materiais -> Glândula: 1  (ex.: Nível 4.md:28)
+Mudanças -> CA: 1  (ex.: Nível 0.md:63)
+Nível -> N: 1  (ex.: Layout de Monstros.md:22)
+Observação sobre Imunidades -> Imunidades: 1  (ex.: Layout de Monstros.md:93)
+Os formatos são cinco -> Cone: 1  (ex.: Capítulo 1.6 - Combate.md:157)
+Outros Requisitos -> W: 1  (ex.: Layout de Habilidades.md:8)
+Outros Requisitos -> Y: 1  (ex.: Layout de Magias.md:8)
+PAs -> PA: 1  (ex.: Apêndice do Balanceamento.md:6)
+PMs -> C: 1  (ex.: Layout de Monstros.md:24)
+PO -> Imunidade: 1  (ex.: Custo de Moedas.md:255)
+PP -> Grau: 1  (ex.: Custo de Moedas.md:254)
+PVs -> B: 1  (ex.: Layout de Monstros.md:24)
+Papel -> Equilibrado: 6  (ex.: Layout de Monstros.md:200, Nível 0.md:75)
+Papel -> Canhão: 2  (ex.: Nível 0.md:11, Nível 0.md:35)
+Papel -> P: 1  (ex.: Layout de Monstros.md:22)
+Papel -> Controlador: 1  (ex.: Nível 4.md:9)
+Perícias -> Atletismo: 4  (ex.: Layout de Monstros.md:210, Nível 2.md:19)
+Perícias -> Furtividade: 3  (ex.: Nível 0.md:21, Nível 1.md:19)
+Perícias -> P: 1  (ex.: Layout de Monstros.md:32)
+Poder -> PVs: 1  (ex.: Apêndice do Balanceamento.md:47)
+Requisitos de Atributos -> Y: 1  (ex.: Layout de Habilidades.md:8)
+Requisitos de Atributos -> X: 1  (ex.: Layout de Magias.md:8)
+Requisitos de Habilidades -> Z: 1  (ex.: Layout de Habilidades.md:8)
+Requisitos de Uso -> R: 5  (ex.: Layout de Habilidades.md:12, Layout de Habilidades.md:15)
+Resistência -> Resistência: 2  (ex.: Custo de PHs.md:135, Custos de Mana.md:250)
+Resistências -> R: 1  (ex.: Layout de Monstros.md:34)
+Sentidos -> Visão: 6  (ex.: Nível 0.md:21, Nível 0.md:45)
+Sentidos -> V: 1  (ex.: Layout de Monstros.md:32)
+Servo Invocado -> Golem: 3  (ex.: Elementais - Requisito 1.md:61, Sanguíneas - Requisito 4.md:21)
+Servo Invocado -> S: 1  (ex.: Layout de Magias.md:8)
+Servo Invocado -> Doppelganger: 1  (ex.: Ilusão - Requisito 7.md:9)
+Servo Invocado -> Cria: 1  (ex.: Sombrias - Requisito 1.md:44)
+Servo Invocado -> Esqueleto: 1  (ex.: Sombrias - Requisito 2.md:9)
+Servo Invocado -> Zumbi: 1  (ex.: Sombrias - Requisito 7.md:28)
+Tamanho -> Grande: 4  (ex.: Layout de Monstros.md:200, Nível 3.md:9)
+Tamanho -> Médio: 4  (ex.: Nível 0.md:35, Nível 0.md:75)
+Tamanho -> T: 1  (ex.: Layout de Monstros.md:22)
+Tamanho -> Pequeno: 1  (ex.: Nível 0.md:11)
+Tempo de Conjuração -> Ação: 23  (ex.: Elementais - Requisito 5.md:10, Elementais - Requisito 7.md:10)
+Tempo de Conjuração -> Reação: 10  (ex.: Elementais - Requisito 3.md:16, Elementais - Requisito 5.md:28)
+Tempo de Conjuração -> W: 1  (ex.: Layout de Magias.md:8)
+Tempo de Conjuração -> Uma: 1  (ex.: Imaculadas - Requisito 8.md:9)
+Tesouros -> Adaga: 1  (ex.: Nível 0.md:29)
+Tesouros -> Arco: 1  (ex.: Nível 0.md:55)
+Tesouros -> Espada: 1  (ex.: Nível 0.md:69)
+Tesouros -> Machado: 1  (ex.: Nível 2.md:29)
+Tesouros -> Clava: 1  (ex.: Nível 3.md:28)
+Tipo -> Humanoide: 4  (ex.: Layout de Monstros.md:200, Nível 0.md:11)
+Tipo -> Morto: 2  (ex.: Nível 0.md:35, Nível 0.md:75)
+Tipo -> Monstruosidade: 2  (ex.: Nível 4.md:9, Nível 5.md:9)
+Tipo -> Y: 1  (ex.: Layout de Monstros.md:22)
+Tipo -> Animal: 1  (ex.: Nível 1.md:9)
+Todo monstro tem duas metades -> PVs: 1  (ex.: Balanceamento de PDJs e Monstros.md:7)
+Treino -> Treino: 1  (ex.: Apêndice do Balanceamento.md:42)
+Veja a observação a seguir -> Imunidades: 1  (ex.: Layout de Monstros.md:90)
+Você tem três tipos de PVs -> PVs: 1  (ex.: Capítulo 1.1 - Vida.md:5)
+a qual o efeito pode ser usado -> Toque: 1  (ex.: Layout de Habilidades.md:56)
+ategorias diferentes de Magias -> Elementais: 1  (ex.: Capítulo 6 - Magias.md:11)
+degraus de Escala de BA e CA -> BA: 1  (ex.: Balanceamento de PDJs e Monstros.md:590)
+e todas elas são obrigatórias -> Habilidade: 1  (ex.: Layout de Habilidades.md:114)
+ealize uma das seguintes ações -> Atacar: 1  (ex.: Bárbaro.md:71)
+eguintes bônus são adicionados -> Vantagem: 1  (ex.: Bárbaro.md:143)
+es Condições que o alvo possua -> Amedrontado: 1  (ex.: Sagradas - Requisito 5.md:11)
+ididos em duas categorias cada -> Ataques: 1  (ex.: Capítulo 1.6 - Combate.md:53)
+instâncias -> N: 1  (ex.: Apêndice do Balanceamento.md:44)
+rês tipos de Armas à Distância -> Arcos: 1  (ex.: Capítulo 4.2 - Armas.md:126)
+s a conferência pega o excesso -> BA: 1  (ex.: Balanceamento de PDJs e Monstros.md:468)
+sendo eles -> Constituição: 1  (ex.: Capítulo 1.4 - Atributos.md:1)
+tipo específico de Dano Mágico -> Resistência: 1  (ex.: Balanceamento de PDJs e Monstros.md:527)
+ual a Magia pode ser conjurada -> Toque: 1  (ex.: Layout de Magias.md:26)
+você escolhe uma Procedência -> Zumbi: 1  (ex.: Revenã.md:7)
+você escolhe uma Procedência -> Diurno: 1  (ex.: Siderium.md:3)
+à sua escolha -> Ígneo: 1  (ex.: Elementais - Requisito 2.md:31)
+ão nos seus próprios capítulos -> Capítulo: 1  (ex.: Capítulo 4 - Equipamentos.md:1)
+ém se subdividem em três tipos -> PMs: 1  (ex.: Capítulo 1.2 - Mana.md:3)
+
+== PM no singular com mais de 1 (ou 1 no plural): 136 ==
+  Elementais - Requisito 1.md:79  "1 PMs"
+  Custos de Mana.md:31  "4 PM"
+  Custos de Mana.md:32  "5 PM"
+  Custos de Mana.md:33  "2 PM"
+  Custos de Mana.md:33  "7 PM"
+  Custos de Mana.md:34  "3 PM"
+  Custos de Mana.md:34  "8 PM"
+  Custos de Mana.md:35  "2 PM"
+  Custos de Mana.md:35  "4 PM"
+  Custos de Mana.md:35  "10 PM"
+  Custos de Mana.md:36  "5 PM"
+  Custos de Mana.md:36  "11 PM"
+  Custos de Mana.md:37  "3 PM"
+  Custos de Mana.md:37  "6 PM"
+  Custos de Mana.md:37  "14 PM"
+  Custos de Mana.md:38  "7 PM"
+  Custos de Mana.md:38  "17 PM"
+  Custos de Mana.md:39  "4 PM"
+  Custos de Mana.md:39  "8 PM"
+  Custos de Mana.md:39  "20 PM"
+  Custos de Mana.md:40  "5 PM"
+  Custos de Mana.md:40  "10 PM"
+  Custos de Mana.md:40  "25 PM"
+  Custos de Mana.md:172  "200 PM"
+  Custos de Mana.md:173  "100 PM"
+  Custos de Mana.md:179  "3 PM"
+  Custos de Mana.md:190  "2 PM"
+  Custos de Mana.md:190  "3 PM"
+  Custos de Mana.md:190  "4 PM"
+  Custos de Mana.md:190  "5 PM"
+  Custos de Mana.md:191  "2 PM"
+  Custos de Mana.md:191  "3 PM"
+  Custos de Mana.md:191  "4 PM"
+  Custos de Mana.md:191  "5 PM"
+  Custos de Mana.md:192  "2 PM"
+  Custos de Mana.md:192  "3 PM"
+  Custos de Mana.md:192  "4 PM"
+  Custos de Mana.md:193  "3 PM"
+  Custos de Mana.md:193  "6 PM"
+  Custos de Mana.md:193  "8 PM"
+  Custos de Mana.md:193  "9 PM"
+  Custos de Mana.md:193  "12 PM"
+  Custos de Mana.md:194  "3 PM"
+  Custos de Mana.md:194  "5 PM"
+  Custos de Mana.md:197  "2 PM"
+  Custos de Mana.md:197  "3 PM"
+  Custos de Mana.md:197  "3 PM"
+  Custos de Mana.md:198  "2 PM"
+  Custos de Mana.md:198  "3 PM"
+  Custos de Mana.md:198  "3 PM"
+  Custos de Mana.md:202  "6 PM"
+  Custos de Mana.md:203  "18 PM"
+  Custos de Mana.md:204  "3 PM"
+  Custos de Mana.md:205  "2 PM"
+  Custos de Mana.md:211  "2 PM"
+  Custos de Mana.md:211  "3 PM"
+  Custos de Mana.md:211  "5 PM"
+  Custos de Mana.md:211  "6 PM"
+  Custos de Mana.md:211  "10 PM"
+  Custos de Mana.md:212  "3 PM"
+  Custos de Mana.md:212  "5 PM"
+  Custos de Mana.md:212  "10 PM"
+  Custos de Mana.md:212  "20 PM"
+  Custos de Mana.md:212  "30 PM"
+  Custos de Mana.md:213  "4 PM"
+  Custos de Mana.md:213  "7 PM"
+  Custos de Mana.md:213  "9 PM"
+  Custos de Mana.md:213  "12 PM"
+  Custos de Mana.md:213  "14 PM"
+  Custos de Mana.md:214  "3 PM"
+  Custos de Mana.md:214  "5 PM"
+  Custos de Mana.md:214  "12 PM"
+  Custos de Mana.md:214  "14 PM"
+  Custos de Mana.md:214  "18 PM"
+  Custos de Mana.md:215  "3 PM"
+  Custos de Mana.md:215  "5 PM"
+  Custos de Mana.md:215  "7 PM"
+  Custos de Mana.md:215  "9 PM"
+  Custos de Mana.md:215  "12 PM"
+  Custos de Mana.md:216  "7 PM"
+  Custos de Mana.md:216  "15 PM"
+  Custos de Mana.md:216  "22 PM"
+  Custos de Mana.md:216  "25 PM"
+  Custos de Mana.md:216  "30 PM"
+  Custos de Mana.md:217  "15 PM"
+  Custos de Mana.md:217  "25 PM"
+  Custos de Mana.md:217  "35 PM"
+  Custos de Mana.md:217  "45 PM"
+  Custos de Mana.md:217  "60 PM"
+  Custos de Mana.md:218  "15 PM"
+  Custos de Mana.md:218  "25 PM"
+  Custos de Mana.md:218  "35 PM"
+  Custos de Mana.md:218  "50 PM"
+  Custos de Mana.md:218  "75 PM"
+  Custos de Mana.md:219  "2 PM"
+  Custos de Mana.md:219  "3 PM"
+  Custos de Mana.md:219  "4 PM"
+  Custos de Mana.md:219  "5 PM"
+  Custos de Mana.md:219  "6 PM"
+  Custos de Mana.md:220  "3 PM"
+  Custos de Mana.md:220  "4 PM"
+  Custos de Mana.md:220  "5 PM"
+  Custos de Mana.md:220  "6 PM"
+  Custos de Mana.md:220  "8 PM"
+  Custos de Mana.md:226  "10 PM"
+  Custos de Mana.md:227  "20 PM"
+  Custos de Mana.md:228  "35 PM"
+  Custos de Mana.md:229  "45 PM"
+  Custos de Mana.md:230  "100 PM"
+  Custos de Mana.md:231  "200 PM"
+  Custos de Mana.md:265  "3 PM"
+  Custos de Mana.md:266  "2 PM"
+  Custos de Mana.md:266  "4 PM"
+  Custos de Mana.md:266  "8 PM"
+  Custos de Mana.md:267  "5 PM"
+  Custos de Mana.md:267  "8 PM"
+  Custos de Mana.md:267  "10 PM"
+  Custos de Mana.md:267  "12 PM"
+  Custos de Mana.md:267  "20 PM"
+  Custos de Mana.md:295  "8 PM"
+  Custos de Mana.md:296  "12 PM"
+  Custos de Mana.md:297  "16 PM"
+  Custos de Mana.md:298  "2 PM"
+  Custos de Mana.md:298  "22 PM"
+  Custos de Mana.md:299  "2 PM"
+  Custos de Mana.md:299  "28 PM"
+  Custos de Mana.md:300  "3 PM"
+  Custos de Mana.md:300  "36 PM"
+  Custos de Mana.md:301  "4 PM"
+  Custos de Mana.md:301  "44 PM"
+  Custos de Mana.md:302  "5 PM"
+  Custos de Mana.md:302  "54 PM"
+  Custos de Mana.md:303  "6 PM"
+  Custos de Mana.md:303  "64 PM"
+  Custos de Mana.md:304  "8 PM"
+  Custos de Mana.md:304  "80 PM"
+
+== metro no singular com valor maior que 1: 14 ==
+  Sagradas - Requisito 7.md:13  "1,5 metro"
+  Sombrias - Requisito 10.md:14  "1,5 metro"
+  Sombrias - Requisito 5.md:13  "1,5 metro"
+  Caçador.md:132  "1,5 metro"
+  Clérigo.md:54  "1,5 metro"
+  Criomante.md:19  "1,5 metro"
+  Eletromante.md:19  "1,5 metro"
+  Eletromante.md:46  "1,5 metro"
+  Eletromante.md:67  "1,5 metro"
+  Eletromante.md:85  "1,5 metro"
+  Eletromante.md:87  "1,5 metro"
+  Guerreiro (Marcial).md:51  "1,5 metro"
+  Piromante.md:32  "1,5 metro"
+  Suporte.md:63  "1,5 metro"

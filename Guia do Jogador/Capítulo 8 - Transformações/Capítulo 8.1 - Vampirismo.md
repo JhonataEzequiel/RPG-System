@@ -25,7 +25,7 @@ A partir deste estágio você poderá transformar outros em Vampiros, se assim d
 
 Após um mês sem passar por nenhum período de fome (estar sob efeito de Exaustão advinda da falta de sangue) você se tornará um Vampiro Maior. A partir deste estágio não poderá mais se alimentar do sangue de criaturas vivas com menos de 1 de Inteligência, com exceção de pessoas. Os malefícios são os mesmos do Estágio 2. 
 
-**Morcegos Espectrais Aprimorados** (Uma Ação): Essa Habilidade substitui a Habilidade "Morcegos Espectrais", e mantém os mesmos efeitos dela.
+**Morcegos Espectrais Aprimorados** (uma Ação): Essa Habilidade substitui a Habilidade "Morcegos Espectrais", e mantém os mesmos efeitos dela.
 
 **Sobrevida Vampírica** (Passiva): Você ganha 1d8 como Pontos de Vida Temporários sempre que se alimentar. Você só poderá ganhar novos Pontos de Vida Temporários com essa Habilidade após perder os que você já tem.
 
@@ -47,6 +47,6 @@ Ao receber os 5 Pontos de Atributos extras da Habilidade "Nobreza", e se aliment
 
 **Danação Vampírica** (Passiva): Você pode controlar quaisquer Vampiros que estejam em um Estágio inferior ao seu. Caso eles falhem num Teste de Resistência de Fé CD 20, eles obedecerão uma ordem sua. Você pode dar uma ordem para cada Vampiro por Rodada. Eles podem escolher te obedecer sem que você os force, se eles quiserem.
 
-**Forma Demoníaca** (Três Ações): Dura um Encontro. Você se transforma em um morcego humanoide com mãos e pernas. de tamanho grande Você adquire Deslocamento de Voo igual ao seu Deslocamento. Seus Pontos de Vida Máximos são aumentados em 6d6, e você se torna Imune a Exaustão (que não seja ocasionada por fome de sangue). Você se cura em 6d6 ao final de cada um de seus Turnos. No entanto, você morrerá caso encerre um de seus Turnos em contato com luz solar. Ao final do Encontro você sairá da Forma Demoníaca, e receberá dois Níveis de Exaustão.
+**Forma Demoníaca** (três Ações): Dura um Encontro. Você se transforma em um morcego humanoide com mãos e pernas. de tamanho grande Você adquire Deslocamento de Voo igual ao seu Deslocamento. Seus Pontos de Vida Máximos são aumentados em 6d6, e você se torna Imune a Exaustão (que não seja ocasionada por fome de sangue). Você se cura em 6d6 ao final de cada um de seus Turnos. No entanto, você morrerá caso encerre um de seus Turnos em contato com luz solar. Ao final do Encontro você sairá da Forma Demoníaca, e receberá dois Níveis de Exaustão.
 
-**Sem Restrição** (Três Ações): Você revive todas as criaturas mortas durante esse Encontro, as controlando até o final do mesmo. Elas são consideradas mortos-vivos. Você não poderá reviver uma mesma criatura duas vezes com esta Habilidade.
+**Sem Restrição** (três Ações): Você revive todas as criaturas mortas durante esse Encontro, as controlando até o final do mesmo. Elas são consideradas mortos-vivos. Você não poderá reviver uma mesma criatura duas vezes com esta Habilidade.

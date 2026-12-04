@@ -28,15 +28,15 @@ Um licantropo é capaz de se transformar em uma fera em uma noite de lua cheia a
 
 Como licantropo você receberá as seguintes Habilidades a partir do Nível de Exaustão 2:
 
-**Uivo ou Rugido** (Uma Ação): Você uiva ou ruge aos céus, diminuindo a CA de todos os inimigos no alcance de seu Deslocamento em 2 pontos. Seus aliados também são afetados caso seu Nível de Exaustão seja 4 ou superior. Dura até o início da próxima Rodada.
+**Uivo ou Rugido** (uma Ação): Você uiva ou ruge aos céus, diminuindo a CA de todos os inimigos no alcance de seu Deslocamento em 2 pontos. Seus aliados também são afetados caso seu Nível de Exaustão seja 4 ou superior. Dura até o início da próxima Rodada.
 
-**Salto Bestial** (Duas Ações): Você pula em direção ao alvo, que deve passar por uma Salvaguarda de Destreza CD 12 + Força para desviar. Em caso de falha, o alvo tem a Condição Agarrado, e recebe o dano de um Ataque Desarmado. Ele pode repetir o Teste no início de cada um dos Turnos dele.
+**Salto Bestial** (duas Ações): Você pula em direção ao alvo, que deve passar por uma Salvaguarda de Destreza CD 12 + Força para desviar. Em caso de falha, o alvo tem a Condição Agarrado, e recebe o dano de um Ataque Desarmado. Ele pode repetir o Teste no início de cada um dos Turnos dele.
 
-**Mordida** (Uma Ação): Você morde um alvo que esteja sob efeito de alguma Condição negativa dentro do alcance do seu Deslocamento. Causa o dano de um Ataque Desarmado, com um adicional do seu Modificador de Constituição. Esse Ataque sempre acerta.
+**Mordida** (uma Ação): Você morde um alvo que esteja sob efeito de alguma Condição negativa dentro do alcance do seu Deslocamento. Causa o dano de um Ataque Desarmado, com um adicional do seu Modificador de Constituição. Esse Ataque sempre acerta.
 
 **Corrida de Besta** (Passiva): Ao Correr ou Desengajar seu Deslocamento será triplicado ao invés de dobrado.
 
-**Sangue Puro** (Três Ações): Você só pode utilizar essa Habilidade com o Nível de Exaustão 5. Uma aura de medo e terror emana de você, cobrindo o ambiente ao seu redor. Ao usar, todos no Alcance de 48m tem a Condição Amedrontado até o final do Encontro caso falhem numa Salvaguarda de Sabedoria CD 15 + For + Car.
+**Sangue Puro** (três Ações): Você só pode utilizar essa Habilidade com o Nível de Exaustão 5. Uma aura de medo e terror emana de você, cobrindo o ambiente ao seu redor. Ao usar, todos no Alcance de 48m tem a Condição Amedrontado até o final do Encontro caso falhem numa Salvaguarda de Sabedoria CD 15 + For + Car.
 
 **Luz do Luar** (Ação Bônus): Você olha diretamente para a lua por alguns segundos, encerrando seu Turno. Essa Habilidade só funciona de noite. Seu Nível de Exaustão diminui em 1. Você não pode utilizar essa Habilidade quando estiver com o Nível de Exaustão 5.
 

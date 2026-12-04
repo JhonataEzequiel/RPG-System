@@ -17,7 +17,7 @@ Seu Deslocamento natural é de 15 metros, mas o Casco impõe uma penalidade a el
 
 #### Escola da Tartaruga
 
-- **Escola da Tartaruga** (Passiva): ao finalizar um Encontro sem ter removido o seu Casco durante ele, o Encontro é contado por esta Habilidade. A cada 4 Encontros contados, você ganha um Ponto de Habilidade ou um Ponto de Atributo, à sua escolha. Os Encontros não precisam ser consecutivos: um Encontro em que você removeu o Casco apenas não é contado. Você só pode gastar os pontos ganhos ao evoluir de Nível. O Ponto de Atributo respeita o Limite de Atributo, e aumentar seu Modificador de Constituição ou de Sabedoria concede Pontos Retroativos normalmente. O máximo de pontos adquiridos por esta Habilidade é 2. Após alcançar os dois pontos, você diminui a penalidade de Deslocamento do Casco em 1,5 metros.
+- **Escola da Tartaruga** (Passiva): ao finalizar um Encontro sem ter removido o seu Casco durante ele, o Encontro é contado por esta Habilidade. A cada 4 Encontros contados, você ganha um Ponto de Habilidade ou um Ponto de Atributo, à sua escolha. Os Encontros não precisam ser consecutivos: um Encontro em que você removeu o Casco apenas não é contado. Você só pode gastar os pontos ganhos ao evoluir de Nível. O Ponto de Atributo respeita o Limite de Atributo, e aumentar seu Modificador de Constituição ou de Sabedoria concede Pontos Retroativos normalmente. O máximo de pontos adquiridos por esta Habilidade é 2. Após alcançar os dois pontos, você diminui a penalidade de Deslocamento do Casco em 1,5 metro.
 
 #### Respiração Aquática
 

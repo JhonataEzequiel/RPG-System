@@ -14,5 +14,5 @@ Os Okuri são um povo de "Homens-Cão". Eles têm uma aparência diversa, assumi
 
 Você acessa o plano espiritual por alguns instantes. Sua pelagem fica branca e etérea, como se as pontas de seus pelos ficassem transparentes.
 
-- **Ativar Forma Espectral** (Ativa | Custo de Ações: duas Ações | Custo de Mana: igual ao seu Nível | Duração: um Encontro): você tem +2 em todos os Testes. Seu Deslocamento aumenta em 1,5 metros, e você ignora efeitos que diminuam seu Deslocamento, incluindo Terreno Difícil, com exceção da Condição Agarrado.
+- **Ativar Forma Espectral** (Ativa | Custo de Ações: duas Ações | Custo de Mana: igual ao seu Nível | Duração: um Encontro): você tem +2 em todos os Testes. Seu Deslocamento aumenta em 1,5 metro, e você ignora efeitos que diminuam seu Deslocamento, incluindo Terreno Difícil, com exceção da Condição Agarrado.
 - **Desativar Forma Espectral** (Ativa | Custo de Ações: Ação Bônus): você encerra a Forma Espectral.

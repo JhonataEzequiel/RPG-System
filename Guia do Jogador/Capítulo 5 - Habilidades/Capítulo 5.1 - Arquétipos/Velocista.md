@@ -38,7 +38,7 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 
 **Custo de PHs**: 1
 
-- **Coração Forte** (Passiva): ao receber uma penalidade no seu Deslocamento, ela é diminuída em 1,5 metros. Por exemplo, uma penalidade de -3 metros passa a ser de -1,5 metros. Isso se aplica a quaisquer penalidades. Ao chegar ao Nível 12, a redução nas penalidades passa a ser de 3 metros, em vez de 1,5. Ao atingir o Nível 18, a redução é de 4,5 metros.
+- **Coração Forte** (Passiva): ao receber uma penalidade no seu Deslocamento, ela é diminuída em 1,5 metro. Por exemplo, uma penalidade de -3 metros passa a ser de -1,5 metro. Isso se aplica a quaisquer penalidades. Ao chegar ao Nível 12, a redução nas penalidades passa a ser de 3 metros, em vez de 1,5. Ao atingir o Nível 18, a redução é de 4,5 metros.
 
 ### Sonido
 
@@ -84,7 +84,7 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 
 **Custo de PHs**: 2 | **Requisitos de Atributos**: 6 de Destreza
 
-- **Desvanecer-se** (Passiva): seu Deslocamento aumenta em 1,5 metros para cada ponto no seu Modificador de Destreza.
+- **Desvanecer-se** (Passiva): seu Deslocamento aumenta em 1,5 metro para cada ponto no seu Modificador de Destreza.
 
 ### Desfoque
 
@@ -118,7 +118,7 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Destreza
 
-- **Blitzkrieg** (Ativa | Custo de Ações: três Ações | Custo de Mana: 25 PMs | Alcance: Deslocamento | Alvo: uma criatura | Duração: 4 Rodadas): você escolhe um alvo dentro do alcance. Caso você esteja Furtivo ou com pelo menos 2 aliados adjacentes ao alvo, role um Teste de Investigação ou de Percepção para identificar algum ponto cego do alvo. A CD é a CA do alvo. O Teste faz parte das Três Ações desta Habilidade e não custa uma Ação Bônus. Se for bem-sucedido, você se move rapidamente em direção ao alvo, o Ataca e volta ao seu ponto de origem. Esse Ataque é considerado um Ataque Crítico. O alvo tem a Condição Caído até o fim da duração ou até se levantar. Ele também tem a Condição Debilitado em todos os sentidos e Desvantagem para acertar Ataques. Esta Habilidade não provoca Ataques de Oportunidade e ignora Terreno Difícil.
+- **Blitzkrieg** (Ativa | Custo de Ações: três Ações | Custo de Mana: 25 PMs | Alcance: Deslocamento | Alvo: uma criatura | Duração: 4 Rodadas): você escolhe um alvo dentro do alcance. Caso você esteja Furtivo ou com pelo menos 2 aliados adjacentes ao alvo, role um Teste de Investigação ou de Percepção para identificar algum ponto cego do alvo. A CD é a CA do alvo. O Teste faz parte das três Ações desta Habilidade e não custa uma Ação Bônus. Se for bem-sucedido, você se move rapidamente em direção ao alvo, o Ataca e volta ao seu ponto de origem. Esse Ataque é considerado um Ataque Crítico. O alvo tem a Condição Caído até o fim da duração ou até se levantar. Ele também tem a Condição Debilitado em todos os sentidos e Desvantagem para acertar Ataques. Esta Habilidade não provoca Ataques de Oportunidade e ignora Terreno Difícil.
     
     Caso você falhe em identificar o ponto cego do alvo, perde as três Ações, mas não gasta a Mana.
     

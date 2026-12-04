@@ -51,7 +51,7 @@ Cada efeito é um item da lista, com a sua própria linha de parênteses. Os cam
 |Campo|Aplica-se a|Preenchimento|
 |---|---|---|
 |Ativa ou Passiva|Todo efeito|Sempre o primeiro item. Efeitos ativos custam uma Ação, uma Ação Livre, uma Ação Bônus ou uma Reação, e os passivos não custam nada.|
-|Custo de Ações|Ativa|Uma Ação, Duas Ações, Três Ações, Ação Livre, Ação Bônus ou Reação.|
+|Custo de Ações|Ativa|uma Ação, duas Ações, três Ações, Ação Livre, Ação Bônus ou Reação.|
 |Custo de Mana|Ativa|A quantidade de PMs.|
 |Alcance|Todo efeito|Apenas a distância até a qual o efeito pode ser usado: Toque, uma distância em metros, Deslocamento ou Ilimitado.|
 |Alvo|Todo efeito|Apenas quem ou o que é afetado: você, uma criatura, múltiplas criaturas, um Objeto, uma Área (formato e tamanho) etc. Não indica distância.|

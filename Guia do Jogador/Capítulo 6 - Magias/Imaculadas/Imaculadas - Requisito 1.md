@@ -38,11 +38,11 @@ Descrição: você conjura uma pequena mão espectral do tamanho da mão de um H
 
 **Manipular** (Ação Livre): a mão pode agarrar, soltar ou transportar Objetos de até 5 quilos para qualquer local dentro do alcance. Ela também pode realizar tarefas simples, como abrir portas destrancadas, acionar alavancas, entregar itens a aliados ou segurar tochas.
 
-**Atacar** (Uma Ação): a mão realiza um Ataque Mágico contra um alvo dentro do alcance, causando Grau 1 de Dano de Impacto.
+**Atacar** (uma Ação): a mão realiza um Ataque Mágico contra um alvo dentro do alcance, causando Grau 1 de Dano de Impacto.
 
-**Lançar** (Uma Ação): a mão pega um Objeto que esteja carregando e o arremessa em um alvo, realizando um Ataque Mágico. Caso acerte, causa Dano de Impacto igual ao peso do Objeto em quilos, arredondado para cima.
+**Lançar** (uma Ação): a mão pega um Objeto que esteja carregando e o arremessa em um alvo, realizando um Ataque Mágico. Caso acerte, causa Dano de Impacto igual ao peso do Objeto em quilos, arredondado para cima.
 
-**Distrair** (Uma Ação): a mão realiza um gesto ou um toque perturbador em um inimigo, que tem Desvantagem no próximo Ataque dele até o início do seu próximo Turno.
+**Distrair** (uma Ação): a mão realiza um gesto ou um toque perturbador em um inimigo, que tem Desvantagem no próximo Ataque dele até o início do seu próximo Turno.
 
 ### Aposta
 

@@ -101,9 +101,9 @@ Por exemplo, uma Habilidade que exige 5 de Destreza e 5 de Força desconta 1 PH.
 |Eliminar a penalidade do segundo Ataque do Turno (-5 de BA)|3,5 PH|
 |Eliminar a penalidade do terceiro Ataque do Turno (-5 de BA adicionais)|2 PH|
 |+1 Reação por Rodada|1 PH|
-|+1,5 metros de Deslocamento Terrestre|0,3 PH|
-|+1,5 metros de alcance corpo a corpo|0,6 PH|
-|+1,5 metros de alcance de Ataques à Distância|0,1 PH|
+|+1,5 metro de Deslocamento Terrestre|0,3 PH|
+|+1,5 metro de alcance corpo a corpo|0,6 PH|
+|+1,5 metro de alcance de Ataques à Distância|0,1 PH|
 |+1 PV Máximo|0,15 PH|
 |+1 PM Máximo|0,15 PH|
 |+1 PV Máximo por Nível|1 PH|
@@ -174,14 +174,14 @@ Os preços de Graus são derivados do Custos de Mana (0,4 PH por PM).
 |1 de dano|0,1 PH|
 |1 de cura|0,2 PH|
 |1 PM restaurado|0,6 PH|
-|Empurrar ou puxar o alvo à força (1,5 metros)|0,1 PH|
-|Teletransporte (1,5 metros)|0,1 PH|
+|Empurrar ou puxar o alvo à força (1,5 metro)|0,1 PH|
+|Teletransporte (1,5 metro)|0,1 PH|
 |Remover uma Condição negativa|metade do preço da Condição por 1 Encontro|
 |1 de PV em um servo invocado|0,04 PH|
 |1 de CA em um servo invocado|0,1 PH|
 |1 de dano em um servo invocado|0,04 PH|
 |1 de BA em um servo invocado|0,1 PH|
-|1,5 metros de Deslocamento em um servo invocado|0,1 PH|
+|1,5 metro de Deslocamento em um servo invocado|0,1 PH|
 |1 Ação de um servo invocado por Rodada (até 3)|1,2 PH|
 
 ### 2.4 Efeitos Persistentes
@@ -241,23 +241,23 @@ O multiplicador de Área vale para o preço de todos os efeitos que afetam as cr
 
 |Raio equivalente|Multiplicador|
 |---|---|
-|1,5 metros|2x|
+|1,5 metro|2x|
 |3 metros|2,5x|
 |4,5 metros|3x|
 |6 metros|3,5x|
 |7,5 metros|4x|
 |9 metros|4,5x|
-|Cada 1,5 metros a mais|+0,5x|
+|Cada 1,5 metro a mais|+0,5x|
 
 - **Esfera e Cilindro**: o raio equivalente é o próprio raio.
-- **Cone e Cubo**: o raio equivalente é metade do comprimento (Cone) ou do lado (Cubo), arredondado para cima ao múltiplo de 1,5 metros mais próximo, com mínimo de 1,5 metros.
-- **Linha**: o raio equivalente é 1,5 metros para cada 9 metros de comprimento (arredondando para cima), mais 1,5 metros caso a largura seja de 3 metros ou mais.
+- **Cone e Cubo**: o raio equivalente é metade do comprimento (Cone) ou do lado (Cubo), arredondado para cima ao múltiplo de 1,5 metro mais próximo, com mínimo de 1,5 metro.
+- **Linha**: o raio equivalente é 1,5 metro para cada 9 metros de comprimento (arredondando para cima), mais 1,5 metro caso a largura seja de 3 metros ou mais.
 - **Múltiplos Alvos**: o preço total dos efeitos é multiplicado pela quantidade de alvos escolhidos.
 
 |Alcance|Preço|
 |---|---|
 |Toque e até 9 metros|Gratuito|
-|Cada 1,5 metros além de 9 metros|0,08 PH|
+|Cada 1,5 metro além de 9 metros|0,08 PH|
 
 Em efeitos de Múltiplos Alvos, o preço de Alcance é multiplicado pela quantidade de alvos. Em efeitos de Área, o Alcance é pago uma única vez, até o Ponto de Origem.
 
