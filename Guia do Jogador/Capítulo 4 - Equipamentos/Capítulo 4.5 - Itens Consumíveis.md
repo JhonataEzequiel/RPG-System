@@ -6,6 +6,8 @@ Caso queira construir seu personagem em volta desses itens, confira o Arquétipo
 
 Resinas são itens que podem ser aplicados em alguns equipamentos, concedendo uma característica adicional a eles. Todas as Resinas têm duração de 3 Rodadas e necessitam de uma Ação Bônus para serem aplicadas.
 
+As Resinas não deterioram seus equipamentos. Adicionar Dano Ígneo, por exemplo, não afetam a Arma em si, a queimando, apenas aplicam uma fina camada química por cima que produz a reação ao acertar um Ataque.
+
 | Nome                       | Itens Aplicáveis | Funcionalidade                                                                                                                                                                                | Preço |
 | -------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
 | Resina de Pinho Ardente    | Armas            | Adiciona Grau 6 de Dano Ígneo                                                                                                                                                                 | 5 PO  |
