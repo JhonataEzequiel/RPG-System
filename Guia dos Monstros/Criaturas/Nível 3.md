@@ -8,7 +8,7 @@ Um gigante barrigudo e desajeitado, que resolve tudo com uma clava e muito peso.
 
 **Nível**: 3 | **Tamanho**: Grande | **Tipo**: Humanoide | **Papel**: Equilibrado
 
-**CA**: 18 | **PVs**: 330 | **PMs**: - | **BA**: 14 | **CD**: 16 | **Deslocamento**: 9 metros | **Iniciativa**: -1
+**CA**: 19 | **PVs**: 255 | **PMs**: - | **BA**: 15 | **CD**: 16 | **Deslocamento**: 9 metros | **Iniciativa**: -1
 
 |Atributo|Constituição|Sabedoria|Força|Destreza|Arcano|Vínculo|Carisma|
 |---|---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Um gigante barrigudo e desajeitado, que resolve tudo com uma clava e muito peso.
 
 #### Habilidades
 
-- **Clavada** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 5 + 10 de Dano de Impacto e faz uma Salvaguarda de Força. Em caso de falha, ele tem a Condição Caído. Cada criatura só faz essa Salvaguarda uma vez por Encontro.
+- **Clavada** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 5 + 8 de Dano de Impacto e faz uma Salvaguarda de Força. Em caso de falha, ele tem a Condição Caído. Cada criatura só faz essa Salvaguarda uma vez por Encontro.
 
 #### Espólios
 

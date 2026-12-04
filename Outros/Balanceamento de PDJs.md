@@ -37,7 +37,7 @@ Onde Escalas são os bônus das Escalas da Armadura, e Outros inclui o bônus da
 
 **CA = 10 + 22 + 10 + 10 + 3 = 55**
 
-Esse é o valor máximo de uma build otimizada para defesa. Com as Escalas, uma Armadura Pesada chega a +20. Para 65% de chance de acerto dos monstros contra esse valor, o BA deles precisaria ser 47.
+Esse é o valor máximo de uma build otimizada para defesa. Com as Escalas, uma Armadura chega a +20. Para 65% de chance de acerto dos monstros contra esse valor, o BA deles precisaria ser 47.
 
 Roupas com efeitos especiais, como a Túnica de Mago, não concedem CA nem BP, e impedem o uso de Armaduras. A Escala da Roupa ainda vale: a Túnica de Mago (D em Arcano) concede +5 de CA com 10 em Arcano. Isso deixa o mago com CA 10 + 5 + 3 = 18, longe do valor típico. Outros tipos de personagens similares precisam de roupas parecidas, por isso tem várias vestimentas com Escalas diversas.
 

@@ -8,7 +8,7 @@ Um brutamontes de pele esverdeada que fecha os próprios ferimentos diante de qu
 
 **Nível**: 5 | **Tamanho**: Grande | **Tipo**: Monstruosidade | **Papel**: Equilibrado
 
-**CA**: 22 | **PVs**: 470 | **PMs**: - | **BA**: 17 | **Deslocamento**: 9 metros | **Iniciativa**: +0
+**CA**: 21 | **PVs**: 390 | **PMs**: - | **BA**: 17 | **Deslocamento**: 9 metros | **Iniciativa**: +0
 
 |Atributo|Constituição|Sabedoria|Força|Destreza|Arcano|Vínculo|Carisma|
 |---|---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Um brutamontes de pele esverdeada que fecha os próprios ferimentos diante de qu
 #### Habilidades
 
 - **Regeneração Trolloide** (Passiva | Requisitos de Uso: não ter sofrido Dano Ígneo nem Dano Ácido desde o fim do seu último Turno): ao final de cada um dos seus Turnos, você se cura em Grau 4 + 4. Isso conta como uma instância de cura.
-- **Garras Rasgantes** (Ativa | Custo de Ações: Uma Ação | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 4 + 9 de Dano Cortante.
+- **Garras Rasgantes** (Ativa | Custo de Ações: Uma Ação | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 6 + 12 de Dano Cortante.
 
 #### Espólios
 

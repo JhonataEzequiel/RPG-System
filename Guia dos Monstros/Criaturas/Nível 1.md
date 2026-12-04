@@ -8,7 +8,7 @@ Um caçador de matilha, esguio e faminto, que derruba a presa antes de devorá-l
 
 **Nível**: 1 | **Tamanho**: Médio | **Tipo**: Animal | **Papel**: Equilibrado
 
-**CA**: 14 | **PVs**: 220 | **PMs**: - | **BA**: 11 | **CD**: 14 | **Deslocamento**: 12 metros | **Iniciativa**: +2
+**CA**: 14 | **PVs**: 130 | **PMs**: - | **BA**: 11 | **CD**: 14 | **Deslocamento**: 12 metros | **Iniciativa**: +2
 
 |Atributo|Constituição|Sabedoria|Força|Destreza|Arcano|Vínculo|Carisma|
 |---|---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Um caçador de matilha, esguio e faminto, que derruba a presa antes de devorá-l
 
 #### Habilidades
 
-- **Mordida** (Ativa | Custo de Ações: Uma Ação | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 2 + 0 de Dano Perfurante e faz uma Salvaguarda de Força. Em caso de falha, ele tem a Condição Caído. Cada criatura só faz essa Salvaguarda uma vez por Encontro.
+- **Mordida** (Ativa | Custo de Ações: Uma Ação | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 2 + 1 de Dano Perfurante e faz uma Salvaguarda de Força. Em caso de falha, ele tem a Condição Caído. Cada criatura só faz essa Salvaguarda uma vez por Encontro.
 
 #### Espólios
 

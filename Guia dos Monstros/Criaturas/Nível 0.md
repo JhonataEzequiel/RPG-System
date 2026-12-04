@@ -10,7 +10,7 @@ Um humanoide pequenino de pele verde e dentes tortos, que ataca em bando e foge 
 
 **Nível**: 1/8 | **Tamanho**: Pequeno | **Tipo**: Humanoide | **Papel**: Canhão de Vidro
 
-**CA**: 14 | **PVs**: 15 | **PMs**: - | **BA**: 11 | **Deslocamento**: 9 metros | **Iniciativa**: +2
+**CA**: 12 | **PVs**: 5 | **PMs**: - | **BA**: 10 | **Deslocamento**: 9 metros | **Iniciativa**: +2
 
 |Atributo|Constituição|Sabedoria|Força|Destreza|Arcano|Vínculo|Carisma|
 |---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Um humanoide pequenino de pele verde e dentes tortos, que ataca em bando e foge 
 
 #### Habilidades
 
-- **Adagada** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 2 + 0 de Dano Cortante.
+- **Adagada** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 3 + 0 de Dano Cortante.
 
 #### Espólios
 
@@ -34,7 +34,7 @@ Ossos secos mantidos de pé por uma vontade que já não é deles. Frágil, mas 
 
 **Nível**: 1/4 | **Tamanho**: Médio | **Tipo**: Morto-Vivo | **Papel**: Canhão de Vidro
 
-**CA**: 14 | **PVs**: 30 | **PMs**: - | **BA**: 11 | **Deslocamento**: 9 metros | **Iniciativa**: +2
+**CA**: 13 | **PVs**: 20 | **PMs**: - | **BA**: 10 | **Deslocamento**: 9 metros | **Iniciativa**: +2
 
 |Atributo|Constituição|Sabedoria|Força|Destreza|Arcano|Vínculo|Carisma|
 |---|---|---|---|---|---|---|---|
@@ -44,11 +44,11 @@ Ossos secos mantidos de pé por uma vontade que já não é deles. Frágil, mas 
 
 **Sentidos**: Visão no Escuro 18 metros | **Idiomas**: -
 
-**Resistências**: 4 de Resistência a Dano Venenoso | **Fraquezas**: 4 de Fraqueza a Dano Luminoso, 4 de Fraqueza a Dano de Impacto
+**Resistências**: 3 de Resistência a Dano Venenoso | **Fraquezas**: 3 de Fraqueza a Dano Luminoso, 3 de Fraqueza a Dano de Impacto
 
 #### Habilidades
 
-- **Disparo Certeiro** (Ativa | Custo de Ações: Três Ações | Alcance: 18 metros | Alvo: uma criatura): você realiza um Ataque Físico à Distância. Se acertar, o alvo recebe Grau 2 + 1 de Dano Perfurante.
+- **Disparo Certeiro** (Ativa | Custo de Ações: Três Ações | Alcance: 18 metros | Alvo: uma criatura): você realiza um Ataque Físico à Distância. Se acertar, o alvo recebe Grau 3 + 0 de Dano Perfurante.
 
 #### Espólios
 
@@ -60,9 +60,9 @@ Ossos secos mantidos de pé por uma vontade que já não é deles. Frágil, mas 
 
 Um esqueleto armado com espada e escudo, que parte para cima em vez de atirar de longe.
 
-**Mudanças**: **CA**: 15
+**Mudanças**: **CA**: 14
 
-- **Golpe de Espada** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 2 + 1 de Dano Cortante. Substitui "Disparo Certeiro".
+- **Golpe de Espada** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 3 + 0 de Dano Cortante. Substitui "Disparo Certeiro".
 
 **Espólios**:
 
@@ -74,7 +74,7 @@ Um cadáver que se recusa a cair. Lento e desengonçado, mas difícil de derruba
 
 **Nível**: 1/2 | **Tamanho**: Médio | **Tipo**: Morto-Vivo | **Papel**: Equilibrado
 
-**CA**: 14 | **PVs**: 100 | **PMs**: - | **BA**: 11 | **Deslocamento**: 6 metros | **Iniciativa**: -1
+**CA**: 13 | **PVs**: 65 | **PMs**: - | **BA**: 10 | **Deslocamento**: 6 metros | **Iniciativa**: -1
 
 |Atributo|Constituição|Sabedoria|Força|Destreza|Arcano|Vínculo|Carisma|
 |---|---|---|---|---|---|---|---|
@@ -84,8 +84,8 @@ Um cadáver que se recusa a cair. Lento e desengonçado, mas difícil de derruba
 
 **Idiomas**: -
 
-**Resistências**: 4 de Resistência a Dano Perfurante, 4 de Resistência a Dano Venenoso | **Fraquezas**: 4 de Fraqueza a Dano Luminoso, 4 de Fraqueza a Dano Ígneo
+**Resistências**: 3 de Resistência a Dano Perfurante, 3 de Resistência a Dano Venenoso | **Fraquezas**: 3 de Fraqueza a Dano Luminoso, 3 de Fraqueza a Dano Ígneo
 
 #### Habilidades
 
-- **Pancada Lenta** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 2 + 1 de Dano de Impacto.
+- **Pancada Lenta** (Ativa | Custo de Ações: Três Ações | Alcance: 1,5 metros | Alvo: uma criatura): você realiza um Ataque Físico Corpo a Corpo. Se acertar, o alvo recebe Grau 3 + 0 de Dano de Impacto.

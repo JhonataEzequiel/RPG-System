@@ -1,0 +1,1 @@
+Você e seu grupo podem se unir e se ajudar diretamente nas mais diversas tarefas possíveis relacionadas a exploração. 
