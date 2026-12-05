@@ -6,9 +6,9 @@ Você e seu grupo podem se unir e se ajudar diretamente nas mais diversas tarefa
 
 ## Abrigos e vigília
 
-Além dos perigos naturais que podem surgir em qualquer local, o seu grupo pode ser alvo de uma emboscada, seja de monstros, de ladrões ou até de um pequeno animal tentando roubar algumas de suas provisões. Quando e como isso acontece fica a critério do Mestre, com algumas dicas disponíveis no Guia do Mestre.
+Além dos perigos naturais que podem surgir em qualquer local, o seu grupo pode ser alvo de uma emboscada, seja de monstros, de ladrões ou até de um pequeno animal tentando roubar algumas de suas provisões. Quando e como isso acontece, fica a critério do Mestre, com algumas dicas disponíveis no Guia do Mestre.
 
-Você e seu grupo podem melhorar suas chances de sobrevivência construindo Abrigos e colocando alguém como vigia, alternando os vigias ao longo do tempo. Um Abrigo pode impedir, parcial ou totalmente, os efeitos causados por Ambientes particularmente inóspitos, como detalhado no Capítulo 7.2 - Ambientes. Cada Abrigo exige algumas atividades e, talvez, Materiais para ser criado, e a eficácia dele depende de como é feito. Cada Ambiente tem um tipo de Abrigo, com regras próprias.
+Você e seu grupo podem melhorar suas chances de sobrevivência construindo Abrigos e colocando alguém como vigia, alternando os vigias ao longo do tempo. Em qualquer Ambiente, um Abrigo afeta os Descansos de maneira positiva e, em alguns Ambientes, também protege do Perigo de Descansar sem ele, como detalhado no Capítulo 7.2 - Ambientes. Construir um Abrigo exige apenas um Teste de Natureza, e a CD pode ser maior nos Ambientes mais inóspitos.
 
 ### Tempo de vigília
 
@@ -25,9 +25,9 @@ Com mais de um vigia, usa-se a maior Percepção Passiva entre eles. Cada vigia 
 - **+5**, caso a Percepção Passiva dele seja 10 ou superior (ou seja, Percepção 0 ou maior);
 - **-1**, caso a Percepção Passiva dele seja inferior a 10 (ou seja, Percepção negativa).
 
-Por exemplo, com três vigias de Percepção Passiva 14, 12 e 8, a Percepção Passiva do grupo é 14 + 5 - 1 = 18. A vantagem de manter um vigia que atrapalhe na Percepção Passiva que ele ainda poderá agir contra a emboscada caso ela ocorra. Uma vez iniciada uma emboscada que se transforme em um Encontro imediatamente, aqueles que não estiverem de vigia só poderão participar a partir da próxima Rodada.
+Por exemplo, com três vigias de Percepção Passiva 14, 12 e 8, a Percepção Passiva do grupo é 14 + 5 - 1 = 18. A vantagem de manter um vigia que atrapalhe a Percepção Passiva do grupo é que ele ainda poderá agir contra a emboscada caso ela ocorra. Uma vez iniciada uma emboscada que se transforme em um Encontro imediatamente, aqueles que não estiverem de vigia só poderão participar a partir da próxima Rodada.
 
-Ao detectar a criatura, o vigia descobre onde ela está e a criatura deixa de estar Furtiva, mesmo que ele não consiga vê-la, por estar no escuro, por exemplo. Ele também a identifica, desde que já tenha algum conhecimento prévio sobre ela, já que existem muitos monstros e animais que os PDJs não conhecem por padrão. O vigia então decide o que fazer. É comum que um Encontro se inicie, mas ele pode, com a permissão do Mestre, tentar espantar a criatura, como no caso de um lobo, ou fazer qualquer outra coisa, como negociar com goblins ou bandidos.
+Ao detectar a criatura, o vigia descobre onde ela está, e a criatura deixa de estar Furtiva, mesmo que ele não consiga vê-la, por estar no escuro, por exemplo. Ele também a identifica, desde que já tenha algum conhecimento prévio sobre ela, já que existem muitos monstros e animais que os PDJs não conhecem por padrão. O vigia então decide o que fazer. É comum que um Encontro se inicie, mas ele pode, com a permissão do Mestre, tentar espantar a criatura, como no caso de um lobo, ou fazer qualquer outra coisa, como negociar com goblins ou bandidos.
 
 ## Ajuda em Testes
 
