@@ -30,19 +30,19 @@ Vestimentas normais não são consideradas Armaduras, não concedem CA base (Esc
 
 ## Lista de Armaduras
 
-| Armadura                      | Preço      | CA  | Escalas                       | Requisitos                | Penalidades                                             | Efeitos Adicionais | Peso |
-| ----------------------------- | ---------- | --- | ----------------------------- | ------------------------- | ------------------------------------------------------- | ------------------ | ---- |
-| Armadura de Tecido Acolchoado | 8 PO       | +1  | D em Força                    | -                         | -                                                       | -                  | 3    |
-| Couro Curtido                 | 9 PO       | +2  | D em Destreza                 | 2 de Destreza             | -                                                       | -                  | 4    |
-| Armadura de Peles             | 14 PO      | +3  | D em Destreza                 | 2 de Destreza             | -                                                       | -                  | 4    |
-| Gambeson                      | 17 PO      | +2  | D em Força, D em Destreza     | 1 de Destreza, 1 de Força | -                                                       | -                  | 4    |
-| Couro Fervido                 | 28 PO      | +4  | D em Destreza                 | 3 de Destreza             | -                                                       | -                  | 5    |
-| Cota de Anéis                 | 44 PO      | +5  | D em Força, D em Destreza     | 1 de Destreza, 2 de Força | Desvantagem em Furtividade                              | -                  | 5    |
-| Cota de Malha                 | 54 PO      | +5  | C em Força, D em Destreza     | 1 de Destreza, 3 de Força | Desvantagem em Furtividade                              | -                  | 5    |
-| Armadura Lamelar              | 65 PO      | +5  | C em Força, C em Destreza     | 2 de Destreza, 2 de Força | Desvantagem em Furtividade                              | -                  | 6    |
+| Armadura                      | Preço      | CA  | Escalas                       | Requisitos                | Penalidades                                            | Efeitos Adicionais | Peso |
+| ----------------------------- | ---------- | --- | ----------------------------- | ------------------------- | ------------------------------------------------------ | ------------------ | ---- |
+| Armadura de Tecido Acolchoado | 8 PO       | +1  | D em Força                    | -                         | -                                                      | -                  | 3    |
+| Couro Curtido                 | 9 PO       | +2  | D em Destreza                 | 2 de Destreza             | -                                                      | -                  | 4    |
+| Armadura de Peles             | 14 PO      | +3  | D em Destreza                 | 2 de Destreza             | -                                                      | -                  | 4    |
+| Gambeson                      | 17 PO      | +2  | D em Força, D em Destreza     | 1 de Destreza, 1 de Força | -                                                      | -                  | 4    |
+| Couro Fervido                 | 28 PO      | +4  | D em Destreza                 | 3 de Destreza             | -                                                      | -                  | 5    |
+| Cota de Anéis                 | 44 PO      | +5  | D em Força, D em Destreza     | 1 de Destreza, 2 de Força | Desvantagem em Furtividade                             | -                  | 5    |
+| Cota de Malha                 | 54 PO      | +5  | C em Força, D em Destreza     | 1 de Destreza, 3 de Força | Desvantagem em Furtividade                             | -                  | 5    |
+| Armadura Lamelar              | 65 PO      | +5  | C em Força, C em Destreza     | 2 de Destreza, 2 de Força | Desvantagem em Furtividade                             | -                  | 6    |
 | Armadura de Tiras             | 67 PO      | +7  | D em Força, D em Constituição | 2 de Força                | Desvantagem em Furtividade, -1,5 metro de Deslocamento | -                  | 7    |
-| Armadura Parcial de Placas    | 71 PO      | +6  | C em Força, D em Destreza     | 2 de Destreza, 3 de Força | Desvantagem em Furtividade                              | -                  | 7    |
-| Brigantina                    | 72 PO      | +6  | C em Destreza, D em Força     | 3 de Destreza, 2 de Força | Desvantagem em Furtividade                              | -                  | 6    |
+| Armadura Parcial de Placas    | 71 PO      | +6  | C em Força, D em Destreza     | 2 de Destreza, 3 de Força | Desvantagem em Furtividade                             | -                  | 7    |
+| Brigantina                    | 72 PO      | +6  | C em Destreza, D em Força     | 3 de Destreza, 2 de Força | Desvantagem em Furtividade                             | -                  | 6    |
 | Catafractário                 | 74 PO      | +7  | C em Força, D em Constituição | 3 de Força                | Desvantagem em Furtividade, -1,5 metro de Deslocamento | -                  | 10   |
 | Peitoral de Aço               | 84 PO      | +7  | C em Força, C em Constituição | 3 de Força                | Desvantagem em Furtividade, -1,5 metro de Deslocamento | -                  | 8    |
 | Armadura Completa de Aço      | 10 PL 4 PO | +8  | C em Força, D em Constituição | 3 de Força                | Desvantagem em Furtividade, -1,5 metro de Deslocamento | -                  | 12   |

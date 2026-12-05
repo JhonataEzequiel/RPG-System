@@ -7,7 +7,7 @@ O Arquétipo do Guerreiro Marcial contém Habilidades relacionadas ao combate f�
 | Riposta             | 1            | 2 de Destreza                        | -                                          | -                 |
 | Dor Pontiaguda      | 1            | 2 de Destreza                        | -                                          | -                 |
 | Impulso Frontal     | 1            | 3 de Força                           | -                                          | -                 |
-| Ataque Carregado    | 1            | -                                    | -                                          | -                 |
+| Ataque Carregado    | 1            | 1 de Força ou de Destreza            | -                                          | -                 |
 | Dualidade Militar   | 1            | 4 de Força e 4 de Destreza           | -                                          | -                 |
 | Dança Combatente    | 1            | 2 de Força ou de Destreza            | -                                          | -                 |
 | Guarda Longa        | 1            | 3 de Força                           | -                                          | -                 |
@@ -70,7 +70,7 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 ### Ataque Carregado
 
-**Custo de PHs**: 1
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 1 de Força ou de Destreza
 
 - **Ataque Carregado** (Ativa | Custo de Ações: três Ações | Custo de Mana: 5 PMs | Alvo: uma criatura): você carrega seu próximo Ataque Corpo a Corpo, fazendo com que ele cause mais dano e deixe o alvo Atordoado caso ele falhe em uma Salvaguarda de Constituição. Você realiza o Ataque e, se acertar, rola o dano normal e adiciona Grau 5 + seu Nível a mais ao dano. O alvo faz a Salvaguarda apenas se o Ataque acertar.
 
@@ -96,7 +96,7 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Força
 
-- **Controle de Espaço** (Passiva | Requisitos de Uso: uma Arma com Traço Haste): caso um inimigo esteja dentro do seu alcance de Ataque, mas fora do alcance dele, ele tem -1 no BA de Ataques. Esse valor aumenta para -3 quando você chegar no Nível 14.
+- **Controle de Espaço** (Passiva | Requisitos de Uso: uma Arma com Traço Haste): caso um inimigo esteja dentro do seu alcance de Ataque, mas fora do alcance de Ataque dele, ele tem -1 no BA de Ataques. Esse valor aumenta para -3 quando você chegar no Nível 14.
 
 ### Pressa de Batalha
 

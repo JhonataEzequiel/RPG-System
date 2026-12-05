@@ -8,9 +8,9 @@ Este documento define como todo monstro é escrito e serve como ponto de partida
 4. Escalas e ficha de ataque: escolha o Grau (o recomendado de Armas por Nível é 5 + NV/4, com teto 10) e calcule o BD como o dano desejado menos a média do Grau (Capítulo 1.5). Monstros fracionários não têm Escalas e usam BD 0. Nos demais, distribua de 1 a 3 Escalas ocultas entre Atributos diferentes (até 4 Escalas nos NVs 21 a 30), usando a Tabela 5 para chegar ao BD desejado sem ultrapassar o máximo da Tabela 4. O BA e a CA usam os degraus de Escala do maior Atributo ligado a uma Escala; com o Atributo típico e os Treinos da Tabela 4, reproduzem os valores da Tabela 1.
 5. Defesas e extras: acrescente CA diferente da tabela, Salvaguardas fora da média, Resistências (até a faixa Média), Fraquezas, Imunidades, Condições e efeitos especiais. Cada um tem um preço (seção 5 do Balanceamento de PDJs e Monstros): defesas reduzem os PVs, e controle e efeitos reduzem o dano.
 6. Conferência: calcule o Índice de Poder (seção 6 do Balanceamento de PDJs e Monstros). Ele deve ficar entre 0,8 e 1,25 nos NVs 1/8 a 20, ou entre 0,9 e 1,1 nos NVs 21 a 30. Se não ficar, ajuste o monstro ou troque o NV e refaça a conta.
-7. Ficha: escreva a ficha no layout deste documento. O dano é escrito como Grau + BD, e as Escalas não aparecem. Arredonde os PVs para o múltiplo de 5 mais próximo.
+7. Ficha: escreva a ficha no layout deste documento. O dano é escrito como Grau + BD (só como Grau, quando o BD é 0), e as Escalas não aparecem. Arredonde os PVs para o múltiplo de 5 mais próximo.
 
-Os monstros de NV fracionário seguem os mesmos passos, com os PVs, os PMs e o dano do NV 1 reduzidos pela fração (as tabelas já trazem os valores). A CA, o BA e a CD ficam iguais aos do NV 1. Eles não têm Escalas e usam BD 0. Para diferenciar um monstro fraco, prefira reduzir os PVs ou o dano, e baixe a CA só um pouco (no máximo 3 pontos), para que os monstros de Nível baixo não fiquem todos parecidos. O BP das Salvaguardas deles é 2.
+Os monstros de NV fracionário seguem os mesmos passos, com os PVs, os PMs e o dano do NV 1 reduzidos pela fração (as tabelas já trazem os valores). A CA, o BA e a CD ficam iguais aos do NV 1. Eles não têm Escalas e usam BD 0, então o dano deles é escrito apenas pelo Grau. Para diferenciar um monstro fraco, prefira reduzir os PVs ou o dano, e baixe a CA só um pouco (no máximo 3 pontos), para que os monstros de Nível baixo não fiquem todos parecidos. O BP das Salvaguardas deles é 2.
 
 ## Layout
 
@@ -108,7 +108,7 @@ As Habilidades do monstro usam o mesmo layout das Habilidades dos PDJs (Layout d
 
 ### Dano e Cura
 
-- O dano é escrito pelo Grau, pelo BD e pelo tipo, como em "Grau 5 + 20 de Dano Cortante". Ao contrário das Magias de PDJs, o BD dos monstros é sempre escrito, para que o Mestre possa conferir o dano. Dano Contínuo, Regeneração e cura seguem o mesmo formato. O BD vem das Escalas ocultas do monstro (Balanceamento de PDJs e Monstros, seção 4) e já entra no número escrito.
+- O dano é escrito pelo Grau, pelo BD e pelo tipo, como em "Grau 5 + 20 de Dano Cortante". Ao contrário das Magias de PDJs, o BD dos monstros é escrito, para que o Mestre possa conferir o dano. Quando o BD é 0, como nos monstros fracionários, ele é omitido, e o dano é escrito apenas pelo Grau, como em "Grau 3 de Dano Cortante". Dano Contínuo, Regeneração e cura seguem o mesmo formato. O BD vem das Escalas ocultas do monstro (Balanceamento de PDJs e Monstros, seção 4) e já entra no número escrito.
 - O dano de uma instância nunca passa do Teto por instância da Tabela 3 do Balanceamento de PDJs e Monstros, para que ela não chegue perto da Morte Direta.
 - Dano que ignora Resistências ou que não permite Salvaguarda é medido sem a subtração de R ou sem o fator de Salvaguarda, respectivamente.
 
@@ -117,7 +117,7 @@ As Habilidades do monstro usam o mesmo layout das Habilidades dos PDJs (Layout d
 Monstros não conjuram Magias da lista do Capítulo 6. Cada Magia que um monstro usa é uma Habilidade própria, uma cópia da Magia com as Metamagias que ele usa já embutidas nos números finais. Assim o Mestre não precisa consultar a lista de Magias.
 
 - O custo de Mana é o custo final, com as Metamagias já somadas, e conta para os PMs da ficha.
-- O dano é escrito como Grau + BD. As Escalas ocultas também se aplicam às Habilidades de Mana, usando o Atributo de conjuração correspondente (Arcano, Vínculo ou Carisma). O monstro ignora os requisitos de Atributo da Magia.
+- O dano é escrito como Grau + BD, ou apenas como Grau caso o BD seja 0. As Escalas ocultas também se aplicam às Habilidades de Mana, usando o Atributo de conjuração correspondente (Arcano, Vínculo ou Carisma). O monstro ignora os requisitos de Atributo da Magia.
 - A Habilidade repete todas as regras da Magia, sem a referência à lista.
 
 Exemplo, uma Bola de Fogo de um monstro de NV 10 com Aumento de Grau e Aumento de Área já aplicados (5 + 1 + 3 = 9 PMs):
@@ -219,7 +219,7 @@ Um gigante de pele grossa, que arrasta uma maça maior que um homem.
 Antes de dar um monstro por terminado, confira:
 
 - O NV da ficha é o NV final da conferência, e não o de partida, e o Índice de Poder está entre 0,8 e 1,25 nos NVs 1/8 a 20, ou entre 0,9 e 1,1 nos NVs 21 a 30.
-- O BD escrito vem da soma das Escalas ocultas (Tabela 5), distribuídas entre Atributos diferentes; monstros fracionários usam BD 0 e não têm Escalas. O BA e a CA usam os degraus de Escala do maior Atributo ligado a uma Escala e batem com a Tabela 1, ou o desvio está contabilizado na conferência.
+- O BD escrito vem da soma das Escalas ocultas (Tabela 5), distribuídas entre Atributos diferentes; monstros fracionários usam BD 0 e não têm Escalas. Um BD igual a 0 não é escrito: o dano aparece só como Grau. O BA e a CA usam os degraus de Escala do maior Atributo ligado a uma Escala e batem com a Tabela 1, ou o desvio está contabilizado na conferência.
 - A CA, o BA, a CD e os PVs batem com a Tabela 1 (e com o Papel), ou o desvio está contabilizado no Fator de Defesa ou no Fator de Extras.
 - Cada Salvaguarda é o Modificador do Atributo + BP (Nível + 2, ou 2 nos NVs fracionários), e a média dos Modificadores bate com o Mod. médio da Tabela 1, ou o desvio está no Fator de Defesa.
 - Imunidades a tipos de dano são raras e só aparecem quando a natureza do monstro exige. Na dúvida, o monstro tem uma Resistência.

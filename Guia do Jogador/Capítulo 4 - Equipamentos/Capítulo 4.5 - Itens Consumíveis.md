@@ -44,14 +44,14 @@ Poções são itens portáteis que garantem um efeito ao seu corpo quando são c
 
 Ao usar uma Ação Bônus, você bebe a Poção de Restauração e rola os dados de cura normalmente, conforme descrito na Poção. No entanto, se você optar por beber a Poção utilizando três Ações, a cura será maximizada, considerando o valor máximo de todos os dados. A tabela a seguir detalha as Poções de Restauração:
 
-|Item|Funcionalidade|Preço|
-|---|---|---|
-|Poção de Cura Menor|Restaura Grau 3 + Con de PVs.|13 PO|
-|Poção de Cura Média|Restaura Grau 6 + Con de PVs.|17 PO|
-|Poção de Mana Menor|Restaura Grau 3 + Sab de PMs.|33 PO|
-|Poção de Mana Média|Restaura Grau 6 + Sab de PMs.|44 PO|
-|Poção de Cura Maior|Restaura Grau 10 + BP + Con de PVs.|55 PO|
-|Poção de Mana Maior|Restaura Grau 10 + Sab + BP de PMs.|13 PL 8 PO|
+| Item                | Funcionalidade                      | Preço      |
+| ------------------- | ----------------------------------- | ---------- |
+| Poção de Cura Menor | Restaura Grau 3 + Con de PVs.       | 13 PO      |
+| Poção de Cura Média | Restaura Grau 6 + Con de PVs.       | 17 PO      |
+| Poção de Mana Menor | Restaura Grau 3 + Sab de PMs.       | 33 PO      |
+| Poção de Mana Média | Restaura Grau 6 + Sab de PMs.       | 44 PO      |
+| Poção de Cura Maior | Restaura Grau 10 + BP + Con de PVs. | 55 PO      |
+| Poção de Mana Maior | Restaura Grau 10 + Sab + BP de PMs. | 13 PL 8 PO |
 
 ### Outras Poções
 
