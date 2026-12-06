@@ -18,7 +18,7 @@ Descrição: os Atributos de Arcano e de Vínculo do alvo são unidos em um úni
 
 Discernimento tem valor mínimo de 10. Quaisquer Testes, Salvaguardas, Modificadores e qualquer outra situação que originalmente utilizaria Arcano ou Vínculo passam a utilizar Discernimento e o Modificador dele, cuja sigla é Dis. Por exemplo, uma Magia que cure Grau 3 + Arc passa a curar Grau 3 + Dis.
 
-Discernimento não altera custos de Mana, requisitos de Magias ou qualquer outro aspecto que não seja Testes, Salvaguardas e Modificadores. Como este é um bônus temporário, ele não permite aprender novas Magias ou Habilidades, nem satisfaz requisitos para adquiri-las permanentemente. Ele satisfaz requisitos de uso durante a duração do efeito. Por exemplo, Discernimento 8 satisfaz simultaneamente um requisito de "8 de Arcano e 8 de Vínculo" para conjurar uma Magia já conhecida.
+Discernimento não altera custos de Mana, requisitos de Magias ou qualquer outro aspecto que não seja Testes, Salvaguardas e Modificadores. Como este é um bônus temporário, ele não permite aprender novas Magias ou Habilidades, nem satisfaz requisitos para adquiri-las permanentemente. Ele satisfaz os Requisitos de Atributos para o uso durante a duração do efeito. Por exemplo, Discernimento 8 satisfaz simultaneamente os Requisitos de Atributos de "8 de Arcano e 8 de Vínculo" para conjurar uma Magia já conhecida.
 
 Você também consegue ver quaisquer criaturas Invisíveis.
 

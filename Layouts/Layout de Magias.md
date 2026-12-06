@@ -19,8 +19,8 @@ Os campos são sempre escritos na ordem da tabela.
 
 |Campo|Preenchimento|
 |---|---|
-|Requisitos de Atributos|O nome de cada Atributo exigido e o valor mínimo, como em "3 de Arcano e 2 de Vínculo" ou "1 de Arcano, Vínculo ou Carisma". As siglas não são usadas aqui, pois denotam Modificadores. Omitido se não houver requisitos.|
-|Outros Requisitos|Todo requisito para conhecer a Magia que não seja de Atributos, como um Nível mínimo, ser Perito em uma Perícia ou ter uma Habilidade. Cada requisito é escrito no infinitivo, como em "ser Perito em Erudição". Havendo mais de um, são separados por ponto e vírgula. Só é cobrado no momento em que a Magia é aprendida. Omitido se não houver requisitos.|
+|Requisitos de Atributos|O nome de cada Atributo exigido e o valor mínimo, como em "3 de Arcano e 2 de Vínculo" ou "1 de Arcano, Vínculo ou Carisma". As siglas não são usadas aqui, pois denotam Modificadores. Omitido se não houver Requisitos de Atributos.|
+|Outros Requisitos|Todo requisito para conhecer a Magia que não seja de Atributos, como um Nível mínimo, ser Perito em uma Perícia ou ter uma Habilidade. Cada requisito é escrito no infinitivo, como em "ser Perito em Erudição". Havendo mais de um, são separados por ponto e vírgula. Só é cobrado no momento em que a Magia é aprendida. Omitido se não houver Outros Requisitos.|
 |Custo de Mana|O custo base da Magia em PMs, ou seja, o custo sem nenhuma Metamagia aplicada. Uma Magia de custo base 0 escreve "0 PM".|
 |Tempo de Conjuração|Ação Livre, Ação Bônus, uma Ação, duas Ações, três Ações, Reação ou uma quantidade de minutos.|
 |Alcance|Apenas a distância até a qual a Magia pode ser conjurada: Toque, Deslocamento ou uma distância em metros, sempre múltipla de 1,5. O Deslocamento pode ser somado a uma distância, como em "9 metros + Deslocamento". Quando o alcance for o Deslocamento, escreve-se apenas "Deslocamento". Omitido quando a Magia afeta apenas você. Sempre que o Alcance for Toque, você pode escolher ser o alvo, além de criaturas adjacentes.|
@@ -47,13 +47,13 @@ As Metamagias exclusivas dependem da Magia em si e são listadas logo após a de
 
 ## Organização dos Arquivos
 
-As Magias são separadas em arquivos por categoria e por valor de requisito, apenas para organização. Cada arquivo reúne as Magias de uma mesma categoria cujos requisitos têm o mesmo valor. Por isso, a categoria de uma Magia não é escrita nela, pois é dada pelo arquivo em que ela está.
+As Magias são separadas em arquivos por categoria e por valor de requisito, apenas para organização. Cada arquivo reúne as Magias de uma mesma categoria cujos Requisitos de Atributos têm o mesmo valor. Por isso, a categoria de uma Magia não é escrita nela, pois é dada pelo arquivo em que ela está.
 
-O nome de cada arquivo segue o formato "Categoria - Requisito N", em que a categoria está no plural (Elementais, Ilusórias, Imaculadas, Sagradas, Sanguíneas ou Sombrias) e N é o valor do requisito. Por exemplo, "Elementais - Requisito 1". Caso uma Magia tenha mais de um requisito, ela fica no arquivo que representar a média dos requisitos arredondada para cima (uma exceção à Regra de Arredondamento). Por exemplo, uma Magia que requer 3 de Arcano e 2 de Vínculo fica junto às demais Magias de requisito 3.
+O nome de cada arquivo segue o formato "Categoria - Requisito N", em que a categoria está no plural (Elementais, Ilusórias, Imaculadas, Sagradas, Sanguíneas ou Sombrias) e N é o valor do requisito. Por exemplo, "Elementais - Requisito 1". Caso uma Magia tenha mais de um Requisito de Atributo, ela fica no arquivo que representar a média dos Requisitos de Atributos arredondada para cima (uma exceção à Regra de Arredondamento). Por exemplo, uma Magia que requer 3 de Arcano e 2 de Vínculo fica junto às demais Magias de requisito 3.
 
 ## Tabela-Índice
 
-Cada arquivo deve começar com uma tabela para consulta rápida. Ela segue os mesmos formatos das propriedades: os Atributos escritos por extenso e o Custo Base de Mana em PMs. Campos sem requisitos recebem "-".
+Cada arquivo deve começar com uma tabela para consulta rápida. Ela segue os mesmos formatos das propriedades: os Atributos escritos por extenso e o Custo Base de Mana em PMs. Campos sem Requisitos de Atributos recebem "-".
 
 | Magia         | Custo Base de Mana | Requisitos de Atributos    |
 | ------------- | ------------------ | -------------------------- |

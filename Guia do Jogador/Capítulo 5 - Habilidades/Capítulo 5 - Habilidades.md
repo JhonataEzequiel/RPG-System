@@ -9,9 +9,8 @@ No geral, Habilidades podem ser passivas ou ativas. As passivas concedem efeitos
 O custo de uma Habilidade varia entre 1 e 3 Pontos de Habilidade. Quanto mais cara uma Habilidade, mais valiosa e útil ela é. As Habilidades têm requisitos, que podem variar entre nenhum e uma série de tipos diferentes. Você só pode adquirir uma Habilidade caso atenda aos requisitos, que só são cobrados no momento da aquisição. Os requisitos para usar os efeitos de uma Habilidade são outra coisa, explicados em "Requisitos de Uso". Dentre os tipos de requisitos de aquisição, temos:
 
 - **Requisitos de Atributos**: você precisa ter o valor de Atributo requerido pela Habilidade ou maior. Uma mesma Habilidade pode requerer múltiplos Atributos.
-- **Requisitos de Nível**: você precisa estar no Nível de personagem exigido ou maior.
 - **Requisitos de Habilidades**: você precisa ter adquirido previamente uma ou mais Habilidades.
-- **Outros**: algumas Habilidades possuem requisitos muito específicos que não se encaixam em nenhuma categoria.
+- **Outros Requisitos**: todo requisito de aquisição que não seja de Atributos nem de Habilidades, como um Nível mínimo, ser Perito em uma Perícia, ser Proficiente em um tipo de Arma, ter um item ou não ter adquirido determinada Habilidade.
 
 ## Requisitos de Uso
 

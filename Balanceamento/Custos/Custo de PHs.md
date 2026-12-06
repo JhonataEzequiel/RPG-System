@@ -72,7 +72,7 @@ Uma penalidade imposta a você desconta, do custo total, metade do preço do bô
 
 #### 1.1.1 Requisitos
 
-Quanto maior o requisito, menor o custo. Os requisitos de Atributos se somam.
+Quanto maior o requisito, menor o custo. Os Requisitos de Atributos se somam.
 
 |Requisito|Desconto fixo|
 |---|---|
@@ -275,10 +275,10 @@ Um Aprimoramento (veja o Layout de Habilidades) soma ao preço da Habilidade o p
 
 ## 4. Exemplos
 
-|Habilidade|Cálculo|Preço Final|
-|---|---|---|
-|+3 de BA em Ataques Mágicos, requer 2 de Arcano|3 x 0,8 = 2,4; -1/4 = 1,8; -0,2 = 1,6|2 PHs|
-|+3 de CA, requer 5 de Destreza|3 x 1 = 3; -0,5 = 2,5|3 PHs|
-|Eliminar a penalidade do segundo Ataque, requer 5 de Destreza ou Força|3,5; -0,5 = 3|3 PHs|
-|Eliminar a penalidade do terceiro Ataque, requer 10 de Destreza ou Força e a Habilidade anterior|2; -1 -0,6 = 0,4; piso de 25% = 0,5|1 PH|
-|Grau 5 de Dano Ígneo ao Atacar, Ação Bônus, uma vez por Encontro, 2 PMs|0,8; -1/8 -2/5 -1/10 = 0,8 x 0,375 = 0,3; piso de 25% = 0,2|1 PH|
+| Habilidade                                                                                       | Cálculo                                                     | Preço Final |
+| ------------------------------------------------------------------------------------------------ | ----------------------------------------------------------- | ----------- |
+| +3 de BA em Ataques Mágicos, requer 2 de Arcano                                                  | 3 x 0,8 = 2,4; -1/4 = 1,8; -0,2 = 1,6                       | 2 PHs       |
+| +3 de CA, requer 5 de Destreza                                                                   | 3 x 1 = 3; -0,5 = 2,5                                       | 3 PHs       |
+| Eliminar a penalidade do segundo Ataque, requer 5 de Destreza ou Força                           | 3,5; -0,5 = 3                                               | 3 PHs       |
+| Eliminar a penalidade do terceiro Ataque, requer 10 de Destreza ou Força e a Habilidade anterior | 2; -1 -0,6 = 0,4; piso de 25% = 0,5                         | 1 PH        |
+| Grau 5 de Dano Ígneo ao Atacar, Ação Bônus, uma vez por Encontro, 2 PMs                          | 0,8; -1/8 -2/5 -1/10 = 0,8 x 0,375 = 0,3; piso de 25% = 0,2 | 1 PH        |

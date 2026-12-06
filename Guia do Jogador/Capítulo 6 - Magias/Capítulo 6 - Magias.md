@@ -1,6 +1,6 @@
 A capacidade de manipular a realidade por meio da força mental é chamada de Magia. Alguém capaz de conjurar uma Magia deve atender a certos requisitos, sendo o principal deles a sua iniciação. No Capítulo 2 - Criação de Personagens é detalhada a forma de se iniciar.
 
-Uma vez iniciado, você poderá conjurar qualquer Magia que conheça do Capítulo 6.1 - Lista de Magias, mas apenas caso tenha PMs suficientes e atenda aos requisitos individuais de cada Magia. As Magias serão separadas de acordo com seus requisitos de Atributo, que podem ser em Arcano, Vínculo ou Carisma. Caso uma Magia tenha mais de um requisito, ela estará localizada na parte que representar a média dos requisitos arredondada para cima (uma exceção à Regra de Arredondamento). Por exemplo, se uma Magia requer 3 de Arcano e 2 de Vínculo, ela estará localizada juntamente às outras Magias de requisito 3. As Magias também serão separadas em seis categorias diferentes, explicadas mais à frente.
+Uma vez iniciado, você poderá conjurar qualquer Magia que conheça do Capítulo 6.1 - Lista de Magias, mas apenas caso tenha PMs suficientes e atenda aos requisitos individuais de cada Magia. As Magias serão separadas de acordo com seus Requisitos de Atributos, que podem ser em Arcano, Vínculo ou Carisma. Caso uma Magia tenha mais de um Requisito de Atributo, ela estará localizada na parte que representar a média dos Requisitos de Atributos arredondada para cima (uma exceção à Regra de Arredondamento). Por exemplo, se uma Magia requer 3 de Arcano e 2 de Vínculo, ela estará localizada juntamente às outras Magias de requisito 3. As Magias também serão separadas em seis categorias diferentes, explicadas mais à frente.
 
 Dentre todas as possibilidades que as Magias oferecem, vale destacar duas delas: as Magias de Dano e as Magias de Cura. As Magias de Dano são todas aquelas que causam dano de maneira direta ou indireta. As Magias de Cura são análogas, mas causam uma instância de cura. Uma Magia que cause Dano Contínuo também é considerada uma Magia de Dano. De maneira análoga, uma Magia que cause Regeneração é considerada uma Magia de Cura.
 
@@ -8,9 +8,9 @@ Sem PMs suficientes, você não poderá conjurar Magias. Magias não têm nenhum
 
 ## Categorias de Magias
 
-Existem seis categorias diferentes de Magias: Elementais, Ilusórias, Imaculadas, Sagradas, Sanguíneas e Sombrias. Cada categoria tem requisitos de Atributo diferentes.
+Existem seis categorias diferentes de Magias: Elementais, Ilusórias, Imaculadas, Sagradas, Sanguíneas e Sombrias. Cada categoria tem Requisitos de Atributos diferentes.
 
-|Categoria|Requisitos|
+|Categoria|Requisitos de Atributos|
 |---|---|
 |Elementais|Arcano|
 |Ilusórias|Arcano ou Carisma|

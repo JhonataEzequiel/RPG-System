@@ -109,7 +109,7 @@ Os 75 vêm de uma Arma com duas Escalas S e dois Atributos em 10 (+50) e de uma 
 
 **Dano = 91,5 + Habilidades + Outros**
 
-Haverá uma Habilidade que elimina as penalidades de Ataque. Ela custará 3 PHs, terá como requisito 5 de Destreza ou de Força e eliminará apenas a primeira penalidade. O jogador pode gastar +1 PH para eliminar a segunda, com requisito de ter 10 de Destreza ou Força.
+Haverá uma Habilidade que elimina as penalidades de Ataque. Ela custará 3 PHs, terá como Requisito de Atributo 5 de Destreza ou de Força e eliminará apenas a primeira penalidade. O jogador pode gastar +1 PH para eliminar a segunda, com Requisito de Atributo de 10 de Destreza ou Força.
 
 Supondo +25 de Habilidades e +5 de Outros em um personagem ofensivo:
 
@@ -659,7 +659,7 @@ O orçamento do dia é de 4 Encontros medianos, por exemplo 4 Medianos, ou 2 Med
 - Saltos de poder: o salto extra de PVs no NV 14 (cerca de 8%, diminuindo até o NV 20) é um palpite. Se os PDJs do NV 14 passarem fácil pelos monstros, aumente o salto, e, se sofrerem demais, diminua. Os NVs 1, 2, 6 e 10 também têm saltos menores, que a curva suave não mostra.
 - Itens: a curva do PDJ típico segue a coluna Tier do Item (Grau da Arma igual ao Tier). Se o Mestre der menos Pedras de Aprimoramento do que o previsto, os PDJs ficam mais fracos que a tabela, e os monstros, mais fortes do que o NV indica. Depois do NV 20, os itens não crescem mais (Grau 10 e CA +10 já são os tetos), e todo o ganho dos PDJs vem das Escalas, do BP e das Habilidades. Itens Especiais não entram na conta: se o grupo tiver muitos, aumente o dano e a Resistência dos monstros em uns 10% no NV 30.
 - Treino e Atributo típico: a divisão entre Treino e Degraus de Escala é uma escolha de apresentação. Se os monstros ficarem fracos ou fortes demais em BA e CA, mexa no Treino, e não nas Escalas.
-- Acertos por Rodada: a progressão de 1,2 a 1,95 é uma estimativa de quando as Habilidades anulam as Penalidades de Ataque (requisitos de 5 e 10 em Destreza ou Força). As chances da Tabela 2 supõem que o monstro sempre ataca nas 3 Ações. Vale conferir em mesa se monstros com Ataques e Habilidades misturados ficam no NV esperado.
+- Acertos por Rodada: a progressão de 1,2 a 1,95 é uma estimativa de quando as Habilidades anulam as Penalidades de Ataque (Requisitos de Atributos de 5 e 10 em Destreza ou Força). As chances da Tabela 2 supõem que o monstro sempre ataca nas 3 Ações. Vale conferir em mesa se monstros com Ataques e Habilidades misturados ficam no NV esperado.
 - Instâncias: um Teste com várias instâncias é tudo ou nada. Se isso deixar o combate imprevisível demais, limite a 3 instâncias por Teste abaixo do NV 17. Vale testar também se o dano em muitas instâncias pequenas cai demais contra PDJs com Resistência acima da típica.
 - Build focada: uma Escala S em um Atributo 20 dá +50 de BD (Arma) ou +50 de Resistência Física (Armadura). Um PDJ que ponha os 10 PAs novos depois do NV 20 no Atributo da Arma passa de 138 para cerca de 210 de dano por acerto, bem acima do típico. Se isso acontecer na mesa, os monstros vão cair mais rápido do que a tabela prevê.
 - Distribuição dos PAs: a premissa é um terço dos PAs novos em cada parte (Constituição, Arma e Armadura). Mais PAs em Constituição aumentam o N, e menos o diminuem.

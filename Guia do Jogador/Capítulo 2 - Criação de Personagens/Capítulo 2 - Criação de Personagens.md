@@ -99,7 +99,7 @@ Você se torna iniciado em Magia quando a soma dos seus valores de Sabedoria, Ar
 
 A iniciação não custa Pontos de Origem nem PHs. O requisito é verificado uma única vez, no momento em que você o cumpre, seja na criação do personagem, seja ao evoluir de Nível. Uma vez iniciado, você não pode desfazer essa escolha, ainda que a soma ou a Sabedoria diminuam depois. Efeitos temporários que modifiquem os seus Atributos não contam para o requisito.
 
-**Justificativa Narrativa (opcional)**: o Mestre pode exigir que você apresente uma justificativa narrativa para a iniciação do personagem, como anos de estudo, um dom inato ou um pacto com uma entidade. Ela deve ser aprovada pelo Mestre. Caso a regra esteja em uso e a justificativa não seja aprovada, o personagem não é iniciado, ainda que cumpra o requisito de Atributos.
+**Justificativa Narrativa (opcional)**: o Mestre pode exigir que você apresente uma justificativa narrativa para a iniciação do personagem, como anos de estudo, um dom inato ou um pacto com uma entidade. Ela deve ser aprovada pelo Mestre. Caso a regra esteja em uso e a justificativa não seja aprovada, o personagem não é iniciado, ainda que cumpra o Requisito de Atributo.
 
 ### Benefícios da iniciação
 
