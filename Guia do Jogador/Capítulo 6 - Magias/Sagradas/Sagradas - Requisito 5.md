@@ -1,8 +1,8 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
-|---|---|---|
-|Curar Condições|8 PMs|5 de Vínculo ou Carisma|
-|Abençoado|122 PMs|5 de Vínculo|
-|Amaldiçoado|6 PMs|5 de Vínculo|
+| Magia           | Custo Base de Mana | Requisitos de Atributos |
+| --------------- | ------------------ | ----------------------- |
+| Curar Condições | 8 PMs              | 5 de Vínculo ou Carisma |
+| Abençoado       | 122 PMs            | 5 de Vínculo            |
+| Amaldiçoado     | 6 PMs              | 5 de Vínculo            |
 
 ### Curar Condições
 

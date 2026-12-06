@@ -669,15 +669,15 @@ O orçamento do dia é de 4 Encontros medianos, por exemplo 4 Medianos, ou 2 Med
 
 ## 10. Resumo dos Valores no NV 20
 
-|Valor|NV 20|
-|---|---|
-|PVs Máximos de um PDJ / do grupo|193,5 / 774|
-|Dano líquido do monstro por Rodada ao grupo|77|
-|Dano bruto do monstro por Rodada, alvo único / área|127 / 277|
-|Dano por Ataque de um PDJ / por Rodada|111,5 / 217,5|
-|PVs do monstro mediano|3.480|
-|CA típica / máxima|50 / 55|
-|BA típico / máximo|42 / 47|
-|CA / BA do monstro|50 / 42|
-|CD típica / Mod. médio das Salvaguardas|36 / +1|
-|Fator cura:dano|1 \| 2|
+| Valor                                               | NV 20         |
+| --------------------------------------------------- | ------------- |
+| PVs Máximos de um PDJ / do grupo                    | 193,5 / 774   |
+| Dano líquido do monstro por Rodada ao grupo         | 77            |
+| Dano bruto do monstro por Rodada, alvo único / área | 127 / 277     |
+| Dano por Ataque de um PDJ / por Rodada              | 111,5 / 217,5 |
+| PVs do monstro mediano                              | 3.480         |
+| CA típica / máxima                                  | 50 / 55       |
+| BA típico / máximo                                  | 42 / 47       |
+| CA / BA do monstro                                  | 50 / 42       |
+| CD típica / Mod. médio das Salvaguardas             | 36 / +1       |
+| Fator cura:dano                                     | 1 \| 2        |
