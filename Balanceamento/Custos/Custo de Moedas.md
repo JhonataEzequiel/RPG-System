@@ -187,6 +187,16 @@ O preço final de cada melhoria é mostrado pelas tabelas a seguir, cobrindo Arm
 |+9|3|30 PO|15 PO|45 PO|225 PO|
 |+10|5|50 PO|25 PO|75 PO|300 PO|
 
+### 3.1.2 Armas com Tipos Simultâneos
+
+Uma Arma que causa múltiplos tipos de dano ao mesmo tempo tem um Grau para cada tipo (Capítulo 4.2 - Armas). O preço base é de 2 PO por ponto da média de cada Grau, como em +1 de BD, ou seja, 2 PO vezes a soma das médias. A taxa, no entanto, é a do Grau cuja média seja igual ou imediatamente superior à soma das médias, usando a taxa do Grau 10 caso a soma passe de 16,5. Assim, dividir o dano em vários Graus não contorna a taxa: dois Graus 5, de soma 13, custam o mesmo que um Grau 9, ou 130 PO.
+
+Não há o acréscimo de 5 PO da seção 3.3, pois não existe escolha de tipo. Além disso, o dano dividido entre os tipos pode ser reduzido por Resistências específicas, e por isso uma Arma assim é inferior a uma que permite escolher o tipo antes do Ataque.
+
+Exemplo: a Maça-Estrela causa Grau 2 de Impacto (média 3,5) e Grau 1 de Perfurante (média 2,5). A soma é 6, a taxa é a do Grau 5 (1x), e o preço do dano é 2 x 6 = 12 PO. Somando a Escala D em Força (5 PO), menos 2 PO de requisitos e 1,5 PO de Peso, o total é 13,5 PO, arredondado para 14 PO.
+
+**Aprimoramento**: cada Grau pode ser aprimorado até o 10. O aprimoramento do primeiro tipo segue as tabelas da seção 3.1.1. O do segundo tipo e dos seguintes custa o dobro em cada passo, tanto em Pedras quanto na taxa do ferreiro. O dobro se justifica porque cada Grau a mais soma dano ao Ataque, enquanto o preço de cada passo foi medido para um único Grau. Partindo do Grau 1 nos dois tipos, chegar ao Grau 10 em ambos custa 400 PO no primeiro e 800 PO no segundo.
+
 ### 3.2 Escalas de Armas e Armaduras
 
 Considera-se um Atributo em 10 para elas. Quaisquer bônus de Escala custarão metade do que deveriam custar, por conta da necessidade de gastar PAs e de esperar até estar em um Nível adequado para chegar aos patamares desejados. BAs e CAs de Escalas são gratuitos, custando apenas os PAs necessários para cada patamar.
@@ -237,7 +247,7 @@ Para remover as Infusões de um item com a Pedra Branca, o preço é de 100 PO.
 
 ### 3.3 Tipos de Dano Adicionais
 
-Uma Arma que permite escolher entre mais de um tipo de dano antes do Ataque custa 5 PO a mais por tipo adicional. Esse acréscimo não sofre descontos de Peso nem de requisitos, e é somado ao preço final do cálculo da Arma. Tipos de dano causados ao mesmo tempo são precificados como dano adicional, e não por esta regra.
+Uma Arma que permite escolher entre mais de um tipo de dano antes do Ataque custa 5 PO a mais por tipo adicional. Esse acréscimo não sofre descontos de Peso nem de requisitos, e é somado ao preço final do cálculo da Arma. Tipos de dano causados ao mesmo tempo são precificados pela seção 3.1.2, e não por esta regra.
 
 Justificativa: um efeito situacional permanente vale até 20 PO ("Outros efeitos menores", coluna de mais de uma hora). Como a Resistência a Dano Físico de Armaduras e Escudos cobre Cortante, Perfurante e de Impacto juntos, a escolha de tipo só importa contra Resistências, Fraquezas e Imunidades específicas e contra Habilidades que dependam do tipo, então o preço é um quarto desse teto. Traços são gratuitos, pois servem apenas como requisito de Habilidades.
 

@@ -54,6 +54,8 @@ A maioria das Plantas são seres passivos e pacíficos, representando a flora do
 
 Ao enfrentar e derrotar uma criatura, é bem possível que ela lhe conceda algum Espólio. Os Espólios são itens que a criatura possuía, sejam Materiais, como uma Pele de Lobo extraída de um Lobo comum, ou algum item que estava carregando (Tesouros), como uma bolsa de moedas que estava em posse de um Zumbi. É comum que aventureiros saiam em expedições atrás de criaturas particularmente raras ou poderosas visando extrair Materiais delas ou conquistar seus Tesouros.
 
+Algumas criaturas também podem servir de Ingredientes para Refeições. Animais, por exemplo, podem ter sua carne preparada. É possível que alguns monstros também sejam comestíveis, criando combinações de Refeições com efeitos diversos. Confira o Capítulo 7.4 - Ingredientes e Refeições para mais detalhes.
+
 ## Criaturas Lendárias
 
 Uma Criatura Lendária é uma anomalia entre seus pares. Seja por ter acumulado muitos recursos e ter conquistado um lugar de prestígio entre sua própria espécie, ou por ter sido criada com o intuito de ser mais poderosa do que o normal, uma Criatura Lendária é uma versão de uma criatura comum com capacidades adicionais. As expedições mais perigosas e recompensadoras normalmente realizadas por aventureiros dizem respeito a essas criaturas. Os Materiais extraídos delas possuem uma qualidade muito superior à dos Materiais ordinários, e elas costumam guardar Tesouros ainda mais tentadores e poderosos.
