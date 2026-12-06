@@ -90,7 +90,7 @@ Por exemplo, uma Habilidade que exige 5 de Destreza e 5 de Força desconta 1 PH.
 |+1 de BA em Ataques|0,8 PH|
 |+1 de CA|1 PH|
 |+1 de BD|0,1 PH|
-|+1 na Margem de Ameaça|0,5 PH|
+|+1 na Margem de Ameaça|0,8 PH|
 |+1 de CD de Salvaguardas causadas|0,6 PH|
 |+1 de BA em Salvaguardas de um Atributo|0,15 PH|
 |+1 de Resistência (por tipo de dano)|0,15 PH|
@@ -172,6 +172,7 @@ Os preços de Graus são derivados do Custos de Mana (0,4 PH por PM).
 |Efeito|Preço|
 |---|---|
 |1 de dano|0,1 PH|
+|1 instância adicional do dano de um Ataque, no mesmo Teste|2,3 PH|
 |1 de cura|0,2 PH|
 |1 PM restaurado|0,6 PH|
 |Empurrar ou puxar o alvo à força (1,5 metro)|0,1 PH|
@@ -183,6 +184,8 @@ Os preços de Graus são derivados do Custos de Mana (0,4 PH por PM).
 |1 de BA em um servo invocado|0,1 PH|
 |1,5 metro de Deslocamento em um servo invocado|0,1 PH|
 |1 Ação de um servo invocado por Rodada (até 3)|1,2 PH|
+
+Instâncias adicionais de um Ataque, como em "causa o dano de 3 Ataques", compartilham um único Teste. A primeira instância é paga pelo custo de Ações do Ataque, e cada uma das demais custa 2,3 PH antes dos descontos. O dano de um Ataque é cobrado com 23 de dano, o valor por acerto do PDJ típico de NV 6.
 
 ### 2.4 Efeitos Persistentes
 
@@ -275,10 +278,11 @@ Um Aprimoramento (veja o Layout de Habilidades) soma ao preço da Habilidade o p
 
 ## 4. Exemplos
 
-| Habilidade                                                                                       | Cálculo                                                     | Preço Final |
-| ------------------------------------------------------------------------------------------------ | ----------------------------------------------------------- | ----------- |
-| +3 de BA em Ataques Mágicos, requer 2 de Arcano                                                  | 3 x 0,8 = 2,4; -1/4 = 1,8; -0,2 = 1,6                       | 2 PHs       |
-| +3 de CA, requer 5 de Destreza                                                                   | 3 x 1 = 3; -0,5 = 2,5                                       | 3 PHs       |
-| Eliminar a penalidade do segundo Ataque, requer 5 de Destreza ou Força                           | 3,5; -0,5 = 3                                               | 3 PHs       |
-| Eliminar a penalidade do terceiro Ataque, requer 10 de Destreza ou Força e a Habilidade anterior | 2; -1 -0,6 = 0,4; piso de 25% = 0,5                         | 1 PH        |
-| Grau 5 de Dano Ígneo ao Atacar, Ação Bônus, uma vez por Encontro, 2 PMs                          | 0,8; -1/8 -2/5 -1/10 = 0,8 x 0,375 = 0,3; piso de 25% = 0,2 | 1 PH        |
+| Habilidade                                                                                                                       | Cálculo                                                             | Preço Final |
+| -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ----------- |
+| +3 de BA em Ataques Mágicos, requer 2 de Arcano                                                                                  | 3 x 0,8 = 2,4; -1/4 = 1,8; -0,2 = 1,6                               | 2 PHs       |
+| +3 de CA, requer 5 de Destreza                                                                                                   | 3 x 1 = 3; -0,5 = 2,5                                               | 3 PHs       |
+| Eliminar a penalidade do segundo Ataque, requer 5 de Destreza ou Força                                                           | 3,5; -0,5 = 3                                                       | 3 PHs       |
+| Eliminar a penalidade do terceiro Ataque, requer 10 de Destreza ou Força e a Habilidade anterior                                 | 2; -1 -0,6 = 0,4; piso de 25% = 0,5                                 | 1 PH        |
+| Grau 5 de Dano Ígneo ao Atacar, Ação Bônus, uma vez por Encontro, 2 PMs                                                          | 0,8; -1/8 -2/5 -1/10 = 0,8 x 0,375 = 0,3; piso de 25% = 0,2         | 1 PH        |
+| Causar o dano de 6 Ataques em um único Teste e dar Desvantagem no próximo Ataque do alvo, três Ações, 24 PMs, requer 10 de Força | 5 x 2,3 = 11,5; + 0,4 = 11,9; -1/2 -1/2 -1 = 0; piso de 25% = 2,975 | 3 PHs       |

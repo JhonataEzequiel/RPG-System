@@ -107,6 +107,6 @@ Seu cérebro funciona mais rapidamente que o das outras pessoas, e você process
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Força
 
-- **Poder Absurdo** (Ativa | Custo de Ações: três Ações | Custo de Mana: 10 PMs | Alcance: 18 metros | Alvo: múltiplas criaturas): você coleta toda a sua energia vital em um único golpe, acertando o chão e criando uma cratera. Todas as criaturas em uma área circular com origem em você e raio igual ao alcance desta Habilidade devem realizar uma Salvaguarda de Destreza. Em caso de falha, recebem o dano de dez Ataques Desarmados seus de uma só vez, como Dano de Impacto. Em caso de sucesso, recebem metade do dano total.
+- **Poder Absurdo** (Ativa | Custo de Ações: três Ações | Custo de Mana: 39 PMs | Alcance: 18 metros | Alvo: múltiplas criaturas): você coleta toda a sua energia vital em um único golpe, acertando o chão e criando uma cratera. Todas as criaturas em uma área circular com origem em você e raio igual ao alcance desta Habilidade devem realizar uma Salvaguarda de Destreza. Em caso de falha, recebem o dano de quatro Ataques Desarmados seus de uma só vez, como Dano de Impacto. Em caso de sucesso, recebem metade do dano total.
     
     Ao usar esta Habilidade, você passa a ter a Condição Exausto com Valor de Exaustão 4, mas diminui um Valor de Exaustão no início de cada um dos seus Turnos, até estar completamente curado. Você recupera quaisquer PVs perdidos pelo Valor de Exaustão 4 quando diminuir um Valor.

@@ -152,13 +152,13 @@ O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalh
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Força ou de Destreza
 
-- **Crítico Garantido** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 50 PMs | Duração: 1 Encontro): sua concentração aumenta drasticamente, focando apenas nos seus Ataques, não podendo mais conjurar Magias ou usar outras Habilidades Ativas enquanto esta Habilidade estiver ativa. Todos os seus Ataques agora são considerados Ataques Críticos.
+- **Crítico Garantido** (Ativa | Custo de Ações: Ação Bônus | Custo de Mana: 37 PMs | Duração: 2 Rodadas): sua concentração aumenta drasticamente, focando apenas nos seus Ataques, não podendo mais conjurar Magias ou usar outras Habilidades Ativas enquanto esta Habilidade estiver ativa. Todos os seus Ataques agora são considerados Ataques Críticos.
 
 ### Violência
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Força
 
-- **Violência** (Ativa | Custo de Ações: três Ações | Custo de Mana: 10 PMs | Alvo: uma criatura): você golpeia um alvo com toda a sua Força, afetando o psicológico dele além do corpo físico, causando 4 instâncias do dano que um Ataque seu normalmente causaria. O alvo tem Desvantagem no próximo Ataque dele.
+- **Violência** (Ativa | Custo de Ações: três Ações | Custo de Mana: 24 PMs | Alvo: uma criatura): você golpeia um alvo com toda a sua Força, afetando o psicológico dele além do corpo físico, causando 6 instâncias do dano que um Ataque seu normalmente causaria. O alvo tem Desvantagem no próximo Ataque dele.
 
 ### Potência Pura
 

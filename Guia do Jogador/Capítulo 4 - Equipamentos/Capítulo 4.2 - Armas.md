@@ -92,7 +92,7 @@ As regras gerais de Escalas estão no Capítulo 4 - Equipamentos. O bônus de BD
 |Tonfa|11 PO|Grau 2|Impacto|D em Força|1 de Força|Punho, Monge, Leve|-|-|1|
 |Bastão|14 PO|Grau 2|Impacto|D em Força e D em Destreza|1 de Força, 1 de Destreza|Monge, Ágil|-|-|2|
 |Adaga|15 PO|Grau 1|Cortante ou Perfurante|D em Destreza|-|Lâmina, Leve, Ágil|-|-|1|
-|Lâmina Gêmea|15 PO|Grau 1|Cortante|D em Destreza|3 de Destreza|Lâmina, Pesada|Causa um adicional de dano igual à metade do dano do Ataque. O dano adicional leva Ataques Críticos em consideração.|-|5|
+|Lâmina Gêmea|20 PO|Grau 1|Cortante|D em Destreza|3 de Destreza|Lâmina, Pesada|Causa um adicional de dano igual ao do Grau da Arma, rolado novamente e sem o BD. O dano adicional leva Ataques Críticos em consideração.|-|5|
 |Maça-Estrela|16 PO|Grau 3|Perfurante ou Impacto|D em Força|2 de Força|Contundente|-|-|3|
 |Karambit|16 PO|Grau 2|Cortante ou Perfurante|D em Destreza|1 de Destreza|Lâmina, Punho, Leve, Ágil|-|-|1|
 |Espada Curta|19 PO|Grau 2|Cortante ou Perfurante|D em Força e D em Destreza|1 de Força, 1 de Destreza|Lâmina, Leve|-|-|2|

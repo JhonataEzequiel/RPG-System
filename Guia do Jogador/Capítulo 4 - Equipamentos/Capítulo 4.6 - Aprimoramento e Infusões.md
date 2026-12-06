@@ -23,18 +23,18 @@ Ao aprimorar um item, ele receberá um novo nome que indicará seu status atual.
 
 O preço final de cada melhoria é mostrado pelas tabelas a seguir, cobrindo Armas, Armaduras e Escudos, nessa ordem. O tempo para realizar uma melhoria, independentemente do patamar, é de 8 horas.
 
-| Para chegar ao Grau (Armas) | Pedras | Custo das Pedras | Taxa do Ferreiro | Preço do Passo | Total Acumulado |
-| --------------------------- | ------ | ---------------- | ---------------- | -------------- | --------------- |
-| 1                           | 0      | 0                | 0                | 0              | 0               |
-| 2                           | 1      | 10 PO            | 10 PO            | 20 PO          | 20 PO           |
-| 3                           | 1      | 10 PO            | 10 PO            | 20 PO          | 40 PO           |
-| 4                           | 1      | 10 PO            | 10 PO            | 20 PO          | 60 PO           |
-| 5                           | 2      | 20 PO            | 20 PO            | 40 PO          | 100 PO          |
-| 6                           | 2      | 20 PO            | 20 PO            | 40 PO          | 140 PO          |
-| 7                           | 2      | 20 PO            | 20 PO            | 40 PO          | 180 PO          |
-| 8                           | 3      | 30 PO            | 30 PO            | 60 PO          | 240 PO          |
-| 9                           | 3      | 30 PO            | 30 PO            | 60 PO          | 300 PO          |
-| 10                          | 5      | 50 PO            | 50 PO            | 100 PO         | 400 PO          |
+|Para chegar ao Grau (Armas)|Pedras|Custo das Pedras|Taxa do Ferreiro|Preço do Passo|Total Acumulado|
+|---|---|---|---|---|---|
+|1|0|0|0|0|0|
+|2|1|10 PO|10 PO|20 PO|20 PO|
+|3|1|10 PO|10 PO|20 PO|40 PO|
+|4|1|10 PO|10 PO|20 PO|60 PO|
+|5|2|20 PO|20 PO|40 PO|100 PO|
+|6|2|20 PO|20 PO|40 PO|140 PO|
+|7|2|20 PO|20 PO|40 PO|180 PO|
+|8|3|30 PO|30 PO|60 PO|240 PO|
+|9|3|30 PO|30 PO|60 PO|300 PO|
+|10|5|50 PO|50 PO|100 PO|400 PO|
 
 |Para chegar à CA (Armaduras)|Pedras|Custo das Pedras|Taxa do Ferreiro|Preço do Passo|Total Acumulado|
 |---|---|---|---|---|---|
@@ -62,6 +62,10 @@ O preço final de cada melhoria é mostrado pelas tabelas a seguir, cobrindo Arm
 |+9|3|30 PO|15 PO|45 PO|225 PO|
 |+10|5|50 PO|25 PO|75 PO|300 PO|
 
+### Armas com Tipos Simultâneos
+
+Uma Arma que causa múltiplos tipos de dano ao mesmo tempo tem um Grau para cada tipo (veja o Capítulo 4.2 - Armas), e cada Grau é aprimorado separadamente, até o máximo de 10. O aprimoramento do primeiro tipo listado segue as tabelas acima. O do segundo tipo e dos seguintes custa o dobro, tanto em Pedras quanto na taxa do ferreiro, em cada passo. O nome da Arma lista os patamares na ordem dos tipos, como em Maça-Estrela +3/+2. Efeitos que aumentam o Grau da Arma, como a Pedra de Amolar, aumentam o Grau de um dos tipos, à sua escolha.
+
 ## Infusões
 
 Infusões são modificações em Armas e Armaduras que alteram a forma como estes itens escalam e, em alguns casos, o tipo de dano que eles causam. Para realizar uma infusão é necessário ter em mãos uma Pedra de Infusão, utilizada pelo ferreiro que irá infundi-la no item em questão. Alguns ferreiros têm Pedras de Infusão, e podem oferecer seus serviços sem precisar que você tenha uma, vendendo-as a você. Neste caso, o preço será a soma do preço da Pedra de Infusão e do preço para infundir. O tempo para realizar uma infusão é de 24 horas. Roupas não podem ser infundidas.
@@ -76,19 +80,19 @@ Itens listados no Capítulo 4.7 - Itens Especiais podem ignorar a regra de duas 
 
 ### Tabela de Pedras de Infusão
 
-| Pedra de Infusão    | Efeito da Infusão                                                                                                                                       |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Pedra Pesada        | Escala em Força.                                                                                                                                        |
-| Pedra Afiada        | Escala em Destreza.                                                                                                                                     |
-| Pedra Mágica        | Escala em Arcano. O dano da Escala pode ser Elemental, Venenoso ou Ácido.                                                                               |
-| Pedra Transcendente | Escala em Vínculo. O dano da Escala pode ser Luminoso ou Sombrio.                                                                                       |
-| Pedra Charmosa      | Escala em Carisma.                                                                                                                                      |
-| Pedra Vital         | Escala em Constituição. Só pode ser aplicada em Armaduras.                                                                                              |
-| Pedra Sábia         | Escala em Sabedoria, convertendo as Resistências a Dano Físico concedidas pela Escala em Resistências a Dano Mágico. Só pode ser aplicada em Armaduras. |
-| Pedra de Qualidade  | Escala em Força e Destreza ao mesmo tempo. Ocupa os dois espaços de Escala. Exclusiva.                                                                  |
-| Pedra Mundana       | Escala com seus dois menores Atributos. Ocupa os dois espaços de Escala. Exclusiva.                                                                     |
-| Pedra Bruta         | Remove todas as Escalas e infusões do item, e concede um bônus fixo no lugar. Exclusiva.                                                                |
-| Pedra Branca        | Remove todas as infusões em um item, restaurando-o ao seu estado original.                                                                              |
+|Pedra de Infusão|Efeito da Infusão|
+|---|---|
+|Pedra Pesada|Escala em Força.|
+|Pedra Afiada|Escala em Destreza.|
+|Pedra Mágica|Escala em Arcano. O dano da Escala pode ser Elemental, Venenoso ou Ácido.|
+|Pedra Transcendente|Escala em Vínculo. O dano da Escala pode ser Luminoso ou Sombrio.|
+|Pedra Charmosa|Escala em Carisma.|
+|Pedra Vital|Escala em Constituição. Só pode ser aplicada em Armaduras.|
+|Pedra Sábia|Escala em Sabedoria, convertendo as Resistências a Dano Físico concedidas pela Escala em Resistências a Dano Mágico. Só pode ser aplicada em Armaduras.|
+|Pedra de Qualidade|Escala em Força e Destreza ao mesmo tempo. Ocupa os dois espaços de Escala. Exclusiva.|
+|Pedra Mundana|Escala com seus dois menores Atributos. Ocupa os dois espaços de Escala. Exclusiva.|
+|Pedra Bruta|Remove todas as Escalas e infusões do item, e concede um bônus fixo no lugar. Exclusiva.|
+|Pedra Branca|Remove todas as infusões em um item, restaurando-o ao seu estado original.|
 
 ### Preços
 

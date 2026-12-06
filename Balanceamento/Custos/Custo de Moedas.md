@@ -50,6 +50,7 @@ Quanto maior o Peso, menor o custo. Cada unidade de Peso reduz o valor do item e
 |Efeito|Preço|Justificativa e Acréscimos|
 |---|---|---|
 |+1 de BD|2 PO|Parece ok|
+|Repetir o dano do Grau de uma Arma após cada Ataque|2x o preço do Grau (seção 3.1)|O efeito dobra os dados do Grau, então custa o preço final do Grau mais uma cópia dele. O dobro, e não o simples, compensa o fato de que cada aprimoramento do Grau passa a render duas vezes, enquanto o preço do aprimoramento continua o mesmo. O BD não é repetido.|
 |+1 de Resistência a um tipo de dano|3 PO|Efeito contrário ao dano. O custo é superior ao dano por ter um impacto maior, já que não precisa "acertar" um Teste para que a resistência seja aplicada.|
 |+1,5 m de alcance corpo a corpo|10 PO|O preço triplica a cada iteração, ou seja, +4,5 m custaria 90 PO.|
 |+1,5 m de alcance de Ataque à distância (até 9 m é gratuito para Armas à Distância, e depois de 48 m também é gratuito)|1 PO|O preço parece justo, no geral|
@@ -266,6 +267,6 @@ A fórmula é:
 
 ## 6. Outras Observações
 
-A Lâmina Gêmea possui um efeito particularmente forte de repetir metade do dano do Ataque após acertar. Só isso já aumentaria o custo dela em 1,5x.
+A Lâmina Gêmea possui o efeito de repetir o dano do Grau após cada Ataque que acerta, precificado na seção 2.1. O Grau 1 (5 PO), a Escala D em Destreza (5 PO) e o efeito (2x o preço do Grau, ou 10 PO) somam 20 PO.
 
-Para efeitos particularmente poderosos, desconsideram-se os descontos de Peso e de requisitos. A Lâmina Gêmea é um desses efeitos.
+Para efeitos particularmente poderosos, desconsideram-se os descontos de Peso e de requisitos. A Lâmina Gêmea é um desses efeitos, então o preço dela fica em 20 PO.

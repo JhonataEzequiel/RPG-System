@@ -1,6 +1,6 @@
 Durante sua jornada, você explora diversos locais e conhece diferentes personagens. Você pode coletar Materiais e Ingredientes para confeccionar itens, além de criar Refeições. Também pode realizar verdadeiras expedições em busca de Criaturas Lendárias e seus Tesouros secretos.
 
-Este capítulo traz regras para sobrevivência e exploração em locais fantásticos, além de maneiras diferentes de se relacionar com os PDMs. Traz também descrições a respeito dos diversos planos de existência, dos deuses do cenário padrão e das religiões associadas a eles.
+Este capítulo traz regras para sobrevivência e exploração em locais fantásticos, além de maneiras diferentes de se relacionar com os PDMs. Traz também descrições a respeito dos diversos Planos de existência, dos deuses do cenário padrão e das religiões associadas a eles.
 
 ## Trabalho em equipe
 
@@ -12,7 +12,7 @@ Há vários tipos de ambientes em um cenário fantástico, desde bosques encanta
 
 ## Criaturas
 
-Você encontra várias criaturas e monstros ao longo da jornada. O Capítulo 7.3 - Criaturas explica o comportamento básico de animais e monstros, bem como de que maneira você pode interagir com eles.
+Você encontra várias criaturas e monstros ao longo da jornada. O Capítulo 7.3 - Criaturas explica o que são as pessoas, os animais e os monstros, quais são os tipos de criaturas, o que elas deixam ao serem derrotadas e o que torna uma Criatura Lendária diferente das demais.
 
 ## Ingredientes e Refeições
 
@@ -28,6 +28,6 @@ Os Tesouros são outros itens que você encontra durante a jornada. Eles já vê
 
 O Capítulo 7.6 - Investigação de cena apresenta detalhes de como rastrear criaturas e observar um ambiente específico em busca de pistas sobre algo. Investigar uma cena de crime, por exemplo, tem regras próprias, o que torna a aventura mais detalhada e instigante.
 
-## Religião e planos
+## Religião e Planos
 
-O Capítulo 7.7 - Religião e planos apresenta todos os deuses e entidades cósmicas do cenário padrão do jogo e seus preceitos. Ele também traz regras para o caso de você desejar seguir um deles, bem como seus benefícios. Além disso, há explicações relacionadas aos diferentes planos de existência e à forma como essas entidades os influenciam.
+O Capítulo 7.7 - Religião e Planos apresenta todos os deuses e entidades cósmicas do cenário padrão do jogo e seus preceitos. Ele também traz regras para o caso de você desejar seguir um deles, bem como seus benefícios. Além disso, há explicações relacionadas aos diferentes Planos de existência e à forma como essas entidades os influenciam.

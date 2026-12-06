@@ -1,17 +1,17 @@
-| Magia            | Custo Base de Mana | Requisitos de Atributos          |
-| ---------------- | ------------------ | -------------------------------- |
-| Conjurar Luz     | 0 PM              | 1 de Arcano                      |
-| Detectar Magia   | 1 PM               | 1 de Arcano, Vínculo ou Carisma  |
-| Mão Espectral    | 5 PMs              | 1 de Arcano                      |
-| Aposta           | 0 PM              | 1 de Arcano, Vínculo ou Carisma  |
-| Marcação         | 0 PM              | 1 de Arcano                      |
-| Ajuda            | 6 PMs              | 1 de Vínculo ou Carisma          |
-| Alarme           | 2 PMs              | 1 de Arcano                      |
-| Armadura Arcana  | 3 PMs              | 1 de Arcano, Vínculo, ou Carisma |
-| Leitura Dinâmica | 2 PMs              | 1 de Arcano                      |
-| Emendar          | 1 PM               | 1 de Arcano                      |
-| Golpe Certo      | 6 PMs              | 1 de Arcano ou Carisma           |
-| Mísseis Mágicos  | 3 PMs              | 1 de Arcano                      |
+|Magia|Custo Base de Mana|Requisitos de Atributos|
+|---|---|---|
+|Conjurar Luz|0 PM|1 de Arcano|
+|Detectar Magia|1 PM|1 de Arcano, Vínculo ou Carisma|
+|Mão Espectral|5 PMs|1 de Arcano|
+|Aposta|0 PM|1 de Arcano, Vínculo ou Carisma|
+|Marcação|0 PM|1 de Arcano|
+|Ajuda|6 PMs|1 de Vínculo ou Carisma|
+|Alarme|2 PMs|1 de Arcano|
+|Armadura Arcana|3 PMs|1 de Arcano, Vínculo, ou Carisma|
+|Leitura Dinâmica|2 PMs|1 de Arcano|
+|Emendar|1 PM|1 de Arcano|
+|Golpe Certo|6 PMs|1 de Arcano ou Carisma|
+|Mísseis Mágicos|3 PMs|1 de Arcano|
 
 ### Conjurar Luz
 
@@ -78,7 +78,7 @@ Descrição: você põe um alarme no Objeto alvo. Caso uma criatura toque nele d
 
 **Requisitos de Atributos**: 1 de Arcano, Vínculo, ou Carisma | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Ação Bônus | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro | **Requisitos de Uso**: o alvo não estar usando Armadura
 
-Descrição: você conjura uma proteção mágica em volta do alvo, adicionando 10 + BP à CA. Essa Magia pode ser conjurada caso o alvo esteja vestindo apenas Roupas.
+Descrição: você conjura uma proteção mágica em volta do alvo, adicionando o BP do alvo à CA. Essa Magia pode ser conjurada caso o alvo esteja vestindo apenas Roupas.
 
 - **Escala Adicional** (Custo de Mana adicional: 3 PMs): você adiciona uma Escala D em qualquer Atributo que quiser entre Sabedoria, Arcano, Vínculo, e Carisma. Essa Escala extra também pode ser alvo da Metamagia Escala Aumentada.
 - **Escala Aumentada** (Custo de Mana adicional: 5 PMs): você sobe a Escala da Magia concedida por Escala Adicional ou a Escala da Roupa (se ela tiver) para uma de um grau maior.

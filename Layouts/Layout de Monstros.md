@@ -53,7 +53,7 @@ Os campos são sempre escritos na ordem do layout. Campos que o monstro não uti
 |---|---|
 |Nível|O NV do monstro: 1/8, 1/4, 1/2 ou um número de 1 a 30. É o NV final da conferência, e não o de partida.|
 |Tamanho|Minúsculo, Pequeno, Médio, Grande, Enorme ou Colossal (Capítulo 1.13).|
-|Tipo|O que o monstro é, como Animal, Autômato, Celestial, Dracônico, Fada, Humanoide, Ínfero, Monstruosidade, Morto-Vivo ou Planta. O Tipo serve como Requisito de Uso de Habilidades e Magias, e não altera nada por si só. Um monstro pode ter mais de um Tipo, separados por vírgula.|
+|Tipo|O que o monstro é, como Animal, Autômato, Celestial, Dracônico, Fada, Goblinóide, Humanoide, Ínfero, Monstruosidade, Morto-Vivo ou Planta. O Tipo apenas caracteriza o monstro e não altera nada por si só. Um monstro pode ter mais de um Tipo, separados por vírgula.|
 |Papel|Equilibrado, Canhão de Vidro, Muralha, Enxame, Controlador ou Conjurador. Documenta a intenção do monstro, não tem efeito mecânico.|
 
 ### Segunda Linha
@@ -117,7 +117,7 @@ As Habilidades do monstro usam o mesmo layout das Habilidades dos PDJs (Layout d
 Monstros não conjuram Magias da lista do Capítulo 6. Cada Magia que um monstro usa é uma Habilidade própria, uma cópia da Magia com as Metamagias que ele usa já embutidas nos números finais. Assim o Mestre não precisa consultar a lista de Magias.
 
 - O custo de Mana é o custo final, com as Metamagias já somadas, e conta para os PMs da ficha.
-- O dano é escrito como Grau + BD. As Escalas ocultas também se aplicam às Habilidades de Mana, usando o Atributo de conjuração correspondente (Arcano, Vínculo ou Carisma). O monstro ignora os Requisitos de Atributos da Magia.
+- O dano é escrito como Grau + BD. As Escalas ocultas também se aplicam às Habilidades de Mana, usando o Atributo de conjuração correspondente (Arcano, Vínculo ou Carisma). O monstro ignora os requisitos de Atributo da Magia.
 - A Habilidade repete todas as regras da Magia, sem a referência à lista.
 
 Exemplo, uma Bola de Fogo de um monstro de NV 10 com Aumento de Grau e Aumento de Área já aplicados (5 + 1 + 3 = 9 PMs):

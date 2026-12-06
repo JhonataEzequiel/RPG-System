@@ -599,7 +599,7 @@ D) Enxame. PVs 420. Ele usa 3 Ataques de uma Ação, cada um com 2 instâncias, 
 
 E) Controle. Um monstro NV 5 com Incapacitado por 2 Rodadas em 2 alvos, uma vez por Encontro, tem Fator de Extras 1,14. O orçamento de dano cai de 14,1 para 14,1 ÷ 1,14 = 12,4, e com 3 Ataques o dano por instância é 12,4 ÷ 1,20 + 7 = 17,3.
 
-F) Canhão de Vidro, NV 30. PVs 4.570 x 0,5 = 2.285. Com 4 instâncias em um Teste, o dano seria (119 - 67) x 2 + 67 = 171. O BD é 171 - 16,5 = 154,5, ou seja, 155, que passa dos 150 de três Escalas S, mas cabe nos 200 da quarta Escala: a ficha diz "Grau 10 + 155". O dano líquido é 2,6 x (171,5 - 67) = 271,7, e o Índice é 0,5 x (271,7 ÷ 135) = 1,01. É o limite recomendado, e um PDJ de 339 PVs morre com duas instâncias.
+F) Canhão de Vidro, NV 30. PVs 4.570 x 0,5 = 2.285. Com 4 instâncias em um Teste, o dano seria (119 - 67) x 2 + 67 = 171. O BD é 171 - 16,5 = 154,5, ou seja, 155, que passa dos 150 de três Escalas S, mas cabe nos 200 da quarta Escala: a ficha diz "Grau 10 + 155". O dano líquido é 2,6 x (171,5 - 67) = 271,7, e o Índice é 0,5 x (271,7 ÷ 135) = 1,01. É o limite recomendado, e um único golpe acertado (4 instâncias de cerca de 104 cada, depois da Resistência) derruba um PDJ de 339 PVs.
 
 ## 8. Montando Encontros
 
@@ -669,15 +669,15 @@ O orçamento do dia é de 4 Encontros medianos, por exemplo 4 Medianos, ou 2 Med
 
 ## 10. Resumo dos Valores no NV 20
 
-| Valor                                               | NV 20         |
-| --------------------------------------------------- | ------------- |
-| PVs Máximos de um PDJ / do grupo                    | 193,5 / 774   |
-| Dano líquido do monstro por Rodada ao grupo         | 77            |
-| Dano bruto do monstro por Rodada, alvo único / área | 127 / 277     |
-| Dano por Ataque de um PDJ / por Rodada              | 111,5 / 217,5 |
-| PVs do monstro mediano                              | 3.480         |
-| CA típica / máxima                                  | 50 / 55       |
-| BA típico / máximo                                  | 42 / 47       |
-| CA / BA do monstro                                  | 50 / 42       |
-| CD típica / Mod. médio das Salvaguardas             | 36 / +1       |
-| Fator cura:dano                                     | 1 \| 2        |
+|Valor|NV 20|
+|---|---|
+|PVs Máximos de um PDJ / do grupo|193,5 / 774|
+|Dano líquido do monstro por Rodada ao grupo|77|
+|Dano bruto do monstro por Rodada, alvo único / área|127 / 277|
+|Dano por Ataque de um PDJ / por Rodada|111,5 / 217,5|
+|PVs do monstro mediano|3.480|
+|CA típica / máxima|50 / 55|
+|BA típico / máximo|42 / 47|
+|CA / BA do monstro|50 / 42|
+|CD típica / Mod. médio das Salvaguardas|36 / +1|
+|Fator cura:dano|1 \| 2|

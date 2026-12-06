@@ -164,6 +164,7 @@ Desconto fixo, aplicado depois dos percentuais:
 |Efeito|Custo|
 |---|---|
 |1 de dano|0,25 PM|
+|1 instância adicional do dano de um Ataque, no mesmo Teste|6 PMs|
 |1 de cura|0,5 PM|
 |1 PM restaurado|1,5 PM|
 |Empurrar ou puxar o alvo (1,5 metro)|0,25 PM|
@@ -179,6 +180,8 @@ Desconto fixo, aplicado depois dos percentuais:
 |1 Ação de um servo invocado por Rodada (até 3)|3 PMs|
 
 Servos invocados sempre duram 1 Encontro e sempre agem logo após o mestre deles na Iniciativa.
+
+Instâncias adicionais de um Ataque, como em "causa o dano de 3 Ataques", compartilham um único Teste. A primeira instância é paga pelo custo de Ações do Ataque, e cada uma das demais custa 6 PMs. Os fatores de Área e de Múltiplos Alvos se aplicam normalmente.
 
 ### 2.2 Efeitos Temporários
 
@@ -196,7 +199,7 @@ Servos invocados sempre duram 1 Encontro e sempre agem logo após o mestre deles
 |+1 em um Atributo|0,5 PM|0,9 PM|1,3 PM|1,6 PM|2,5 PMs|
 |+1 de BA / retirar 1 de BA do alvo|1 PM|1,5 PM|2 PMs|3 PMs|3 PMs|
 |+1 de CA / retirar 1 de CA do alvo|1 PM|1,5 PM|2 PMs|3 PMs|3 PMs|
-|+1 na Margem de Ameaça|0,3 PM|0,45 PM|0,6 PM|0,75 PM|1,5 PM|
+|+1 na Margem de Ameaça|1 PM|1,5 PM|2 PMs|3 PMs|3 PMs|
 |1 PV Temporário|0,3 PM|0,35 PM|0,4 PM|0,45 PM|0,5 PM|
 |1 PM Temporário|0,75 PM|0,9 PM|1 PM|1,1 PM|1,25 PM|
 |1 de Regeneração de PV|0,5 PM|1,1 PM|1,8 PM|2,5 PMs|6 PMs|
@@ -251,7 +254,7 @@ Para efeitos de bônus e penalidades, Condições, PVs e PMs Temporários e efei
 - **Imunidade a um tipo de dano**: custa como 20 pontos de Resistência.
 - **Imunidade a uma Condição negativa**: custa metade do preço da Condição, na mesma duração.
 - **Debilitado em outro sentido**: custa metade do preço de Debilitado (visão).
-- **Valores de referência**: efeitos que somam o BP, o Nível ou um Modificador são cobrados com BP 8, Nível 6 e Modificador +4.
+- **Valores de referência**: efeitos que somam o BP, o Nível ou um Modificador são cobrados com BP 8, Nível 6 e Modificador +4. O dano de um Ataque é cobrado com 23 de dano, o valor por acerto do PDJ típico de NV 6 (Balanceamento de PDJs e Monstros, seção 2.11). Por isso, cada instância adicional custa 0,25 PM x 23, arredondado para 6 PMs.
 - **Efeitos sem preço na tabela**: efeitos que não têm linha nas seções anteriores e que não são dano, cura, bônus, penalidade nem Condição são enquadrados em um Patamar da seção 2.6.
 
 ### 2.6 Efeitos Utilitários
