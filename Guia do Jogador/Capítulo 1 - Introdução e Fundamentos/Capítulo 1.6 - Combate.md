@@ -131,7 +131,7 @@ Qualquer item pode ser Arremessado. Arremessar um item com o intuito de ferir um
 
 O BD de um Ataque com um item arremessado é definido pelo próprio item. Por padrão, o dano é de Grau 1, sem BD. Os Itens Arremessáveis possuem regras próprias de dano e de efeitos, descritas em cada item. Aqueles que afetam uma Área não são Ataques: em vez de superar a CA, as criaturas na Área fazem uma Salvaguarda de Destreza, e Arremessá-los custa uma Ação do mesmo jeito.
 
-O alcance de um arremesso é de 1,5 metro para cada ponto no seu Modificador de Força ou no de Destreza, com mínimo de 1,5 metro, acrescidos de 1,5 metro. Modificadores negativos não entram no cálculo, ou seja, a distância mínima de arremesso é de 1,5 metro. Não é possível Arremessar um item além desse alcance naturalmente.
+O alcance de um arremesso é de 1,5 metro para cada ponto no seu valor de Força ou no de Destreza, com mínimo de 1,5 metro, acrescidos de 1,5 metro. Valores negativos não entram no cálculo, ou seja, a distância mínima de arremesso é de 1,5 metro. Não é possível Arremessar um item além desse alcance naturalmente.
 
 Arremessar custa uma Ação, causando dano ou não.
 

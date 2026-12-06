@@ -20,28 +20,56 @@ Ao reduzir o Peso, os efeitos da sobrecarga deixam de valer na mesma medida. O D
 
 ## Escalas
 
-Armaduras e Armas — que têm suas regras explicadas no Capítulo 4.1 - Armaduras e no Capítulo 4.2 - Armas — possuem Escalas. Um mesmo item pode ter até duas Escalas. Cada Escala é referente a um Atributo, podendo ser qualquer um deles, a depender do item em si. Cada Escala lhe concede bônus que estão ativos enquanto estiver com o item que as tem equipado. Um mesmo item não pode ter duas Escalas em um mesmo Atributo.
+Armaduras e Armas — que têm suas regras explicadas no Capítulo 4.1 - Armaduras e no Capítulo 4.2 - Armas — possuem Escalas. Uma Escala é uma ligação entre um item e um dos seus Atributos: quanto mais alto for o seu valor nesse Atributo, mais bônus o item concede a você. Assim, uma Espada Longa com Escala em Força fica mais forte conforme você aumenta a sua Força.
 
-Uma Escala pode ser D, C, B, A ou S, em ordem crescente. Ou seja, uma Escala S é superior a uma Escala A, que é superior a uma B, e assim por diante. As Escalas concedem seus bônus em valores pares do Atributo ao qual estão interligadas, sem um valor Máximo de Atributo. Esses bônus são cumulativos entre si. Os valores que concedem bônus são: 2, 4, 6, 8 e 10. 
+### Como é uma Escala
 
-A Escala continua concedendo bônus caso o valor de Atributo atribuído a ela seja maior que 10. Isso é possível através de certas Habilidades, ou da regra de evoluir além do Nível 20, disponível no Capítulo 2.1 - Evoluindo de Nível. Os bônus continuam sendo concedidos a cada valor par de Atributo.
+Toda Escala tem duas informações:
 
-Exemplo: caso sua Arma possua uma Escala B em Força, e você tenha 6 de Força, você recebe o bônus de valor de Atributo 2 da Escala B, o de 4 e o de 6, mas não recebe os de 8 e 10.
+- **Atributo**: o Atributo ao qual ela está ligada. Pode ser qualquer um deles, a depender do item.
+- **Letra**: D, C, B, A ou S, em ordem crescente. Uma Escala S é superior a uma Escala A, que é superior a uma B, e assim por diante. Quanto maior a letra, maior o bônus que a Escala concede.
 
-Exemplo 2: caso sua Armadura tenha duas Escalas, uma A em Força e uma B em Destreza, e você tenha 4 de Força e 2 de Destreza, você recebe os bônus dos valores de Atributo 2 e 4 da sua Escala A e o bônus do valor de Atributo 2 da sua Escala B.
+Um mesmo item pode ter até duas Escalas, mas não pode ter duas Escalas em um mesmo Atributo. Os bônus de cada Escala só valem enquanto você estiver com o item equipado e atender aos requisitos dele.
 
-Os bônus concedidos pelas Escalas são diferentes para Armaduras e Armas e estão detalhados no Capítulo 4.1 - Armaduras e no Capítulo 4.2 - Armas, respectivamente.
+### Degraus de Escala
+
+Cada vez que o valor do Atributo de uma Escala chega a um valor par (por exemplo: 2, 4, 6, 8 e 10), você ganha um Degrau de Escala. Cada Degrau de Escala concede o bônus da letra da Escala, e os Degraus são cumulativos: o bônus de cada um soma ao dos anteriores. Valores ímpares não concedem nada novo. Com 5 de Atributo, por exemplo, você tem os mesmos Degraus que teria com 4.
+
+Para saber quantos Degraus de Escala você tem, divida o valor do Atributo por dois, arredondando para baixo. Portanto, desde que seu Atributo seja positivo, eles são iguais ao valor do seu Modificador:
+
+|Valor do Atributo|Degraus de Escala|
+|---|---|
+|Abaixo de 2|0|
+|2 a 3|1|
+|4 a 5|2|
+|6 a 7|3|
+|8 a 9|4|
+|10|5|
+
+O bônus total de uma Escala é a quantidade de Degraus de Escala multiplicada pelo bônus de cada Degrau. Esse bônus depende da letra da Escala e de o item ser uma Armadura ou uma Arma, e está detalhado no Capítulo 4.1 - Armaduras e no Capítulo 4.2 - Armas, respectivamente.
+
+**Exemplo**: sua Arma possui uma Escala B em Força, e você tem 6 de Força. Você ganha três Degraus de Escala, os dos valores 2, 4 e 6, mas ainda não ganha os dos valores 8 e 10. Cada Degrau de uma Escala B de Arma concede +3 no BD e +1 no BA, então você recebe +9 no BD e +3 no BA no total.
+
+**Exemplo 2**: sua Armadura possui duas Escalas, uma A em Força e uma B em Destreza, e você tem 4 de Força e 2 de Destreza. Pela Escala A, você ganha dois Degraus de Escala, cada um concedendo +4 de Resistência a Dano Físico e +1 de CA, ou seja, +8 de Resistência a Dano Físico e +2 de CA. Pela Escala B, você ganha um Degrau de Escala, que concede +3 de Resistência a Dano Físico e +1 de CA. No total, são +11 de Resistência a Dano Físico e +3 de CA.
+
+### Melhorando uma Escala
+
+Quando a letra de uma Escala sobe, por exemplo de C para B, todos os seus Degraus de Escala passam a conceder o bônus da nova letra, inclusive os que você já tinha. As regras para isso estão no Capítulo 4.6 - Aprimoramento e Infusões.
+
+### Escalas acima de 10
+
+As Escalas não têm um valor máximo de Atributo. Caso o seu valor no Atributo da Escala passe de 10, você continua ganhando um Degrau de Escala a cada valor par (12, 14, 16 e assim por diante). Isso é possível através de certas Habilidades, ao empunhar uma Arma em duas mãos, que dobra a sua Força (veja o Capítulo 4.2 - Armas), ou da regra de evoluir além do Nível 20, disponível no Capítulo 2.1 - Evoluindo de Nível.
 
 ## Moedas
 
 Moedas ditam a economia do jogo e servem como tesouro básico. Preços variam por local e raridade do item. Há quatro tipos de moedas, sendo a principal PO (Peças de Ouro). As demais são múltiplos ou frações de PO, conforme mostra a tabela a seguir. Cada linha da tabela mostra quanto vale uma moeda daquele tipo em moedas de cada coluna. Por exemplo, 1 PO vale 100 PC.
 
-| Moeda                 | PC   | PP   | PO    | PL     |
-| --------------------- | ---- | ---- | ----- | ------ |
-| Peças de Cobre (PC)   | 1    | 1/10 | 1/100 | 1/1000 |
-| Peças de Prata (PP)   | 10   | 1    | 1/10  | 1/100  |
-| Peças de Ouro (PO)    | 100  | 10   | 1     | 1/10   |
-| Peças de Platina (PL) | 1000 | 100  | 10    | 1      |
+|Moeda|PC|PP|PO|PL|
+|---|---|---|---|---|
+|Peças de Cobre (PC)|1|1/10|1/100|1/1000|
+|Peças de Prata (PP)|10|1|1/10|1/100|
+|Peças de Ouro (PO)|100|10|1|1/10|
+|Peças de Platina (PL)|1000|100|10|1|
 
 Como regra geral, 100 moedas de qualquer tipo pesam 1 unidade de Peso. Seu Mestre pode optar por não contabilizar as moedas para o cálculo da Capacidade de Carga, ou considerar um número alto, como 1000 moedas no total, como sendo o máximo que um aventureiro pode carregar ao mesmo tempo.
 

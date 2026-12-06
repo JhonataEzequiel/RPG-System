@@ -1,22 +1,22 @@
 O Arquétipo do Bardo engloba Habilidades relacionadas à música e ao charme.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Especialização Carismática|1|1 de Carisma|-|-|
-|Hino da Coragem|1|-|-|-|
-|Charme|1|1 de Carisma|-|-|
-|Versatilidade Musical|1|-|-|-|
-|Canção Heroica|1|3 de Carisma|-|-|
-|Consonância|1|3 de Carisma|-|-|
-|Dissonância|1|3 de Carisma|-|-|
-|Amado Coiote|2|5 de Carisma|-|-|
-|Pas de Deux|2|5 de Carisma|-|-|
-|Dinâmica Musical|2|4 de Carisma|-|-|
-|Diligente|3|5 de Carisma|-|-|
-|Indolente|3|5 de Carisma|-|-|
-|Charme Salvador|3|10 de Carisma|"Diligente" de Custo 3|-|
-|Mil Anos de Compaixão|3|10 de Carisma|-|-|
-|Espinho Raro|3|8 de Carisma|-|-|
+| Habilidade                 | Custo de PHs | Requisitos de Atributos | Requisitos de Habilidades | Outros Requisitos |
+| -------------------------- | ------------ | ----------------------- | ------------------------- | ----------------- |
+| Especialização Carismática | 1            | 1 de Carisma            | -                         | -                 |
+| Hino da Coragem            | 1            | -                       | -                         | -                 |
+| Charme                     | 1            | 1 de Carisma            | -                         | -                 |
+| Versatilidade Musical      | 1            | -                       | -                         | -                 |
+| Canção Heroica             | 1            | 3 de Carisma            | -                         | -                 |
+| Consonância                | 1            | 3 de Carisma            | -                         | -                 |
+| Dissonância                | 1            | 3 de Carisma            | -                         | -                 |
+| Amado Coiote               | 2            | 5 de Carisma            | -                         | -                 |
+| Pas de Deux                | 2            | 5 de Carisma            | -                         | -                 |
+| Dinâmica Musical           | 2            | 4 de Carisma            | -                         | -                 |
+| Diligente                  | 3            | 5 de Carisma            | -                         | -                 |
+| Indolente                  | 3            | 5 de Carisma            | -                         | -                 |
+| Charme Salvador            | 3            | 10 de Carisma           | "Diligente" de Custo 3    | -                 |
+| Mil Anos de Compaixão      | 3            | 10 de Carisma           | -                         | -                 |
+| Espinho Raro               | 3            | 8 de Carisma            | -                         | -                 |
 
 ### Especialização Carismática
 

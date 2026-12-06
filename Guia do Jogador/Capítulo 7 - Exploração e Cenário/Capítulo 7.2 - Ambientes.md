@@ -1,6 +1,6 @@
 Existem diversos tipos de Ambientes, com as mais diversas implicações. Cada um deles tem um grau de periculosidade diferente. Alguns são completamente pacíficos e não oferecem perigo algum, como o interior aconchegante de uma taverna à noite. Outros são inóspitos para a maioria das criaturas, e apenas aquelas que, por natureza, vivem nesses locais tão tenebrosos, como vulcões e desertos escaldantes, são aptas a sobreviver neles.
 
-Este capítulo contém apenas uma descrição dos Ambientes, das regras de Abrigo e dos Eventos Ambientais. Os Ingredientes e os Materiais mais comuns de cada Ambiente estão detalhados no Capítulo 7.4 - Ingredientes e refeições e no Capítulo 7.5 - Materiais e tesouros, e as criaturas que os habitam, no Capítulo 7.3 - Criaturas.
+Este capítulo contém apenas uma descrição dos Ambientes, das regras de Abrigo e dos Eventos Ambientais. Os Ingredientes e os Materiais mais comuns de cada Ambiente estão detalhados no Capítulo 7.4 - Ingredientes e refeições e no Capítulo 7.5 - Materiais e Tesouros, e as criaturas que os habitam, no Capítulo 7.3 - Criaturas.
 
 ## Abrigos
 

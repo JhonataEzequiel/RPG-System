@@ -1,6 +1,6 @@
-|Monstro|Nível|Tamanho|Tipo|Papel|
-|---|---|---|---|---|
-|Troll|5|Grande|Monstruosidade|Equilibrado|
+| Monstro | Nível | Tamanho | Tipo           | Papel       |
+| ------- | ----- | ------- | -------------- | ----------- |
+| Troll   | 5     | Grande  | Monstruosidade | Equilibrado |
 
 ### Troll
 

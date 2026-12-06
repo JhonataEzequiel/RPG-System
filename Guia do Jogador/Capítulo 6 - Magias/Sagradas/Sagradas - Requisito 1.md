@@ -1,16 +1,16 @@
 | Magia            | Custo Base de Mana | Requisitos de Atributos |
 | ---------------- | ------------------ | ----------------------- |
-| Força Divina     | 0 PM              | 1 de Vínculo            |
+| Força Divina     | 0 PM               | 1 de Vínculo            |
 | Emaranhar        | 4 PMs              | 1 de Carisma            |
 | Cura Menor       | 4 PMs              | 1 de Vínculo ou Carisma |
 | Bênção           | 5 PMs              | 1 de Vínculo            |
 | Carga de Formiga | 1 PM               | 1 de Carisma            |
-| Conjurar Animal  | 0 PM              | 1 de Carisma            |
+| Conjurar Animal  | 0 PM               | 1 de Carisma            |
 | Domo Protetor    | 10 PMs             | 1 de Vínculo ou Carisma |
 
 ### Força Divina
 
-**Requisitos de Atributos**: 1 de Vínculo | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Rodada
+**Requisitos de Atributos**: 1 de Vínculo | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Rodada | **Requisitos de Uso**: não pode ser usada fora de combate.
 
 Descrição: os Ataques Físicos realizados pelo alvo causam um adicional de Grau 2 de Dano Luminoso. Alternativamente, você pode escolher curar o alvo em Grau 2.
 

@@ -16,11 +16,9 @@ O BA de um Ataque com uma Arma é dado por:
 
 ## Equipar uma Arma em Duas Mãos
 
-Ao equipar uma Arma em duas mãos, você dobrará a sua Força. Isso se aplica tanto às Escalas — ou seja, você poderá atingir patamares mais altos das Escalas mais cedo — quanto aos requisitos — ou seja, você talvez possa utilizar uma Arma que exige mais Força do que você tem atualmente ao empunhá-la em duas mãos. Para esses efeitos, a Força dobrada é limitada a 10.
+Ao equipar uma Arma em duas mãos, você dobrará a sua Força. Isso se aplica tanto às Escalas — ou seja, você poderá atingir patamares mais altos das Escalas mais cedo — quanto aos requisitos — ou seja, você talvez possa utilizar uma Arma que exige mais Força do que você tem atualmente ao empunhá-la em duas mãos. Não há limite para o valor dobrado: ele pode ultrapassar 10, e as Escalas continuam concedendo os seus bônus a cada valor par (veja o Capítulo 4 - Equipamentos). A Força dobrada vale apenas enquanto a Arma estiver equipada em duas mãos.
 
-O valor que ultrapassar 10 após a dobra é chamado de Força Excedente e não conta para Escalas nem para requisitos. Em vez disso, ele é somado ao BD e ao BA de Ataques com a Arma, sem limites, mas os valores que o BD e o BA ganham são diferentes. É adicionado ao BD todo o valor da Força Excedente, mas apenas metade dele é adicionado ao BA. Por exemplo, com 8 de Força, você tem 16 ao empunhar uma Arma em duas mãos: 10 valem para Escalas e requisitos, e os 6 pontos excedentes somam +6 ao BD e +3 ao BA.
-
-Ter mais de 10 de Força é raro, pois só é possível através de certas Habilidades ou ao ir além do Nível 20 (veja o Capítulo 2.1 - Evoluindo de Nível). Nesses casos, o valor acima de 10 também conta como Força excedente. Por exemplo, com 12 de Força, você tem 24 ao empunhar uma Arma em duas mãos: 10 valem para Escalas e requisitos, e os 14 pontos excedentes somam +14 ao BD e +7 ao BA.
+Por exemplo, com 8 de Força, você tem 16 ao empunhar uma Arma em duas mãos. Uma Escala B em Força concede, nesse caso, +24 no BD e +8 no BA, em vez dos +12 no BD e +4 no BA que concederia com 8 de Força.
 
 ## Duas Armas ao Mesmo Tempo
 
@@ -49,75 +47,75 @@ Traços são classificações que dizem o que uma Arma é e como ela costuma ser
 
 Os Traços de Família dizem o que a Arma é:
 
-| Traço       | Descrição                                                                   |
-| ----------- | --------------------------------------------------------------------------- |
-| Lâmina      | Armas com gume feito para cortar, como espadas, adagas e machados.          |
-| Contundente | Armas contundentes, feitas para golpear com a cabeça de um cabo.            |
-| Haste       | Armas de cabo longo.                                                        |
-| Punho       | Armas presas ou empunhadas na mão fechada, que estendem o golpe dos punhos. |
-| Monge       | Armas comumente utilizadas por monges em seus treinamentos e em combate.    |
-| Flexível    | Armas que se movem como uma corda ou uma corrente, como o Chicote.          |
+|Traço|Descrição|
+|---|---|
+|Lâmina|Armas com gume feito para cortar, como espadas, adagas e machados.|
+|Contundente|Armas contundentes, feitas para golpear com a cabeça de um cabo.|
+|Haste|Armas de cabo longo.|
+|Punho|Armas presas ou empunhadas na mão fechada, que estendem o golpe dos punhos.|
+|Monge|Armas comumente utilizadas por monges em seus treinamentos e em combate.|
+|Flexível|Armas que se movem como uma corda ou uma corrente, como o Chicote.|
 
 Os Traços de Característica dizem como a Arma se comporta:
 
-| Traço    | Descrição                                                                                                                                      |
-| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Estocada | Armas cuja essência é estocar o inimigo, como lanças e rapieiras. Armas versáteis que também podem perfurar, como a Adaga, não têm este Traço. |
-| Leve     | Armas que se empunham com facilidade, sem exigir força para serem manejadas.                                                                   |
-| Pesada   | Armas grandes e difíceis de manejar, em que a massa da própria Arma faz parte do golpe.                                                        |
-| Ágil     | Armas pensadas para precisão e rapidez.                                                                                                        |
+|Traço|Descrição|
+|---|---|
+|Estocada|Armas cuja essência é estocar o inimigo, como lanças e rapieiras. Armas versáteis que também podem perfurar, como a Adaga, não têm este Traço.|
+|Leve|Armas que se empunham com facilidade, sem exigir força para serem manejadas.|
+|Pesada|Armas grandes e difíceis de manejar, em que a massa da própria Arma faz parte do golpe.|
+|Ágil|Armas pensadas para precisão e rapidez.|
 
 ## Escalas de Arma
 
 As regras gerais de Escalas estão no Capítulo 4 - Equipamentos. O bônus de BD das Escalas físicas segue o tipo de dano escolhido para o Ataque, como descrito em "Tipos de Dano da Arma".
 
-| Escala | Bônus por Valor Par do Atributo | Total no valor de Atributo 10 |
-| ------ | ------------------------------- | ----------------------------- |
-| S      | +5 no BD, +1 de BA              | +25 no BD, +5 de BA           |
-| A      | +4 no BD, +1 de BA              | +20 no BD, +5 de BA           |
-| B      | +3 no BD, +1 de BA              | +15 no BD, +5 de BA           |
-| C      | +2 no BD, +1 de BA              | +10 no BD, +5 de BA           |
-| D      | +1 no BD, +1 de BA              | +5 no BD, +5 de BA            |
+|Escala|Bônus por Valor Par do Atributo|Total no valor de Atributo 10|
+|---|---|---|
+|S|+5 no BD, +1 de BA|+25 no BD, +5 de BA|
+|A|+4 no BD, +1 de BA|+20 no BD, +5 de BA|
+|B|+3 no BD, +1 de BA|+15 no BD, +5 de BA|
+|C|+2 no BD, +1 de BA|+10 no BD, +5 de BA|
+|D|+1 no BD, +1 de BA|+5 no BD, +5 de BA|
 
 ## Lista de Armas
 
-| Arma               | Preço | Dano   | Tipo de Dano                     | Escalas                    | Requisitos                | Traços                          | Característica Única                                                                                                 | Aumento de Alcance | Peso |
-| ------------------ | ----- | ------ | -------------------------------- | -------------------------- | ------------------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------ | ---- |
-| Manopla de Ferro   | 8 PO  | Grau 1 | Impacto                          | D em Força                 | 2 de Força                | Punho, Leve                     | -                                                                                                                    | -                  | 1    |
-| Clava Pesada       | 8 PO  | Grau 4 | Impacto                          | D em Força                 | 4 de Força                | Contundente, Pesada             | -                                                                                                                    | -                  | 8    |
-| Soco Inglês        | 9 PO  | Grau 1 | Impacto                          | D em Força                 | 1 de Força                | Punho, Leve                     | -                                                                                                                    | -                  | 1    |
-| Katar              | 9 PO  | Grau 1 | Perfurante                       | D em Força                 | 1 de Força                | Punho, Leve, Monge              | -                                                                                                                    | -                  | 1    |
-| Rapieira           | 10 PO | Grau 2 | Perfurante                       | D em Destreza              | 2 de Destreza             | Lâmina, Leve, Ágil, Estocada    | -                                                                                                                    | -                  | 1    |
-| Clava              | 10 PO | Grau 2 | Impacto                          | D em Força                 | 1 de Força                | Contundente                     | -                                                                                                                    | -                  | 2    |
-| Cimitarra          | 11 PO | Grau 3 | Cortante                         | D em Destreza              | 2 de Destreza             | Lâmina, Ágil                    | -                                                                                                                    | -                  | 2    |
-| Maça               | 11 PO | Grau 3 | Impacto                          | D em Força                 | 2 de Força                | Contundente                     | -                                                                                                                    | -                  | 3    |
-| Tonfa              | 11 PO | Grau 2 | Impacto                          | D em Força                 | 1 de Força                | Punho, Monge, Leve              | -                                                                                                                    | -                  | 1    |
-| Bastão             | 14 PO | Grau 2 | Impacto                          | D em Força e D em Destreza | 1 de Força, 1 de Destreza | Monge, Ágil                     | -                                                                                                                    | -                  | 2    |
-| Adaga              | 15 PO | Grau 1 | Cortante ou Perfurante           | D em Destreza              | -                         | Lâmina, Leve, Ágil              | -                                                                                                                    | -                  | 1    |
-| Lâmina Gêmea       | 15 PO | Grau 1 | Cortante                         | D em Destreza              | 3 de Destreza             | Lâmina, Pesada                  | Causa um adicional de dano igual à metade do dano do Ataque. O dano adicional leva Ataques Críticos em consideração. | -                  | 5    |
-| Maça-Estrela       | 16 PO | Grau 3 | Perfurante ou Impacto            | D em Força                 | 2 de Força                | Contundente                     | -                                                                                                                    | -                  | 3    |
-| Karambit           | 16 PO | Grau 2 | Cortante ou Perfurante           | D em Destreza              | 1 de Destreza             | Lâmina, Punho, Leve, Ágil       | -                                                                                                                    | -                  | 1    |
-| Espada Curta       | 19 PO | Grau 2 | Cortante ou Perfurante           | D em Força e D em Destreza | 1 de Força, 1 de Destreza | Lâmina, Leve                    | -                                                                                                                    | -                  | 2    |
-| Clava Imensa       | 23 PO | Grau 5 | Impacto                          | C em Força                 | 5 de Força                | Contundente, Pesada             | -                                                                                                                    | -                  | 10   |
-| Machado de Batalha | 24 PO | Grau 3 | Cortante                         | C em Força                 | 3 de Força                | Lâmina                          | -                                                                                                                    | -                  | 4    |
-| Nunchaku           | 24 PO | Grau 2 | Impacto                          | C em Destreza              | 2 de Destreza             | Monge, Flexível, Ágil           | -                                                                                                                    | -                  | 2    |
-| Kanabo             | 27 PO | Grau 4 | Impacto ou Perfurante            | C em Força                 | 5 de Força                | Contundente, Pesada             | -                                                                                                                    | -                  | 9    |
-| Katana             | 30 PO | Grau 3 | Cortante                         | D em Força e C em Destreza | 2 de Força, 1 de Destreza | Lâmina, Ágil                    | -                                                                                                                    | -                  | 3    |
-| Martelo de Guerra  | 30 PO | Grau 5 | Impacto ou Perfurante            | C em Força                 | 5 de Força                | Contundente, Pesada             | -                                                                                                                    | -                  | 7    |
-| Espada Colossal    | 32 PO | Grau 5 | Cortante                         | C em Força                 | 6 de Força                | Lâmina, Pesada                  | -                                                                                                                    | +1,5 metro         | 10   |
-| Mangual            | 34 PO | Grau 3 | Impacto                          | C em Força                 | 3 de Força                | Contundente, Flexível           | -                                                                                                                    | +1,5 metro         | 4    |
-| Lança              | 35 PO | Grau 3 | Perfurante                       | C em Destreza              | 3 de Destreza             | Haste, Estocada                 | -                                                                                                                    | +1,5 metro         | 3    |
-| Espada Longa       | 36 PO | Grau 3 | Cortante ou Perfurante           | C em Força e D em Destreza | 1 de Força, 1 de Destreza | Lâmina                          | -                                                                                                                    | -                  | 3    |
-| Urumi              | 36 PO | Grau 3 | Cortante                         | C em Destreza              | 2 de Destreza             | Lâmina, Flexível, Ágil          | -                                                                                                                    | +1,5 metro         | 3    |
-| Chicote            | 37 PO | Grau 3 | Impacto                          | C em Destreza              | 1 de Destreza             | Flexível, Ágil                  | -                                                                                                                    | +1,5 metro         | 2    |
-| Foice Grande       | 37 PO | Grau 4 | Cortante                         | D em Força e C em Destreza | 3 de Força, 3 de Destreza | Lâmina, Haste, Pesada           | -                                                                                                                    | +1,5 metro         | 7    |
-| Shotel             | 38 PO | Grau 3 | Cortante ou Perfurante           | D em Força e C em Destreza | 1 de Força, 2 de Destreza | Lâmina, Ágil                    | Ignora 1 ponto da Resistência concedida pelo Escudo do alvo.                                                         | -                  | 2    |
-| Glaive             | 41 PO | Grau 4 | Cortante ou Perfurante           | C em Destreza              | 3 de Destreza             | Lâmina, Haste, Estocada         | -                                                                                                                    | +1,5 metro         | 4    |
-| Alabarda           | 45 PO | Grau 4 | Cortante, Perfurante, ou Impacto | C em Força                 | 4 de Força                | Lâmina, Haste, Estocada, Pesada | -                                                                                                                    | +1,5 metro         | 5    |
-| Claymore           | 47 PO | Grau 5 | Cortante ou Perfurante           | C em Força e C em Destreza | 5 de Força, 3 de Destreza | Lâmina, Pesada                  | -                                                                                                                    | -                  | 6    |
-| Pique              | 54 PO | Grau 3 | Perfurante                       | C em Destreza              | 3 de Destreza             | Haste, Estocada                 | -                                                                                                                    | +3 metros          | 5    |
-| Lança de Cavalaria | 56 PO | Grau 5 | Perfurante                       | C em Força                 | 4 de Força                | Haste, Estocada, Pesada         | -                                                                                                                    | +3 metros          | 6    |
-| Guandao            | 63 PO | Grau 4 | Cortante ou Perfurante           | C em Força e D em Destreza | 4 de Força, 1 de Destreza | Lâmina, Haste, Estocada         | -                                                                                                                    | +3 metros          | 6    |
+|Arma|Preço|Dano|Tipo de Dano|Escalas|Requisitos|Traços|Característica Única|Aumento de Alcance|Peso|
+|---|---|---|---|---|---|---|---|---|---|
+|Manopla de Ferro|8 PO|Grau 1|Impacto|D em Força|2 de Força|Punho, Leve|-|-|1|
+|Clava Pesada|8 PO|Grau 4|Impacto|D em Força|4 de Força|Contundente, Pesada|-|-|8|
+|Soco Inglês|9 PO|Grau 1|Impacto|D em Força|1 de Força|Punho, Leve|-|-|1|
+|Katar|9 PO|Grau 1|Perfurante|D em Força|1 de Força|Punho, Leve, Monge|-|-|1|
+|Rapieira|10 PO|Grau 2|Perfurante|D em Destreza|2 de Destreza|Lâmina, Leve, Ágil, Estocada|-|-|1|
+|Clava|10 PO|Grau 2|Impacto|D em Força|1 de Força|Contundente|-|-|2|
+|Cimitarra|11 PO|Grau 3|Cortante|D em Destreza|2 de Destreza|Lâmina, Ágil|-|-|2|
+|Maça|11 PO|Grau 3|Impacto|D em Força|2 de Força|Contundente|-|-|3|
+|Tonfa|11 PO|Grau 2|Impacto|D em Força|1 de Força|Punho, Monge, Leve|-|-|1|
+|Bastão|14 PO|Grau 2|Impacto|D em Força e D em Destreza|1 de Força, 1 de Destreza|Monge, Ágil|-|-|2|
+|Adaga|15 PO|Grau 1|Cortante ou Perfurante|D em Destreza|-|Lâmina, Leve, Ágil|-|-|1|
+|Lâmina Gêmea|15 PO|Grau 1|Cortante|D em Destreza|3 de Destreza|Lâmina, Pesada|Causa um adicional de dano igual à metade do dano do Ataque. O dano adicional leva Ataques Críticos em consideração.|-|5|
+|Maça-Estrela|16 PO|Grau 3|Perfurante ou Impacto|D em Força|2 de Força|Contundente|-|-|3|
+|Karambit|16 PO|Grau 2|Cortante ou Perfurante|D em Destreza|1 de Destreza|Lâmina, Punho, Leve, Ágil|-|-|1|
+|Espada Curta|19 PO|Grau 2|Cortante ou Perfurante|D em Força e D em Destreza|1 de Força, 1 de Destreza|Lâmina, Leve|-|-|2|
+|Clava Imensa|23 PO|Grau 5|Impacto|C em Força|5 de Força|Contundente, Pesada|-|-|10|
+|Machado de Batalha|24 PO|Grau 3|Cortante|C em Força|3 de Força|Lâmina|-|-|4|
+|Nunchaku|24 PO|Grau 2|Impacto|C em Destreza|2 de Destreza|Monge, Flexível, Ágil|-|-|2|
+|Kanabo|27 PO|Grau 4|Impacto ou Perfurante|C em Força|5 de Força|Contundente, Pesada|-|-|9|
+|Katana|30 PO|Grau 3|Cortante|D em Força e C em Destreza|2 de Força, 1 de Destreza|Lâmina, Ágil|-|-|3|
+|Martelo de Guerra|30 PO|Grau 5|Impacto ou Perfurante|C em Força|5 de Força|Contundente, Pesada|-|-|7|
+|Espada Colossal|32 PO|Grau 5|Cortante|C em Força|6 de Força|Lâmina, Pesada|-|+1,5 metro|10|
+|Mangual|34 PO|Grau 3|Impacto|C em Força|3 de Força|Contundente, Flexível|-|+1,5 metro|4|
+|Lança|35 PO|Grau 3|Perfurante|C em Destreza|3 de Destreza|Haste, Estocada|-|+1,5 metro|3|
+|Espada Longa|36 PO|Grau 3|Cortante ou Perfurante|C em Força e D em Destreza|1 de Força, 1 de Destreza|Lâmina|-|-|3|
+|Urumi|36 PO|Grau 3|Cortante|C em Destreza|2 de Destreza|Lâmina, Flexível, Ágil|-|+1,5 metro|3|
+|Chicote|37 PO|Grau 3|Impacto|C em Destreza|1 de Destreza|Flexível, Ágil|-|+1,5 metro|2|
+|Foice Grande|37 PO|Grau 4|Cortante|D em Força e C em Destreza|3 de Força, 3 de Destreza|Lâmina, Haste, Pesada|-|+1,5 metro|7|
+|Shotel|38 PO|Grau 3|Cortante ou Perfurante|D em Força e C em Destreza|1 de Força, 2 de Destreza|Lâmina, Ágil|Ignora 1 ponto da Resistência concedida pelo Escudo do alvo.|-|2|
+|Glaive|41 PO|Grau 4|Cortante ou Perfurante|C em Destreza|3 de Destreza|Lâmina, Haste, Estocada|-|+1,5 metro|4|
+|Alabarda|45 PO|Grau 4|Cortante, Perfurante, ou Impacto|C em Força|4 de Força|Lâmina, Haste, Estocada, Pesada|-|+1,5 metro|5|
+|Claymore|47 PO|Grau 5|Cortante ou Perfurante|C em Força e C em Destreza|5 de Força, 3 de Destreza|Lâmina, Pesada|-|-|6|
+|Pique|54 PO|Grau 3|Perfurante|C em Destreza|3 de Destreza|Haste, Estocada|-|+3 metros|5|
+|Lança de Cavalaria|56 PO|Grau 5|Perfurante|C em Força|4 de Força|Haste, Estocada, Pesada|-|+3 metros|6|
+|Guandao|63 PO|Grau 4|Cortante ou Perfurante|C em Força e D em Destreza|4 de Força, 1 de Destreza|Lâmina, Haste, Estocada|-|+3 metros|6|
 
 ## Armas à Distância
 
@@ -139,18 +137,18 @@ Podem disparar uma quantidade de vezes, definida em cada Arma, antes de precisar
 
 ### Lista de Armas à Distância
 
-| Arma                | Preço      | Dano   | Tipo de Dano | Escalas                    | Requisitos                | Característica Única                             | Alcance   | Peso |
-| ------------------- | ---------- | ------ | ------------ | -------------------------- | ------------------------- | ------------------------------------------------ | --------- | ---- |
-| Arco Curto          | 15 PO      | Grau 1 | Perfurante   | D em Destreza              | 1 de Destreza             | -                                                | 18 metros | 1    |
-| Pistola             | 19 PO      | Grau 5 | Perfurante   | -                          | 3 de Destreza             | Recarrega a cada 10 tiros, ocupa apenas uma mão. | 24 metros | 2    |
-| Besta Leve          | 20 PO      | Grau 4 | Perfurante   | -                          | -                         | Recarrega a cada tiro                            | 24 metros | 2    |
-| Arco Longo          | 24 PO      | Grau 2 | Perfurante   | D em Força e D em Destreza | 1 de Força, 1 de Destreza | -                                                | 24 metros | 2    |
-| Escopeta            | 26 PO      | Grau 6 | Perfurante   | -                          | 3 de Força, 3 de Destreza | Recarrega a cada 2 tiros                         | 18 metros | 4    |
-| Besta Pesada        | 27 PO      | Grau 4 | Perfurante   | -                          | -                         | Recarrega a cada tiro                            | 36 metros | 4    |
-| Arco Curto Composto | 34 PO      | Grau 2 | Perfurante   | C em Destreza              | 2 de Destreza             | -                                                | 24 metros | 2    |
-| Canhão de Mão       | 42 PO      | Grau 7 | Perfurante   | -                          | 6 de Força, 3 de Destreza | Recarrega a cada tiro, ocupa apenas uma mão.     | 12 metros | 10   |
-| Arco Longo Composto | 58 PO      | Grau 3 | Perfurante   | C em Força e C em Destreza | 2 de Força, 2 de Destreza | -                                                | 30 metros | 3    |
-| Rifle de Precisão   | 10 PL 1 PO | Grau 8 | Perfurante   | -                          | 6 de Força, 3 de Destreza | Recarrega a cada tiro                            | 48 metros | 9    |
+|Arma|Tipo|Preço|Dano|Tipo de Dano|Escalas|Requisitos|Característica Única|Alcance|Peso|
+|---|---|---|---|---|---|---|---|---|---|
+|Arco Curto|Arco|15 PO|Grau 1|Perfurante|D em Destreza|1 de Destreza|-|18 metros|1|
+|Pistola|Arma de Fogo|19 PO|Grau 5|Perfurante|-|3 de Destreza|Recarrega a cada 10 tiros, ocupa apenas uma mão.|24 metros|2|
+|Besta Leve|Besta|20 PO|Grau 4|Perfurante|-|-|Recarrega a cada tiro|24 metros|2|
+|Arco Longo|Arco|24 PO|Grau 2|Perfurante|D em Força e D em Destreza|1 de Força, 1 de Destreza|-|24 metros|2|
+|Escopeta|Arma de Fogo|26 PO|Grau 6|Perfurante|-|3 de Força, 3 de Destreza|Recarrega a cada 2 tiros|18 metros|4|
+|Besta Pesada|Besta|27 PO|Grau 4|Perfurante|-|-|Recarrega a cada tiro|36 metros|4|
+|Arco Curto Composto|Arco|34 PO|Grau 2|Perfurante|C em Destreza|2 de Destreza|-|24 metros|2|
+|Canhão de Mão|Arma de Fogo|42 PO|Grau 7|Perfurante|-|6 de Força, 3 de Destreza|Recarrega a cada tiro, ocupa apenas uma mão.|12 metros|10|
+|Arco Longo Composto|Arco|58 PO|Grau 3|Perfurante|C em Força e C em Destreza|2 de Força, 2 de Destreza|-|30 metros|3|
+|Rifle de Precisão|Arma de Fogo|10 PL 1 PO|Grau 8|Perfurante|-|6 de Força, 3 de Destreza|Recarrega a cada tiro|48 metros|9|
 
 ## Munições
 

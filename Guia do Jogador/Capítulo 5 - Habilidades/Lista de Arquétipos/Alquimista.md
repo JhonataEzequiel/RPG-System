@@ -41,7 +41,7 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Destreza ou Força
 
-- **Lança Granadas** (Passiva): você agora escolhe se quer utilizar ambos os Modificadores de Força e de Destreza para calcular a distância de arremesso. Além disso, você pode adicionar o Modificador de Força, o de Destreza ou ambos ao BD de Itens Arremessáveis.
+- **Lança Granadas** (Passiva): você agora escolhe se quer utilizar ambos os valores de Força e de Destreza para calcular a distância de arremesso. Além disso, você pode adicionar o Modificador de Força, o de Destreza ou ambos ao BD de Itens Arremessáveis.
     
     Ao atingir o valor de Atributo 8 em Força ou em Destreza, o dano de Itens Arremessáveis aumenta em um Grau do mesmo tipo escolhido para o BD daquela instância de dano. Ao evoluir os dois Atributos para o valor 8, você aumenta o Grau duas vezes, em vez de uma.
     

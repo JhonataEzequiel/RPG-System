@@ -41,7 +41,6 @@ Você se concentra, fazendo com que o seu próximo disparo seja mais veloz e ten
 - **Disparo Poderoso** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 1 PM | Alvo: uma criatura | Requisitos de Uso: estar com uma Arma à Distância equipada): você realiza um Ataque à Distância que causa o dano de um Ataque normal, mas ignora Resistências e Imunidades a Dano Perfurante. O alvo atingido precisa passar em uma Salvaguarda de Constituição. Em caso de falha, ele tem Fraqueza 5 a Dano Perfurante até o início do próximo Turno dele. Caso o alvo seja inicialmente Imune a Dano Perfurante, ele não precisa passar pela Salvaguarda, pois não pode receber a Fraqueza. Ademais, ele recebe o dano normalmente caso o Ataque acerte.
     
     Por fim, este Ataque não é afetado pelas Penalidades de Ataque, e você não pode mais Atacar neste Turno.
-    
 
 ### Atirador Aéreo
 

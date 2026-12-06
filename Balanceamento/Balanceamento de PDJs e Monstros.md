@@ -6,7 +6,7 @@ Este documento reúne o balanceamento dos PDJs (do NV 1 ao NV 20) e dos monstros
 - O sistema é balanceado para 4 Encontros medianos antes de um Descanso Longo (80% dos recursos). A quantidade de Descansos Curtos fica a critério do Mestre.
 - Todo monstro tem duas metades: PVs (quanto tempo demora para cair) e Dano (quanto machuca por Rodada). O que define o NV é o produto das duas. Um monstro com o triplo dos PVs e um terço do dano tem o mesmo NV de um equilibrado.
 - Por isso, defesas extras gastam PVs (CA alta, Resistências), e controle e efeitos especiais gastam dano. O passo a passo da seção 4 faz exatamente isso, e a seção 6 confere o resultado.
-- O dano, o BA e a CA do monstro vêm de Escalas ocultas, ligadas aos Atributos dele (seção 4). O jogador e o Mestre nunca veem as Escalas: a ficha traz só o resultado, como "Grau 6 + 12".
+- O dano, o BA e a CA do monstro vêm de Escalas ocultas, ligadas aos Atributos dele (seção 4). O jogador e o Mestre nunca veem as Escalas: a ficha traz só o resultado, como "Grau 6 + 12". As Escalas dos monstros não seguem a regra dos Degraus de Escala dos PDJs, e isso é proposital (veja a seção 3.7).
 - Os monstros são derivados de um PDJ de referência, descrito na seção 2.
 
 ## 2. PDJs
@@ -64,7 +64,7 @@ As Escalas de uma Arma concedem +1 de BA a cada valor par do Atributo, até o 10
 
 **BA = 22 + 10 + 10 = 42**
 
-No entanto, um PDJ pode escolher utilizar duas Armas ao mesmo tempo ou equipar uma Arma em duas mãos, aumentando o BA até um máximo de +5. Isso faz com que o BA atinja o valor otimizado de 47, que seria de um personagem focado em ofensivas.
+No entanto, um PDJ pode escolher utilizar duas Armas ao mesmo tempo ou equipar uma Arma em duas mãos, que dobra a Força e aumenta o BA em até +5 pelas Escalas, de 10 para 20 de Força. O ganho total fica em no máximo +5. Isso faz com que o BA atinja o valor otimizado de 47, que seria de um personagem focado em ofensivas.
 
 ### 2.4 Cenário Típico
 
@@ -105,7 +105,7 @@ O Modificador do Atributo deixou de entrar no BD de Armas: o Atributo entra pela
 
 **Dano = 3d10 + 75 + Habilidades + Outros**
 
-Os 75 vêm de uma Arma com duas Escalas S e dois Atributos em 10 (+50) e de uma segunda Arma com uma Escala S em 10 (+25), usadas ao mesmo tempo (Capítulo 4.2). O segundo +25 também é uma estimativa das outras opções, como usar um Escudo ou uma Arma em duas mãos, que concede a Força excedente como BD. Não é um para um, mas é o que se usa. Isso dá, em média:
+Os 75 vêm de uma Arma com duas Escalas S e dois Atributos em 10 (+50) e de uma segunda Arma com uma Escala S em 10 (+25), usadas ao mesmo tempo (Capítulo 4.2). O segundo +25 também é uma estimativa das outras opções, como usar um Escudo ou uma Arma em duas mãos, que dobra a Força e, com uma Escala S em Força, concede +25 de BD a mais. Não é um para um, mas é o que se usa. Isso dá, em média:
 
 **Dano = 91,5 + Habilidades + Outros**
 
@@ -231,41 +231,41 @@ Copie a linha do NV escolhido. Todos os valores são para um monstro sem Resist�
 
 As Salvaguardas do monstro seguem a regra dos PDJs (Capítulo 1.5): Modificador do Atributo + BP. O BP delas é o Nível + 2, ou seja, o da coluna BP, e 2 nos NVs fracionários. A coluna Mod. médio é a média dos sete Modificadores esperada para o NV, e serve de régua para o Fator de Defesa (seção 5).
 
-| NV  | BP  | CA  | BA  | PVs   | PMs | CD  | Mod. médio |
-| --- | --- | --- | --- | ----- | --- | --- | ---------- |
-| 1/8 | 3   | 13  | 10  | 15    | 2   | 14  | -2         |
-| 1/4 | 3   | 13  | 10  | 35    | 3   | 14  | -2         |
-| 1/2 | 3   | 13  | 10  | 65    | 5   | 14  | -2         |
-| 1   | 3   | 13  | 10  | 130   | 9   | 14  | -3         |
-| 2   | 4   | 15  | 12  | 195   | 15  | 15  | -3         |
-| 3   | 5   | 17  | 13  | 255   | 20  | 16  | -2         |
-| 4   | 6   | 19  | 15  | 345   | 30  | 18  | -2         |
-| 5   | 7   | 21  | 17  | 420   | 35  | 19  | -2         |
-| 6   | 8   | 23  | 18  | 510   | 45  | 20  | -2         |
-| 7   | 9   | 25  | 20  | 625   | 50  | 21  | -2         |
-| 8   | 10  | 27  | 22  | 735   | 60  | 22  | -2         |
-| 9   | 11  | 29  | 23  | 860   | 70  | 23  | -1         |
-| 10  | 12  | 31  | 25  | 1.050 | 75  | 24  | -1         |
-| 11  | 13  | 32  | 27  | 1.200 | 85  | 26  | -1         |
-| 12  | 14  | 34  | 28  | 1.360 | 95  | 27  | -1         |
-| 13  | 15  | 36  | 30  | 1.600 | 110 | 28  | 0          |
-| 14  | 16  | 38  | 32  | 1.940 | 120 | 29  | 0          |
-| 15  | 17  | 40  | 33  | 2.140 | 130 | 30  | 0          |
-| 16  | 18  | 42  | 35  | 2.350 | 140 | 31  | 0          |
-| 17  | 19  | 44  | 37  | 2.630 | 150 | 33  | 0          |
-| 18  | 20  | 46  | 38  | 2.870 | 170 | 34  | 0          |
-| 19  | 21  | 48  | 40  | 3.110 | 180 | 35  | +1         |
-| 20  | 22  | 50  | 42  | 3.480 | 190 | 36  | +1         |
-| 21  | 23  | 52  | 43  | 3.590 | 210 | 37  | +1         |
-| 22  | 24  | 53  | 45  | 3.700 | 220 | 38  | +1         |
-| 23  | 25  | 55  | 47  | 3.810 | 230 | 39  | +2         |
-| 24  | 26  | 56  | 48  | 3.920 | 250 | 41  | +2         |
-| 25  | 27  | 58  | 50  | 4.020 | 260 | 42  | +2         |
-| 26  | 28  | 60  | 52  | 4.130 | 280 | 43  | +2         |
-| 27  | 29  | 61  | 53  | 4.240 | 290 | 44  | +2         |
-| 28  | 30  | 63  | 55  | 4.350 | 310 | 45  | +2         |
-| 29  | 31  | 64  | 57  | 4.460 | 320 | 46  | +3         |
-| 30  | 32  | 66  | 58  | 4.570 | 340 | 48  | +3         |
+|NV|BP|CA|BA|PVs|PMs|CD|Mod. médio|
+|---|---|---|---|---|---|---|---|
+|1/8|3|13|10|15|2|14|-2|
+|1/4|3|13|10|35|3|14|-2|
+|1/2|3|13|10|65|5|14|-2|
+|1|3|13|10|130|9|14|-3|
+|2|4|15|12|195|15|15|-3|
+|3|5|17|13|255|20|16|-2|
+|4|6|19|15|345|30|18|-2|
+|5|7|21|17|420|35|19|-2|
+|6|8|23|18|510|45|20|-2|
+|7|9|25|20|625|50|21|-2|
+|8|10|27|22|735|60|22|-2|
+|9|11|29|23|860|70|23|-1|
+|10|12|31|25|1.050|75|24|-1|
+|11|13|32|27|1.200|85|26|-1|
+|12|14|34|28|1.360|95|27|-1|
+|13|15|36|30|1.600|110|28|0|
+|14|16|38|32|1.940|120|29|0|
+|15|17|40|33|2.140|130|30|0|
+|16|18|42|35|2.350|140|31|0|
+|17|19|44|37|2.630|150|33|0|
+|18|20|46|38|2.870|170|34|0|
+|19|21|48|40|3.110|180|35|+1|
+|20|22|50|42|3.480|190|36|+1|
+|21|23|52|43|3.590|210|37|+1|
+|22|24|53|45|3.700|220|38|+1|
+|23|25|55|47|3.810|230|39|+2|
+|24|26|56|48|3.920|250|41|+2|
+|25|27|58|50|4.020|260|42|+2|
+|26|28|60|52|4.130|280|43|+2|
+|27|29|61|53|4.240|290|44|+2|
+|28|30|63|55|4.350|310|45|+2|
+|29|31|64|57|4.460|320|46|+3|
+|30|32|66|58|4.570|340|48|+3|
 
 Saltos de poder: o Limite de Atributo libera um novo valor par de Atributo nos NVs 1, 2, 6, 10 e 14 (seção 2.10). Por isso, os PVs da Tabela 1 dão um salto extra no NV 14: eles ficam cerca de 8% acima da curva suave, e esse excesso diminui aos poucos até sumir no NV 20. O valor é um exemplo, e não uma regra exata.
 
@@ -287,7 +287,7 @@ Cada Teste de Ataque do monstro sofre as Penalidades de Ataque do Capítulo 1.6,
 ### 3.5 Tabela 3 - Dano
 
 - N: o dano líquido que o monstro deve causar ao grupo por Rodada, depois de subtrair a Resistência. É 10% dos PVs de 4 PDJs.
-- R: a Resistência Física típica dos PDJs. Cada instância de dano paga R separadamente. O dano bruto por Rodada é cerca de N + R em alvo único e N + 4R em área.
+- R: a Resistência Física típica dos PDJs. Cada instância de dano paga R separadamente, com exceção do Dano Contínuo, que ignora Resistências (Capítulo 1.7). O dano bruto por Rodada é cerca de N + R em alvo único e N + 4R em área.
 - Dano por instância: o dano de cada instância para entregar N com 1, 2 ou 3 Ataques por Rodada, ou com 4 instâncias em um Teste só (Papel Equilibrado). É N ÷ total de acertos da Tabela 2 + R. Um Ataque de uma Ação são 3 Ataques por Rodada.
 - Por alvo em área: o dano em cada alvo de uma Habilidade de área, em que a Salvaguarda reduz o dano à metade no sucesso e o monstro atinge 4 alvos.
 - Teto: nenhuma instância de dano passa disso, para não chegar perto da Morte Direta (o dobro dos PVs Máximos).
@@ -332,7 +332,7 @@ Cada Teste de Ataque do monstro sofre as Penalidades de Ataque do Capítulo 1.6,
 
 ### 3.6 Tabela 4 - Atributo ofensivo e Treino
 
-O Atributo típico é o do Atributo ligado à Escala principal do monstro (seção 4). Os degraus de Escala são metade dele. O Treino é o BA e a CA que o monstro tem fora das Escalas, como as Habilidades dos PDJs. O BD máximo é o que as Escalas S entregam nesse Atributo: três Escalas até o NV 20 e quatro a partir do NV 21.
+O Atributo típico é o do Atributo ligado à Escala principal do monstro (seção 4). Os Degraus de Escala de BA e CA são metade dele, como nos PDJs. O Treino é o BA e a CA que o monstro tem fora das Escalas, como as Habilidades dos PDJs. O BD máximo é o que as Escalas S entregam nesse Atributo: três Escalas até o NV 20 e quatro a partir do NV 21.
 
 |NV|Atributo típico|Degraus de Escala|Treino de BA|Treino de CA|BD máximo|
 |---|---|---|---|---|---|
@@ -370,9 +370,11 @@ O Atributo típico é o do Atributo ligado à Escala principal do monstro (seç�
 |29|20|10|16|13|200|
 |30|20|10|16|14|200|
 
-### 3.7 Tabela 5 - BD e degraus de Escala por Atributo
+### 3.7 Tabela 5 - BD e Degraus de Escala por Atributo
 
-Cada Escala em um Atributo A dá o BD da coluna do posto dela (D a S). Some o BD de cada Escala do monstro. Os degraus de Escala de BA e CA valem uma vez só, pela Escala de maior Atributo.
+Cada Escala em um Atributo A dá o BD da coluna do posto dela (D a S). Some o BD de cada Escala do monstro. Os Degraus de Escala de BA e CA valem uma vez só, pela Escala de maior Atributo.
+
+Nos PDJs, cada Degrau de Escala vem de um valor par do Atributo e concede tudo de uma vez: BD e BA (Armas) ou Resistência e CA (Armaduras). Nos monstros, o ganho é dividido de propósito: o Degrau de Escala de BD vem dos valores ímpares do Atributo (1, 3, 5...), e o Degrau de Escala de BA e CA vem dos valores pares (2, 4, 6...). Essa diferença é exclusiva dos monstros. Como o dano e a precisão crescem em momentos distintos, dois monstros do mesmo NV com Atributos e Escalas diferentes escalam de maneiras diferentes ao longo dos NVs, o que gera monstros cada vez mais distintos entre si.
 
 |Atributo|Degraus de Escala de BD|Degraus de Escala de BA e CA|D|C|B|A|S|
 |---|---|---|---|---|---|---|---|
@@ -447,10 +449,10 @@ A Resistência de um monstro só vai até a faixa Média (seção 4, Resistênci
 
 **dano por instância = orçamento ÷ acertos esperados + R**
 
-Os acertos esperados são os da Tabela 2 (a soma das chances dos Testes, vezes as instâncias de cada Teste). Para um dano em área com Salvaguarda que reduz à metade, o dano por alvo é orçamento ÷ 3,1 + R. Se a Salvaguarda nega o efeito, use ÷ 2,2. Nenhuma instância passa do Teto.
+Os acertos esperados são os da Tabela 2 (a soma das chances dos Testes, vezes as instâncias de cada Teste). Para um dano em área com Salvaguarda que reduz à metade, o dano por alvo é orçamento ÷ 3,1 + R. Se a Salvaguarda nega o efeito, use ÷ 2,2. Nenhuma instância passa do Teto. Para Dano Contínuo, que ignora R, o dano por instância é o orçamento destinado a ele ÷ a quantidade de instâncias dentro das 4 Rodadas, sem somar R.
 
 4. Escalas, Grau e BD: escreva o dano como Grau + BD. Escolha o Grau (o recomendado de Armas por Nível está na seção 2.10; é só um teto, e se o dano for menor que o Grau, baixe o Grau) e faça BD = dano por instância - média do Grau (Capítulo 1.5), arredondando. Depois escolha as Escalas pela Tabela 5 até chegar perto desse BD, sem passar do BD máximo da Tabela 4 (150 até o NV 20 e 200 a partir do NV 21).
-5. BA e CA: BA = BP + Treino de BA + degraus de Escala de BA e CA, e CA = 10 + BP + Treino de CA + degraus de Escala de BA e CA, com os degraus do maior Atributo ligado a uma Escala. Se esse Atributo for o típico da Tabela 4, o resultado é o da Tabela 1.
+5. BA e CA: BA = BP + Treino de BA + Degraus de Escala de BA e CA, e CA = 10 + BP + Treino de CA + Degraus de Escala de BA e CA, com os Degraus do maior Atributo ligado a uma Escala. Se esse Atributo for o típico da Tabela 4, o resultado é o da Tabela 1.
 6. Defesas e extras: se o monstro tiver CA diferente da tabela, Atributos que deixem a média dos Modificadores fora do Mod. médio, Resistências, Fraquezas, controle ou efeitos especiais, olhe a seção 5. Defesas reduzem os PVs, e controle e efeitos reduzem o dano. Ou seja, divida os PVs pelo Fator de Defesa e o orçamento de dano pelo Fator de Extras, e só depois refaça o passo 3.
 7. Conferência: calcule o Índice de Poder (seção 6).
 8. Ficha: escreva a ficha no Layout de Monstros. Arredonde os PVs para o múltiplo de 5 mais próximo.
@@ -460,8 +462,8 @@ Os acertos esperados são os da Tabela 2 (a soma das chances dos Testes, vezes a
 As Escalas de monstro funcionam como as dos PDJs (Capítulo 4), mas não dependem de item nem de treinamento, e nunca aparecem na ficha.
 
 - Um monstro de NV 1 a 20 tem de 1 a 3 Escalas, e um monstro de NV 21 a 30 tem de 1 a 4. Cada Escala fica em um Atributo diferente da ficha, com posto de D (1) a S (5). Monstros fracionários não têm Escalas e têm BD 0.
-- Cada valor ímpar do Atributo (1, 3, 5...) dá BD igual ao posto. Cada valor par (2, 4, 6...) dá +1 de BA e +1 de CA, só uma vez, pelo maior Atributo ligado a uma Escala.
-- A quarta Escala só aumenta o BD. O BA e a CA continuam saindo dos degraus de Escala do maior Atributo, então a Tabela 1 não muda.
+- Diferente dos PDJs, em que o Degrau de Escala vem sempre de um valor par e concede tudo junto, nos monstros o BD e o BA e a CA vêm de valores diferentes do Atributo. Cada valor ímpar (1, 3, 5...) é um Degrau de Escala de BD e dá BD igual ao posto. Cada valor par (2, 4, 6...) é um Degrau de Escala de BA e CA e dá +1 de BA e +1 de CA, só uma vez, pelo maior Atributo ligado a uma Escala.
+- A quarta Escala só aumenta o BD. O BA e a CA continuam saindo dos Degraus de Escala do maior Atributo, então a Tabela 1 não muda.
 - Atributo alto precisa fazer sentido: um monstro cujo golpe usa Força 14 é forte de verdade, e não um monstro com um número grande no dano.
 - Magias e Habilidades de Mana usam o Atributo de conjuração (Arcano, Vínculo ou Carisma) do mesmo jeito.
 - O BD máximo de cada Nível está na Tabela 4. Se o BD pedido passar dele (um Canhão de Vidro com 1 Ataque, por exemplo), use 2 Ataques ou várias instâncias. Subir o Atributo acima do típico também funciona, mas o BA e a CA sobem junto e entram na conta (seção 5).
@@ -567,11 +569,11 @@ O dano líquido é o dano que realmente chega, depois da Resistência dos PDJs, 
 
 - Ataque: para cada Teste, chance (Tabela 2, com o BA real do monstro) x instâncias x (dano da instância - R).
 - Área com Salvaguarda que reduz à metade: 3,1 x (dano por alvo - R). Se a Salvaguarda nega o efeito, use 2,2.
-- Dano Contínuo: cada instância dentro das 4 Rodadas conta (dano - R), sem chance de erro. Dano Contínuo pequeno quase não vale nada contra Resistência.
+- Dano Contínuo: cada instância dentro das 4 Rodadas conta o dano inteiro, sem subtrair R e sem chance de erro, já que ele ignora Resistências (apenas Imunidades o impedem). Por isso, um Grau baixo de Dano Contínuo rende mais por ponto do que o mesmo Grau em um Ataque.
 - Habilidades com limite de usos: conte só as vezes em que elas serão usadas em um Encontro (4 Rodadas).
 - O dano mínimo de uma instância é 1 (Capítulo 1.7).
 
-O mais importante é que cada instância de dano paga a Resistência separadamente. Um monstro que bate pouco e muitas vezes vale muito menos do que parece.
+O mais importante é que cada instância de dano, exceto o Dano Contínuo, paga a Resistência separadamente. Um monstro que bate pouco e muitas vezes vale muito menos do que parece.
 
 |Índice, NV 1/8 a 20|Índice, NV 21 a 30|O que fazer|
 |---|---|---|
@@ -587,7 +589,7 @@ Para achar o NV de um monstro que já existe, escolha um NV de partida e calcule
 
 Os exemplos A a E são NV 5 (CA 21, BA 17, PVs 420, N 14,1, R 7, BP 7, Atributo típico 6, Treino de BA 7 e de CA 1). Com 3 Ataques, a soma das chances é 1,20, e o dano por instância é 14,1 ÷ 1,20 + 7 = 18,75, ou seja, 19. Os exemplos B a E têm a média dos Modificadores igual ao Mod. médio, então as Salvaguardas não mudam o Fator de Defesa deles. O exemplo F mostra a quarta Escala.
 
-A) Brutamontes, o equilibrado. PVs 420. Ele ataca 3 vezes por Rodada com uma Maçada de uma Ação, então o dano por instância é 19. O Grau recomendado é 6 (média 7), e o BD é 19 - 7 = 12. Pela Tabela 5, Força 6 com Escala A dá BD 12 (3 degraus x 4). A Força 6 dá 3 degraus de Escala de BA e CA: BA = 7 + 7 + 3 = 17 e CA = 10 + 7 + 1 + 3 = 21, os da tabela. A ficha diz "Grau 6 + 12". O dano líquido é 1,20 x (19 - 7) = 14,4. Os Modificadores dele (+2, -1, +3, 0, -2, 0, -1) dão as Salvaguardas +9, +6, +10, +7, +5, +7 e +6 (Modificador + BP 7). A média dos Modificadores é +0,14, 2 pontos acima do Mod. médio do NV 5 (-2), então o fator das Salvaguardas é 1,02. O Índice é (420 ÷ 420) x 1,02 x (14,4 ÷ 14,1) = 1,04. É NV 5.
+A) Brutamontes, o equilibrado. PVs 420. Ele ataca 3 vezes por Rodada com uma Maçada de uma Ação, então o dano por instância é 19. O Grau recomendado é 6 (média 7), e o BD é 19 - 7 = 12. Pela Tabela 5, Força 6 com Escala A dá BD 12 (3 Degraus de Escala de BD x 4). A Força 6 dá 3 Degraus de Escala de BA e CA: BA = 7 + 7 + 3 = 17 e CA = 10 + 7 + 1 + 3 = 21, os da tabela. A ficha diz "Grau 6 + 12". O dano líquido é 1,20 x (19 - 7) = 14,4. Os Modificadores dele (+2, -1, +3, 0, -2, 0, -1) dão as Salvaguardas +9, +6, +10, +7, +5, +7 e +6 (Modificador + BP 7). A média dos Modificadores é +0,14, 2 pontos acima do Mod. médio do NV 5 (-2), então o fator das Salvaguardas é 1,02. O Índice é (420 ÷ 420) x 1,02 x (14,4 ÷ 14,1) = 1,04. É NV 5.
 
 B) Guardião, defesa pesada. Resistência Física Média (8 pontos, x1,32) e CA 25 por armadura natural (+4, x1,44). O Fator de Defesa é 1,32 x 1,44 = 1,90, então os PVs são 420 ÷ 1,90 = 221, ou 220. Com o mesmo ataque do Brutamontes (dano líquido 14,4), o Índice é 220 ÷ 420 x 1,90 x (14,4 ÷ 14,1) = 1,02, e é NV 5. Se ele tivesse 300 PVs, o Índice seria 300 ÷ 420 x 1,90 x (14,4 ÷ 14,1) = 1,39, e ele valeria NV 6. A Resistência só vai até a Média: uma defesa maior vem de PVs e CA. Lançado contra um grupo de NV 10, a mesma Resistência 8 já seria só a faixa Leve.
 
@@ -656,7 +658,7 @@ O orçamento do dia é de 4 Encontros medianos, por exemplo 4 Medianos, ou 2 Med
 - Níveis baixos: o NV 1 usa as âncoras do PDJ (CA 18, BA 5, 9 PVs e 8 de dano por Turno, com Grau 3 e +2 de BD), e o monstro de NV 1 sai com 130 PVs, CA 13 e BA 10. Vale conferir em mesa se o grupo derruba esse monstro em cerca de 4 Rodadas, já que os 4 PDJs somam apenas 36 PVs. O BA do monstro (10) supõe 65% de acerto contra a CA média de 18.
 - Saltos de poder: o salto extra de PVs no NV 14 (cerca de 8%, diminuindo até o NV 20) é um palpite. Se os PDJs do NV 14 passarem fácil pelos monstros, aumente o salto, e, se sofrerem demais, diminua. Os NVs 1, 2, 6 e 10 também têm saltos menores, que a curva suave não mostra.
 - Itens: a curva do PDJ típico segue a coluna Tier do Item (Grau da Arma igual ao Tier). Se o Mestre der menos Pedras de Aprimoramento do que o previsto, os PDJs ficam mais fracos que a tabela, e os monstros, mais fortes do que o NV indica. Depois do NV 20, os itens não crescem mais (Grau 10 e CA +10 já são os tetos), e todo o ganho dos PDJs vem das Escalas, do BP e das Habilidades. Itens Especiais não entram na conta: se o grupo tiver muitos, aumente o dano e a Resistência dos monstros em uns 10% no NV 30.
-- Treino e Atributo típico: a divisão entre Treino e degraus de Escala é uma escolha de apresentação. Se os monstros ficarem fracos ou fortes demais em BA e CA, mexa no Treino, e não nas Escalas.
+- Treino e Atributo típico: a divisão entre Treino e Degraus de Escala é uma escolha de apresentação. Se os monstros ficarem fracos ou fortes demais em BA e CA, mexa no Treino, e não nas Escalas.
 - Acertos por Rodada: a progressão de 1,2 a 1,95 é uma estimativa de quando as Habilidades anulam as Penalidades de Ataque (requisitos de 5 e 10 em Destreza ou Força). As chances da Tabela 2 supõem que o monstro sempre ataca nas 3 Ações. Vale conferir em mesa se monstros com Ataques e Habilidades misturados ficam no NV esperado.
 - Instâncias: um Teste com várias instâncias é tudo ou nada. Se isso deixar o combate imprevisível demais, limite a 3 instâncias por Teste abaixo do NV 17. Vale testar também se o dano em muitas instâncias pequenas cai demais contra PDJs com Resistência acima da típica.
 - Build focada: uma Escala S em um Atributo 20 dá +50 de BD (Arma) ou +50 de Resistência Física (Armadura). Um PDJ que ponha os 10 PAs novos depois do NV 20 no Atributo da Arma passa de 138 para cerca de 210 de dano por acerto, bem acima do típico. Se isso acontecer na mesa, os monstros vão cair mais rápido do que a tabela prevê.
@@ -667,15 +669,15 @@ O orçamento do dia é de 4 Encontros medianos, por exemplo 4 Medianos, ou 2 Med
 
 ## 10. Resumo dos Valores no NV 20
 
-| Valor                                               | NV 20         |
-| --------------------------------------------------- | ------------- |
-| PVs Máximos de um PDJ / do grupo                    | 193,5 / 774   |
-| Dano líquido do monstro por Rodada ao grupo         | 77            |
-| Dano bruto do monstro por Rodada, alvo único / área | 127 / 277     |
-| Dano por Ataque de um PDJ / por Rodada              | 111,5 / 217,5 |
-| PVs do monstro mediano                              | 3.480         |
-| CA típica / máxima                                  | 50 / 55       |
-| BA típico / máximo                                  | 42 / 47       |
-| CA / BA do monstro                                  | 50 / 42       |
-| CD típica / Mod. médio das Salvaguardas             | 36 / +1       |
-| Fator cura:dano                                     | 1 \| 2        |
+|Valor|NV 20|
+|---|---|
+|PVs Máximos de um PDJ / do grupo|193,5 / 774|
+|Dano líquido do monstro por Rodada ao grupo|77|
+|Dano bruto do monstro por Rodada, alvo único / área|127 / 277|
+|Dano por Ataque de um PDJ / por Rodada|111,5 / 217,5|
+|PVs do monstro mediano|3.480|
+|CA típica / máxima|50 / 55|
+|BA típico / máximo|42 / 47|
+|CA / BA do monstro|50 / 42|
+|CD típica / Mod. médio das Salvaguardas|36 / +1|
+|Fator cura:dano|1 \| 2|
