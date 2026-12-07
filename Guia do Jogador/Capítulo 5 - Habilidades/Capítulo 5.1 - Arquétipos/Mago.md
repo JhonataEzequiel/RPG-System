@@ -84,7 +84,6 @@ Caso a descrição de uma Magia mencione especificamente que seus aliados també
 - **Conhecedor Arcano** (Passiva): você é dedicado ao estudo do arcano, e por isso a sua capacidade mental é aprimorada. Ao adquirir esta Habilidade, você escolhe duas Magias atualmente anotadas no Grimório e as aprende. Elas passam a fazer parte das suas Magias Conhecidas, aumentando o número delas em 2, e não podem ser trocadas depois.
     
     As Magias escolhidas são apagadas do Grimório, abrindo espaço para novas. O Grimório deve ter ao menos 4 Magias anotadas para você poder utilizar esta Habilidade. Você pode adquirir esta Habilidade mais de uma vez, e a escolha é feita a cada aquisição.
-    
 
 ### Transferência Arcana
 
@@ -159,7 +158,6 @@ Você deve fazer as suas escolhas no momento em que adquirir esta Habilidade, e 
 - **Bibliotecário** (Passiva | Requisitos de Uso: ter um Grimório): seus Grimórios passam a flutuar ao seu redor quando você precisa utilizar uma Magia contida neles, não exigindo mais que você os segure e liberando a mão que antes seria ocupada. Você pode ter até 3 Grimórios ao mesmo tempo por meio desta Habilidade. Você não pode segurar Grimórios adicionais, mesmo que suas mãos estejam livres, sendo o limite total de 3.
     
     Caso você tenha a Habilidade "Companheiro Grimório" de Custo 1, o bônus dela é válido para apenas um dos seus Grimórios.
-    
 
 ### Mente Incansável
 
@@ -180,7 +178,6 @@ Você deve fazer as suas escolhas no momento em que adquirir esta Habilidade, e 
 - **Mestre das Magias** (Passiva): ao conjurar 10 Magias de uma mesma categoria sem alternar, ou seja, sem utilizar outra categoria, você diminui permanentemente em 2 PMs o custo final das Magias daquela categoria. Comece a contar a partir do momento em que adquirir esta Habilidade.
     
     Você pode adquirir esta Habilidade múltiplas vezes, e cada aquisição permite diminuir o custo final de uma categoria de Magia diferente. Você só pode diminuir em 2 PMs o custo final de cada categoria, e os efeitos de categorias diferentes são cumulativos.
-    
 
 ### Noite Estrelada
 

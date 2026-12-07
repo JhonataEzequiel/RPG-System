@@ -72,7 +72,6 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 - **Investida** (Ativa | Custo de Ações: duas Ações | Alcance: Deslocamento | Alvo: um inimigo que você possa ver | Duração: até o início do seu próximo Turno): você avança contra o alvo, dobrando o seu Deslocamento para isso, e o Ataca com Vantagem. Você também tem +2 de CA contra Ataques à Distância pela duração. Você ainda pode ser alvo de Ataques de Oportunidade.
     
     Se você estiver Furtivo, já tem Vantagem para acertar Ataques. Neste caso, em vez de receber Vantagem por meio desta Habilidade, você tem +5 no BA do Ataque e +5 de dano caso acerte. Isso só tem efeito se a Vantagem prévia advir da Condição Furtivo.
-    
 
 ### Velocidade de Gato
 
@@ -121,7 +120,6 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 - **Blitzkrieg** (Ativa | Custo de Ações: três Ações | Custo de Mana: 25 PMs | Alcance: Deslocamento | Alvo: uma criatura | Duração: 4 Rodadas): você escolhe um alvo dentro do alcance. Caso você esteja Furtivo ou com pelo menos 2 aliados adjacentes ao alvo, role um Teste de Investigação ou de Percepção para identificar algum ponto cego do alvo. A CD é a CA do alvo. O Teste faz parte das três Ações desta Habilidade e não custa uma Ação Bônus. Se for bem-sucedido, você se move rapidamente em direção ao alvo, o Ataca e volta ao seu ponto de origem. Esse Ataque é considerado um Ataque Crítico. O alvo tem a Condição Caído até o fim da duração ou até se levantar. Ele também tem a Condição Debilitado em todos os sentidos e Desvantagem para acertar Ataques. Esta Habilidade não provoca Ataques de Oportunidade e ignora Terreno Difícil.
     
     Caso você falhe em identificar o ponto cego do alvo, perde as três Ações, mas não gasta a Mana.
-    
 
 ### Relâmpago de Plasma
 

@@ -226,7 +226,6 @@ A sua resiliência acima do normal é notória.
     Além disso, duas vezes por Descanso Longo, você pode escolher ter sucesso em qualquer Teste de Constituição ou de Carisma no qual tenha falhado.
     
 - **Ordem** (Ativa | Custo de Ações: três Ações | Alvo: um aliado Morrendo | Limite de Usos: uma vez por aliado por Descanso Longo): sempre que um aliado seu estiver Morrendo em um Encontro de que você participe, você dá um comando com a sua voz, que o faz ficar estável automaticamente, como se tivesse recebido duas instâncias de cura. No entanto, nem você nem ele podem ficar Furtivos pelo resto do dia.
-    
 
 ### Com Ferro Será Ferido
 

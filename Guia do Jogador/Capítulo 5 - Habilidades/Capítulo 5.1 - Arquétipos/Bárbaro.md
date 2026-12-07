@@ -178,7 +178,6 @@ O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalh
 - **Diamante** (Passiva): sua força de preensão aumenta a níveis extremos. Nos seus Testes de Atletismo, você rola o d20 três vezes e fica com o maior resultado. Além disso, você se torna imune a quaisquer tentativas de desarme.
     
     Lendas são contadas de indivíduos que chegaram neste nível de força, e a principal delas era a capacidade de transformar carvão em diamante apenas apertando-o em suas mãos. Você pode gastar 100 PMs para fazer isso, em troca de aumentar seu Valor de Exaustão em dois. O diamante vale 50 PL, e você só pode fazer isso uma vez por semana. Você leva 24 horas para fazer isso.
-    
 
 ### Guiado Por Ódio
 

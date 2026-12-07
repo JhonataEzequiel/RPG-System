@@ -37,7 +37,6 @@ Você conhece os pormenores do submundo do crime e é capaz de vender e comprar 
 - **Dado de Ladrão** (Passiva | Limite de Usos: 3 vezes por Descanso Longo): você possui um Dado de Ladrão, que pode ser usado em qualquer compra ou venda de um item feita no mercado negro. Você pode subtrair do valor de compra de um item, ou adicionar ao valor de venda de um item, um número igual ao resultado do dado. O Dado de Ladrão é de Grau 1, aumentado para Grau 2 com valor 1 de Carisma, Grau 3 com valor 3 e Grau 4 com valor 6.
     
     O valor de um item deve ser maior do que 1 PO para utilizar o dado, e ele não pode ser rebaixado para além de 1 PO.
-    
 
 ### Ataque Furtivo
 
@@ -76,7 +75,6 @@ Você conhece os pormenores do submundo do crime e é capaz de vender e comprar 
 - **Andarilho Silencioso** (Passiva): seja por um voto pessoal, seja por uma deficiência, você não pode mais falar. Todas as Habilidades e efeitos que dependeriam da sua fala deixam de ser possíveis. Em troca, você tem +3 no BA de Testes de Furtividade permanentemente e não tem mais Falhas Críticas nesses Testes, que passam a ser consideradas falhas normais. Além disso, você tem +1 no BA de Testes de Intimidação contra um alvo caso você e ele estejam sozinhos.
     
     Uma vez escolhida esta Habilidade, os seus efeitos são reversíveis. Você pode voltar a falar quando quiser, mas perde o PH gasto, e a Habilidade não surte mais efeito. Caso você seja forçado a falar de alguma forma, como por efeito de Magia, a Habilidade não perde o efeito.
-    
 
 ### Gatuno
 

@@ -106,7 +106,6 @@ Você só pode engolir uma criatura por vez.
     Se você engolir uma criatura do seu Tamanho, a sua barriga cresce para acomodá-la, e você passa a ser considerado de um Tamanho acima do seu atual enquanto ela estiver engolida.
     
 - **Cuspir Criatura** (Ativa | Custo de Ações: Ação Bônus | Alvo: uma criatura engolida): você cospe o alvo em um local adjacente a você.
-    
 
 ### Espectro Final
 

@@ -34,7 +34,6 @@ O seu corpo se adapta o suficiente para sobreviver um pouco melhor do que a maio
 - **Sopro de Gelo** (Ativa | Custo de Ações: três Ações | Custo de Mana: 1 PM | Alvo: criaturas em um Cone de 4,5 metros | Duração: 3 Rodadas): você sopra um vento congelante em um Cone de 4,5 metros de tamanho. As criaturas dentro da área precisam passar em uma Salvaguarda de Destreza. Em caso de falha, recebem Grau 6 + BP de Dano Gélido. Em caso de sucesso, recebem metade do dano.
     
     Pela duração, as suas Magias que causem Dano Gélido causam um adicional de Grau 4 de Dano Gélido.
-    
 
 ### Prisão Gélida
 
@@ -74,7 +73,6 @@ O seu corpo se adapta o suficiente para sobreviver um pouco melhor do que a maio
     4. No Valor 4, o alvo é congelado completamente e tem a Condição Incapacitado até o fim do próximo Turno dele.
     
     Ao atingir o Valor máximo de Friagem, o alvo perde 1 Valor de Friagem ao final de cada um dos seus Turnos.
-    
 
 ### Sono Criogênico
 

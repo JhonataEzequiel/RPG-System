@@ -53,7 +53,6 @@ Você só pode adquirir esta Habilidade caso o seu valor de Sabedoria seja 0 ou 
 - **Contrato Fechado** (Passiva): ao aumentar seus PMs Máximos ao subir de Nível, você passa a adicionar o seu valor total de Sabedoria, em vez do Modificador. Em troca, você não recupera mais PMs com Descansos. O contrato não afeta Níveis anteriores, ou seja, ele só entra em vigor a partir do momento em que você o aceita.
     
     Quem ou o que é responsável por falar com você e oferecer esse contrato é um mistério. O Mestre pode usar esse personagem para oferecer outros contratos diferentes ou para ter relevância na Campanha, se assim desejar.
-    
 
 ### Impulso Sinistro
 
@@ -82,7 +81,6 @@ Você só pode adquirir esta Habilidade caso o seu valor de Sabedoria seja 0 ou 
 - **Dia das Bruxas** (Ativa | Custo de Ações: três Ações | Custo de Mana: 10 | Duração: 1 Encontro): o céu toma uma coloração escura, como em tempos de tempestade, e todos em um raio de 120 metros conseguem ver isso. Suas próximas 3 Magias Sombrias conjuradas dentro da duração desta Habilidade não custam PMs. Alternativamente, você dobra todas as estatísticas de um servo conjurado ou reanimado, o que inclui PVs, PMs, Atributos, Salvaguardas e CA. Caso algum Atributo seja negativo, o valor dele é invertido. Por exemplo, -4 passa a ser 4.
     
     Após a duração, seu Valor de Exaustão aumenta em 2. Esse aumento só se acumula caso você use a Habilidade novamente. Cada vez que você conjurar uma Magia Sombria com os benefícios desta Habilidade, recebe Fraqueza 10 a Dano Físico, que dura até você ter um Descanso Longo. As Fraquezas se acumulam entre si.
-    
 
 ### Anjo Caído
 

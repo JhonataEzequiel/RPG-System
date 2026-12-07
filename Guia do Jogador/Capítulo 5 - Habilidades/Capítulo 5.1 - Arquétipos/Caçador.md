@@ -101,7 +101,6 @@ A sua pontaria é incrementada devido à sua experiência com Armas à Distânci
 - **Presa Ato III** (Ativa | Custo de Ações: duas Ações | Alvo: você | Duração: 3 Rodadas): você pode acertar a si mesmo com um Ataque que seria considerado um Ataque à Distância. Fazendo isso, você recebe Grau 1 + Des de dano do tipo da Arma e Grau 1 de Dano Psíquico. Em troca, você ganha +10 de Resistência a Dano Físico e +5 de Resistência aos outros tipos de dano.
     
     Caso um inimigo falhe em um Ataque contra você enquanto esta Habilidade estiver ativa, você aumenta em 1 ponto a Resistência a Dano Físico concedida por ela, com um máximo de +5 pontos adicionais. O aumento vale imediatamente e também permanentemente, para os próximos usos da Habilidade.
-    
 
 ### Dono da Floresta
 
@@ -122,7 +121,6 @@ A sua pontaria é incrementada devido à sua experiência com Armas à Distânci
 - **Marca de Caçador** (Ativa | Custo de Ações: Ação Bônus | Custo de Mana: 5 PMs | Alvo: uma criatura que você possa ver | Duração: 1 hora ou 1 Encontro): fora de combate, você escolhe uma criatura alvo. Você tem Vantagem em Testes de Furtividade contra ela e em Testes de Natureza para rastreá-la.
     
     Se você estiver em combate com a criatura, recebe +2 no valor de Destreza enquanto o combate durar. Uma vez que o combate se encerra, a Habilidade perde o efeito.
-    
 
 ### Centena de Alvos
 

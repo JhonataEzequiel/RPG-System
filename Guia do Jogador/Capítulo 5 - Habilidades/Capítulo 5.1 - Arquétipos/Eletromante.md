@@ -37,7 +37,6 @@ Seu corpo produz uma tensão altíssima com a corrente que você absorve. Ao abs
     Em troca, se o inimigo falhar no Ataque, a Arma dele fica presa em um ponto encostado no seu corpo, como a lateral da sua perna. Ele precisa passar por uma Salvaguarda de Força para retirá-la.
     
     Em caso de falha, a Arma fica acoplada ao seu corpo até o fim da duração e não pode mais ser usada até que seja apanhada por alguém. Em caso de sucesso, a Arma é retirada, mas a criatura tem Desvantagem para acertar Ataques até o fim do próximo Turno dela e deixa de receber o bônus de +1 e de ser afetada por esta Habilidade.
-    
 
 ### Apressado
 

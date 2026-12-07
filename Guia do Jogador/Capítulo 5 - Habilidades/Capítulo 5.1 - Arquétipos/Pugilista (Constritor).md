@@ -35,7 +35,6 @@ O Arquétipo do Pugilista Constritor contém Habilidades relacionadas à luta de
 - **Agarrar** (Ativa | Custo de Ações: uma Ação | Alvo: uma criatura): você executa um golpe no alvo a fim de agarrá-lo. Se ele falhar em uma Salvaguarda de Força, tem a Condição Agarrado até que você o solte ou ele passe na Salvaguarda. Ele pode repetir a Salvaguarda no início de cada um dos Turnos dele, ao custo de uma Ação.
     
     Você pode agarrar criaturas do seu Tamanho, menores ou de um Tamanho acima. Você não pode Atacar nem utilizar Magias enquanto agarra a criatura. No entanto, você pode se mover junto com ela, tendo o seu Deslocamento cortado pela metade.
-    
 
 ### Luta Agarrada
 

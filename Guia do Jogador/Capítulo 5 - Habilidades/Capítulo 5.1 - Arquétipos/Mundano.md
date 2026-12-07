@@ -41,7 +41,6 @@ Este Arquétipo herda o nome da Pedra de Infusão Mundana, descrita nas regras d
 - **Coveiro da Realeza** (Passiva | Limite de Usos: uma vez por Descanso Curto): caso um inimigo tenha Vantagem em um Ataque direcionado a você, essa Vantagem é anulada automaticamente.
     
     Se todos os seus Atributos tiverem valor 3 ou superior, o Limite de Usos desta Habilidade passa a ser igual ao valor do seu maior Atributo por Descanso Curto.
-    
 
 ### Do Nada à Nata
 
@@ -75,7 +74,6 @@ Devido à falta de especialização, você consegue fazer qualquer coisa um pouc
     Por último, você pode escolher uma Habilidade de Custo 1 para a qual atenda aos requisitos e adquiri-la.
     
 - **Iniciativa Equilibrada** (Passiva | Limite de Usos: uma vez por Descanso Longo): você adiciona metade do seu Nível à Iniciativa.
-    
 
 ### Agente Punitivo
 

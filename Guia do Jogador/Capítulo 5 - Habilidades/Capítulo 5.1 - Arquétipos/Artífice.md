@@ -21,7 +21,6 @@ O Arquétipo do Artífice contém Habilidades relacionadas à criação de bugig
     Eles têm o Tamanho Pequeno e podem andar, sendo seu Deslocamento de 9 metros. Além disso, podem realizar qualquer Ação Livre possível. Alguns exemplos de atividades que um Autômato Menor pode fazer são: pegar um item, levar um item até um local, puxar uma alavanca, limpar um local, cozinhar receitas simples, limpar um quarto, etc. A CA deles é 10 + seu BP, e possuem 10 PVs. Todos os Atributos deles são -1. Esses autômatos conseguem seguir um único comando antes de descarregarem.
     
     Todos os seus autômatos precisam de energia para funcionar. Para isso, eles devem ter passado 10 minutos sob a luz do sol nas últimas 24 horas ou ter sido energizados com Mana, gastando Grau 1 de PMs para energizá-los por 24 horas. Sem energia, eles não funcionam, e um autômato descarregado precisa ser energizado novamente. Em combate, seus autômatos agem imediatamente após o seu Turno.
-    
 
 ### Mecânico
 
@@ -51,7 +50,6 @@ Qualquer coisa que seja considerada um Objeto pode ser guardada na gaiola. O tem
     Os Autômatos Medianos têm o mesmo Tamanho, o mesmo Deslocamento e as mesmas regras de energia e de ordem de Turno dos Autômatos Menores. A única exceção é que eles não descarregam após um único comando, mas sim após participarem de um Encontro. Os Atributos de um Autômato Mediano são todos iguais a 1, e eles têm uma Ação e uma Ação Bônus no Turno deles. A CA deles é 11 + qualquer bônus concedido por Armaduras utilizando os Atributos deles para as Escalas, e eles têm Grau 8 + BP de PVs.
     
     O seu limite de autômatos ativos passa a ser 2. Você gasta o equivalente a 15 PO em materiais para criar um Autômato Mediano e precisa de 2 horas para criar um deles.
-    
 
 ### Gatilhos Mágicos
 
@@ -64,7 +62,6 @@ Qualquer coisa que seja considerada um Objeto pode ser guardada na gaiola. O tem
     Ao utilizar uma Bateria criada pela Habilidade "Baterias" de Custo 3, você pode utilizar uma mesma engenhoca dessas três vezes antes de precisar recarregar, mas ainda precisará guardar a Magia todas as vezes. A invenção pesa 2 e custa 15 PO para ser feita.
     
 - **Acionar Engenhoca** (Ativa | Custo de Ações: uma Ação): você aciona a engenhoca, liberando a Magia guardada nela.
-    
 
 ### Mestre das Gaiolas
 
@@ -79,7 +76,6 @@ Qualquer coisa que seja considerada um Objeto pode ser guardada na gaiola. O tem
 - **Autômatos Maiores** (Passiva): você agora consegue criar Autômatos Medianos pela metade do tempo normal e também consegue criar novos autômatos mais capazes. Esses Autômatos Maiores possuem as mesmas capacidades e seguem as mesmas regras dos Autômatos Medianos (comandos, energia, Deslocamento, Ações e descarga), com as seguintes diferenças: eles são de Tamanho Grande, seus Atributos são todos iguais a 4, a CA deles é 13 + qualquer bônus concedido por Armaduras, e eles têm 2 vezes Grau 10 de PVs, acrescidos do seu BP.
     
     O seu limite de autômatos ativos passa a ser 3. Você gasta o equivalente a 35 PO em materiais para criar um Autômato Maior e precisa de 8 horas para criar um deles.
-    
 
 ### Engenharia Reversa
 
@@ -90,7 +86,6 @@ Qualquer coisa que seja considerada um Objeto pode ser guardada na gaiola. O tem
     O tempo para analisar uma invenção é de 4 horas, e você precisará ter acesso físico a ela durante esse tempo. Você pode se lembrar de uma quantidade de invenções igual ao seu Modificador de Arcano + Modificador de Sabedoria. Caso você tenha Papel e Tinta, pode registrar esquemas de invenções adicionais, gastando uma folha por invenção. Invenções registradas não contam para o limite de memória, mas você precisará ter o esquema em mãos para recriá-las.
     
     Para recriar uma invenção, você precisará de materiais e tempo decididos pelo Mestre de acordo com a complexidade. Como referência, uma invenção simples não deveria custar mais que 10 PO nem demorar mais que 1 hora. Invenções mais complexas, como autômatos, seguem os custos e tempos das Habilidades de Artífice como parâmetro.
-    
 
 ### Baterias
 

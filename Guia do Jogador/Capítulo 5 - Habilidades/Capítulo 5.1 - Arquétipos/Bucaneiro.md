@@ -2,16 +2,23 @@ O Arquétipo do Bucaneiro domina as Armas de Fogo e Bestas, criando modificaçõ
 
 **Regra geral de modificações de Armas de Fogo e Bestas**: o tempo necessário para aplicar uma peça que não é de fácil acesso, como uma coronha ou uma empunhadura, reflete o tempo para fazer uma modificação na Arma para que ela suporte aquela peça, por isso pode ser longo.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Alterar Armamentos|1|-|-|ser Proficiente em Armas à Distância|
-|Mira Acoplada|1|-|"Alterar Armamentos" de Custo 1|-|
-|Supressor|1|-|"Alterar Armamentos" de Custo 1|-|
-|Compensador|1|-|"Alterar Armamentos" de Custo 1|-|
-|Corda Robusta|1|-|"Alterar Armamentos" de Custo 1|-|
-|Pente Estendido|2|-|"Alterar Armamentos" de Custo 1|-|
-|Empunhaduras|2|-|"Alterar Armamentos" de Custo 1|-|
-|Coronha|3|-|"Alterar Armamentos" de Custo 1|-|
+| Habilidade                         | Custo de PHs | Requisitos de Atributos | Requisitos de Habilidades       | Outros Requisitos                    |
+| ---------------------------------- | ------------ | ----------------------- | ------------------------------- | ------------------------------------ |
+| Evolução Gradual com Armas de Fogo | 1            | -                       | -                               | -                                    |
+| Alterar Armamentos                 | 1            | -                       | -                               | ser Proficiente em Armas à Distância |
+| Mira Acoplada                      | 1            | -                       | "Alterar Armamentos" de Custo 1 | -                                    |
+| Supressor                          | 1            | -                       | "Alterar Armamentos" de Custo 1 | -                                    |
+| Compensador                        | 1            | -                       | "Alterar Armamentos" de Custo 1 | -                                    |
+| Corda Robusta                      | 1            | -                       | "Alterar Armamentos" de Custo 1 | -                                    |
+| Pente Estendido                    | 2            | -                       | "Alterar Armamentos" de Custo 1 | -                                    |
+| Empunhaduras                       | 2            | -                       | "Alterar Armamentos" de Custo 1 | -                                    |
+| Coronha                            | 3            | -                       | "Alterar Armamentos" de Custo 1 | -                                    |
+
+### Evolução Gradual com Armas de Fogo
+
+**Custo de PHs**: 1
+
+- **Evolução Gradual com Armas de Fogo** (Passiva): ainda que você não atenda aos Requisitos de Atributo de uma Arma de Fogo ou Besta, você pode utilizá-la sem problemas. O Ataque com ela passa a custar duas Ações enquanto você não atender aos Requisitos de Atributo. Ademais, o alcance da Arma é reduzido pela metade. Caso a Arma de Fogo tenha como Requisito de Atributo 3 ou mais de Força, uma vez que você o atender, adicione +4,5 metros ao alcance da Arma. Essa Habilidade perde os efeitos negativos ao atender aos Requisitos da Arma.
 
 ### Alterar Armamentos
 
@@ -24,7 +31,6 @@ O Arquétipo do Bucaneiro domina as Armas de Fogo e Bestas, criando modificaçõ
     Caso você adquira esta Habilidade no Nível 1 e escolha uma Besta ou Arma de Fogo como equipamento inicial, ela já começa com Escala D, como se a melhoria tivesse sido feita. Apenas uma Arma é melhorada no Nível 1, e você gasta os 10 PO normalmente.
     
     Você também pode modificar o visual de suas Armas de Fogo e Bestas. Essa mudança leva 5 minutos, é gratuita e não tem efeito mecânico.
-    
 
 ### Mira Acoplada
 
@@ -52,7 +58,6 @@ Você cria um supressor sonoro para as suas Armas de Fogo e Bestas. O supressor 
     No caso das Bestas, o supressor é colocado nas cordas, diminuindo o barulho produzido. São pequenas borrachas que reduzem o som causado pelo estalar da corda.
     
 - **Acoplar ou Retirar Supressor** (Ativa | Custo de Ações: Ação Bônus | Alvo: uma Arma de Fogo ou Besta): você acopla o supressor em uma Arma ou o retira dela.
-    
 
 ### Compensador
 

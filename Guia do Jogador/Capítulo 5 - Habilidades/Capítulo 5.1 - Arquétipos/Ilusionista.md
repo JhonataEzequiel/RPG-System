@@ -37,7 +37,6 @@ O Arquétipo do Ilusionista contém Habilidades que afetam diretamente o uso de 
 - **Persona** (Passiva): ao realizar um Teste de qualquer Perícia de Carisma, você pode adicionar Grau 1 ao resultado.
     
     Além disso, você não tem mais Falhas Críticas em Testes de Perícias de Carisma, nunca deixando a sua máscara social ser completamente desfeita quando precisa dela. Uma Falha Crítica nesses Testes é considerada uma falha normal.
-    
 
 ### Sombra
 

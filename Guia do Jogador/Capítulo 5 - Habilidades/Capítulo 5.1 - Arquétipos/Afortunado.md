@@ -27,7 +27,6 @@ O Arquétipo do Afortunado contém Habilidades relacionadas à manipulação de 
 - **Vida de Gato** (Passiva | Limite de Usos: nove vezes): você não pode mais ter a Condição Morrendo, se tornando Imune a ela. Sempre que seus PVs chegarem a 0, em vez de ficar Morrendo, você fica com 1 PV e tem a Condição Caído. Você é miraculosamente salvo da morte nessas nove vezes, escapando até dos piores desastres.
     
     Caso você morra e seja revivido especificamente pela Magia Sagrada "Ressurreição Completa", os usos desta Habilidade são restaurados. Caso contrário, não são restaurados. Ao perder todos os usos, você morre na próxima vez que cair para 0 PVs. Caso você seja um Revenã Esqueleto, a Habilidade "Se Juntar" tem prioridade em relação a esta.
-    
 
 ### Distopia
 
@@ -61,7 +60,6 @@ Você tem acesso a um baralho de cartas que, a princípio, estão em branco. A o
     Ao puxar as quatro cartas, você pode puxar uma quinta carta, a carta coringa, gratuitamente (sem custo de Mana ou de Ações). Ela concede os efeitos de todas as outras ao mesmo tempo. Você recebe os efeitos positivos e escolhe um alvo para os efeitos negativos.
     
 - **Embaralhar** (Ativa | Custo de Ações: Ação Bônus): você descarta a sua carta atual, caso não queira usá-la, e embaralha novamente o seu baralho, recomeçando a contagem das cartas. Você pode Embaralhar fora de combate. A posição do baralho não é reiniciada a não ser que você o embaralhe.
-    
 
 ### Jackpot
 
@@ -72,7 +70,6 @@ Você tem acesso a um baralho de cartas que, a princípio, estão em branco. A o
     Se, após 7 tentativas, você não conseguir um Jackpot, você precisará apenas tirar 2 números iguais dos 3 dados. Depois de 12 tentativas no total, você tem um Jackpot garantido na décima terceira tentativa.
     
     Enquanto o Jackpot estiver ativo, você não pode ativá-lo novamente. No entanto, você pode tentar tirar um Jackpot novamente assim que o efeito do atual se encerrar. Quando seu efeito se encerrar, a contagem de tentativas volta a zero. Ou seja, os requisitos para tirar um Jackpot voltam a ser os iniciais.
-    
 
 ### Dado de Sorte
 

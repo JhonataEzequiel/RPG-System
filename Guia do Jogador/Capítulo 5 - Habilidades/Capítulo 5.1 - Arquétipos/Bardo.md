@@ -51,7 +51,6 @@ Você pode optar por uma das especializações disponíveis. Cada uma concede ca
     - Você tem +3 no BA de uma Salvaguarda, à sua escolha.
     
     Os PMs gastos por esta Habilidade não são recuperados pelo Descanso em que você a usar.
-    
 
 ### Canção Heroica
 
@@ -66,7 +65,6 @@ Você pode optar por uma das especializações disponíveis. Cada uma concede ca
     - **Resultado Maior**: se o resultado for maior, a canção continua por mais uma Rodada.
     
     Esta Habilidade consome Ações e Mana apenas na primeira vez que você a executa, ficando livre nas Rodadas posteriores. Você pode executar outras Ações mesmo com a música tocando, caso ela se mantenha além da primeira Rodada.
-    
 
 ### Consonância
 
@@ -95,7 +93,6 @@ Você pode optar por uma das especializações disponíveis. Cada uma concede ca
     As Resistências, Fraquezas e Imunidades são aplicadas individualmente. Ou seja, se um de vocês tiver alguma dessas características em relação a um tipo de dano e o outro não, os cálculos de dano devem levar em conta quem foi o alvo.
     
     Somente um aliado pode ser alvo por vez, e a Habilidade perde o efeito se ele se distanciar além do alcance. Caso a criatura escolhida tenha um limite de duração, como um lacaio invocado, e essa duração seja menor do que a da Habilidade, a Habilidade também se encerra quando a criatura desaparecer.
-    
 
 ### Dinâmica Musical
 
@@ -119,7 +116,6 @@ Você começa o seu Turno ditando o ritmo do restante da Rodada ao tocar uma mel
 - **Indolente** (Ativa | Custo de Ações: Reação | Alvo: uma criatura que esteja realizando um Teste | Limite de Usos: uma vez por Descanso Longo): caso o alvo fosse passar em um Teste qualquer, você pode diminuir o resultado do d20 dele em um valor igual ao seu valor de Carisma. Por exemplo, se a CD fosse 17 e ele tirasse 18, você poderia diminuir esse resultado para 8 com 10 de Carisma.
     
     Caso o alvo falhe no Teste, você pode usar esta Habilidade mais uma vez por Descanso Longo, mas em outro Teste, e usando o seu Modificador de Carisma em vez do valor.
-    
 
 ### Charme Salvador
 

@@ -42,7 +42,6 @@ O Arquétipo do Polímata diz respeito a Habilidades que não necessariamente pe
 - **Contrário** (Passiva): você prefere situações em que o desafio é maior e, por isso, se dá bem nelas. No entanto, quanto mais fácil um desafio, mais difícil ele é para você. Sempre que receber um bônus positivo em Testes, como +1 ou Vantagem, ele se torna negativo, passando a ser -1 ou Desvantagem. Analogamente, sempre que receber um bônus negativo, ele se torna positivo.
     
     O BP, as Escalas e os demais bônus de itens não entram no cálculo desta Habilidade. No entanto, bônus concedidos por Condições, outras Habilidades, Magias e quaisquer efeitos situacionais estão sujeitos a ela.
-    
 
 ### Habitante das Cavernas
 
@@ -82,7 +81,6 @@ Você aprendeu uma maneira de transferir conhecimento apenas por ter uma alianç
 - **Amostra Grátis** (Passiva | Duração: até o próximo Descanso Longo): todas as vezes que tiver um Descanso Longo, escolha uma das opções a seguir até o próximo Descanso Longo: tornar-se Proficiente em uma Perícia ou em um tipo de Arma em que não é, ou receber +3 no BA de uma Salvaguarda. Você não pode repetir a sua escolha até escolher outras três coisas diferentes.
     
     Por exemplo, caso opte por receber +3 no BA de Salvaguardas de Arcano, você não pode optar por isso novamente até escolher outras três coisas diferentes, o que inclui outras Salvaguardas.
-    
 
 ### Reserva Extra
 

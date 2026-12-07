@@ -62,7 +62,6 @@ Você se tornou conhecido, e seus itens forjados são bem quistos em diversos lo
 - **Ferraria Avançada** (Passiva): você diminui pela metade o tempo para forjar, Infundir ou aprimorar qualquer item comum. As Pedras de Infusão que você infunde agora têm o efeito dobrado. Ou seja, ao Infundir uma Pedra de Infusão que aumentaria a Escala de um item em 1 grau, agora aumentará em 2, e uma Escala nova começará em B, em vez de C.
     
     As Pedras Mundana e de Qualidade aumentam as duas Escalas em 2 graus. O preço para Infundir é calculado de acordo com a quantidade de pedras gastas, como já seria normalmente.
-    
 
 ### Ferraria Mágica
 

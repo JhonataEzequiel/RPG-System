@@ -29,7 +29,6 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 - **Artesão de Consumíveis** (Passiva | Requisitos de Uso: ter um Almofariz e um Frasco de Poção para cada Poção ou Veneno criado): você agora consegue fabricar um item qualquer do Capítulo 4.5 - Itens Consumíveis. Para cada item criado, você dedica 10 minutos fora de combate. Ademais, será necessária uma quantia de moedas que simbolizam os materiais perdidos na fabricação, caso você não tenha os ingredientes adequados (confira o Capítulo 7.4 - Ingredientes e Refeições). A quantidade gasta é metade do custo sugerido para esses itens.
     
     O Almofariz e o Frasco de Poção estão disponíveis no Capítulo 4.8 - Outros Itens. Ao criar qualquer Poção ou Veneno, o Frasco de Poção é gasto. Ele não é recuperado após o uso, pois conterá impurezas que impedirão a confecção de novas Poções.
-    
 
 ### Derreter
 
@@ -44,7 +43,6 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 - **Lança Granadas** (Passiva): você agora escolhe se quer utilizar ambos os valores de Força e de Destreza para calcular a distância de arremesso. Além disso, você pode adicionar o Modificador de Força, o de Destreza ou ambos ao BD de Itens Arremessáveis.
     
     Ao atingir o valor de Atributo 8 em Força ou em Destreza, o dano de Itens Arremessáveis aumenta em um Grau do mesmo tipo escolhido para o BD daquela instância de dano. Ao evoluir os dois Atributos para o valor 8, você aumenta o Grau duas vezes, em vez de uma.
-    
 
 ### Causticomancia
 
@@ -80,7 +78,6 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
     De início, você adquire uma Escala D em Arcano. Ela evolui conforme você fabrica Itens Arremessáveis. Com 10 itens, você terá Escala C. Com mais 20 itens, Escala B. Com outros 50 itens, Escala A. E com outros 100 itens, Escala S.
     
     Você pode adquirir essa Habilidade uma segunda vez e adicionar uma outra Escala. Ela deve ser em Força ou Destreza, à sua escolha. A Escala adicional tem o mesmo valor da Escala em Arcano, ou seja, se a de Arcano estiver em D, a nova também estará em D. As duas também evoluem juntas.
-    
 
 ### Corroer Defesas
 
@@ -97,7 +94,6 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 - **Aplicar Resina Ácida** (Ativa | Custo de Ações: uma Ação | Alcance: Toque | Alvo: uma Armadura | Duração: 1 Encontro): ao aplicá-la em uma Armadura, ela começa a derreter. Você diminui 1 na CA do alvo ao final de cada um de seus Turnos, até um máximo de 5. Qualquer armadura utilizada pelo alvo serve, inclusive armaduras naturais, como escamas.
     
     Para aplicar a Resina em um alvo, você precisa passar por uma Salvaguarda de Destreza autoimposta. Em caso de falha, você fica sujeito a um Ataque de Oportunidade. Você não pode aplicar duas Resinas Ácidas no mesmo item, ao mesmo tempo.
-    
 
 ### Peçonha Instantânea
 
@@ -118,7 +114,6 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 - **Alquimista Mágico** (Passiva): você também pode confeccionar Itens Especiais que sejam Itens Arremessáveis, Resinas, Poções, Venenos ou quaisquer outros itens similares, de Patamar 1 a 3. O tempo de confecção e o preço em materiais aumentam conforme o Patamar do item. Caso um item desse tipo tenha um preço indicado, o preço para criá-lo é o máximo entre a metade desse valor e 8000 PL. Caso contrário, a tabela abaixo serve como base. Caso o item esteja sob uma faixa de preço específica, o valor final fica a critério do Mestre.
     
     Também é possível criar seus próprios Itens Especiais (desde que sejam Itens Arremessáveis, Resinas, Poções ou Venenos) com efeitos únicos. Caso você tenha uma boa ideia e seu Mestre aprove, é possível criar Itens Especiais que só você terá. O preço e o tempo de criação podem variar, mas, em geral, devem seguir o recomendado pela tabela. O Mestre tem poder de arbitragem em relação aos efeitos escolhidos para um item. Ele pode, inclusive, não permitir que você crie um item próprio, se ele achar melhor para o desenvolvimento da mesa.
-    
 
 |Patamar do Item|Tempo de Criação|Preço dos Materiais|
 |---|---|---|

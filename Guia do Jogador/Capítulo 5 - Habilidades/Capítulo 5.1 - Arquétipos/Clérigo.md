@@ -36,7 +36,6 @@ O Arquétipo do Clérigo contém Habilidades relacionadas a poderes e deveres sa
     - Se o resultado for 8, você ganha 10 PVs Temporários, além dos bônus anteriores, até o próximo Descanso Longo.
     
     Se você tiver um Símbolo Sagrado, pode rolar o dado duas vezes e escolher o resultado que preferir.
-    
 
 ### Porteiro do Divino
 
@@ -112,7 +111,6 @@ Você só pode guardar a cura de uma única fonte, seja uma Magia, uma Habilidad
 - **Pacto Derradeiro** (Passiva): ao adquirir esta Habilidade, você abdica da sua capacidade de recuperar PVs e PMs em Descansos Longos. Em troca, você se torna Imune à Condição Morrendo. Todo dano que você recebe enquanto está com 0 PVs é considerado Dano Negativo. Ao atingir uma quantidade de Dano Negativo igual aos seus PVs máximos, você morre. Descansos Longos curam o Dano Negativo acumulado, mas não restauram PVs normais.
     
     A única forma de curar Dano Negativo é por meio de Descansos Longos. Isso é representado por uma comunicação externa com a entidade ou divindade com a qual você fez o pacto. Se o pacto for feito como uma espécie de promessa a si mesmo de não tombar mais em combate, o Descanso Longo será como uma meditação.
-    
 
 ### Querido Deus
 
