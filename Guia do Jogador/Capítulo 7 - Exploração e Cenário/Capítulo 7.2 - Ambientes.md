@@ -1,6 +1,6 @@
 Existem diversos tipos de Ambientes, com as mais diversas implicações. Cada um deles tem um grau de periculosidade diferente. Alguns são completamente pacíficos e não oferecem perigo algum, como o interior aconchegante de uma taverna à noite. Outros são inóspitos para a maioria das criaturas, e apenas aquelas que, por natureza, vivem nesses locais tão tenebrosos, como vulcões e desertos escaldantes, são aptas a sobreviver neles.
 
-Este capítulo contém apenas uma descrição dos Ambientes, das regras de Abrigo e dos Eventos Ambientais. Os Ingredientes e os Materiais mais comuns de cada Ambiente estão detalhados no Capítulo 7.4 - Ingredientes e Refeições e no Capítulo 7.5 - Materiais e Tesouros.
+Este capítulo contém apenas uma descrição dos Ambientes, das regras de Abrigo e dos Eventos Ambientais.
 
 ## Abrigos
 
@@ -110,12 +110,12 @@ Um Evento Ambiental é uma ocorrência própria de um Ambiente, como uma Nevasca
 
 O Mestre decide se e quando um Evento Ambiental acontece, de acordo com a narrativa e com o estado do bioma, assim como os efeitos e a duração dele. Dicas de como escolher e criar esses Eventos estão disponíveis no Guia do Mestre. Os Eventos Ambientais podem ocorrer em um ou mais Ambientes. Alguns podem ser permanentes, como, por exemplo, uma Floresta que é coberta por Neve o ano inteiro. O Mestre pode misturar Eventos Ambientais diferentes se quiser.
 
-| Evento              | Ambientes                                                                          | Efeito                                                                                                                                                                                                 |
-| :------------------ | :--------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Nevasca             | Costa, Estepe, Floresta, Montanha, Ruína, Terra Devastada e Urbano                 | O Deslocamento de todos é diminuído em 1,5 metro, e todo o Ambiente é considerado Escuridão.                                                                                                           |
-| Tempestade de Areia | Deserto                                                                            | Todos recebem Grau 2 de Dano de Impacto a cada 5 minutos, ou Grau 1 de Dano Contínuo de Impacto enquanto em combate. Todo o Ambiente é considerado Escuridão. Um Abrigo anula o dano.                  |
-| Erupção             | Vulcânico                                                                          | Todos os danos causados pelo perigo de um Ambiente Vulcânico agora são Grau 10.                                                                                                                        |
-| Tempestade          | Costa, Estepe, Floresta, Montanha, Pântano, Ruína, Selva, Terra Devastada e Urbano | Descansar sem um Abrigo causa Grau 5 de Dano Gélido ao final do Descanso. O Deslocamento de todos é diminuído em 1,5 metro. Todos têm +5 de Resistência a Dano Ígneo e +5 de Fraqueza a Dano Elétrico. |
-| Chuva               | Todos, menos Caverna, Deserto e Vulcânico                                          | Todos têm +5 de Resistência a Dano Ígneo e +5 de Fraqueza a Dano Elétrico.                                                                                                                             |
-| Neve                | Todos, menos Caverna, Deserto, Selva e Vulcânico                                   | Descansar sem um Abrigo causa Grau 1 de Dano Gélido ao final do Descanso.                                                                                                                              |
-| Calor Escaldante    | Deserto, Selva e Vulcânico                                                         | Descansar sem um Abrigo causa Grau 3 de Dano Ígneo ao final do Descanso.                                                                                                                               |
+|Evento|Ambientes|Efeito|
+|:--|:--|:--|
+|Nevasca|Costa, Estepe, Floresta, Montanha, Ruína, Terra Devastada e Urbano|O Deslocamento de todos é diminuído em 1,5 metro, e todo o Ambiente é considerado Escuridão.|
+|Tempestade de Areia|Deserto|Todos recebem Grau 2 de Dano de Impacto a cada 5 minutos, ou Grau 1 de Dano Contínuo de Impacto enquanto em combate. Todo o Ambiente é considerado Escuridão. Um Abrigo anula o dano.|
+|Erupção|Vulcânico|Todos os danos causados pelo perigo de um Ambiente Vulcânico agora são Grau 10.|
+|Tempestade|Costa, Estepe, Floresta, Montanha, Pântano, Ruína, Selva, Terra Devastada e Urbano|Descansar sem um Abrigo causa Grau 5 de Dano Gélido ao final do Descanso. O Deslocamento de todos é diminuído em 1,5 metro. Todos têm +5 de Resistência a Dano Ígneo e +5 de Fraqueza a Dano Elétrico.|
+|Chuva|Todos, menos Caverna, Deserto e Vulcânico|Todos têm +5 de Resistência a Dano Ígneo e +5 de Fraqueza a Dano Elétrico.|
+|Neve|Todos, menos Caverna, Deserto, Selva e Vulcânico|Descansar sem um Abrigo causa Grau 1 de Dano Gélido ao final do Descanso.|
+|Calor Escaldante|Deserto, Selva e Vulcânico|Descansar sem um Abrigo causa Grau 3 de Dano Ígneo ao final do Descanso.|

@@ -3,7 +3,6 @@ O Arquétipo do Especialista contém Habilidades características daqueles que d
 | Habilidade      | Custo de PHs | Requisitos de Atributos                                                    | Requisitos de Habilidades | Outros Requisitos                                      |
 | --------------- | ------------ | -------------------------------------------------------------------------- | ------------------------- | ------------------------------------------------------ |
 | Divergente      | 1            | 5 de Sabedoria                                                             | -                         | -                                                      |
-| Arte Nobre      | 1            | 10 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo ou Carisma | -                         | estar no Nível 14; não ter outro Atributo com valor 10 |
 | Armamento Único | 1            | -                                                                          | -                         | -                                                      |
 | Minhas Regras   | 2            | -                                                                          | -                         | estar no Nível 10 ou superior                          |
 | Esperteza       | 2            | -                                                                          | -                         | -                                                      |
@@ -20,13 +19,6 @@ Conhecer a si mesmo é tão importante quanto conhecer o seu oponente.
 - **Divergente** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 2 PMs | Alvo: você | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso Longo): o seu valor de Sabedoria permite que você troque entre si os valores de dois Atributos, à sua escolha. Você tem +2 no BA de Testes relacionados ao Atributo que originalmente tinha o menor valor. Você não pode trocar Atributos de mesmo valor.
     
     Por exemplo, se você tiver 6 em Destreza e 2 em Carisma e desejar trocá-los para tentar intimidar um oponente, passa a ter 6 em Carisma, ou seja, Modificador +3, mais +2 da Habilidade, totalizando +5 no BA do Teste de Intimidação.
-    
-
-### Arte Nobre
-
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 10 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo ou Carisma | **Outros Requisitos**: estar no Nível 14; não ter outro Atributo com valor 10
-
-- **Arte Nobre** (Passiva | Requisitos de Uso: não ter outro Atributo com valor 10): você pode aumentar o Atributo de valor 10 além do LA, até o valor 20.
 
 ### Armamento Único
 

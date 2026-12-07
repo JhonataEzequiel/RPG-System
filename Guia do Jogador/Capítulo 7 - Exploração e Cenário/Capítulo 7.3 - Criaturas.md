@@ -54,7 +54,7 @@ A maioria das Plantas são seres passivos e pacíficos, representando a flora do
 
 Ao enfrentar e derrotar uma criatura, é bem possível que ela lhe conceda algum Espólio. Os Espólios são itens que a criatura possuía, sejam Materiais, como uma Pele de Lobo extraída de um Lobo comum, ou algum item que estava carregando (Tesouros), como uma bolsa de moedas que estava em posse de um Zumbi. É comum que aventureiros saiam em expedições atrás de criaturas particularmente raras ou poderosas visando extrair Materiais delas ou conquistar seus Tesouros.
 
-Algumas criaturas também podem servir de Ingredientes para Refeições. Animais, por exemplo, podem ter sua carne preparada. É possível que alguns monstros também sejam comestíveis, criando combinações de Refeições com efeitos diversos. Confira o Capítulo 7.4 - Ingredientes e Refeições para mais detalhes.
+Algumas criaturas também podem servir de Ingredientes para Refeições. Animais, por exemplo, podem ter sua carne preparada. É possível que alguns monstros também sejam comestíveis, possibilitando Refeições com efeitos diversos. Confira o Capítulo 7.4 - Ingredientes e Refeições para mais detalhes.
 
 ## Criaturas Lendárias
 
@@ -62,4 +62,4 @@ Uma Criatura Lendária é uma anomalia entre seus pares. Seja por ter acumulado 
 
 Por padrão, uma Criatura Lendária possui o dobro de PVs Máximos e PMs Máximos de uma criatura comum da mesma espécie, além de possuir uma Reação adicional por Rodada e um Turno adicional em qualquer momento da Rodada, após o Turno de outra criatura, à escolha do Mestre.
 
-De maneira consciente ou inconsciente (a depender da natureza da Criatura Lendária) ela afeta a Mana do Ambiente ao seu redor. Moldar essa Mana é algo natural e esperado para essas criaturas. É como modelar águas em uma correnteza, decidindo o fluxo dos rios. É natural que os fortes imponham suas vontades sobre os fracos e, num mundo mágico, o mais poderoso tem prioridade em relação ao mais fraco quando o assunto é Mana e vontade. A quantidade de Metamagias que um conjurador pode usar em uma única conjuração é limitada a 5 enquanto estiver lutando contra uma dessas criaturas. Caso um conjurador seja três Níveis acima da Criatura Lendária em questão, essa limitação é retirada.
+Uma Criatura Lendária afeta a Mana do Ambiente ao seu redor, de maneira consciente ou inconsciente (a depender da sua natureza). Moldar essa Mana é algo natural e esperado para essas criaturas. É como modelar águas em uma correnteza, decidindo o fluxo dos rios. É natural que os fortes imponham suas vontades sobre os fracos e, em um mundo mágico, o mais poderoso tem prioridade em relação ao mais fraco quando o assunto é Mana e vontade. A quantidade de Metamagias que um conjurador pode usar em uma única conjuração é limitada a 5 enquanto estiver lutando contra uma dessas criaturas. Caso um conjurador seja três Níveis acima da Criatura Lendária em questão, essa limitação é retirada.

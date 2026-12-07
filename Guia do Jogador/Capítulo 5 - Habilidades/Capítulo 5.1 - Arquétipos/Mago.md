@@ -16,7 +16,7 @@ O Arquétipo do Mago contém Habilidades que beneficiam usuários de Magias de f
 | Truque de Mágica       | 1            | 10 de Arcano                                     | "Base Três" de Custo 1     | -                      |
 | Arcano Aprimorado      | 2            | 6 de Sabedoria                                   | -                          | -                      |
 | Troca Equivalente      | 2            | 5 de Sabedoria                                   | -                          | -                      |
-| Visão Além do Alcance  | 2            | 6 de Sabedoria                                   | -                          | -                      |
+| Visão Além do Alcance  | 2            | 7 de Sabedoria                                   | -                          | -                      |
 | Mente Focada           | 2            | 1 de Sabedoria e 4 de Arcano                     | -                          | -                      |
 | Preparação Arcana      | 2            | 5 de Sabedoria                                   | -                          | -                      |
 | Canção da Mana         | 2            | 9 de Sabedoria                                   | "Fluir da Mana" de Custo 1 | -                      |
@@ -130,9 +130,9 @@ Você deve fazer as suas escolhas no momento em que adquirir esta Habilidade, e 
 
 ### Visão Além do Alcance
 
-**Custo de PHs**: 2 | **Requisitos de Atributos**: 6 de Sabedoria
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 7 de Sabedoria
 
-- **Visão Além do Alcance** (Passiva): você foi capaz de treinar seus olhos para enxergar muito além do comum. Magias de custo base 1 ou inferior não têm mais requisitos de Atributos.
+- **Visão Além do Alcance** (Passiva): você foi capaz de treinar seus olhos para enxergar muito além do comum. Magias de custo base 5 ou inferior não têm mais requisitos de Atributos.
 
 ### Mente Focada
 

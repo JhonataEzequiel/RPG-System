@@ -16,7 +16,7 @@ Você encontra várias criaturas e monstros ao longo da jornada. O Capítulo 7.3
 
 ## Ingredientes e Refeições
 
-Você pode coletar os Ingredientes necessários para criar uma Refeição ao explorar um determinado local ou obtê-los de criaturas. As Refeições concedem efeitos extras, podendo melhorar a eficácia dos seus Descansos ou conceder benefícios únicos. Cada Refeição exige uma quantidade específica de Ingredientes e também um modo de preparo. Confira o Capítulo 7.4 - Ingredientes e Refeições.
+Para criar uma Refeição, você precisa de Ingredientes, que podem ser encontrados na natureza ou extraídos de criaturas. As Refeições concedem efeitos extras, podendo melhorar a eficácia dos seus Descansos ou conceder benefícios únicos. Confira o Capítulo 7.4 - Ingredientes e Refeições.
 
 ## Materiais e Tesouros
 

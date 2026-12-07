@@ -139,7 +139,7 @@ Uma instância de cura que cure Y deve custar 2x o custo de Y em dano. Ou seja, 
 
 As estatísticas de um PDJ de NV 1 médio dão um teto e um chão para o balanceamento total.
 
-- CA média: um PDJ de NV 1 pode escolher entre nenhuma Armadura (0 de CA) e uma Armadura Completa de Placas (+8 de CA). A média é 4. Sendo Proficiente, o NV 1 adiciona +3 à CA, totalizando 17 antes de qualquer Escala. Considerando uma Escala (o LA trava em 3 no NV 1), a CA média do NV 1 é 18. Para um monstro ter 65% de chance de acerto, o BA dele é 10 (CA - 8).
+- CA média: um PDJ de NV 1 pode escolher entre nenhuma Armadura (0 de CA) e uma Armadura Completa de Placas (+8 de CA). A média é 4. Sendo Proficiente, o NV 1 adiciona +3 à CA, totalizando 17 antes de qualquer Escala. Considerando uma Escala (o Limite de Atributo trava em 3 no NV 1), a CA média do NV 1 é 18. Para um monstro ter 65% de chance de acerto, o BA dele é 10 (CA - 8).
 - CA máxima: sem considerar Habilidades, a Armadura Completa de Placas concede +8 de CA, +3 de BP e +4 pelas duas Escalas (Força e Constituição no valor 2 ou 3). Isso totaliza 25 de CA.
 - BA médio: as Armas não oferecem um valor padrão no BA só por estarem equipadas. O BA médio esperado é 3 (BP) + 2 (duas Escalas D, ou uma Escala C) = 5. Esse valor pode ser mais alto se o PDJ investir boa parte do ouro inicial em uma Arma com duas Escalas C, ou empunhar uma Arma com Escala C em Força com as duas mãos.
 - BA máximo: uma Arma com Escala C em Força e C em Destreza, 3 de Força e 2 de Destreza, empunhada com duas mãos, dá 3 (BP) + 6 (Escala C em Força ao empunhar com duas mãos) + 2 (Escala C em Destreza) = 11. Com Habilidades, Magias de suporte, Vantagens, Flancos e Terreno Alto, é possível se aproximar da CA máxima.
@@ -152,7 +152,7 @@ As estatísticas de um PDJ de NV 1 médio dão um teto e um chão para o balance
 
 ### 2.10 Do NV 1 ao NV 20
 
-Há Níveis em que ocorre um salto de poder. Ele é ditado principalmente pelo LA, que disponibiliza um novo valor par de Atributo e, com ele, mais um ponto de Modificador e de Escala. Isso ocorre nos NVs 1, 2, 6, 10 e 14. O NV 14 é o salto mais forte, pois habilita as Habilidades que exigem 10 de Atributo.
+Há Níveis em que ocorre um salto de poder. Ele é ditado principalmente pelo Limite de Atributo, que disponibiliza um novo valor par de Atributo e, com ele, mais um ponto de Modificador e de Escala. Isso ocorre nos NVs 1, 2, 6, 10 e 14. O NV 14 é o salto mais forte, pois habilita as Habilidades que exigem 10 de Atributo.
 
 #### Aprimoramento de Itens
 

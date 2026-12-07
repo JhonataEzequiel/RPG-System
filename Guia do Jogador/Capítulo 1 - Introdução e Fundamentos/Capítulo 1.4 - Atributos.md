@@ -4,7 +4,7 @@ Os Atributos são estatísticas que representam suas capacidades básicas de ag�
 
 Cada Atributo tem um valor que pode variar de -10 até 20. Normalmente, valores extremos só são comuns em Monstros e outros PDMs. Seus Atributos provavelmente ficam entre 0 e 10. O valor máximo que um Atributo pode assumir naturalmente em PDJs é 10, mas é possível romper esse limite através de certas escolhas que você pode realizar mais para frente, se desejar.
 
-Por padrão, o valor máximo que um Atributo pode assumir vai depender também do seu Nível, sendo 10 o teto superior. Esse valor máximo sobe conforme você avança de Nível e é chamado de Limite de Atributo (LA). A tabela a seguir mostra qual o valor do seu Limite de Atributo em um determinado Nível:
+Por padrão, o valor máximo que um Atributo pode assumir vai depender também do seu Nível, sendo 10 o teto superior. Esse valor máximo sobe conforme você avança de Nível e é chamado de Limite de Atributo. A tabela a seguir mostra qual o valor do seu Limite de Atributo em um determinado Nível:
 
 | Nível | Limite de Atributo |
 | ----- | ------------------ |
@@ -17,9 +17,9 @@ Por padrão, o valor máximo que um Atributo pode assumir vai depender também d
 | 12-13 | 9                  |
 | 14+   | 10                 |
 
-Caso prefira uma fórmula, o LA é dado pelo seu Nível dividido por 2, acrescido de 3, com um teto de 10.
+Caso prefira uma fórmula, o Limite de Atributo é dado pelo seu Nível dividido por 2, acrescido de 3, com um teto de 10.
 
-Efeitos temporários que modifiquem o valor de um Atributo podem ultrapassar quaisquer limites, tanto positivos quanto negativos, incluindo o LA e os valores mínimo e máximo de -10 e 20.
+Efeitos temporários que modifiquem o valor de um Atributo podem ultrapassar quaisquer limites, tanto positivos quanto negativos, incluindo o Limite de Atributo e os valores mínimo e máximo de -10 e 20.
 
 ## Descrição básica dos Atributos
 

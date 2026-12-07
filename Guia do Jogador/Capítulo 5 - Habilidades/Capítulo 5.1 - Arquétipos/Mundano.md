@@ -3,7 +3,6 @@ Este Arquétipo herda o nome da Pedra de Infusão Mundana, descrita nas regras d
 | Habilidade            | Custo de PHs | Requisitos de Atributos                                                   | Requisitos de Habilidades          | Outros Requisitos                                            |
 | --------------------- | ------------ | ------------------------------------------------------------------------- | ---------------------------------- | ------------------------------------------------------------ |
 | Equilíbrio            | 1            | -                                                                         | -                                  | -                                                            |
-| Iniciação Mundana     | 1            | 1 em todos os Atributos                                                   | -                                  | -                                                            |
 | Bônus Generalista     | 1            | 2 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma  | -                                  | -                                                            |
 | Sem Especialidade     | 1            | -                                                                         | -                                  | -                                                            |
 | Coveiro da Realeza    | 1            | -                                                                         | "Sem Especialidade" de Custo 1     | -                                                            |
@@ -22,12 +21,6 @@ Este Arquétipo herda o nome da Pedra de Infusão Mundana, descrita nas regras d
 - **Equilíbrio** (Passiva): você ganha 1 Ponto de Atributo adicional nos Níveis 5 e 10. No entanto, só pode investir esses pontos adicionais no seu Atributo de menor valor. Você pode adicionar o Modificador do seu Atributo de menor valor ao seu BP, se assim desejar.
     
     Ao adquirir esta Habilidade, você também ganha Grau 1 de PVs Máximos e de PMs Máximos permanentemente.
-
-### Iniciação Mundana
-
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 1 em todos os Atributos
-
-- **Iniciação Mundana** (Passiva): você se torna Iniciado em Magia, três Magias adicionais, e seus PMs Máximos aumentam em Grau 1.
 
 ### Bônus Generalista
 

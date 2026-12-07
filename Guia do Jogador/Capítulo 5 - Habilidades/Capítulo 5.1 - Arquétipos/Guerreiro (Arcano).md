@@ -1,20 +1,20 @@
 O Arquétipo do Guerreiro Arcano contém Habilidades que focam em misturar estratégias marciais com efeitos mágicos.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Energia Confiscada|1|3 de Constituição e 1 de Sabedoria|-|-|
-|Ataque Mágico Extra|1|-|"Provação" de Custo 1 do Arquétipo Guerreiro (Marcial)|-|
-|Iniciação Menor|1|2 de Destreza ou de Força|-|-|
-|Vínculo Bélico|1|3 de Sabedoria e 3 de Arcano, Vínculo ou Carisma|-|-|
-|Memória Perfeita|1|-|-|ser Perito em Erudição|
-|Forma Mágica|2|4 de Constituição, 2 de Arcano e 1 de Sabedoria|-|-|
-|Um Com os Céus|2|5 de Destreza e 5 de Vínculo|-|-|
-|Mãos Espectrais|2|3 de Força ou de Destreza e 3 de Arcano|-|-|
-|Um Com a Terra|3|10 de Destreza e 10 de Vínculo|"Um Com os Céus" de Custo 2|-|
-|Respiração|3|8 de Destreza e 1 de Sabedoria|-|-|
-|Sol|3|10 de Sabedoria e 10 de Carisma|"Respiração" de Custo 3|-|
-|Lua|3|10 de Sabedoria e 10 de Carisma|"Respiração" de Custo 3|-|
-|Dor Permanente|3|10 de Arcano|-|-|
+| Habilidade          | Custo de PHs | Requisitos de Atributos                          | Requisitos de Habilidades                              | Outros Requisitos      |
+| ------------------- | ------------ | ------------------------------------------------ | ------------------------------------------------------ | ---------------------- |
+| Energia Confiscada  | 1            | 3 de Constituição e 1 de Sabedoria               | -                                                      | -                      |
+| Ataque Mágico Extra | 1            | -                                                | "Provação" de Custo 1 do Arquétipo Guerreiro (Marcial) | -                      |
+| Foco Menor          | 1            | 2 de Destreza ou de Força                        | -                                                      | -                      |
+| Vínculo Bélico      | 1            | 3 de Sabedoria e 3 de Arcano, Vínculo ou Carisma | -                                                      | -                      |
+| Memória Perfeita    | 1            | -                                                | -                                                      | ser Perito em Erudição |
+| Forma Mágica        | 2            | 4 de Constituição, 2 de Arcano e 1 de Sabedoria  | -                                                      | -                      |
+| Um Com os Céus      | 2            | 5 de Destreza e 5 de Vínculo                     | -                                                      | -                      |
+| Mãos Espectrais     | 2            | 3 de Força ou de Destreza e 3 de Arcano          | -                                                      | -                      |
+| Um Com a Terra      | 3            | 10 de Destreza e 10 de Vínculo                   | "Um Com os Céus" de Custo 2                            | -                      |
+| Respiração          | 3            | 8 de Destreza e 1 de Sabedoria                   | -                                                      | -                      |
+| Sol                 | 3            | 10 de Sabedoria e 10 de Carisma                  | "Respiração" de Custo 3                                | -                      |
+| Lua                 | 3            | 10 de Sabedoria e 10 de Carisma                  | "Respiração" de Custo 3                                | -                      |
+| Dor Permanente      | 3            | 10 de Arcano                                     | -                                                      | -                      |
 
 ### Energia Confiscada
 
@@ -28,13 +28,11 @@ O Arquétipo do Guerreiro Arcano contém Habilidades que focam em misturar estra
 
 - **Ataque Mágico Extra** (Passiva | Requisitos de Uso: ter passado por pelo menos a primeira Provação): em vez de utilizar um Ataque a mais sem sofrer Penalidades de Ataque, você pode optar por conjurar uma Magia de custo base 0 com uma Ação Livre. Fazendo isso, seu próximo Ataque ainda terá Penalidades de Ataque. Caso você tenha passado por ambas as Provações e opte por conjurar a Magia, você anula as Penalidades de Ataque de apenas um Ataque, e não de dois.
 
-### Iniciação Menor
+### Foco Menor
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Destreza ou de Força
 
-Esta Habilidade é uma iniciação parcial: você não é um conjurador completo, mas pode usar as Magias mais simples.
-
-- **Iniciação Menor** (Passiva | Requisitos de Uso: estar com uma Varinha ou um Cajado equipado, ou estar com uma mão livre e ter treinamento com as mãos): você pode conjurar Magias de custo base 0 sem ser iniciado em Magia, e elas não têm mais requisitos de Atributos. Para essas Magias, você tem as características de um iniciado, como poder aplicar Metamagias e adicionar o seu BP ao BA. Você conhece uma quantidade dessas Magias segundo a regra de Magias conhecidas da seção "Iniciado em Magia" do Capítulo 2 - Criação de Personagens, com um mínimo de 1. Enquanto não for iniciado, você só pode conjurar Magias de custo base 0. Ao se tornar iniciado, essa restrição deixa de valer, mas as Magias de custo base 0 continuam sem requisitos de Atributos.
+- **Foco Menor** (Passiva): Magias de custo base 0 não têm mais requisitos de Atributos.
 
 ### Vínculo Bélico
 

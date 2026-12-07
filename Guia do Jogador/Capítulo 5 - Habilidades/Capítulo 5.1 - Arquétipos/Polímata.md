@@ -27,7 +27,7 @@ O Arquétipo do Polímata diz respeito a Habilidades que não necessariamente pe
 
 **Custo de PHs**: 1 | **Outros Requisitos**: estar no Nível 1
 
-- **Bom Início** (Passiva): você recebe mais 1 Ponto de Atributo para alocar como quiser, respeitando o LA, além de Grau 2 de PVs Máximos.
+- **Bom Início** (Passiva): você recebe mais 1 Ponto de Atributo para alocar como quiser, respeitando o Limite de Atributo, além de Grau 2 de PVs Máximos.
 
 ### Engrenagem
 
