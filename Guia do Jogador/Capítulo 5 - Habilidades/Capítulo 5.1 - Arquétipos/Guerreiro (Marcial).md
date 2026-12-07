@@ -5,8 +5,10 @@ O Arquétipo do Guerreiro Marcial contém Habilidades relacionadas ao combate f�
 | Provação            | 1            | -                                    | -                                          | -                 |
 | Puxar Alvo          | 1            | -                                    | -                                          | -                 |
 | Riposta             | 1            | 2 de Destreza                        | -                                          | -                 |
+| Cortar Passagem     | 1            | 2 de Força ou de Destreza            | -                                          | -                 |
 | Dor Pontiaguda      | 1            | 2 de Destreza                        | -                                          | -                 |
 | Impulso Frontal     | 1            | 3 de Força                           | -                                          | -                 |
+| Golpe Giratório     | 1            | 3 de Força                           | -                                          | -                 |
 | Ataque Carregado    | 1            | 1 de Força ou de Destreza            | -                                          | -                 |
 | Dualidade Militar   | 1            | 4 de Força e 4 de Destreza           | -                                          | -                 |
 | Dança Combatente    | 1            | 2 de Força ou de Destreza            | -                                          | -                 |
@@ -56,6 +58,12 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 - **Riposta** (Ativa | Custo de Ações: três Ações | Alvo: você | Duração: 1 Rodada): você se põe em uma postura preparada para realizar contra-ataques, sendo capaz de desviar e atacar o inimigo ao mesmo tempo. Você encerra seu Turno para poder usar três Reações nesta Rodada. Os inimigos têm -5 no BA de Ataques contra você enquanto esta Habilidade estiver ativa. Caso falhem em um Ataque, você pode realizar um Ataque de Oportunidade com Vantagem.
 
+### Cortar Passagem
+
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Força ou de Destreza
+
+- **Cortar Passagem** (Passiva | Alvo: uma criatura | Duração: até o fim do Turno do alvo | Limite de Usos: uma vez por criatura por Rodada): ao acertar um Ataque de Oportunidade no alvo, o Deslocamento dele é reduzido a 0 até o fim do Turno atual dele.
+
 ### Dor Pontiaguda
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Destreza
@@ -67,6 +75,13 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força
 
 - **Impulso Frontal** (Passiva | Requisitos de Uso: uma Arma com o Traço Pesada): se você se moveu 3 metros em linha reta antes de executar um Ataque com uma Arma Pesada, você tem +1 no BD. Esse efeito se acumula indefinidamente.
+
+### Golpe Giratório
+
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força
+
+- **Golpe Giratório** (Ativa | Custo de Ações: três Ações | Alvo: todas as criaturas adjacentes a você | Requisitos de Uso: uma Arma com o Traço Lâmina): você gira sua lâmina horizontalmente, acertando todas as criaturas próximas. Cada alvo faz uma Salvaguarda de Destreza. Em caso de falha, recebe o dano de dois Ataques. Em caso de sucesso, o alvo recua 1,5 metro, que é descontado do Deslocamento dele no próximo Turno, e não recebe dano. Se o alvo não puder recuar, por ter o caminho obstruído ou o Deslocamento reduzido a 0, ele falha automaticamente na Salvaguarda. Caso um alvo tenha uma Falha Crítica na Salvaguarda ele tem a Condição Caído.
+- **Golpe Giratório Veloz** (Ativa | Custo de Ações: duas Ações | Custo de Mana: 1 PM | Alvo: todas as criaturas adjacentes a você | Requisitos de Uso: uma Arma Corpo a Corpo; ter 6 ou mais de Força; não ter Atacado no Turno): funciona como o Golpe Giratório, mas custa duas Ações e não exige o Traço Lâmina. Você não pode mais Atacar neste Turno.
 
 ### Ataque Carregado
 
@@ -102,7 +117,7 @@ Você é forjado pela batalha e pelas conquistas, portanto necessita delas para 
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Força ou de Destreza
 
-- **Pressa de Batalha** (Passiva): você se enfurece um pouquinho cada vez que falha, o que o faz causar mais dano nos próximos Ataques. Sempre que falhar em um Ataque, adicione +1 ao BD de todo Dano Físico que causar. O limite de bônus acumulado é +10. O bônus não acumula fora de combate, mas também não é perdido. Ele só é perdido ao receber uma instância de cura qualquer, o que inclui Descansos.
+- **Pressa de Batalha** (Passiva): você se enfurece um pouquinho cada vez que falha, o que o faz causar mais dano nos próximos Ataques. Sempre que falhar em um Ataque, adicione +1 ao BD de todo Dano Físico que causar. O limite de bônus acumulado é +10. O bônus não acumula fora de combate, mas também não é perdido. Ele só é perdido ao receber uma instância de cura qualquer.
 
 ### Mente Calma
 
@@ -203,7 +218,7 @@ Escolha um dos seguintes estilos de luta. Essa escolha é permanente.
 - **Duelista de Escudo** (Passiva | Requisitos de Uso: estar com uma Arma em uma mão e um Escudo na outra): seu Escudo concede +1 de CA.
 - **Leveza** (Passiva | Requisitos de Uso: estar utilizando duas Armas com o Traço Leve ao mesmo tempo): você adiciona +5 ao BD ao Atacar com as duas.
 - **Empunhadura Única** (Passiva | Requisitos de Uso: estar empunhando uma Arma com duas mãos): você aumenta sua Margem de Ameaça em 3 em Ataques de Oportunidade.
-- **Posição de Poder** (Passiva | Requisitos de Uso: estar utilizando duas Armas ao mesmo tempo, ao menos uma delas com o Traço Pesada): você adiciona metade do Peso total delas ao dano.
+- **Posição de Poder** (Passiva | Requisitos de Uso: estar utilizando duas Armas ao mesmo tempo, ao menos uma delas com o Traço Pesada): você adiciona metade do Peso total das suas duas Armas ao dano.
 
 ### Golpe Triplo
 
@@ -224,7 +239,6 @@ Escolha um dos seguintes estilos de luta. Essa escolha é permanente.
 - **Show do Imperador** (Passiva): para cada Encontro que sobreviver com mais de 1 PV e sem ser vítima de nenhuma Condição Negativa, você ganha 1 Ponto do Imperador. Cada Ponto do Imperador é convertido em 1 de dano adicional.
     
     Ao ser vítima de uma Condição Negativa, você perde metade dos seus Pontos do Imperador. Ao ficar Morrendo, você perde todos os pontos. Se você derrotar a criatura que o deixou com 0 PVs, ou que lhe causou a Condição Negativa, ainda no mesmo Encontro, você recupera todos os pontos perdidos. Você deve causar o golpe final para recuperar seus pontos. O limite de Pontos do Imperador é 20.
-    
 
 ### A Lâmina Sou Eu
 

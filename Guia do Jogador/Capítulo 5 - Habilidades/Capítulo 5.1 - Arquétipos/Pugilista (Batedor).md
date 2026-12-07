@@ -1,19 +1,20 @@
 O Arquétipo do Pugilista Batedor contém Habilidades relacionadas à luta desarmada, especialmente direcionadas a golpes físicos diretos.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Força Natural|1|2 de Força ou Destreza|-|ser Proficiente em Ataques Desarmados|
-|Pontos de Pressão|1|3 de Força ou Destreza|"Força Natural" de Custo 1|-|
-|Mãos Versáteis|1|-|-|-|
-|Contra-Ataque em Cruz|1|3 de Força ou Destreza|-|-|
-|Gatilho Contínuo|1|5 de Força ou Destreza|-|-|
-|Resina Corporal|2|-|-|-|
-|Corte Ilusório|3|-|"Mãos Cortantes" de Custo 1|-|
-|Cérebro do Demônio|3|10 de Sabedoria|-|-|
-|Costas do Demônio|3|10 de Constituição|-|-|
-|Mandíbula do Demônio|3|10 de Força|-|-|
-|Assassino Instantâneo do Inferno|3|-|"Cérebro do Demônio" de Custo 3, "Costas do Demônio" de Custo 3, "Mandíbula do Demônio" de Custo 3|-|
-|Poder Absurdo|3|10 de Força|-|-|
+| Habilidade                       | Custo de PHs | Requisitos de Atributos | Requisitos de Habilidades                                                                          | Outros Requisitos                     |
+| -------------------------------- | ------------ | ----------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------- |
+| Força Natural                    | 1            | 2 de Força ou Destreza  | -                                                                                                  | ser Proficiente em Ataques Desarmados |
+| Pontos de Pressão                | 1            | 3 de Força ou Destreza  | "Força Natural" de Custo 1                                                                         | -                                     |
+| Mãos Versáteis                   | 1            | -                       | -                                                                                                  | -                                     |
+| Contra-Ataque em Cruz            | 1            | 3 de Força ou Destreza  | -                                                                                                  | -                                     |
+| Gatilho Contínuo                 | 1            | 5 de Força ou Destreza  | -                                                                                                  | -                                     |
+| Revés Inesperado                 | 1            | 3 de Força ou Destreza  | -                                                                                                  | -                                     |
+| Resina Corporal                  | 2            | -                       | -                                                                                                  | -                                     |
+| Corte Ilusório                   | 3            | -                       | "Mãos Cortantes" de Custo 1                                                                        | -                                     |
+| Cérebro do Demônio               | 3            | 10 de Sabedoria         | -                                                                                                  | -                                     |
+| Costas do Demônio                | 3            | 10 de Constituição      | -                                                                                                  | -                                     |
+| Mandíbula do Demônio             | 3            | 10 de Força             | -                                                                                                  | -                                     |
+| Assassino Instantâneo do Inferno | 3            | -                       | "Cérebro do Demônio" de Custo 3, "Costas do Demônio" de Custo 3, "Mandíbula do Demônio" de Custo 3 | -                                     |
+| Poder Absurdo                    | 3            | 10 de Força             | -                                                                                                  | -                                     |
 
 ### Força Natural
 
@@ -50,7 +51,7 @@ As Escalas dos Ataques Desarmados concedem os mesmos bônus das Escalas de Armas
 
 **Custo de PHs**: 1
 
-- **Mãos Cortantes** (Passiva): você domina uma técnica que o torna capaz de desferir golpes velozes, cortando o seu oponente ou o perfurando. Seus Ataques Desarmados podem causar Dano Cortante ou Perfurante, caso você deseje. Além disso, eles passam a ter o Traço Lâmina, e você pode cumprir com eles qualquer Requisito de Uso de Habilidades e efeitos que exija uma Arma com esse Traço.
+- **Mãos Cortantes** (Passiva): você domina uma técnica que o torna capaz de desferir golpes velozes, cortando o seu oponente ou o perfurando. Seus Ataques Desarmados podem causar Dano Cortante ou Perfurante, caso você deseje. Além disso, eles passam a ter o Traço Lâmina e Estocada, e você pode cumprir com eles qualquer Requisito de Uso de Habilidades e efeitos que exijam uma Arma com esses Traços.
 
 ### Contra-Ataque em Cruz
 
@@ -63,6 +64,12 @@ As Escalas dos Ataques Desarmados concedem os mesmos bônus das Escalas de Armas
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 5 de Força ou Destreza
 
 - **Gatilho Contínuo** (Ativa | Custo de Ações: Ação Bônus | Custo de Mana: 10 PMs | Alvo: você | Duração: até o fim do seu próximo Turno): você converte as Penalidades de Ataque em bônus positivos de mesmo valor no BA dos seus Ataques Desarmados. Caso tenha adquirido a Habilidade "Provação" de Custo 1 do Arquétipo Guerreiro (Marcial), você ainda recebe os bônus positivos de todas as Penalidades de Ataque, acumulando-os.
+
+### Revés Inesperado
+
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força ou Destreza
+
+- **Revés Inesperado** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 1 PM | Alcance: o mesmo do seus Ataques Desarmados | Alvo: uma criatura | Duração: até o início do próximo Turno do alvo | Requisitos de Uso: só pode ser usada por Ataques Desarmados): você Ataca o alvo. Caso o Ataque acerte, ele passa por uma Salvaguarda de Força. Em caso de falha, ele não poderá realizar nenhum Ataque de Oportunidade até o fim da duração, e receberá o dano de um Ataque Desarmado normalmente. Em caso de sucesso, ele só recebe o dano do Ataque Desarmado.
 
 ### Resina Corporal
 

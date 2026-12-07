@@ -1,41 +1,42 @@
 O Arquétipo do Guerreiro Tanque contém Habilidades relacionadas à proteção física, à durabilidade e à estabilidade.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Provocar|1|1 de Constituição|-|-|
-|Respirar Fundo|1|1 de Constituição|-|-|
-|Motor em Chamas|1|3 de Constituição|-|-|
-|Motor Aprimorado|1|5 de Força ou de Destreza e 4 de Constituição|"Motor em Chamas" de Custo 1|-|
-|Escudo de Carvalho|1|-|-|-|
-|Ombro Direto|1|3 de Constituição|-|-|
-|Pele Dura|1|-|-|-|
-|Postura Defensiva|1|-|-|-|
-|Linha de Frente|1|2 de Força e 1 de Constituição|-|-|
-|Reinhardt|1|3 de Força|-|-|
-|Colosso|1|5 de Constituição e 3 de Força ou de Destreza|-|-|
-|Aura|1|2 de Constituição|-|-|
-|Indestrutível|1|4 de Constituição|-|-|
-|Tribulação|1|4 de Constituição|-|-|
-|Tamanho não é Documento|1|-|-|-|
-|Fortitude Corporal|1|1 de Constituição e 1 de Força|-|-|
-|Temperança|2|7 de Constituição|-|-|
-|Comandante|2|1 de Carisma e 1 de Constituição|-|-|
-|Quem com Ferro Fere|2|4 de Constituição|-|-|
-|Aura Aprimorada|2|5 de Constituição|"Aura" de Custo 1|-|
-|Tamanho é Documento|2|-|-|-|
-|Amigo|2|1 de Carisma e 4 de Constituição|-|-|
-|Além da Morte|2|3 de Constituição|-|-|
-|Defesa de Ferro|2|-|-|-|
-|General|3|6 de Carisma e 4 de Constituição|"Comandante" de Custo 2|-|
-|Com Ferro Será Ferido|3|8 de Constituição|"Quem com Ferro Fere" de Custo 2|-|
-|Gordura Grossa|3|6 de Constituição|-|-|
-|Atrasar Dano|3|10 de Constituição|-|-|
-|Aura Final|3|10 de Constituição|"Aura Aprimorada" de Custo 2|-|
-|Supremo Protetor|3|7 de Constituição|-|estar no Nível 12 ou superior|
-|Forjado no Fogo|3|10 de Constituição e 10 de outro Atributo|-|-|
-|Último Suspiro|3|6 de Constituição|-|-|
-|Honra e Glória|3|1 de Carisma|"Último Suspiro" de Custo 3|-|
-|Impenetrável|3|10 de Constituição|-|-|
+| Habilidade              | Custo de PHs | Requisitos de Atributos                       | Requisitos de Habilidades        | Outros Requisitos             |
+| ----------------------- | ------------ | --------------------------------------------- | -------------------------------- | ----------------------------- |
+| Provocar                | 1            | 1 de Constituição                             | -                                | -                             |
+| Respirar Fundo          | 1            | 1 de Constituição                             | -                                | -                             |
+| Motor em Chamas         | 1            | 3 de Constituição                             | -                                | -                             |
+| Motor Aprimorado        | 1            | 5 de Força ou de Destreza e 4 de Constituição | "Motor em Chamas" de Custo 1     | -                             |
+| Escudo de Carvalho      | 1            | -                                             | -                                | -                             |
+| Ombro Direto            | 1            | 3 de Constituição                             | -                                | -                             |
+| Pele Dura               | 1            | -                                             | -                                | -                             |
+| Postura Defensiva       | 1            | -                                             | -                                | -                             |
+| Linha de Frente         | 1            | 2 de Força e 1 de Constituição                | -                                | -                             |
+| Reinhardt               | 1            | 3 de Força                                    | -                                | -                             |
+| Colosso                 | 1            | 5 de Constituição e 3 de Força ou de Destreza | -                                | -                             |
+| Aura                    | 1            | 2 de Constituição                             | -                                | -                             |
+| Indestrutível           | 1            | 4 de Constituição                             | -                                | -                             |
+| Tribulação              | 1            | 4 de Constituição                             | -                                | -                             |
+| Tamanho não é Documento | 1            | -                                             | -                                | -                             |
+| Fortitude Corporal      | 1            | 1 de Constituição e 1 de Força                | -                                | -                             |
+| Temperança              | 2            | 7 de Constituição                             | -                                | -                             |
+| Comandante              | 2            | 1 de Carisma e 1 de Constituição              | -                                | -                             |
+| Retribuição             | 2            | 7 de Constituição                             | "Provocar" de Custo 1            | -                             |
+| Quem com Ferro Fere     | 2            | 4 de Constituição                             | -                                | -                             |
+| Aura Aprimorada         | 2            | 5 de Constituição                             | "Aura" de Custo 1                | -                             |
+| Tamanho é Documento     | 2            | -                                             | -                                | -                             |
+| Amigo                   | 2            | 1 de Carisma e 4 de Constituição              | -                                | -                             |
+| Além da Morte           | 2            | 3 de Constituição                             | -                                | -                             |
+| Defesa de Ferro         | 2            | -                                             | -                                | -                             |
+| General                 | 3            | 6 de Carisma e 4 de Constituição              | "Comandante" de Custo 2          | -                             |
+| Com Ferro Será Ferido   | 3            | 8 de Constituição                             | "Quem com Ferro Fere" de Custo 2 | -                             |
+| Gordura Grossa          | 3            | 6 de Constituição                             | -                                | -                             |
+| Atrasar Dano            | 3            | 10 de Constituição                            | -                                | -                             |
+| Aura Final              | 3            | 10 de Constituição                            | "Aura Aprimorada" de Custo 2     | -                             |
+| Supremo Protetor        | 3            | 7 de Constituição                             | -                                | estar no Nível 12 ou superior |
+| Forjado no Fogo         | 3            | 10 de Constituição e 10 de outro Atributo     | -                                | -                             |
+| Último Suspiro          | 3            | 6 de Constituição                             | -                                | -                             |
+| Honra e Glória          | 3            | 1 de Carisma                                  | "Último Suspiro" de Custo 3      | -                             |
+| Impenetrável            | 3            | 10 de Constituição                            | -                                | -                             |
 
 ### Provocar
 
@@ -65,7 +66,7 @@ O Arquétipo do Guerreiro Tanque contém Habilidades relacionadas à proteção 
 
 **Custo de PHs**: 1
 
-- **Escudo de Carvalho** (Passiva | Requisitos de Uso: estar com um Escudo equipado e atender aos requisitos dele): você adiciona +1 à sua CA.
+- **Escudo de Carvalho** (Passiva | Requisitos de Uso: estar com um Escudo equipado e atender aos requisitos dele): você adiciona novamente o seu Modificador de Constituição nas Salvaguardas de Constituição que realizar. Caso você tenha alguma outra Habilidade que te permita utilizar outro Modificador que não seja o de Constituição, você escolhe se adicionará o seu de Constituição também, ou não.
 
 ### Ombro Direto
 
@@ -92,7 +93,6 @@ A sua pele se torna mais resistente à medida que você recebe dano e se cura, t
     Caso você não consiga desarmá-lo, o dano recebido é reduzido em um valor igual ao seu Modificador de Destreza. Em caso de sucesso, a Arma utilizada por ele é arremessada a uma distância igual à sua distância de arremesso. O alvo precisa andar até a Arma e apanhá-la, caso deseje utilizá-la novamente.
     
     Se o alvo não possuir uma Arma e você utilizar esta Habilidade quando ele estiver prestes a Atacar, você ganha o seu Nível como PVs Temporários até o início do seu próximo Turno.
-    
 
 ### Linha de Frente
 
@@ -122,7 +122,6 @@ A sua resiliência acima do normal é notória.
 - **Aura** (Passiva): você agora adiciona o Modificador de Constituição como bônus a uma Salvaguarda de outro Atributo que não seja Constituição, uma vez por Descanso Longo.
     
     Ao finalizar um Encontro com menos da metade dos seus PVs, você cuida de alguns de seus ferimentos rapidamente, recuperando Grau 4 de PVs.
-    
 
 ### Indestrutível
 
@@ -140,7 +139,7 @@ A sua resiliência acima do normal é notória.
 
 **Custo de PHs**: 1
 
-- **Tamanho não é Documento** (Passiva | Duração: até o fim do Encontro): sempre que estiver enfrentando ao menos um oponente de Tamanho Grande ou superior, adicione +1 de CA pelo resto do Encontro. Caso enfrente ao menos quatro oponentes de Tamanho Grande ou superior, adicione +3 de CA em vez de +1. Esse bônus é dobrado se você for de Tamanho Minúsculo.
+- **Tamanho não é Documento** (Passiva | Duração: até o fim do Encontro): sempre que estiver enfrentando ao menos um oponente de Tamanho Grande ou superior, adicione +1 de CA pelo resto do Encontro. Caso enfrente ao menos quatro oponentes de Tamanho Grande ou superior, adicione +3 de CA em vez de +1. Seu Deslocamento também aumenta em 4,5 metros se você for de Tamanho Minúsculo, independente da situação em que esteja.
 
 ### Fortitude Corporal
 
@@ -161,7 +160,13 @@ A sua resiliência acima do normal é notória.
 - **Comandante** (Passiva): você ganha +5 no BA de Testes relacionados a qualquer contexto militar fora de um Encontro, como comandar tropas ao longe, avaliar o resultado de um combate, tentar entender a história de uma região devastada por uma guerra ou qualquer coisa do gênero.
     
     Se você estiver usando uma Armadura com Peso igual ou superior a 7 em um Encontro, escolha até duas criaturas para receberem +4 na Iniciativa. Essa escolha é feita ao iniciar o Encontro, e você não pode ser o alvo.
-    
+
+### Retribuição
+
+**Custo de PHs**: 2 | **Requisitos de Atributos**: 7 de Constituição | **Requisitos de Habilidades**: "Provocar" de Custo 1
+
+- **Retribuição** (Ativa | Custo de Ações: Ação Livre | Alcance: o maior valor entre 4,5 metros e o alcance da sua Arma | Alvo: uma criatura | Duração: 1 Encontro): no final do seu Turno, escolha uma criatura que você tenha acertado um Ataque Físico naquele Turno, e avise a ela para se afastar de seus aliados. Sempre que essa criatura Atacar um aliado seu, contrariando sua ordem, você realiza um Ataque de Oportunidade contra ela. Essa Ataque de Oportunidade é considerado um Ataque Crítico. Você sempre pode trocar a criatura alvo dessa Habilidade ao final de seus Turnos. Caso um aliado seu também tenha essa Habilidade ele não poderá escolher uma mesma criatura escolhida por você como alvo ao mesmo tempo.
+- **Retribuição Aprimorada** (Passiva): a partir do valor 10 de Constituição, cada ponto no seu Modificador de Força aumenta o alcance mínimo dessa Habilidade em 1,5 metro.
 
 ### Quem com Ferro Fere
 
@@ -199,7 +204,6 @@ A sua resiliência acima do normal é notória.
     Caso o Ataque ainda acerte após esse bônus, você não sofre dano, e a criatura o recebe normalmente. Caso o Ataque falhe, você recebe Grau 1 de dano de um dos tipos do Ataque. Você termina a Reação em um local adjacente à criatura.
     
     Caso você deseje gastar 15 PMs, pode usar o seu valor de Constituição em vez do Modificador. Essa decisão deve ser tomada antes de utilizar a Habilidade.
-    
 
 ### Além da Morte
 
@@ -235,7 +239,7 @@ A sua resiliência acima do normal é notória.
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 6 de Constituição
 
 - **Gordura Grossa** (Passiva): sua gordura corporal se torna mais resistente, podendo ou não afetar a sua aparência, a seu critério. Você tem o dobro do seu valor de Constituição como Resistência a Dano Gélido, Ígneo e Elétrico.
-- **Dobrar Resistência** (Ativa | Custo de Ações: Reação | Alvo: você | Limite de Usos: uma vez por Descanso Longo): sempre que sofrer algum dos tipos de dano de "Gordura Grossa", você dobra essa Resistência.
+- **Dobrar Resistência** (Ativa | Custo de Ações: Reação | Alvo: você | Limite de Usos: uma vez por Encontro): sempre que sofrer algum dos tipos de dano de Gordura Grossa, você dobra a Resistência concedida por ela.
 
 ### Atrasar Dano
 
@@ -250,7 +254,6 @@ A sua resiliência acima do normal é notória.
 - **Aura Final** (Passiva): toda vez que você receber dano, adicione Grau 1 de PVs Temporários. Esse ganho ocorre após receber a instância de dano. Você não recebe PVs Temporários caso a instância de dano o deixe com 0 PVs.
     
     Se, por qualquer razão, você conseguir pelo menos 50 PVs Temporários ao mesmo tempo, ao somar quaisquer bônus que concedam PVs Temporários, você pode escolher gastar todos eles para conceder +50 no BD do seu próximo Ataque que acertar. O bônus permanece até você acertar o Ataque, mas você perde os seus PVs Temporários no momento em que decidir utilizá-los para causar dano.
-    
 
 ### Supremo Protetor
 
@@ -282,4 +285,4 @@ Após muitas batalhas e desafios, você sente que está se aproximando do seu au
 
 **Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Constituição
 
-- **Impenetrável** (Passiva): você se torna Imune a Ataques Críticos.
+- **Impenetrável** (Passiva): você se torna Imune a Ataques Críticos, que são considerados Ataques normais agora.

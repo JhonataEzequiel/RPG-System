@@ -1,29 +1,30 @@
 O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalha. Normalmente não utilizam Armadura e são extremamente resilientes.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Mente Simples|1|-|-|estar no Nível 1|
-|Força Intimidadora|1|3 de Força|-|-|
-|Devorador de Pânico|1|-|"Força Intimidadora" de Custo 1|-|
-|Rachadura Celestial|1|3 de Força|-|-|
-|Marcas de Guerra|1|0 de Sabedoria|-|-|
-|Fúria|1|2 de Força, Constituição ou Destreza|-|-|
-|Descuidado|1|-|-|-|
-|Canhão de Vidro|1|Máximo de 5 de Constituição|-|não ter adquirido a Habilidade "Defesa Sem Armadura" de Custo 1|
-|Defesa Sem Armadura|1|-|-|não ter adquirido a Habilidade "Canhão de Vidro" de Custo 1|
-|À Moda Antiga|1|-|-|ser Perito em Atletismo|
-|Berserk|1|3 de Constituição|-|-|
-|Ataque Descontrolado|2|6 de Força|-|-|
-|Marcas de Guerra Melhorada|2|-|"Marcas de Guerra" de Custo 1|-|
-|Sem Controle|2|6 de Constituição e 2 de Força ou de Destreza|-|-|
-|Força Salvadora|3|10 de Força|"Força Intimidadora" de Custo 1|-|
-|Fúria Aprimorada|3|9 de Força|"Fúria" de Custo 1|-|
-|Engodo da Ira|3|-|"Fúria" de Custo 1|-|
-|Crítico Garantido|3|10 de Força ou de Destreza|-|-|
-|Violência|3|10 de Força|-|-|
-|Potência Pura|3|8 de Força|-|-|
-|Diamante|3|10 de Força|-|ser Perito em Atletismo|
-|Guiado Por Ódio|3|10 de Constituição|-|-|
+| Habilidade                 | Custo de PHs | Requisitos de Atributos                       | Requisitos de Habilidades       | Outros Requisitos                                               |
+| -------------------------- | ------------ | --------------------------------------------- | ------------------------------- | --------------------------------------------------------------- |
+| Mente Simples              | 1            | -                                             | -                               | estar no Nível 1                                                |
+| Arremessar Criaturas       | 1            | 3 de Força                                    | -                               | -                                                               |
+| Força Intimidadora         | 1            | 3 de Força                                    | -                               | -                                                               |
+| Devorador de Pânico        | 1            | -                                             | "Força Intimidadora" de Custo 1 | -                                                               |
+| Rachadura Celestial        | 1            | 3 de Força                                    | -                               | -                                                               |
+| Marcas de Guerra           | 1            | 0 de Sabedoria                                | -                               | -                                                               |
+| Fúria                      | 1            | 2 de Força, Constituição ou Destreza          | -                               | -                                                               |
+| Descuidado                 | 1            | -                                             | -                               | -                                                               |
+| Canhão de Vidro            | 1            | Máximo de 5 de Constituição                   | -                               | não ter adquirido a Habilidade "Defesa Sem Armadura" de Custo 1 |
+| Defesa Sem Armadura        | 1            | -                                             | -                               | não ter adquirido a Habilidade "Canhão de Vidro" de Custo 1     |
+| À Moda Antiga              | 1            | -                                             | -                               | ser Perito em Atletismo                                         |
+| Berserk                    | 1            | 3 de Constituição                             | -                               | -                                                               |
+| Ataque Descontrolado       | 2            | 6 de Força                                    | -                               | -                                                               |
+| Marcas de Guerra Melhorada | 2            | -                                             | "Marcas de Guerra" de Custo 1   | -                                                               |
+| Sem Controle               | 2            | 6 de Constituição e 2 de Força ou de Destreza | -                               | -                                                               |
+| Força Salvadora            | 3            | 10 de Força                                   | "Força Intimidadora" de Custo 1 | -                                                               |
+| Fúria Aprimorada           | 3            | 9 de Força                                    | "Fúria" de Custo 1              | -                                                               |
+| Engodo da Ira              | 3            | -                                             | "Fúria" de Custo 1              | -                                                               |
+| Crítico Garantido          | 3            | 10 de Força ou de Destreza                    | -                               | -                                                               |
+| Violência                  | 3            | 10 de Força                                   | -                               | -                                                               |
+| Potência Pura              | 3            | 8 de Força                                    | -                               | -                                                               |
+| Diamante                   | 3            | 10 de Força                                   | -                               | ser Perito em Atletismo                                         |
+| Guiado Por Ódio            | 3            | 10 de Constituição                            | -                               | -                                                               |
 
 ### Mente Simples
 
@@ -32,7 +33,13 @@ O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalh
 - **Mente Simples** (Passiva): sua Margem de Ameaça aumenta em 12. Ataques Críticos efetuados contra você são considerados apenas Ataques normais. Você também não tem mais Falhas Críticas em nenhum Teste, sendo consideradas agora como Falhas normais.
     
     Em troca, você abdica da sua capacidade de escolher outras Habilidades além desta para sempre. Habilidades de Raça ainda funcionam, incluindo a "Versatilidade Inata" do Humano.
-    
+
+### Arremessar Criaturas
+
+**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força
+
+- **Arremessar Criaturas** (Passiva | Requisitos de Uso: você não pode estar Sobrecarregado): você agora pode arremessar uma criatura de tamanho igual ou menor que o seu. Ela só recebe dano se sofrer os efeitos de Queda Livre. Caso a criatura não queira ser arremessada, ela passa por uma Salvaguarda de Força para evitar o arremesso. Caso você seja NV 10 ou superior, você pode arremessar criaturas de até um patamar de tamanho superior ao seu.
+- **Pulo Arremessado** (Ativa | Custo de Ações: uma Ação | Alcance: a criatura está adjacente a você | Alvo: uma criatura): você auxilia uma criatura em um Teste de Acrobacia quando ela precisar pular uma longa distância. Você adiciona seu Modificador de Força ao BA do Teste dessa criatura. Se o seu Modificador de Força for +5 ou superior, você também concede Vantagem a essa criatura. Caso opte por fazer isso, outras criaturas não poderão auxiliá-la neste Teste, ou seja, as regras do Capítulo 7.1 - Trabalho em equipe não se aplicam.
 
 ### Força Intimidadora
 
@@ -60,7 +67,6 @@ O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalh
 - **Marcas de Guerra** (Passiva): você faz um corte pequeno em uma de suas mãos de alguma forma. Após ter um Descanso Longo, uma tatuagem tribal surgirá na mão cortada, podendo ser a esquerda ou a direita. Você pode escolher outro local do corpo para que a tatuagem surja, mas, por padrão, será uma de suas mãos. Essa tatuagem tem uma origem mística desconhecida, mas é um fato conhecido em certos locais.
     
     Quanto mais criaturas forem derrotadas com Ataques Corpo a Corpo em Encontros, mais a tatuagem vai se expandindo. Desde que você tenha usado ao menos um Ataque Corpo a Corpo em um inimigo e ele tenha sido derrotado, ele já é contabilizado. A tatuagem vai aumentar seu BD dos Ataques Corpo a Corpo conforme ela se expande. O bônus no BD é +1 a cada 3 inimigos derrotados, com um limite de +10, em que a tatuagem se expande totalmente e toma conta do seu braço inteiro.
-    
 
 ### Fúria
 
@@ -71,7 +77,6 @@ O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalh
 - **Entrar em Fúria** (Ativa | Custo de Ações: Ação Bônus | Duração: até o fim do seu próximo Turno): você entra em um estado de raiva que o faz ignorar certos contratempos, deixando-o mais forte e resistente até o fim do seu próximo Turno, em troca de uma Carga de Fúria. É possível estender a duração da Fúria caso você realize uma das seguintes ações: Atacar; forçar uma criatura alvo a realizar uma Salvaguarda; usar uma Carga de Fúria em uma outra Ação Bônus; ou receber um Ataque que cause ao menos metade dos seus PVs Máximos como dano.
     
     Enquanto estiver em Fúria, você recebe as seguintes características: +5 de Resistência a Dano Físico; +3 no BA de Salvaguardas de Força, Destreza e Constituição; +1 na Margem de Ameaça. Além disso, você não pode conjurar Magias nem manter ativas Magias já conjuradas. A Fúria acaba automaticamente ao finalizar um Encontro.
-    
 
 ### Descuidado
 

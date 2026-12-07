@@ -69,7 +69,7 @@ Atacar múltiplas vezes seguidas diminui o seu Bônus de Acerto. Cada Ataque no 
 
 ## Ataques de Oportunidade
 
-Caso um inimigo esteja no alcance de seus Ataques Corpo a Corpo, e ele saia do alcance, você pode executar um Ataque como uma Reação. Esse Ataque é chamado de Ataque de Oportunidade e consome a sua Reação da Rodada, como qualquer outra Reação.
+Caso um inimigo esteja no alcance de seus Ataques Corpo a Corpo, e ele tente sair do alcance, você pode executar um Ataque como uma Reação. Esse Ataque é chamado de Ataque de Oportunidade e consome a sua Reação da Rodada, como qualquer outra Reação.
 
 ## Fórmula de dano
 

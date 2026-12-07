@@ -61,7 +61,6 @@ Seu corpo é particularmente ligado às propriedades da sua Mana que dizem respe
     Ao ser atingido, você também ganha Grau 2 de Resistência ao tipo de dano que o atingiu até o fim do Encontro. Essa Resistência é cumulativa.
     
 - **Alternar Aura** (Ativa | Custo de Ações: Ação Livre | Alvo: você): você desativa a aura da Forma Mágica ou a reativa.
-    
 
 ### Um Com os Céus
 
