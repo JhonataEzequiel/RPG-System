@@ -15,7 +15,7 @@ Caso algo deixe de atender a pelo menos uma dessas condições, não é consider
 
 Alguns Objetos possuem Acionamento Automático e não são considerados Objetos normais, sendo uma exceção às condições 2 e 3. Exemplos: armadilhas e autômatos sem alma. Estes Objetos têm diversos meios de interação com os personagens e possuem agência própria, mas dependem de um gatilho para agir. As demais regras de cada um estão especificadas na descrição do próprio Objeto.
 
-## Iluminação e Visão
+## Iluminação e visão
 
 Cabe ao Mestre decidir se um local é considerado Escuro ou em Penumbra, de acordo com a sua iluminação.
 
@@ -25,7 +25,7 @@ O cenário em si pode impactar o quanto você consegue enxergar em um determinad
 
 ### Penumbra
 
-Similar à Escuridão, a Penumbra acontece quando há pouca iluminação. Criaturas em Penumbra têm -3 para acertar Ataques e -5 em Testes relacionados à visão.
+Similar à Escuridão, a Penumbra acontece quando há pouca iluminação. Criaturas em Penumbra têm -3 no Bônus de Teste para acertar Ataques e -5 no Bônus de Testes relacionados à visão.
 
 ### Visão no Escuro e na Penumbra
 

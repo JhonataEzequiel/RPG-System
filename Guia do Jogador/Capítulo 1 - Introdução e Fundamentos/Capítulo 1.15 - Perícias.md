@@ -1,20 +1,8 @@
-Perícias são competências básicas em que um personagem se destaca. Cada Perícia é atrelada a um Atributo e é utilizada principalmente em Testes, que determinam a taxa de sucesso de alguém naquela competência. Elas são mais comuns fora de combate, e realizar um Teste de Perícia em combate custa uma Ação Bônus.
+Perícias são competências básicas em que um personagem se destaca. Cada Perícia é atrelada a um Atributo e é utilizada principalmente em Testes, que determinam a taxa de sucesso de alguém naquela competência. Elas são mais comuns fora de combate, e realizar um Teste de Perícia em combate custa 1 de Vigor.
 
-Por padrão, o BA de um Teste de Perícia é o Modificador do Atributo ao qual ela pertence, e ele é somado mesmo quando negativo. Quem é Proficiente em uma Perícia é chamado de Perito e adiciona também seu BP ao BA. O BA de uma Perícia herda o nome dela. Por exemplo, o BA dos Testes de Percepção é chamado de Percepção.
+Por padrão, o Bônus de Teste de um Teste de Perícia é o Modificador do Atributo ao qual ela pertence, e ele é somado mesmo quando negativo. Quem é Proficiente em uma Perícia é chamado de Perito e adiciona também sua Proficiência ao Bônus de Teste. O Bônus de Teste de uma Perícia herda o nome dela. Por exemplo, o Bônus de Teste dos Testes de Percepção é chamado de Percepção.
 
-Um aliado pode ajudar em um Teste de Perícia fora de combate, aumentando o BA do Teste. Confira o Capítulo 7.1 - Trabalho em equipe.
-
-A dificuldade de um Teste de Perícia deve variar de acordo com o que o jogador tem para ajudá-lo previamente. Por exemplo, caso possua conhecimento prévio sobre um cenário que deseja investigar, o Teste de Investigação é mais fácil. O Mestre tem a palavra final sobre a CD, e alguns exemplos de dificuldade no primeiro Nível seriam:
-
-|Dificuldade|CD Recomendada|
-|---|---|
-|Muito Fácil|8-9|
-|Fácil|10-11|
-|Média|12-15|
-|Difícil|16-19|
-|Muito Difícil|20+|
-
-Segue uma lista com todas as Perícias e a qual Atributo estão atreladas:
+Um aliado pode ajudar em um Teste de Perícia fora de combate, aumentando o Bônus de Teste dele. Confira o Capítulo 7.1 - Trabalho em equipe. Segue uma lista com todas as Perícias e a qual Atributo estão atreladas:
 
 ## Sabedoria
 
