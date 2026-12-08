@@ -1,4 +1,4 @@
-Toda instância de dano possui um tipo, que indica a natureza da agressão sofrida pelo alvo. Existem doze tipos de dano, divididos entre Dano Físico, Dano Ácido e Venenoso, e Dano Mágico. Neste capítulo, você conhece cada um deles, além das regras de Fraquezas, Resistências, Imunidades e Dano Contínuo.
+Toda instância de dano possui um tipo, que indica a natureza da agressão sofrida pelo alvo. Existem doze tipos de dano, divididos entre Dano Físico, Dano Ácido e Venenoso, e Dano Mágico. Neste capítulo, você conhece cada um deles, além das regras de Fraquezas, Resistências, Imunidades, Absorção e Dano Contínuo.
 
 ## Dano Físico
 
@@ -43,13 +43,17 @@ Ser Imune a um determinado tipo de dano ou efeito faz com que você não mais se
 
 Caso você não seja Imune a um tipo de dano, o mínimo de dano recebido é 1, ainda que você seja Resistente a ele.
 
+## Absorção
+
+Ser capaz de Absorver um tipo de dano significa que, ao receber dano daquele tipo, você recuperará PVs ao invés de perder PVs. A quantidade recuperada é a mesma que deveria ser perdida, caso não tivesse a Absorção. A recuperação conta como uma instância de cura.
+
 ## Dano Contínuo
 
 Alguns efeitos causam dano que persiste por um tempo especificado. Esse dano é chamado de "Dano Contínuo". Ao ser vítima de algum efeito que cause Dano Contínuo, você recebe uma instância do dano de imediato e outra no início de cada um dos seus Turnos até a duração acabar.
 
 Dano Contínuo não é um tipo de dano, mas uma forma de se aplicar dano. Ele pode ser de qualquer um dos tipos. Dano Contínuo ignora Resistências, mas não Imunidades. Fraquezas continuam valendo.
 
-### Regeneração
+## Regeneração
 
 Trata-se de curas que ocorrem ao final de cada um de seus Turnos por algum período de tempo. É semelhante ao Dano Contínuo, mas para as curas, com a diferença que este ocorre ao final do seu Turno, não no início dele.
 

@@ -1,62 +1,32 @@
-Durante a Campanha criada pelo Mestre, você pode interagir de diversas maneiras com o mundo, desde diálogos até lutas grandiosas, alterando até mesmo os planos iniciais que o Mestre tinha para uma sessão ou até mesmo para a Campanha inteira. As suas interações são de menor ou maior grau, contabilizadas a partir de Ações, Ações Livres, Ações Bônus, Reações e Movimentação.
-
-## Ação
-
-Medida de esforço necessário para realizar uma determinada atividade que exija um pouco de você.
-
-## Ação Livre
-
-Atividades que exigem pouquíssimo esforço utilizam uma Ação Livre em vez de uma Ação. Alguns exemplos de Ações Livres são: falar, gesticular e interagir com um Objeto de maneira simples, como abrir uma porta ou puxar uma alavanca. Você pode realizar qualquer Ação Livre fora de seu Turno.
-
-## Ação Bônus
-
-Tipo de ação menor dedicado para atividades complementares de complexidade e esforço maiores que uma Ação Livre e menores que uma Ação. Todo Turno possui um espaço de Ação Bônus, além das três Ações. Usar uma Ação Bônus nesse espaço não consome nenhuma das suas Ações. Caso queira usar mais de uma Ação Bônus no mesmo Turno, cada uma a partir da segunda custa uma Ação. Você só pode usar Ações Bônus no seu Turno.
-
-## Reação
-
-Reações são ações que precisam que um gatilho seja atendido para poderem ser utilizadas. Elas podem ser utilizadas a qualquer momento, inclusive durante o seu Turno, desde que o gatilho ocorra. Você tem uma Reação por Rodada, recuperada no início de cada Rodada. Usar uma Reação não consome Ações nem Ações Bônus.
-
-## Movimentação
-
-Você pode se mover pelo mundo. As regras de movimentação têm um capítulo separado para elas, o Capítulo 1.8 - Movimentação.
+Durante a Campanha criada pelo Mestre, você pode interagir de diversas maneiras com o mundo, desde diálogos até lutas grandiosas, alterando até mesmo os planos iniciais que o Mestre tinha para uma sessão ou até mesmo para a Campanha inteira. Neste capítulo, você conhece as regras gerais dessas interações: os dados, os Testes e os bônus que os acompanham.
 
 ## Funcionamento dos dados
 
-Na maioria das vezes que você quiser fazer algo, é necessário rolar dados. O resultado de uma rolagem de dados determina o quão bem-sucedida foi a sua tentativa. Existem diversas maneiras diferentes de se usar os dados. Além disso, qual dado deve ser usado pode variar de acordo com o que se deseja fazer.
-
-## Grau de Dado (Grau)
-
-Muitas regras pedem a rolagem de dados, como as de dano e cura, e o dado a ser rolado é definido por um Grau de Dado (Grau). Por exemplo, uma Arma pode causar dano de Grau 3, e uma Magia de cura pode curar Grau 2. A média desses dados também é disponibilizada para consultas rápidas.
-
-| Grau | Dado | Média | Grau | Dado | Média |
-| ---- | ---- | ----- | ---- | ---- | ----- |
-| 1    | 1d4  | 2,5   | 6    | 2d6  | 7     |
-| 2    | 1d6  | 3,5   | 7    | 2d8  | 9     |
-| 3    | 1d8  | 4,5   | 8    | 2d10 | 11    |
-| 4    | 1d10 | 5,5   | 9    | 2d12 | 13    |
-| 5    | 1d12 | 6,5   | 10   | 3d10 | 16,5  |
-
-Um Grau só pode ir até o 10 e não pode passar disso. Caso um efeito proporcione um aumento permanente ou temporário do Grau, ele deve respeitar esse limite. Efeitos acima desse limite são desconsiderados.
+Na maioria das vezes que você quiser fazer algo, é necessário rolar dados. O resultado de uma rolagem de dados determina o quão bem-sucedida foi a sua tentativa. Os dados são sempre escritos por extenso, como 1d8 ou 2d6, em que o primeiro número é a quantidade de dados e o segundo é a quantidade de lados de cada um. Os Testes, explicados a seguir, sempre usam um d20.
 
 ## Testes
 
 Um Teste é uma rolagem de um d20. Esse Teste tem uma dificuldade que precisa ser superada, representada por um número. Ao rolar o d20 e tirar um resultado igual ou superior ao número que indica a dificuldade do Teste, você é bem-sucedido. Você falha ao tirar um resultado inferior ao requerido pela dificuldade do Teste. A dificuldade de um Teste é chamada de Classe de Dificuldade (CD).
 
-## Bônus de Proficiência (BP)
+## Proficiência
 
-O Bônus de Proficiência dita o quão bom você é em uma determinada tarefa. Esse bônus aumenta com o Nível e independe dos Atributos. Você pode adquirir Proficiências em diversas áreas, e as regras para isso são detalhadas em capítulos futuros. O Bônus de Proficiência é sempre o seu Nível + 2.
+A Proficiência dita o quão bom você é em uma determinada tarefa. Ela é um número que aumenta com o Nível e independe dos Atributos, sendo sempre o seu Nível + 2.
 
-## Bônus de Acerto (BA)
+Você pode ser Proficiente em diversas áreas, como Armas, Armaduras, Perícias e Salvaguardas. Quando você é Proficiente em algo, soma a sua Proficiência aos Testes relacionados a isso. Quando não é, soma 0. As regras para se tornar Proficiente em cada área são detalhadas em capítulos futuros.
 
-O Bônus de Acerto é o valor adicionado ao resultado da rolagem de um d20 em um Teste. O resultado final de um Teste é a soma do resultado no d20 com o BA. O BA pode ter valor negativo, diminuindo o resultado da rolagem e sua chance de sucesso.
+## Bônus de Teste
 
-O BA é calculado da seguinte maneira:
+O Bônus de Teste é o valor adicionado ao resultado da rolagem de um d20 em um Teste. O resultado final de um Teste é a soma do resultado no d20 com o Bônus de Teste. O Bônus de Teste pode ter valor negativo, diminuindo o resultado da rolagem e sua chance de sucesso.
 
-**BA = Modificador do Atributo + BP + Outros**
+O Bônus de Teste é calculado da seguinte maneira:
+
+**Bônus de Teste = Modificador do Atributo + Proficiência + Outros**
 
 - **Modificador do Atributo**: o Modificador do Atributo ao qual o Teste está atrelado.
-- **BP**: o seu Bônus de Proficiência, adicionado apenas se você for Proficiente no Teste. Caso contrário, vale 0.
+- **Proficiência**: o valor da sua Proficiência (Nível + 2), somado apenas se você for Proficiente no Teste. Caso contrário, vale 0.
 - **Outros**: a soma de quaisquer outros bônus ou penalidades que você tenha no Teste.
+
+Alguns Testes têm uma fórmula própria no lugar desta, sempre explicada na regra em questão. É o caso dos Ataques com Arma, cujo Bônus de Teste vem das Escalas da Arma e não soma o Modificador do Atributo (veja o Capítulo 4.2 - Armas).
 
 ## Críticos
 
@@ -78,18 +48,18 @@ Algumas regras preveem momentos em que você pode receber Vantagem ou Desvantage
 
 Os Testes são separados por diversas categorias, cada uma explicada em detalhes no decorrer das regras. Porém, há algo em comum entre eles: todos estão atrelados a um determinado Atributo, salvo raríssimas exceções, sempre explicitamente ditas.
 
-Um Teste genérico de um Atributo recebe seu nome. Por exemplo, um Teste de Destreza seria um Teste relacionado ao Atributo de Destreza. Um Teste de Atributo adiciona o Modificador do Atributo ao BA dele. Caso seja Proficiente no Teste em questão, você também adiciona o seu BP.
+Um Teste genérico de um Atributo recebe seu nome. Por exemplo, um Teste de Destreza seria um Teste relacionado ao Atributo de Destreza, e usa o Modificador de Destreza no Bônus de Teste. Caso você seja Proficiente no Teste em questão, também soma a sua Proficiência.
 
 ## Salvaguardas
 
-Salvaguardas são Testes feitos com o intuito de resistir ou evitar um efeito, seja totalmente ou parcialmente. Elas são separadas pelos sete Atributos. Todos são Proficientes em todas as Salvaguardas, ou seja, sempre adicionam o BP ao BA delas. Essa Proficiência é universal e não precisa ser adquirida. O BA de uma Salvaguarda é dado por:
+Salvaguardas são Testes feitos com o intuito de resistir ou evitar um efeito, seja totalmente ou parcialmente. Elas são separadas pelos sete Atributos. Todos são Proficientes em todas as Salvaguardas, ou seja, sempre somam a Proficiência ao Bônus de Teste delas. Essa Proficiência é universal e não precisa ser adquirida. O Bônus de Teste de uma Salvaguarda é dado por:
 
-**BA da Salvaguarda = Modificador do Atributo + BP + Outros**
+**Bônus de Teste da Salvaguarda = Modificador do Atributo + Proficiência + Outros**
 
-Uma Salvaguarda de Destreza, por exemplo, usaria o seu Modificador de Destreza e o seu BP no BA.
+Uma Salvaguarda de Destreza, por exemplo, usaria o seu Modificador de Destreza e a sua Proficiência no Bônus de Teste.
 
 A CD padrão de uma Salvaguarda causada por você é dada pela seguinte fórmula:
 
-**CD = 8 + BP + Modificador de um Atributo**
+**CD = 8 + Proficiência + Modificador de um Atributo**
 
-O Modificador é específico do efeito. Para Magias e Habilidades, o Modificador utilizado será um dos presentes como Requisitos de Atributos, à sua escolha. Caso uma Habilidade não possua Requisitos de Atributos e ainda sim possa causar uma Salvaguarda, o Modificador utilizado ficará à sua escolha entre qualquer um dos sete Atributos.
+O Modificador é específico do efeito. Para Magias e Habilidades, o Modificador utilizado será um dos presentes como Requisitos de Atributos, à sua escolha. Caso uma Habilidade não possua Requisitos de Atributos e ainda assim possa causar uma Salvaguarda, o Modificador utilizado ficará à sua escolha entre qualquer um dos sete Atributos.

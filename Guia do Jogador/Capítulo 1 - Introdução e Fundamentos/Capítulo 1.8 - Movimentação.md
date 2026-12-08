@@ -1,8 +1,8 @@
-Mover-se pelo mundo é parte essencial de qualquer aventura, seja para alcançar um objetivo, chegar até um inimigo ou fugir de um perigo. Neste capítulo, você vê como funciona o Deslocamento, as diferentes formas de se mover e os obstáculos do caminho, como o Terreno Difícil e a Queda Livre.
+Mover-se pelo mundo é parte essencial de qualquer aventura, seja para alcançar um objetivo, chegar até um inimigo ou fugir de um perigo.
 
 ## Deslocamento
 
-O Deslocamento é a medida, em metros, de quanto você consegue andar em uma Rodada. Você só pode se mover no seu Turno, a não ser que seja especificado o contrário. Há cinco tipos de Deslocamento: Terrestre, Aéreo, Aquático, Vertical e Subterrâneo. O mínimo que um Deslocamento qualquer pode atingir é 0 metro.
+O Deslocamento é a medida, em metros, de quanto você consegue Andar. Você só pode se mover no seu Turno, a não ser que seja especificado o contrário. Há cinco tipos de Deslocamento: Terrestre, Aéreo, Aquático, Vertical e Subterrâneo. O mínimo que um Deslocamento qualquer pode atingir é 0 metro.
 
 Quando mais de um multiplicador afetar o seu Deslocamento, eles se multiplicam entre si. A exceção é quando mais de um efeito de Terreno Difícil esteja ativo ao mesmo tempo. Apenas um é contabilizado.
 
@@ -32,22 +32,22 @@ O Terreno Difícil é uma circunstância que afeta o cenário em que um personag
 
 ## Andar, Correr e Desengajar
 
-Andar é a principal forma de Movimentação e não custa Ações. A distância andada é descontada do seu Deslocamento restante na Rodada. Ao Correr, você gasta duas Ações e seu Deslocamento é dobrado. Desengajar custa três Ações e impede Ataques de Oportunidade contra você até o fim do seu Turno. Seu Deslocamento também é dobrado ao Desengajar.
+Andar é a principal forma de Movimentação e custa 1 de Vigor, qualquer que seja o tipo de Deslocamento utilizado. Cada vez que você paga para Andar, pode percorrer até o seu Deslocamento. Se parar antes e fizer outra atividade que custe Vigor, a distância que sobrou é perdida, e você precisa pagar de novo para voltar a se mover. Isso vale também para Correr e Desengajar, cada um com o seu respectivo custo de Vigor.
+
+Ao Correr, você gasta 2 de Vigor e seu Deslocamento é dobrado. Desengajar custa 3 de Vigor, impede Ataques de Oportunidade contra você até o fim do seu Turno e também dobra o seu Deslocamento.
 
 ## Esgueirar
 
-Você pode se Esgueirar por um espaço grande o bastante para uma criatura de um Tamanho menor que o seu (veja o Capítulo 1.13 - Tamanho). Seu Deslocamento é reduzido pela metade ao se Esgueirar.
+Você pode se Esgueirar por um espaço grande o bastante para uma criatura de um Tamanho menor que o seu (veja o Capítulo 1.13 - Tamanho). Esgueirar é uma forma de Andar e custa os mesmos 1 de Vigor. Seu Deslocamento é reduzido pela metade ao se Esgueirar.
+
+Você precisa escolher se Esgueirar no momento em que começa a Andar. Depois de já ter Andado, por menos que seja, não é possível passar a se Esgueirar.
 
 ## Pular
 
-Você pode Pular uma distância igual à soma dos seus Modificadores de Força e de Destreza vezes 1,5 metro. Ou seja, para cada ponto no Modificador de Força ou no de Destreza, você pula 1,5 metro. O mínimo da distância de pulo é 0 metro, e o limite é de 15 metros. Ao Correr, esse limite é removido. Alguns efeitos podem aumentar a distância máxima de pulo, e isso é especificado quando ocorrer.
-
-Ao Pular verticalmente, a distância do pulo é igual à metade da distância do pulo normal, menos 1,5 metro.
-
-A distância pulada, seja horizontal ou vertical, é descontada do seu Deslocamento, ou seja, Pular 1,5 metro diminui 1,5 metro do seu Deslocamento restante na Rodada. Por exemplo, com 9 metros de Deslocamento, caso você Pule 4,5 metros, só pode Andar mais 4,5 metros. Pular ignora Terreno Difícil: como ele reduz o seu Deslocamento pela metade, a distância pulada nele é descontada pela metade. Não é possível Pular sem estar com os pés no chão. Pular é uma forma de Movimentação, mas custa uma Ação.
+Você pode Pular uma distância igual à soma dos seus Modificadores de Força e de Destreza vezes 1,5 metro. Ou seja, para cada ponto no Modificador de Força ou no de Destreza, você pula 1,5 metro. O mínimo da distância de pulo é 0 metro, e o limite é de 15 metros. Esse limite é removido caso você Pule logo após Correr, ou seja, você Corre (2 de Vigor) e em seguida Pula (1 de Vigor). Alguns efeitos podem aumentar a distância máxima de pulo, e isso é especificado quando ocorrer. Ao Pular verticalmente, a distância do pulo é igual à metade da distância do pulo normal, menos 1,5 metro. Pular custa 1 de Vigor.
 
 ## Queda Livre
 
-Pequenas alturas não apresentam perigo. A distância de uma Queda Livre só começa a ser contabilizada a partir dos 5 metros, ou seja, quedas de até 5 metros não causam dano algum. Ao atingir o chão, você recebe 1d4 de Dano de Impacto para cada 3 metros completos de queda além dos 5 metros. Por exemplo, uma queda de 8 metros causa 1d4 de dano, uma de 11 metros causa 2d4, e assim por diante. Metros incompletos são descartados, então uma queda de 7 metros ainda não causa dano.
+Pequenas alturas não apresentam perigo. A distância de uma Queda Livre só começa a ser contabilizada a partir dos 4,5 metros, ou seja, quedas de até 4,5 metros não causam dano algum. Ao atingir o chão, você recebe 1d4 de Dano de Impacto para cada 3 metros completos de queda além dos 4,5 metros. Por exemplo, uma queda de 7,5 metros causa 1d4 de dano, uma de 10,5 metros causa 2d4, e assim por diante. Trechos incompletos de 3 metros são descartados, então uma queda de 6 metros ainda não causa dano.
 
 A distância total percorrida em Queda Livre é dada pela quantidade de Turnos em Queda Livre multiplicada por 9 metros.
