@@ -16,7 +16,7 @@ Um aliado pode ajudar em um Teste de Perícia fora de combate, aumentando o Bôn
 ## Destreza
 
 1. **Ladroagem**: reúne tudo aquilo que é típico de um ladrão. É usada quando você deseja furtar algo de alguém ou se livrar de uma armadilha sem ativá-la.
-2. **Furtividade**: determina a sua capacidade de se esconder. Você pode realizar Testes de Furtividade para se esconder, ganhando a Condição Furtivo. Você não pode estar sendo visto pela criatura à qual deseja se esconder antes de realizar o Teste de Furtividade. Para realizar um Teste de Furtividade é necessária uma Ação Bônus.
+2. **Furtividade**: determina a sua capacidade de se esconder. Você pode realizar Testes de Furtividade para se esconder, ganhando a Condição Furtivo. Você não pode estar sendo visto pela criatura à qual deseja se esconder antes de realizar o Teste de Furtividade. Em combate, realizar um Teste de Furtividade custa 1 de Vigor, como qualquer Teste de Perícia.
 3. **Acrobacia**: determina a sua capacidade acrobática, como a de saltar entre vãos perigosos ou se manter de pé em um local de difícil travessia.
 
 ## Arcano

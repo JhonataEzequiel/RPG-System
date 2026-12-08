@@ -132,7 +132,7 @@ Caso uma criatura seja desarmada, ela perde o acesso à sua Arma. A depender do 
 
 ## Ataques Desarmados
 
-Os Ataques Desarmados causam, por padrão, Dano de Impacto (explicado no Capítulo 1.7 - Tipos de dano) e têm 2 de Bônus de Dano.
+Os Ataques Desarmados custam 2 de Vigor, causam, por padrão, Dano de Impacto (explicado no Capítulo 1.7 - Tipos de dano) e têm 2 de Bônus de Dano.
 
 O Bônus de Teste de um Ataque Desarmado é dado por:
 

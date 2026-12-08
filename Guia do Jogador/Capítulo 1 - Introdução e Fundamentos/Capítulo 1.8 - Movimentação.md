@@ -48,6 +48,6 @@ Você pode Pular uma distância igual à soma dos seus Modificadores de Força e
 
 ## Queda Livre
 
-Pequenas alturas não apresentam perigo. A distância de uma Queda Livre só começa a ser contabilizada a partir dos 4,5 metros, ou seja, quedas de até 4,5 metros não causam dano algum. Ao atingir o chão, você recebe 1d4 de Dano de Impacto para cada 3 metros completos de queda além dos 4,5 metros. Por exemplo, uma queda de 7,5 metros causa 1d4 de dano, uma de 10,5 metros causa 2d4, e assim por diante. Trechos incompletos de 3 metros são descartados, então uma queda de 6 metros ainda não causa dano.
+Pequenas alturas não apresentam perigo. A distância de uma Queda Livre só começa a ser contabilizada a partir dos 4,5 metros, ou seja, quedas de até 4,5 metros não causam dano algum. Ao atingir o chão, você recebe 2 de Dano de Impacto para cada 3 metros completos de queda além dos 4,5 metros. Por exemplo, uma queda de 7,5 metros causa 2 de dano, uma de 10,5 metros causa 4, e assim por diante. Trechos incompletos de 3 metros são descartados, então uma queda de 6 metros ainda não causa dano.
 
 A distância total percorrida em Queda Livre é dada pela quantidade de Turnos em Queda Livre multiplicada por 9 metros.

@@ -1,10 +1,10 @@
-A criação de um personagem é o primeiro passo de qualquer Campanha. Neste capítulo, você vê todas as escolhas que definem o seu PDJ no Nível 1, na ordem em que normalmente são feitas: Conceito, Raça, Atributos, Dados de Vida e de Mana, Origem, Habilidades, PVs, PMs e Equipamento iniciais, além da iniciação em Magia.
+A criação de um personagem é o primeiro passo de qualquer Campanha. Neste capítulo, você vê todas as escolhas que definem o seu PDJ no Nível 1, na ordem em que normalmente são feitas: Conceito, Raça, Atributos, Dados de Vida e de Mana, Vigor, Origem, Habilidades, PVs, PMs e Equipamento iniciais, além da iniciação em Magia.
 
 ## Conceito
 
 Antes de escolher qualquer número, pense em uma frase que diga o que o seu personagem faz, como "guerreiro de escudo", "arqueiro furtivo" ou "curandeiro do grupo". Ela não tem efeito mecânico, mas guia todas as escolhas seguintes.
 
-Essas escolhas dependem umas das outras. Armas, Armaduras e Habilidades exigem valores mínimos em certos Atributos, e o equipamento ainda exige Proficiência para ser eficaz, que você pode adquirir na Origem. Antes de seguir, dê uma olhada rápida nos demais capítulos e anote tudo aquilo que te chamar atenção, e seus requisitos. Então, foque em montar um personagem que cumpra todos os requisitos desejados.
+Essas escolhas dependem umas das outras. Armas, Armaduras e Habilidades exigem valores mínimos em certos Atributos, e o equipamento ainda exige que você seja Proficiente nele para ser eficaz, o que você pode adquirir na Origem. Antes de seguir, dê uma olhada rápida nos demais capítulos e anote tudo aquilo que te chamar atenção, e seus requisitos. Então, foque em montar um personagem que cumpra todos os requisitos desejados.
 
 ## Escolha de Raça
 
@@ -12,47 +12,59 @@ Você tem que escolher uma Raça dentre as disponíveis. Cada Raça tem caracter
 
 ## Escolha de Atributos
 
-Você inicia no Nível 1, podendo chegar até o Nível 20. No Nível 1, você tem 7 Pontos de Atributo (PAs) para distribuir entre os 7 Atributos, que começam em 0. Lembre-se de respeitar o Limite de Atributo, que no Nível 1 é 3. Os PAs que você receber na Origem também são alocados aqui, então vale ler a seção "Origem" antes de fechar os valores.
-
-Use os requisitos que você anotou como guia. Equipar uma Arma em duas mãos dobra a sua Força, tanto para as Escalas quanto para os requisitos, o que permite usar Armas que exigem mais Força do que você tem.
+Você inicia no Nível 1, podendo chegar até o Nível 20. No Nível 1, você tem 7 Pontos de Atributo para distribuir entre os 7 Atributos, que começam em 0. Lembre-se de respeitar o Limite de Atributo, que no Nível 1 é 3. Os Pontos de Atributo que você receber na Origem também são alocados aqui, então vale ler a seção "Origem" antes de fechar os valores.
 
 ### Limitação inicial
 
-Você pode optar por tirar pontos de um ou mais Atributos, deixando-os abaixo de 0. Cada ponto retirado vira um PA extra, adicional aos 7 iniciais. Você pode alocar esses PAs extras em qualquer Atributo, respeitando o Limite de Atributo. O máximo de pontos retirados no total é 10.
+Você pode optar por tirar pontos de um ou mais Atributos, deixando-os abaixo de 0. Cada ponto retirado vira um Ponto de Atributo extra, adicional aos 7 iniciais. Você pode alocar esses Pontos de Atributo extras em qualquer Atributo, respeitando o Limite de Atributo. O máximo de pontos retirados no total é 10.
 
-Em troca desses PAs extras, o seu personagem fica particularmente debilitado nos Atributos de onde os pontos saíram. Por exemplo, ao deixar o Carisma em -2, você ganha 2 PAs extras, totalizando 9 PAs para distribuir.
+Em troca desses Pontos de Atributo extras, o seu personagem fica particularmente debilitado nos Atributos de onde os pontos saíram. Por exemplo, ao deixar o Carisma em -2, você ganha 2 Pontos de Atributo extras, totalizando 9 Pontos de Atributo para distribuir.
 
 ## Dado de Vida e Dado de Mana
 
-Você tem acesso a um Dado de Vida e a um Dado de Mana. Eles ditam como seus PVs Máximos e PMs Máximos são determinados, além dos PVs e PMs recuperados em Descansos Curtos. Ambos começam no Grau 1 (1d4) e podem chegar ao Grau 5 (1d12). Você os aumenta na seção "Origem", logo a seguir.
+Você tem acesso a um Dado de Vida e a um Dado de Mana. Eles ditam como seus PVs Máximos e PMs Máximos são determinados, além dos PVs e PMs recuperados em Descansos Curtos. Ambos variam entre 1d4 e 1d12. Você os escolhe na seção "Origem", logo a seguir.
 
-Os Dados de Vida e de Mana são contáveis. Você ganha um de cada a cada Nível, ou seja, ao chegar ao NV 20, você tem vinte Dados de Vida e vinte Dados de Mana. No NV 1, você começa com apenas um de cada. Os dados gastos em Descansos Curtos são recuperados em Descansos Longos.
+Os Dados de Vida e de Mana são contáveis. Você ganha um de cada a cada Nível, ou seja, ao chegar ao NV 20, você tem vinte Dados de Vida e vinte Dados de Mana. No NV 1, você começa com apenas um de cada.
+
+## Vigor inicial
+
+Você começa com 6 de Vigor.
 
 ## Origem
 
-A Origem representa o que o seu personagem já sabia fazer antes de começar a aventura: o treino que recebeu, o que aprendeu com a vida e o potencial que carrega consigo. Mecanicamente, ela funciona como uma reserva de pontos para gastar na criação.
+A Origem representa o que o seu personagem já sabia fazer antes de começar a aventura: o treino que recebeu, o que aprendeu com a vida e o potencial que carrega consigo. Mecanicamente, ela funciona como uma reserva de escolhas para seu personagem.
 
-Você tem 7 Pontos de Origem. Cada ponto vale uma compra, e você pode distribuí-los como quiser entre as opções da tabela a seguir.
+Você tem 7 Pontos de Origem. Cada escolha que você fizer relacionada à sua Origem terá um custo específico.
 
 |Opção|Custo|O que você recebe|
 |---|---|---|
-|Aumentar o Dado de Vida|1 ponto por Grau|O Grau do seu Dado de Vida sobe em 1|
-|Aumentar o Dado de Mana|1 ponto por Grau|O Grau do seu Dado de Mana sobe em 1|
-|Nova Proficiência|1 ponto por Proficiência|Você se torna Proficiente em uma Proficiência à sua escolha|
-|Pontos de Habilidade|1 ponto por PH|Você recebe 1 PH|
-|Pontos de Atributo|1 ponto por PA|Você recebe 1 PA|
+|Escolher o Dado de Vida|Varia de acordo com o dado escolhido|Seu Dado de Vida|
+|Escolher o Dado de Mana|Varia de acordo com o dado escolhido|Seu Dado de Mana|
+|Nova Proficiência|1 ponto por Proficiência|Você se torna Proficiente em algo à sua escolha|
+|Pontos de Habilidade|1 ponto por Ponto de Habilidade|Você recebe 1 Ponto de Habilidade|
+|Pontos de Atributo|1 ponto por Ponto de Atributo|Você recebe 1 Ponto de Atributo|
 
 ### Dados
 
-Cada Ponto de Origem gasto aumenta em 1 o Grau de um dos dois dados, e você pode gastar até 4 pontos em cada um. Por exemplo, gastar 2 pontos no Dado de Vida o leva de 1d4 a 1d8. Quanto maior o Grau, mais PVs ou PMs você ganha ao subir de Nível e mais você recupera em Descansos Curtos. Ele também define os PVs e PMs Máximos iniciais.
+Escolha seu Dado de Vida e de Mana dentre as opções:
+
+|Dado|Custo em Pontos de Origem|
+|---|---|
+|1d4|0|
+|1d6|1|
+|1d8|2|
+|1d10|3|
+|1d12|4|
+
+Cada escolha é feita individualmente, ou seja, será uma escolha para o seu Dado de Vida, e uma para o Dado de Mana. Quanto maior o valor dos dados, mais PVs ou PMs você ganha ao subir de Nível e mais você recupera em Descansos Curtos. Eles também definem os PVs e PMs Máximos iniciais.
 
 ### Perícias gratuitas
 
-Todo PDJ começa com 3 Perícias gratuitas, que não gastam Pontos de Origem. Você escolhe quaisquer três Perícias e se torna Perito nelas. Ligar uma delas ao conceito do personagem e deixar as outras para o passado ou a profissão que você imaginou para ele costuma funcionar bem, mas a escolha é totalmente sua.
+Você começa com 3 Perícias gratuitas, que não gastam Pontos de Origem. Você escolhe quaisquer três Perícias que quiser e se torna Perito nelas.
 
 ### Proficiências
 
-Cada Proficiência custa 1 ponto. Você pode escolher entre:
+Cada nova Proficiência custa 1 Ponto de Origem. Você pode se tornar Proficiente em:
 
 - Armaduras;
 - Armas Corpo a Corpo;
@@ -60,19 +72,19 @@ Cada Proficiência custa 1 ponto. Você pode escolher entre:
 - Ataques Desarmados;
 - uma Perícia adicional, tornando-se Perito nela.
 
-Cada Perícia é uma Proficiência separada, ou seja, ser Perito em duas Perícias além das gratuitas custa 2 pontos. Ser Proficiente significa adicionar o seu BP ao BA, ou à CA no caso das Armaduras. A Proficiência em Magias não é comprada, pois vem da iniciação, detalhada mais a frente.
+Cada Perícia conta como uma Proficiência separada. Por exemplo, ser Perito em duas Perícias além das gratuitas custa 2 Pontos de Origem.
 
-### Trocar por PHs ou PAs
+### Trocar por Pontos de Habilidade ou de Atributo
 
-Você pode trocar Pontos de Origem por Pontos de Habilidade ou por Pontos de Atributo, na proporção de 1 para 1. Os PHs se somam aos da seção "Escolha de Habilidades", e os PAs se somam aos da seção "Escolha de Atributos", ainda respeitando o Limite de Atributo. Como o Limite de Atributo no Nível 1 é 3, nenhum Atributo pode passar de 3 por enquanto.
+Você pode trocar Pontos de Origem por Pontos de Habilidade ou por Pontos de Atributo, na proporção de 1 para 1. Os Pontos de Habilidade se somam aos da seção "Escolha de Habilidades", e os Pontos de Atributo se somam aos da seção "Escolha de Atributos", ainda respeitando o Limite de Atributo.
 
-Os PHs e PAs que você não gastar na criação podem ser guardados para Níveis futuros.
+Os Pontos de Habilidade e Pontos de Atributo que você não gastar na criação podem ser guardados para Níveis futuros.
 
 ## Escolha de Habilidades
 
-Você tem 2 Pontos de Habilidade (PHs) para escolher qualquer Habilidade do Capítulo 5 - Habilidades, desde que atenda aos requisitos dela. Os Atributos que você alocou antes servem para isso.
+Você tem 2 Pontos de Habilidade para escolher qualquer Habilidade do Capítulo 5 - Habilidades, desde que atenda aos requisitos dela. Os Atributos que você alocou antes servem para isso.
 
-Os PHs também podem ser gastos em Perícias adicionais, ao custo de 1 PH cada, e você pode misturar Habilidades e Perícias como preferir. Os PHs que você ganhou na Origem são gastos da mesma forma.
+Os Pontos de Habilidade também podem ser gastos em Perícias adicionais, ao custo de 1 Ponto de Habilidade cada, e você pode misturar Habilidades e Perícias como preferir. Os Pontos de Habilidade que você ganhou na Origem são gastos da mesma forma.
 
 ## PVs e PMs Máximos
 
@@ -80,7 +92,7 @@ Seus PVs Máximos iniciais são o maior valor do seu Dado de Vida, acrescido do 
 
 De maneira análoga, seus PMs Máximos iniciais são o maior valor do seu Dado de Mana, acrescido do seu Modificador de Sabedoria, também apenas se ele for positivo.
 
-Por exemplo, com o Dado de Vida no Grau 3 (1d8) e 2 de Constituição (Modificador +1), seus PVs Máximos iniciais são 8 + 1 = 9.
+Por exemplo, com Dado de Vida 1d8 e 2 de Constituição (Modificador +1), seus PVs Máximos iniciais são 8 + 1 = 9.
 
 ## Equipamento inicial
 
@@ -102,7 +114,7 @@ Uma vez iniciado, sempre iniciado. Você pode se tornar iniciado em qualquer mom
 
 ### Benefícios da iniciação
 
-Ao se tornar iniciado, você é Proficiente em Magias: adiciona o seu BP ao BA das Magias conjuradas com Varinhas, Cajados ou mãos.
+Ao se tornar iniciado, você é Proficiente em Magias: adiciona a sua Proficiência ao Bônus de Teste das Magias conjuradas com Varinhas, Cajados ou mãos.
 
 Você conhece uma quantidade de Magias que depende do seu valor de Sabedoria:
 

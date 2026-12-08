@@ -4,7 +4,7 @@ A duração de uma Condição e a forma de se livrar dela dependem do que a caus
 
 ### Agarrado
 
-Seu Deslocamento é reduzido a zero, e você tem 1 a menos de Vigor no seu Turno.
+Seu Deslocamento é reduzido a zero, e você tem 1 a menos de Vigor.
 
 ### Amedrontado
 
@@ -16,11 +16,11 @@ Você tem -3 em todos os Bônus de Testes até o fim do seu próximo Turno. A du
 
 ### Caído
 
-A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você tem Desvantagem em Ataques. Quaisquer Ataques direcionados a você têm Vantagem. Você pode se levantar com um de Vigor.
+A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você tem Desvantagem em Ataques. Quaisquer Ataques direcionados a você têm Vantagem. Você pode se levantar com 1 de Vigor.
 
 ### Debilitado
 
-Você perde um ou mais de seus sentidos e capacidades físicas básicas e falha em quaisquer Testes relacionados a eles. As opções possíveis são: Visão, Audição, Olfato, Paladar, Tato, e Voz.
+Você perde um ou mais de seus sentidos e capacidades físicas básicas e falha em quaisquer Testes relacionados a eles. As opções possíveis são: Visão, Audição, Olfato, Paladar, Tato e Voz.
 
 ### Encantado
 
@@ -51,17 +51,17 @@ Você deixa de estar Furtivo ao realizar um Ataque, conjurar uma Magia, fazer um
 
 ### Incapacitado
 
-Seu Vigor é zerado, e você não pode realizar Ações Livres. Você falha automaticamente em Salvaguardas de Força e Destreza.
+Seu Vigor é 0 e não é recuperado enquanto você estiver Incapacitado, e você não pode realizar Ações Livres. Você falha automaticamente em Salvaguardas de Força e Destreza.
 
 ### Invisível
 
-Você não pode ser identificado pela visão. Você deixa de estar Invisível ao gastar Vigor. As exceções são: Andar, Correr, Desengajar, e Esgueirar.
+Você não pode ser identificado pela visão. Você deixa de estar Invisível ao gastar Vigor. As exceções são: Andar, Correr, Desengajar e Esgueirar.
 
 ### Morrendo
 
 Você está Incapacitado e só pode sair desta Condição caso seja estabilizado de alguma forma. A única forma de ficar Morrendo é seus PVs chegarem a 0.
 
-Para se estabilizar, você precisa receber três instâncias de cura. Ao receber uma instância de cura, você volta a si e tem 1 de Vigor, além de poder voltar a fazer Ações Livres. Ao receber duas, você tem 3 de Vigor. Ao receber três, você estará estabilizado, removendo o restante da Condição Incapacitado. As curas restauram seus PVs normalmente, mas as demais restrições desta Condição continuam até que você se estabilize.
+Para se estabilizar, você precisa receber três instâncias de cura. Ao receber uma instância de cura, você volta a si, pode voltar a fazer Ações Livres, e, como exceção à Condição Incapacitado, o seu Vigor volta a ser recuperado no início de cada Rodada, mas o seu Vigor máximo passa a ser 1. Ao receber duas, o seu Vigor máximo passa a ser 3. Ao receber três, você estará estabilizado, removendo o restante da Condição Incapacitado. As curas restauram seus PVs normalmente, mas as demais restrições desta Condição continuam até que você se estabilize.
 
 Ao sofrer dano enquanto estiver Morrendo, uma instância de cura que você tenha recebido é anulada, e o dano também diminui os PVs que você recuperou até então. Caso não tenha recebido nenhuma, o dano é contabilizado, e ao sofrer três instâncias de dano você morre.
 

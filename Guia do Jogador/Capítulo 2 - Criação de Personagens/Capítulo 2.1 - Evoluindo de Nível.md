@@ -18,18 +18,22 @@ Os valores da tabela indicam a XP necessária para subir cada Nível, e não um 
 
 ### Aprendendo com os erros
 
-Sempre que tiver uma Falha Crítica você recebe 100 de XP.
+Sempre que tiver uma Falha Crítica você recebe 50 de XP.
 
 ## Pontos de Atributo e Habilidade
 
 Você recebe Pontos de Atributo e Pontos de Habilidade para utilizar da maneira que quiser. A tabela a seguir indica quantos pontos de cada tipo você ganha:
 
-|Nível Novo Alcançado|Pontos Ganhos|
-|---|---|
-|5, 10, 15 ou 20|+2 PAs e +2 PHs|
-|Outros|+1 PA e +1 PH|
+| Nível Novo Alcançado | Pontos Ganhos                                   |
+| -------------------- | ----------------------------------------------- |
+| 5, 10, 15 ou 20      | +2 Pontos de Atributo e +2 Pontos de Habilidade |
+| Outros               | +1 Ponto de Atributo e +1 Ponto de Habilidade   |
 
-Você pode optar por não gastar seus PAs ou PHs quando evoluir de Nível, guardando-os para outros Níveis. Você deve esperar até evoluir de Nível novamente para gastar os pontos guardados.
+Você pode optar por não gastar seus Pontos de Atributo ou Pontos de Habilidade quando evoluir de Nível, guardando-os para outros Níveis. Você deve esperar até evoluir de Nível novamente para gastar os pontos guardados.
+
+## Vigor adicional
+
+Ao chegar nos Níveis 5, 10, 15, 20, o seu Vigor aumenta em 1.
 
 ## Pontos de Vida e Mana adicionais
 
