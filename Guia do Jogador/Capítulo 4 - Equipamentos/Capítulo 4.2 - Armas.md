@@ -47,23 +47,23 @@ Traços são classificações que dizem o que uma Arma é e como ela costuma ser
 
 Os Traços de Família dizem o que a Arma é:
 
-|Traço|Descrição|
-|---|---|
-|Lâmina|Armas com gume feito para cortar, como espadas, adagas e machados.|
-|Contundente|Armas contundentes, feitas para golpear com a cabeça de um cabo.|
-|Haste|Armas de cabo longo.|
-|Punho|Armas presas ou empunhadas na mão fechada, que estendem o golpe dos punhos.|
-|Monge|Armas comumente utilizadas por monges em seus treinamentos e em combate.|
-|Flexível|Armas que se movem como uma corda ou uma corrente, como o Chicote.|
+| Traço       | Descrição                                                                   |
+| ----------- | --------------------------------------------------------------------------- |
+| Lâmina      | Armas com gume feito para cortar, como espadas, adagas e machados.          |
+| Contundente | Armas contundentes, feitas para golpear com a cabeça de um cabo.            |
+| Haste       | Armas de cabo longo.                                                        |
+| Punho       | Armas presas ou empunhadas na mão fechada, que estendem o golpe dos punhos. |
+| Monge       | Armas comumente utilizadas por monges em seus treinamentos e em combate.    |
+| Flexível    | Armas que se movem como uma corda ou uma corrente, como o Chicote.          |
 
 Os Traços de Característica dizem como a Arma se comporta:
 
-|Traço|Descrição|
-|---|---|
-|Estocada|Armas cuja essência é estocar o inimigo, como lanças e rapieiras. Armas versáteis que também podem perfurar, como a Adaga, não têm este Traço.|
-|Leve|Armas que se empunham com facilidade, sem exigir força para serem manejadas.|
-|Pesada|Armas grandes e difíceis de manejar, em que a massa da própria Arma faz parte do golpe.|
-|Ágil|Armas pensadas para precisão e rapidez.|
+| Traço    | Descrição                                                                                                                                      |
+| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Estocada | Armas cuja essência é estocar o inimigo, como lanças e rapieiras. Armas versáteis que também podem perfurar, como a Adaga, não têm este Traço. |
+| Leve     | Armas que se empunham com facilidade, sem exigir força para serem manejadas.                                                                   |
+| Pesada   | Armas grandes e difíceis de manejar, em que a massa da própria Arma faz parte do golpe.                                                        |
+| Ágil     | Armas pensadas para precisão e rapidez.                                                                                                        |
 
 ## Escalas de Arma
 

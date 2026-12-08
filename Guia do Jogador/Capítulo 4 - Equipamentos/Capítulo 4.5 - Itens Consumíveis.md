@@ -4,7 +4,7 @@ Caso queira construir seu personagem em volta desses itens, confira o Arquétipo
 
 ## Resinas
 
-Resinas são itens que podem ser aplicados em alguns equipamentos, concedendo uma característica adicional a eles. Todas as Resinas têm duração de 3 Rodadas e necessitam de uma Ação Bônus para serem aplicadas.
+Resinas são itens que podem ser aplicados em alguns equipamentos, concedendo uma característica adicional a eles. Todas as Resinas têm duração de 3 Rodadas e necessitam de uma Ação Bônus para serem aplicadas. Ao aplicar uma Resina em uma Arma que já tenha uma Resina aplicada nela, os efeitos da Resina anterior são nulificados, e passa a valer os efeitos da nova Resina.
 
 As Resinas não deterioram seus equipamentos. Adicionar Dano Ígneo, por exemplo, não afetam a Arma em si, a queimando, apenas aplicam uma fina camada química por cima que produz a reação ao acertar um Ataque.
 
