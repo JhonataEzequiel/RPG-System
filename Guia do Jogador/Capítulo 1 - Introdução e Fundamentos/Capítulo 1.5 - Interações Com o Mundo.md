@@ -1,65 +1,44 @@
-Durante a Campanha criada pelo Mestre, você pode interagir de diversas maneiras com o mundo, desde diálogos até lutas grandiosas, alterando até mesmo os planos iniciais que o Mestre tinha para uma sessão ou até mesmo para a Campanha inteira. Neste capítulo, você conhece as regras gerais dessas interações: os dados, os Testes e os bônus que os acompanham.
+Durante a Campanha criada pelo Mestre, você pode interagir de diversas maneiras com o mundo, desde diálogos até lutas grandiosas, alterando até os planos iniciais que o Mestre tinha para uma Sessão ou para a Campanha inteira. Neste capítulo, você conhece as regras gerais dessas interações: os dados, os Testes e os Benefícios e Penalidades que os acompanham.
 
 ## Funcionamento dos dados
 
-Na maioria das vezes que você quiser fazer algo, é necessário rolar dados. O resultado de uma rolagem de dados determina o quão bem-sucedida foi a sua tentativa. Os dados são sempre escritos por extenso, como 1d8 ou 2d6, em que o primeiro número é a quantidade de dados e o segundo é a quantidade de lados de cada um. Os Testes, explicados a seguir, sempre usam um d20.
+Na maioria das vezes que você quiser fazer algo, é necessário rolar dados. O resultado de uma rolagem de dados determina o quão bem-sucedida foi a sua tentativa. Os dados são sempre escritos como 1d8 ou 2d6, em que o primeiro número é a quantidade de dados e o segundo é a quantidade de lados de cada um. Os Testes, explicados a seguir, sempre usam dois dados.
 
 ## Testes
 
-Um Teste é uma rolagem de um d20. Esse Teste tem uma dificuldade que precisa ser superada, representada por um número. Ao rolar o d20 e tirar um resultado igual ou superior ao número que indica a dificuldade do Teste, você é bem-sucedido. Você falha ao tirar um resultado inferior ao requerido pela dificuldade do Teste. A dificuldade de um Teste é chamada de Classe de Dificuldade (CD).
+Um Teste é sempre uma rolagem de dois dados. Você soma os resultados dos dois e compara o total com um número que indica a dificuldade do Teste, chamado de Classe de Dificuldade (CD). Se o total for igual ou superior à CD, você é bem-sucedido. Se for inferior, você falha.
 
-## Proficiência
+## Atributos nos Testes
 
-A Proficiência dita o quão bom você é em uma determinada tarefa. Ela é um número que aumenta com o Nível e independe dos Atributos, sendo sempre o seu Nível + 2.
+Todo Teste está atrelado a um ou dois Atributos, e os dados rolados são os Dados do Atributo deles (confira o Capítulo 1.4 - Atributos):
 
-Você pode ser Proficiente em diversas áreas, como Armas, Armaduras, Perícias e Salvaguardas. Quando você é Proficiente em algo, soma a sua Proficiência aos Testes relacionados a isso. Quando não é, soma 0. As regras para se tornar Proficiente em cada área são detalhadas em capítulos futuros.
+- **Dois Atributos**: você rola o Dado do Atributo de cada um. Por exemplo, em um Teste de Força e Destreza, com Força 2 (d6) e Destreza 4 (d8), você rola 1d6 e 1d8.
+- **Um Atributo só**: você rola dois dados daquele Atributo. Por exemplo, em um Teste de Destreza, com Destreza 4 (d8), você rola 2d8.
 
-## Bônus de Teste
+Um Teste genérico de um Atributo recebe seu nome. Por exemplo, um Teste de Destreza é um Teste atrelado apenas ao Atributo de Destreza. Algumas regras sugerem quais Atributos usar em cada situação, mas o Mestre pode mudá-los quando a situação pedir, inclusive usando apenas um.
 
-O Bônus de Teste é o valor adicionado ao resultado da rolagem de um d20 em um Teste. O resultado final de um Teste é a soma do resultado no d20 com o Bônus de Teste. O Bônus de Teste pode ter valor negativo, diminuindo o resultado da rolagem e sua chance de sucesso.
+### Atributos negativos
 
-O Bônus de Teste é calculado da seguinte maneira:
+O dado de um Atributo negativo é subtraído do total do Teste, em vez de somado. Por exemplo, com Sabedoria 4 (d8) e Arcano -4 (d8 negativo), um Teste de Sabedoria e Arcano rola 1d8 e 1d8, e o resultado é o primeiro menos o segundo. Se o seu total for negativo, ele é apenas uma falha.
 
-**Bônus de Teste = Modificador do Atributo + Proficiência + Outros**
+## Benefícios e Penalidades
 
-- **Modificador do Atributo**: o Modificador do Atributo ao qual o Teste está atrelado.
-- **Proficiência**: o valor da sua Proficiência (Nível + 2), somado apenas se você for Proficiente no Teste. Caso contrário, vale 0.
-- **Outros**: a soma de quaisquer outros bônus ou penalidades que você tenha no Teste.
+Ao estar sob uma situação particularmente favorável, você recebe um Benefício em um determinado Teste. Analogamente, caso a situação esteja desfavorável, você recebe uma Penalidade.
 
-Alguns Testes têm uma fórmula própria no lugar desta, sempre explicada na regra em questão. É o caso dos Ataques com Arma, cujo Bônus de Teste vem das Escalas da Arma e não soma o Modificador do Atributo (veja o Capítulo 4.2 - Armas).
+Um Benefício soma 2 ao total do Teste, e uma Penalidade subtrai 2. Eles são cumulativos e se anulam um a um, sem limite de quantidade. Por exemplo, dois Benefícios e uma Penalidade equivalem a um Benefício, ou seja, +2. Eles alteram apenas o total do Teste, e não os dados rolados. Benefícios e Penalidades são a única forma de somar ou subtrair um valor fixo ao total de um Teste.
+
+Algumas regras preveem momentos em que você pode receber um Benefício ou uma Penalidade. O Mestre, no entanto, pode conceder qualquer um dos dois quando ele achar que faz sentido.
 
 ## Críticos
 
-**Sucesso Crítico**: ao tirar 20 natural em um Teste (o número do d20 antes de aplicar os bônus), você tem um Sucesso Crítico. Você sempre é bem-sucedido no Teste, independentemente da CD, ainda que ela seja maior que a soma total com seus bônus. Um efeito benéfico adicional também acompanha um Sucesso Crítico e varia de regra para regra.
-
-**Falha Crítica**: de maneira análoga, se tirar 1 natural, você tem uma Falha Crítica. Você sempre falha nesse Teste, mesmo que, em teoria, tivesse sido bem-sucedido ao somar os bônus. Um efeito negativo adicional também acompanha uma Falha Crítica e varia de regra para regra.
-
-Para efeitos críticos não cobertos pelas regras, o resultado fica a critério do Mestre. Por exemplo, tirar uma Falha Crítica num Teste ao tentar abrir uma porta emperrada pode fazer com que a porta entorte e se torne ainda mais difícil de ser aberta.
-
-## Vantagens e Desvantagens
-
-Ao estar sob uma situação particularmente favorável, você tem Vantagem em um determinado Teste. Analogamente, caso a situação esteja desfavorável, você tem Desvantagem.
-
-A Vantagem permite que você role novamente um Teste, fazendo com que o maior valor entre as duas rolagens seja o escolhido automaticamente. A Desvantagem é análoga, fazendo com que o menor valor seja escolhido automaticamente. Você não pode ter mais de uma Vantagem ao mesmo tempo, nem mais de uma Desvantagem. Caso você possua uma Vantagem e uma Desvantagem ao mesmo tempo, elas se anulam, tornando a rolagem neutra novamente.
-
-Algumas regras preveem momentos em que você pode receber Vantagem ou Desvantagem. O Mestre, no entanto, pode conceder qualquer uma das duas quando ele achar que faz sentido.
-
-## Papel dos Atributos nos Testes
-
-Os Testes são separados por diversas categorias, cada uma explicada em detalhes no decorrer das regras. Porém, há algo em comum entre eles: todos estão atrelados a um determinado Atributo, salvo raríssimas exceções, sempre explicitamente ditas.
-
-Um Teste genérico de um Atributo recebe seu nome. Por exemplo, um Teste de Destreza seria um Teste relacionado ao Atributo de Destreza, e usa o Modificador de Destreza no Bônus de Teste. Caso você seja Proficiente no Teste em questão, também soma a sua Proficiência.
+Se o total do Teste superar a CD em 5 ou mais, você tem um Sucesso Crítico. Se ficar 5 ou mais abaixo da CD, você tem uma Falha Crítica. Cada regra define o efeito adicional que acompanha um crítico. Benefícios e Penalidades influenciam nas suas chances de ter um Sucesso Crítico ou Falha Crítica.
 
 ## Salvaguardas
 
-Salvaguardas são Testes feitos com o intuito de resistir ou evitar um efeito, seja totalmente ou parcialmente. Elas são separadas pelos sete Atributos. Todos são Proficientes em todas as Salvaguardas, ou seja, sempre somam a Proficiência ao Bônus de Teste delas. Essa Proficiência é universal e não precisa ser adquirida. O Bônus de Teste de uma Salvaguarda é dado por:
-
-**Bônus de Teste da Salvaguarda = Modificador do Atributo + Proficiência + Outros**
-
-Uma Salvaguarda de Destreza, por exemplo, usaria o seu Modificador de Destreza e a sua Proficiência no Bônus de Teste.
+Salvaguardas são Testes feitos com o intuito de resistir ou evitar um efeito, seja totalmente ou parcialmente. Elas são separadas pelos sete Atributos. Uma Salvaguarda é um Teste de um Atributo só, então você rola dois dados daquele Atributo. Por exemplo, em uma Salvaguarda de Destreza, com Destreza 4 (d8), você rola 2d8 e compara o total com a CD.
 
 A CD padrão de uma Salvaguarda causada por você é dada pela seguinte fórmula:
 
-**CD = 8 + Proficiência + Modificador de um Atributo**
+**CD = 4 + valor de um Atributo**
 
-O Modificador é específico do efeito. Para Magias e Habilidades, o Modificador utilizado será um dos presentes como Requisitos de Atributos, à sua escolha. Caso uma Habilidade não possua Requisitos de Atributos e ainda assim possa causar uma Salvaguarda, o Modificador utilizado ficará à sua escolha entre qualquer um dos sete Atributos.
+O Atributo usado na CD depende do efeito. Muitos efeitos que causam Salvaguardas têm os seus próprios Requisitos de Atributos. Nesse caso, você escolhe um dos Atributos requisitados para somar à CD. Caso o efeito não tenha nenhum, você escolhe entre qualquer um dos sete Atributos. Por exemplo, ao causar uma Salvaguarda com um efeito que requisita Sabedoria ou Carisma, e tendo Sabedoria 3 e Carisma 5, você pode escolher o Carisma, e a CD é 9.

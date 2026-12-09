@@ -10,7 +10,7 @@ Os Altos Elfos têm facilidade em aprender sobre temas diversos. São uma Raça 
 
 ### Descanso Élfico
 
-- **Descanso Élfico** (Passiva): a recuperação de PVs e PMs concedida em Descansos aumenta em 1d10 gratuitamente. A quantidade de horas Descansadas não influencia nesta Habilidade.
+- **Descanso Élfico** (Passiva): a recuperação de PVs e PMs concedida em Descansos aumenta em 1d10 gratuitamente. A quantidade de horas Descansadas não influi nesta Habilidade.
 
 ## Elfo da Floresta
 
@@ -28,14 +28,14 @@ Os Elfos da Floresta vivem próximos a locais verdes e abundantes em natureza, n
 
 ### Bem no Alvo
 
-- **Bem no Alvo** (Passiva): você tem um aumento de +1 na Margem de Ameaça.
+- **Bem no Alvo** (Passiva): você tem +1 na Margem de Ameaça.
 
 ## Elfo Negro
 
-Os Elfos Negros possuem tonalidades de pele mais acinzentadas ou levemente roxas, além de possuírem uma estatura um pouco superior aos Elfos da Floresta, mas inferior aos Altos Elfos, em média. Elfos Negros têm o movimento melhorado em relação às outras Raças.
+Os Elfos Negros possuem tonalidades de pele mais acinzentadas ou levemente roxas, além de possuírem uma estatura um pouco superior à dos Elfos da Floresta, mas inferior à dos Altos Elfos, em média. Elfos Negros têm o movimento melhorado em relação às outras Raças.
 
 ## Habilidades de Raça
 
 ### Teletransporte Curto
 
-- **Teletransporte Curto** (Ativa | Custo de Vigor: 1 | Custo de Mana: 4 PMs | Alcance: duas vezes o seu Deslocamento + 1,5 metro): você se teletransporta para um local livre que você consiga ver no alcance. Efeitos que diminuam o seu Deslocamento são ignorados nesse cálculo, e efeitos que o aumentem aumentam a distância máxima. O teletransporte não provoca Ataques de Oportunidade e, caso você esteja Agarrado, encerra essa Condição. Você também tem Vantagem no próximo Ataque que realizar após o teletransporte, caso Ataque no mesmo Turno que o realizou.
+- **Teletransporte Curto** (Ativa | Custo de Vigor: 1 | Custo de Mana: 4 PMs | Alcance: duas vezes o seu Deslocamento + 1,5 metro): você se teletransporta para um local livre que você consiga ver no alcance. Efeitos que diminuam o seu Deslocamento são ignorados nesse cálculo, e efeitos que o aumentem ampliam a distância máxima. O teletransporte não provoca Ataques de Oportunidade e, caso você esteja Agarrado, encerra essa Condição. Você também tem Vantagem no próximo Ataque que realizar após o teletransporte, caso Ataque no mesmo Turno em que o realizou.

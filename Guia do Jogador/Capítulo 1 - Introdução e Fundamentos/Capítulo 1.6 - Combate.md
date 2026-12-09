@@ -40,13 +40,11 @@ Cada criatura tem o seu próprio Vigor. Ele é totalmente recuperado no início 
 
 ### Ações Livres
 
-Atividades que exigem pouquíssimo esforço são Ações Livres e não custam Vigor. Alguns exemplos são: falar, gesticular e interagir com um Objeto de maneira simples, como abrir uma porta ou puxar uma alavanca. Você pode realizar qualquer Ação Livre a qualquer momento, inclusive fora do seu Turno.
+Atividades que exigem pouquíssimo esforço são Ações Livres e não custam Vigor. Alguns exemplos são: falar, gesticular e interagir com um Objeto de maneira simples, como abrir uma porta ou puxar uma alavanca. Você pode realizar qualquer Ação Livre a qualquer momento, inclusive fora do seu Turno. Todas as atividades que não custarem Vigor em combate são Ações Livres.
 
 ## Reações
 
 Uma Reação é algo que você pode fazer em qualquer momento, inclusive durante o Turno do grupo adversário, caso um gatilho seja ativado. O gatilho e o custo de Vigor mudam de acordo com a Reação, e ambos estão descritos na regra dela. Para realizar uma Reação, você precisa ter Vigor suficiente. Por isso, guardar Vigor durante o seu Turno é uma escolha: quem gasta tudo não tem como reagir.
-
-Não é possível reagir a uma Reação.
 
 ## Magias
 
@@ -54,17 +52,13 @@ Uma Magia é um desdobramento da realidade causado pela mente do usuário. Um us
 
 ## Ataques
 
-Um Ataque é definido como uma tentativa de uma criatura de acertar um alvo único e causar dano. Essa tentativa requer um Teste, e cada Ataque custa Vigor. O custo de um Ataque Físico depende da Arma (confira o Capítulo 4.2 - Armas), e o de um Ataque Mágico depende da Magia.
+Um Ataque é definido como uma tentativa de uma criatura de acertar um alvo e causar dano. Essa tentativa requer um Teste, e cada Ataque custa Vigor. O custo de Vigor de um Ataque Físico depende da Arma (confira o Capítulo 4.2 - Armas), e o de um Ataque Mágico depende da Magia. Os Atributos utilizados no Teste dependerão da fonte do Ataque em si.
 
-## Classe de Armadura (CA)
+## Evasão
 
-Valor que define a CD do Teste necessário para que um Ataque acerte. A CA é calculada através de uma soma básica de diversos elementos. O valor base de uma CA é 10. Após isso, acrescenta-se a sua Proficiência, caso esteja usando uma Armadura na qual seja Proficiente, os valores concedidos pelas Escalas da Armadura (confira o Capítulo 4.1 - Armaduras) e outras fontes, como efeitos temporários e outros equipamentos. A fórmula é a seguinte:
+Valor que define a CD do Teste necessário para que um Ataque acerte. A Evasão é calculada através de uma soma básica de diversos elementos. O valor base de Evasão é igual ao valor de Destreza, com um mínimo de 1. Após isso, acrescenta-se outras fontes, como efeitos temporários e outros equipamentos. A fórmula é a seguinte:
 
-**CA = 10 + Proficiência + Escalas + Outros**
-
-- **Proficiência**: o valor da sua Proficiência, somado apenas se você estiver usando uma Armadura na qual seja Proficiente. Caso contrário, vale 0.
-- **Escalas**: bônus concedido pelas Escalas da sua Armadura.
-- **Outros**: a soma de quaisquer outros bônus ou penalidades que você tenha na CA, como o bônus da própria Armadura.
+**Evasão = Destreza + Outros**
 
 ## Adjacência
 
@@ -72,12 +66,12 @@ Uma criatura é considerada adjacente à outra caso esteja em até 1,5 metro de 
 
 ## Tipos de Ataque
 
-Existem dois tipos de Ataque: os Ataques Mágicos e os Ataques Físicos. Ambos são subdivididos em duas categorias cada: Ataques Corpo a Corpo e Ataques à Distância. Os Ataques Mágicos são aqueles advindos de Magias de alvo único, enquanto os Ataques Físicos são causados por Armas físicas.
+Existem dois tipos de Ataque: os Ataques Mágicos e os Ataques Físicos. Ambos são subdivididos em duas categorias cada: Ataques Corpo a Corpo e Ataques à Distância. Os Ataques Mágicos são aqueles advindos de Magias, enquanto os Ataques Físicos são causados por Armas físicas.
 
 - **Ataque Corpo a Corpo**: o atacante faz contato direto com o oponente, ou seja, o atacante vai até o oponente e tenta aplicar o dano.
 - **Ataque à Distância**: o atacante dispara um projétil e não faz contato direto com o oponente.
 
-**Magias em Área**: Magias que causem dano em área não são consideradas Ataques Mágicos e podem pedir por uma Salvaguarda para terem seus efeitos mitigados. Por exemplo, uma Magia que cause uma explosão pode pedir uma Salvaguarda de Destreza para desviar dela.
+**Magias em Área**: Magias que afetem mais de um alvo realizam apenas um Teste. Os alvos na área que tiverem um valor de Evasão inferior ao resultado do Teste são atingidos pelo Ataque Mágico.
 
 ## Alcance de Ataques
 
@@ -93,34 +87,9 @@ Um Ataque de Oportunidade custa metade do Vigor que o Ataque normal custaria, co
 
 ## Fórmula de dano
 
-Ao causar uma instância de dano, ela pode ter um componente aleatório e também um bônus. O componente aleatório é metade do valor do d20 do Teste de Ataque, considerando apenas o número tirado no dado, sem os bônus. O bônus é um número fixo, chamado de Bônus de Dano, e pode vir de vários efeitos. Em um Ataque, portanto, o dano funciona assim:
+Ao causar uma instância de dano, ela pode ter um componente aleatório e também um Bônus de Dano. O componente aleatório é o resultado de uma rolagem de uma quantidade de dados, enquanto o Bônus de Dano é um número qualquer. O dano mínimo capaz de ser causado é 0. Ambos os componentes são definidos pela fonte do dano.
 
-- **Acertou**: o dano é metade do d20 + Bônus de Dano.
-- **Errou**: nenhum dano.
-
-**Dano = metade do d20 + Bônus de Dano**
-
-Acertar um oponente difícil de ser acertado exige um Ataque particularmente poderoso. Por isso, quando o golpe pega, o dano costuma ser maior. Em um Ataque com Vantagem ou Desvantagem, o d20 usado para calcular o dano é o d20 mantido.
-
-Em Ataques com Armas, o Bônus de Dano vem da própria Arma, acrescido de outros bônus que você ganha através de outras regras. Danos vindos de outras fontes que não sejam equipamentos, como Habilidades, podem ter um cálculo diferente de Bônus de Dano, normalmente sendo um Modificador, acrescido de outros bônus menores que você ganha através de outras regras.
-
-Um dano que não vem de um Ataque, como o de uma Magia em Área, não tem o componente aleatório e é igual ao Bônus de Dano.
-
-### Dano adicional
-
-Sempre que um efeito conceder dano adicional a uma instância de dano, seja um valor fixo, um dado, um Modificador ou um aumento no Bônus de Dano, e não especificar o tipo, você escolhe um dos tipos capazes de serem causados pela fonte do dano principal, como a Arma, a Magia ou o Item Arremessável utilizados. A escolha é feita a cada instância de dano.
-
-Caso o efeito especifique o tipo, restrinja as opções ou diga a quem cabe a escolha, o que ele determina prevalece. Se o dano adicional for Dano Contínuo, o tipo escolhido vale para todas as instâncias dele (confira o Capítulo 1.7 - Tipos de dano). Esta regra não se aplica aos bônus de Escalas, cujo tipo segue o Capítulo 4.6 - Aprimoramento e Infusões, nem a dano calculado como fração do dano principal, que mantém o tipo do dano de origem.
-
-## Ataques Críticos
-
-Caso você obtenha um Sucesso Crítico em um Ataque, ou um resultado natural dentro da sua Margem de Ameaça (explicada na próxima seção), ele é considerado um Ataque Crítico e sempre acerta, independentemente da CA do alvo. O dano de um Ataque Crítico é sempre 20 + o dobro do seu Bônus de Dano, independentemente do número tirado no d20.
-
-## Margem de Ameaça
-
-Cada ponto na Margem de Ameaça reduz em 1 o resultado natural necessário para um Ataque ser um Ataque Crítico. Um resultado natural dentro da Margem de Ameaça sempre é um Ataque Crítico e sempre acerta, independentemente da CA do alvo. Ela afeta apenas Ataques Críticos, e não os Sucessos Críticos de outros tipos de Teste.
-
-Por exemplo, com dois pontos na Margem de Ameaça, seus Ataques são Ataques Críticos com o resultado natural de 18, 19 ou 20.
+**Dano = Componente Aleatório + Bônus de Dano**
 
 ## Armas e Objetos Equipados
 
@@ -130,54 +99,40 @@ Alguns itens necessitam que você os segure em uma das mãos para que possam ser
 
 Caso uma criatura seja desarmada, ela perde o acesso à sua Arma. A depender do destino da Arma, ela pode ser recuperada.
 
-## Ataques Desarmados
-
-Os Ataques Desarmados custam 2 de Vigor, causam, por padrão, Dano de Impacto (explicado no Capítulo 1.7 - Tipos de dano) e têm 2 de Bônus de Dano.
-
-O Bônus de Teste de um Ataque Desarmado é dado por:
-
-**Bônus de Teste do Ataque Desarmado = For ou Des + Proficiência + Outros**
-
-- **For ou Des**: o Modificador de Força ou o de Destreza, à sua escolha.
-- **Proficiência**: o valor da sua Proficiência, somado apenas se você for Proficiente em Ataques Desarmados. Caso contrário, vale 0.
-- **Outros**: a soma de quaisquer outros bônus ou penalidades que você tenha no Ataque.
-
-Caso os seus Ataques Desarmados possuam Escalas, o Bônus de Teste passa a seguir a fórmula do Bônus de Teste da Arma (veja o Capítulo 4.2 - Armas), e o Modificador de Força ou de Destreza deixa de ser somado.
-
 ## Desviar
 
-Você pode tentar Desviar de um Ataque. Desviar custa 3 de Vigor. Fazendo isso, qualquer Ataque direcionado a você tem -3 de Bônus de Teste até o início do seu próximo Turno.
+Você pode tentar Desviar de um Ataque. Desviar custa 2 de Vigor. Fazendo isso, você impõe uma Penalidade ao Ataque. Desviar é considerada uma Reação.
 
 ## Empurrar
 
-Você pode Empurrar uma criatura alvo que esteja adjacente a você. Ela passa por uma Salvaguarda de Força. Em caso de falha, é empurrada 1,5 metro de distância por ponto no seu Modificador de Força. Empurrar custa 2 de Vigor. A CD da Salvaguarda é dada por "CD = 8 + Proficiência + For", ou seja, seu Modificador de Força impacta a dificuldade do Teste.
+Você pode Empurrar uma criatura alvo que esteja adjacente a você. Ela passa por uma Salvaguarda de Força. Em caso de falha, é empurrada 1,5 metro de distância por ponto no seu valor de Força. Empurrar custa 2 de Vigor. A CD da Salvaguarda é 4 + seu valor de Força.
 
 ## Arremessar
 
-Qualquer item pode ser Arremessado. Arremessar um item com o intuito de ferir uma criatura é um Ataque Físico à Distância. Você precisa superar a CA do alvo como em qualquer outro Ataque. Os Itens Arremessáveis (veja o Capítulo 4.5 - Itens Consumíveis) contam como Armas à Distância para critérios de Proficiência. Ou seja, se você é Proficiente em Armas à Distância, soma a sua Proficiência ao Bônus de Teste dos Ataques com eles. Por padrão, não possuem nenhum tipo de Escalas (confira o Capítulo 4 - Equipamentos para mais informações sobre Escalas).
+Qualquer item pode ser Arremessado. Arremessar um item com o intuito de ferir uma criatura é um Ataque Físico à Distância. Você precisa superar a Evasão do alvo como em qualquer outro Ataque. Arremessar custa 2 de Vigor.
 
-O Bônus de Dano de um Ataque com um item arremessado é definido pelo próprio item. Por padrão, o Bônus de Dano é 0, e o dano, caso o Ataque acerte, é apenas metade do d20. Os Itens Arremessáveis possuem regras próprias de dano e de efeitos, descritas em cada item. Aqueles que afetam uma Área não são Ataques: em vez de superar a CA, as criaturas na Área fazem uma Salvaguarda de Destreza, e Arremessá-los custa 2 de Vigor do mesmo jeito.
+O componente aleatório e o Bônus de Dano de um Ataque com um item arremessado é definido pelo próprio item. Por padrão, o Bônus de Dano é 0, e o dano, caso o Ataque acerte, é apenas 1d4. Os Itens Arremessáveis possuem regras próprias de dano e de efeitos, descritas em cada item (confira o Capítulo 4.5 - Itens Consumíveis para mais informações sobre os Itens Arremessáveis).
 
-O alcance de um arremesso é de 1,5 metro para cada ponto no seu valor de Força ou no de Destreza, com mínimo de 1,5 metro, acrescidos de 1,5 metro. Valores negativos não entram no cálculo, ou seja, a distância mínima de arremesso é de 1,5 metro. Não é possível Arremessar um item além desse alcance naturalmente.
+O alcance de um arremesso é de 1,5 metro para cada ponto no seu valor de Força ou no de Destreza (à sua escolha), acrescidos de 1,5 metro. Valores negativos não entram no cálculo. Não é possível Arremessar um item além desse alcance.
 
-Arremessar custa 2 de Vigor, causando dano ou não.
+**Alcance de Arremesso = Força ou Destreza x 1,5 metro + 1,5 metro.**
 
 Itens Arremessáveis não precisam estar equipados, mas você precisa ter ao menos uma mão desocupada para Arremessá-los. Para Arremessar outros tipos de item, como Armas ou Escudos, você precisa tê-los equipados, e o arremesso é feito com a mão que os segura. O item arremessado deixa de estar equipado e cai no local do impacto, a não ser que as regras do próprio item digam o contrário.
 
 ## Flanquear
 
-Caso um aliado seu esteja adjacente a uma criatura, você tem +3 no Bônus de Teste de Ataques contra ela se a Atacar fora do campo de visão dela.
+Caso um aliado seu esteja adjacente a uma criatura, você recebe um Benefício em Ataques contra ela se a Atacar fora do campo de visão dela.
 
 ## Cobertura
 
-Você pode se proteger atrás de elementos do cenário, ganhando alguns benefícios. Há dois tipos de Cobertura, a Parcial e a Total:
+Você pode se proteger atrás de elementos do cenário, ganhando alguns efeitos. Há dois tipos de Cobertura, a Parcial e a Total:
 
-- **Cobertura Parcial**: você está atrás de alguma estrutura que, por padrão, não cobre totalmente o seu corpo, sendo necessário que você se Esgueire para que ela o cubra por completo, tornando-se uma Cobertura Total. Inimigos do outro lado da Cobertura Parcial têm Desvantagem para acertar você.
+- **Cobertura Parcial**: você está atrás de alguma estrutura que, por padrão, não cobre totalmente o seu corpo, sendo necessário que você se Esgueire (confira o Capítulo 1.8 - Movimentação) para que ela o cubra por completo, tornando-se uma Cobertura Total. Inimigos do outro lado da Cobertura Parcial recebem duas Penalidades para acertar Ataques contra você.
 - **Cobertura Total**: você está totalmente coberto atrás de uma estrutura e não pode ser detectado pela visão. Qualquer um que queira Atacar você precisa destruir a Cobertura primeiro, ou as tentativas de Ataque falham.
 
 ## Terreno Alto
 
-Caso você esteja posicionado pelo menos 3 metros acima de uma criatura, você terá +1 no Bônus de Teste para acertar seus Ataques à Distância, e ela terá -1 para te acertar com quaisquer Ataques que ela possa realizar, incluindo Corpo a Corpo, caso ela tenha alcance suficiente. Esse bônus aumenta em +1 para cada 3 metros além dos iniciais, até um máximo de 18 metros.
+Caso você esteja posicionado pelo menos 3 metros acima de uma criatura, você terá um Benefício para acertar seus Ataques à Distância, e ela terá uma Penalidade para te acertar com quaisquer Ataques que ela possa realizar, incluindo Corpo a Corpo, caso ela tenha alcance suficiente. Você continua somando Benefícios para cada 3 metros além dos iniciais, até um máximo de 18 metros, e a criatura continua recebendo Penalidades até um máximo de 18 metros.
 
 ## Áreas de Efeito
 

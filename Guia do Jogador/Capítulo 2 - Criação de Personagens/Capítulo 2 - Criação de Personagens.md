@@ -4,11 +4,11 @@ A criação de um personagem é o primeiro passo de qualquer Campanha. Neste cap
 
 Antes de escolher qualquer número, pense em uma frase que diga o que o seu personagem faz, como "guerreiro de escudo", "arqueiro furtivo" ou "curandeiro do grupo". Ela não tem efeito mecânico, mas guia todas as escolhas seguintes.
 
-Essas escolhas dependem umas das outras. Armas, Armaduras e Habilidades exigem valores mínimos em certos Atributos, e o equipamento ainda exige que você seja Proficiente nele para ser eficaz, o que você pode adquirir na Origem. Antes de seguir, dê uma olhada rápida nos demais capítulos e anote tudo aquilo que te chamar atenção, e seus requisitos. Então, foque em montar um personagem que cumpra todos os requisitos desejados.
+Essas escolhas dependem umas das outras. Armas, Armaduras e Habilidades exigem valores mínimos em certos Atributos, e o equipamento ainda exige que você seja Proficiente nele para ser eficaz, o que você pode adquirir na Origem. Antes de seguir, dê uma olhada rápida nos demais capítulos e anote tudo o que chamar a sua atenção, junto dos requisitos. Então, foque em montar um personagem que cumpra todos os requisitos desejados.
 
 ## Escolha de Raça
 
-Você tem que escolher uma Raça dentre as disponíveis. Cada Raça tem características únicas e é viável nas mais diversas situações. Confira o Capítulo 3 - Raças para mais informações.
+Você deve escolher uma das Raças disponíveis. Cada Raça tem características únicas e é viável nas mais diversas situações. Confira o Capítulo 3 - Raças para mais informações.
 
 ## Escolha de Atributos
 
@@ -24,7 +24,7 @@ Em troca desses Pontos de Atributo extras, o seu personagem fica particularmente
 
 Você tem acesso a um Dado de Vida e a um Dado de Mana. Eles ditam como seus PVs Máximos e PMs Máximos são determinados, além dos PVs e PMs recuperados em Descansos Curtos. Ambos variam entre 1d4 e 1d12. Você os escolhe na seção "Origem", logo a seguir.
 
-Os Dados de Vida e de Mana são contáveis. Você ganha um de cada a cada Nível, ou seja, ao chegar ao NV 20, você tem vinte Dados de Vida e vinte Dados de Mana. No NV 1, você começa com apenas um de cada.
+Os Dados de Vida e de Mana se acumulam. Você ganha um de cada a cada Nível, ou seja, ao chegar ao Nível 20, você tem vinte Dados de Vida e vinte Dados de Mana. No Nível 1, você começa com apenas um de cada.
 
 ## Vigor inicial
 
@@ -32,7 +32,7 @@ Você começa com 6 de Vigor.
 
 ## Origem
 
-A Origem representa o que o seu personagem já sabia fazer antes de começar a aventura: o treino que recebeu, o que aprendeu com a vida e o potencial que carrega consigo. Mecanicamente, ela funciona como uma reserva de escolhas para seu personagem.
+A Origem representa o que o seu personagem já sabia fazer antes de começar a aventura: o treino que recebeu, o que aprendeu com a vida e o potencial que carrega consigo. Mecanicamente, ela funciona como uma reserva de escolhas para o seu personagem.
 
 Você tem 7 Pontos de Origem. Cada escolha que você fizer relacionada à sua Origem terá um custo específico.
 
@@ -56,11 +56,11 @@ Escolha seu Dado de Vida e de Mana dentre as opções:
 |1d10|3|
 |1d12|4|
 
-Cada escolha é feita individualmente, ou seja, será uma escolha para o seu Dado de Vida, e uma para o Dado de Mana. Quanto maior o valor dos dados, mais PVs ou PMs você ganha ao subir de Nível e mais você recupera em Descansos Curtos. Eles também definem os PVs e PMs Máximos iniciais.
+Cada escolha é feita individualmente, ou seja, uma escolha para o seu Dado de Vida e outra para o Dado de Mana. Quanto maior o valor dos dados, mais PVs ou PMs você ganha ao subir de Nível e mais você recupera em Descansos Curtos. Eles também definem os PVs e PMs Máximos iniciais.
 
 ### Perícias gratuitas
 
-Você começa com 3 Perícias gratuitas, que não gastam Pontos de Origem. Você escolhe quaisquer três Perícias que quiser e se torna Perito nelas.
+Você começa com 3 Perícias gratuitas, que não gastam Pontos de Origem. Você escolhe três Perícias quaisquer e se torna Perito nelas.
 
 ### Proficiências
 
@@ -78,47 +78,47 @@ Cada Perícia conta como uma Proficiência separada. Por exemplo, ser Perito em 
 
 Você pode trocar Pontos de Origem por Pontos de Habilidade ou por Pontos de Atributo, na proporção de 1 para 1. Os Pontos de Habilidade se somam aos da seção "Escolha de Habilidades", e os Pontos de Atributo se somam aos da seção "Escolha de Atributos", ainda respeitando o Limite de Atributo.
 
-Os Pontos de Habilidade e Pontos de Atributo que você não gastar na criação podem ser guardados para Níveis futuros.
+Os Pontos de Habilidade e os Pontos de Atributo que você não gastar na criação podem ser guardados para Níveis futuros.
 
 ## Escolha de Habilidades
 
-Você tem 2 Pontos de Habilidade para escolher qualquer Habilidade do Capítulo 5 - Habilidades, desde que atenda aos requisitos dela. Os Atributos que você alocou antes servem para isso.
+Você tem 2 Pontos de Habilidade para escolher qualquer Habilidade do Capítulo 5 - Habilidades, desde que atenda aos requisitos dela. Os Atributos que você alocou antes são os que contam para atender a esses requisitos.
 
-Os Pontos de Habilidade também podem ser gastos em Perícias adicionais, ao custo de 1 Ponto de Habilidade cada, e você pode misturar Habilidades e Perícias como preferir. Os Pontos de Habilidade que você ganhou na Origem são gastos da mesma forma.
+Na criação, os Pontos de Habilidade também podem ser gastos em Perícias adicionais, ao custo de 1 Ponto de Habilidade cada, e você pode misturar Habilidades e Perícias como preferir. Os Pontos de Habilidade que você ganhou na Origem são gastos da mesma forma. Depois da criação, você também pode adquirir Perícias adicionais ao evoluir de Nível (confira o Capítulo 2.1 - Evoluindo de Nível).
 
 ## PVs e PMs Máximos
 
-Seus PVs Máximos iniciais são o maior valor do seu Dado de Vida, acrescido do seu Modificador de Constituição, mas apenas se ele for positivo. Caso seja zero ou negativo, ele não é somado.
+Seus PVs Máximos iniciais são o valor máximo do seu Dado de Vida, acrescido do seu Modificador de Constituição, mas apenas se ele for positivo. Caso seja zero ou negativo, ele não é somado.
 
-De maneira análoga, seus PMs Máximos iniciais são o maior valor do seu Dado de Mana, acrescido do seu Modificador de Sabedoria, também apenas se ele for positivo.
+De maneira análoga, seus PMs Máximos iniciais são o valor máximo do seu Dado de Mana, acrescido do seu Modificador de Sabedoria, também apenas se ele for positivo.
 
 Por exemplo, com Dado de Vida 1d8 e 2 de Constituição (Modificador +1), seus PVs Máximos iniciais são 8 + 1 = 9.
 
 ## Equipamento inicial
 
-Você começa com 150 Peças de Ouro (PO) que pode gastar da maneira que quiser com qualquer item listado no Capítulo 4 - Equipamentos, onde também estão as regras das moedas do jogo.
+Você começa com 150 Peças de Ouro (PO) que pode gastar da maneira que quiser com qualquer item listado no Capítulo 4 - Equipamentos, onde também estão as regras das moedas do jogo. As siglas das moedas não variam no plural, como em 150 PO.
 
 Na hora de comprar, confira se você atende aos requisitos do item. Não atender aos requisitos impõe penalidades, detalhadas nos capítulos de cada tipo de equipamento.
 
 ## Iniciado em Magia
 
-Como iniciado em Magia, você pode conjurar Magias. Isso exige algum conhecimento prévio: conjurar é dobrar a realidade ao seu querer, e quanto mais conhecedor um mago é, mais ele consegue alterar o mundo ao seu redor. Muitos também optam por parar na metade do caminho, aprendendo algumas poucas Magias e não se aprofundando tanto.
+Como Iniciado em Magia, você pode conjurar Magias. Isso exige algum conhecimento prévio: conjurar é dobrar a realidade ao seu querer, e quanto mais conhecedor um conjurador é, mais ele consegue alterar o mundo ao seu redor. Muitos também optam por parar na metade do caminho, aprendendo algumas poucas Magias e não se aprofundando tanto.
 
 ### Requisito de iniciação
 
-Seu valor de Sabedoria não pode ser negativo para que você seja iniciado em Magia. Você também precisa atender aos requisitos de Atributo de pelo menos uma Magia do Capítulo 6 - Magias.
+Seu valor de Sabedoria não pode ser negativo para que você seja Iniciado em Magia. Você também precisa atender aos requisitos de Atributo de pelo menos uma Magia do Capítulo 6 - Magias.
 
-Justificativa Narrativa (regra opcional): o Mestre pode exigir uma justificativa narrativa para a iniciação, como anos de estudo com um professor de Magia ou experimentos autodidatas conduzidos por você mesmo ao longo da vida. Caso a regra esteja em uso e a justificativa não seja aprovada, o personagem não é iniciado, ainda que cumpra os demais requisitos.
+**Justificativa narrativa (regra opcional)**: o Mestre pode exigir uma justificativa narrativa para a iniciação, como anos de estudo com um professor de Magia ou experimentos autodidatas conduzidos por você mesmo ao longo da vida. Caso a regra esteja em uso e a justificativa não seja aprovada, o personagem não é Iniciado, ainda que cumpra os demais requisitos.
 
-Uma vez iniciado, sempre iniciado. Você pode se tornar iniciado em qualquer momento da Campanha, no instante em que cumprir os requisitos acima, seja na criação ou ao evoluir de Nível. A escolha é sua, mas não se tornar iniciado não concede nada em troca. O requisito é verificado apenas no momento em que você o cumpre, e a justificativa narrativa continua opcional, sendo uma decisão do Mestre. Efeitos temporários que aumentem seus Atributos não te tornam iniciado.
+Uma vez Iniciado, sempre Iniciado. Você pode se tornar Iniciado em qualquer momento da Campanha, no instante em que cumprir os requisitos acima, seja na criação ou ao evoluir de Nível. A escolha é sua, mas não se tornar Iniciado não concede nada em troca. O requisito é verificado apenas no momento em que você o cumpre, e a justificativa narrativa continua opcional, sendo uma decisão do Mestre. Efeitos temporários que aumentem seus Atributos não o tornam Iniciado.
 
 ### Benefícios da iniciação
 
-Ao se tornar iniciado, você é Proficiente em Magias: adiciona a sua Proficiência ao Bônus de Teste das Magias conjuradas com Varinhas, Cajados ou mãos.
+Ao se tornar Iniciado, você é Proficiente em Magias: adiciona a sua Proficiência ao Bônus de Teste das Magias conjuradas com Varinhas, Cajados ou com as mãos.
 
 Você conhece uma quantidade de Magias que depende do seu valor de Sabedoria:
 
 - com Sabedoria 0, você conhece apenas 1 Magia;
-- com Sabedoria 1 ou superior, você conhece o dobro do seu valor de Sabedoria. Por exemplo, com 3 de Sabedoria, você conhece 6 Magias. Aumentar sua Sabedoria temporariamente não influencia na quantidade de Magias que você conhece.
+- com Sabedoria 1 ou superior, você conhece o dobro do seu valor de Sabedoria. Por exemplo, com 3 de Sabedoria, você conhece 6 Magias. Aumentar sua Sabedoria temporariamente não influencia a quantidade de Magias que você conhece.
 
-Você escolhe suas Magias iniciais ao se tornar iniciado e escolhe novas Magias sempre que a quantidade de Magias que você conhece aumentar. Ao ter um Descanso Longo, você também pode trocar uma quantidade de Magias igual ao seu Modificador de Sabedoria, com um mínimo de 1, se assim desejar.
+Você escolhe suas Magias iniciais ao se tornar Iniciado e escolhe novas Magias sempre que a quantidade de Magias que você conhece aumentar. Ao fazer um Descanso Longo, você também pode trocar uma quantidade de Magias igual ao seu Modificador de Sabedoria, com um mínimo de 1, se assim desejar.

@@ -12,13 +12,13 @@ Tudo é feito de energia, em um grau maior ou menor. Quando um corpo qualquer so
 
 - **Roubo de Vida** (Passiva | Limite de Usos: uma vez por Turno): ao causar uma instância de dano a um inimigo, com exceção de Dano Contínuo, você recebe uma recuperação de PVs cujo valor depende do seu Nível, de acordo com a tabela abaixo. Ela conta como uma instância de cura.
 
-| Nível | Recuperação |
-| ----- | ----------- |
-| 1-4   | 1 PV        |
-| 5-12  | 1d4         |
-| 13-17 | 1d6         |
-| 18-20 | 1d8         |
+|Nível|Recuperação|
+|---|---|
+|1-4|1 PV|
+|5-12|1d4 PVs|
+|13-17|1d6 PVs|
+|18-20|1d8 PVs|
 
 ### Garras Felinas
 
-- **Garras Felinas** (Passiva): você possui a Habilidade de Pugilista (Batedor) "Mãos Versáteis" de custo 1.
+- **Garras Felinas** (Passiva): você possui a Habilidade "Mãos Versáteis" de Custo 1 do Arquétipo Pugilista (Batedor).

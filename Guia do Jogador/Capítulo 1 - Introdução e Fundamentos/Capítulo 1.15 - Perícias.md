@@ -6,8 +6,8 @@ Um aliado pode ajudar em um Teste de Perícia fora de combate, aumentando o Bôn
 
 ## Sabedoria
 
-1. **Natureza**: determina a habilidade de distinguir entre algo venenoso e comestível, ser capaz de acender uma fogueira numa noite fria e de sobreviver a condições complicadas na natureza. Além disso, tem facilidade em identificar ervas e produtos naturais, dentre outros assuntos referentes à natureza.
-2. **Percepção**: capacidade de utilizar seus sentidos para procurar algo ao seu redor. Seja notar a presença de um inimigo ou algo escondido que não se pode ver sem se concentrar ou sem ter uma boa bagagem em experiência sensorial.
+1. **Natureza**: determina a habilidade de distinguir entre algo venenoso e algo comestível, de acender uma fogueira numa noite fria e de sobreviver a condições complicadas na natureza. Além disso, você tem facilidade em identificar ervas e produtos naturais, dentre outros assuntos referentes à natureza.
+2. **Percepção**: capacidade de utilizar seus sentidos para procurar algo ao seu redor, como notar a presença de um inimigo ou de algo escondido que não se pode ver sem se concentrar ou sem ter uma boa bagagem em experiência sensorial.
 
 ## Força
 
@@ -17,12 +17,12 @@ Um aliado pode ajudar em um Teste de Perícia fora de combate, aumentando o Bôn
 
 1. **Ladroagem**: reúne tudo aquilo que é típico de um ladrão. É usada quando você deseja furtar algo de alguém ou se livrar de uma armadilha sem ativá-la.
 2. **Furtividade**: determina a sua capacidade de se esconder. Você pode realizar Testes de Furtividade para se esconder, ganhando a Condição Furtivo. Você não pode estar sendo visto pela criatura à qual deseja se esconder antes de realizar o Teste de Furtividade. Em combate, realizar um Teste de Furtividade custa 1 de Vigor, como qualquer Teste de Perícia.
-3. **Acrobacia**: determina a sua capacidade acrobática, como a de saltar entre vãos perigosos ou se manter de pé em um local de difícil travessia.
+3. **Acrobacia**: determina a sua capacidade acrobática, como a de saltar entre vãos perigosos ou de se manter de pé em um local de difícil travessia.
 
 ## Arcano
 
 1. **Erudição**: determina sua capacidade de conhecer e interpretar fenômenos mágicos, assim como o seu conhecimento teórico em geral. Um Perito em Erudição consegue, por exemplo, reconhecer os efeitos de uma Magia ao vê-la, identificar itens e criaturas mágicas e recordar histórias, lendas e fatos sobre o cenário. O Mestre pode pedir um Teste de Erudição sempre que você tentar lembrar ou deduzir algo que dependa de estudo prévio.
-2. **Linguística**: determina sua capacidade de compreender e dominar Idiomas. Você pode desvendar com maior maestria um Idioma que não conhece, deduzindo o significado de falas e textos a partir de padrões, palavras semelhantes e contexto, além de reconhecer a origem de uma língua, de um dialeto ou de um sotaque. Além disso, caso seja Perito em Linguística, você conhece um Idioma adicional para cada ponto no seu Modificador de Arcano, além dos que já conhece pela sua Raça. Mais detalhes sobre Idiomas estão no Capítulo 2.2 - Idiomas.
+2. **Linguística**: determina sua capacidade de compreender e dominar Idiomas. Você pode desvendar com maior maestria um Idioma que não conhece, deduzindo o significado de falas e textos a partir de padrões, palavras semelhantes e contexto, além de reconhecer a origem de uma língua, de um dialeto ou de um sotaque. Além disso, caso seja Perito em Linguística, você pode conhecer Idiomas adicionais, além dos que já conhece pela sua Raça. Mais detalhes sobre Idiomas estão no Capítulo 2.2 - Idiomas.
 3. **Investigação**: determina sua capacidade de investigar um cenário à procura de pistas, analisando os indícios encontrados para tirar conclusões a partir deles.
 
 ## Vínculo
@@ -38,6 +38,6 @@ Um aliado pode ajudar em um Teste de Perícia fora de combate, aumentando o Bôn
 
 ## Percepção Passiva
 
-A Percepção Passiva determina se você nota diferentes coisas que estão ocultas a princípio de maneira passiva, como por exemplo, Armadilhas. Caso um inimigo deseje estar Furtivo para você, ele precisa passar por um Teste de Furtividade cuja CD é sua Percepção Passiva. O mesmo é válido para você, que precisa passar por um Teste semelhante utilizando a Percepção Passiva das criaturas às quais você deseja estar Furtivo como CD.
+A Percepção Passiva determina se você nota, de maneira passiva, diferentes coisas que estão ocultas a princípio, como Armadilhas. Caso um inimigo deseje estar Furtivo para você, ele precisa passar por um Teste de Furtividade cuja CD é a sua Percepção Passiva. O mesmo é válido para você, que precisa passar por um Teste semelhante utilizando a Percepção Passiva das criaturas às quais você deseja estar Furtivo como CD.
 
 A Percepção Passiva é dada por 10 + Percepção.
