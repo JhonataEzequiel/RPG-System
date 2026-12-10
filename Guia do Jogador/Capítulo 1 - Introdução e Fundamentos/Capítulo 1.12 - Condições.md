@@ -1,86 +1,91 @@
-Uma Condição é um estado que afeta uma criatura, concedendo benefícios ou impondo penalidades. Algumas Condições são neutras ou benéficas, enquanto outras são negativas. Uma Condição Negativa é toda Condição que aplique um malefício para quem estiver com ela.
+Uma Condição é um estado que afeta uma criatura, concedendo efeitos positivos ou impondo efeitos negativos. Algumas Condições são neutras ou benéficas, enquanto outras são negativas. Uma Condição Negativa é toda Condição que aplique um malefício para quem estiver com ela.
 
-A duração de uma Condição e a forma de se livrar dela dependem do que a causou. Condições se acumulam, mas um mesmo efeito duplicado só é aplicado uma vez. Caso duas Condições tenham efeitos conflitantes, a que tiver mais efeitos negativos tem prioridade.
+A duração de uma Condição e a forma de se livrar dela dependem do que a causou. Condições diferentes se acumulam, e seus efeitos se somam normalmente, mas receber a mesma Condição mais de uma vez não duplica os seus efeitos, a não ser que a descrição da Condição diga o contrário. Caso duas Condições tenham efeitos conflitantes, a que tiver mais efeitos negativos tem prioridade.
 
-### Agarrado
+## Agarrado
 
-Seu Deslocamento é reduzido a zero, e você tem 1 a menos de Vigor.
+Seu Deslocamento é reduzido para 0, e o seu Vigor Máximo é reduzido em 1.
 
-### Amedrontado
+## Amedrontado
 
-Você tem Desvantagem em Ataques, e seu Deslocamento é cortado pela metade. Esses efeitos só valem em relação à fonte do seu amedrontamento.
+Você recebe 1 Penalidade em Ataques, e seu Deslocamento é reduzido pela metade. Esses efeitos só valem em relação à fonte do seu amedrontamento.
 
-### Atordoado
+## Atordoado
 
-Você tem -3 em todos os Bônus de Testes até o fim do seu próximo Turno. A duração pode ser maior, a depender do que o deixou Atordoado, sendo especificada caso a caso.
+Você recebe 1 Penalidade em todos os Testes até o fim do seu próximo Turno. A duração pode ser maior, a depender do que o deixou Atordoado, sendo especificada caso a caso.
 
-### Caído
+## Caído
 
-A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você tem Desvantagem em Ataques. Quaisquer Ataques direcionados a você têm Vantagem. Você pode se levantar com 1 de Vigor.
+A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você recebe 1 Penalidade em Ataques. Quaisquer Ataques direcionados a você recebem 1 Benefício. Você pode se levantar ao custo de 1 de Vigor.
 
-### Debilitado
+## Debilitado
 
-Você perde um ou mais de seus sentidos e capacidades físicas básicas e falha em quaisquer Testes relacionados a eles. As opções possíveis são: Visão, Audição, Olfato, Paladar, Tato e Voz.
+Você perde um ou mais de seus sentidos e capacidades físicas básicas e falha em quaisquer Testes relacionados a eles. As opções possíveis são Visão, Audição, Olfato, Paladar, Tato e Voz.
 
-### Encantado
+## Encantado
 
-Você não pode realizar nenhuma ação hostil contra quem o Encantou ou contra os aliados do seu encantador. Quem o Encantou tem Vantagem em Ataques contra você. Ao sofrer dano de quem o Encantou, o Encantamento é quebrado.
+Você não pode realizar nenhuma ação hostil contra quem o Encantou ou contra os aliados do seu encantador. Quem o Encantou recebe 1 Benefício em Ataques contra você. Ao sofrer dano de quem o Encantou, o Encantamento é quebrado.
 
-### Envenenado
+## Envenenado
 
-Você está atualmente sofrendo de Dano Venenoso Contínuo.
+Você está sofrendo Dano Venenoso Contínuo.
 
-### Exausto
+## Exausto
 
-O Valor de Exaustão vai de 1 a 6, e cada um aplica uma penalidade diferente. Os efeitos são cumulativos: cada Valor inclui os efeitos dos anteriores. A cada 24 horas sem ter um Descanso Longo, o Valor de Exaustão aumenta em um. A cada Descanso Longo tido, ele diminui em um. Descansos Curtos ainda podem recuperar PVs e PMs, mas não reduzem o Valor de Exaustão.
+O Valor de Exaustão vai de 1 a 6, e cada Valor aplica um efeito diferente. Os efeitos são cumulativos: cada Valor inclui os efeitos dos anteriores, e os acréscimos de Penalidades se somam (no Valor 3, por exemplo, o total é de 5 Penalidades em todos os Testes). A cada 24 horas sem fazer um Descanso Longo, o Valor de Exaustão aumenta em 1. A cada Descanso Longo feito, ele diminui em 1. Descansos Curtos ainda podem recuperar PVs e PMs, mas não reduzem o Valor de Exaustão.
 
 |Valor de Exaustão|Efeito|
 |---|---|
-|1|Desvantagem em quaisquer Testes|
+|1|+2 Penalidades em todos os Testes|
 |2|Deslocamento reduzido pela metade|
-|3|-10 no Bônus de Teste de todos os Testes|
+|3|+3 Penalidades em todos os Testes|
 |4|PVs Máximos reduzidos pela metade|
 |5|Deslocamento reduzido para 0|
-|6|Morte|
+|6|Você Morre|
 
-### Furtivo
+## Furtivo
 
-Ao estar Furtivo, você está atualmente escondido das criaturas às quais você desejou se esconder. Você possui Vantagem em Ataques contra elas.
+Ao estar Furtivo, você está escondido das criaturas das quais desejou se esconder. Você recebe 1 Benefício em Ataques contra elas.
 
-Você deixa de estar Furtivo ao realizar um Ataque, conjurar uma Magia, fazer um barulho maior que um sussurro ou fazer qualquer outra coisa que revele a sua posição. Somente você pode se tirar dessa Condição, e é por causa dessas ações que as criaturas passam a te encontrar. O Ataque que encerra a Condição ainda conta com a Vantagem.
+Você deixa de estar Furtivo ao realizar um Ataque, conjurar uma Magia, fazer um barulho maior que um sussurro ou fazer qualquer outra coisa que revele a sua posição. Somente você pode se retirar dessa Condição, e é por causa dessas ações que as criaturas passam a encontrar você. O Ataque que encerra a Condição ainda conta com o Benefício concedido.
 
-### Incapacitado
+## Incapacitado
 
-Seu Vigor é 0 e não é recuperado enquanto você estiver Incapacitado, e você não pode realizar Ações Livres. Você falha automaticamente em Salvaguardas de Força e Destreza.
+Seu Vigor, incluindo o Temporário, é 0 e não é recuperado enquanto você estiver Incapacitado, e você não pode realizar Ações Livres, com exceção de gastar Pontos de Atuação. Você falha automaticamente em Salvaguardas de Força e Destreza, e sua Evasão se torna 0.
 
-### Invisível
+## Invisível
 
-Você não pode ser identificado pela visão. Você deixa de estar Invisível ao gastar Vigor. As exceções são: Andar, Correr, Desengajar e Esgueirar.
+Você não pode ser identificado pela Visão. Você deixa de estar Invisível ao gastar Vigor. As exceções são Andar, Correr, Desengajar e Esgueirar.
 
-### Morrendo
+## Morrendo
 
 Você está Incapacitado e só pode sair desta Condição caso seja estabilizado de alguma forma. A única forma de ficar Morrendo é seus PVs chegarem a 0.
 
-Para se estabilizar, você precisa receber três instâncias de cura. Ao receber uma instância de cura, você volta a si, pode voltar a fazer Ações Livres, e, como exceção à Condição Incapacitado, o seu Vigor volta a ser recuperado no início de cada Rodada, mas o seu Vigor máximo passa a ser 1. Ao receber duas, o seu Vigor máximo passa a ser 3. Ao receber três, você estará estabilizado, removendo o restante da Condição Incapacitado. As curas restauram seus PVs normalmente, mas as demais restrições desta Condição continuam até que você se estabilize.
+Para se estabilizar, você precisa acumular 3 instâncias de cura. Enquanto estiver Morrendo, você acumula instâncias de cura e instâncias de dano. Uma instância de cura anula uma instância de dano acumulada, e uma instância de dano anula uma instância de cura acumulada, de modo que você nunca acumula os dois tipos ao mesmo tempo. Os efeitos dependem do que você tem acumulado:
 
-Ao sofrer dano enquanto estiver Morrendo, uma instância de cura que você tenha recebido é anulada, e o dano também diminui os PVs que você recuperou até então. Caso não tenha recebido nenhuma, o dano é contabilizado, e ao sofrer três instâncias de dano você morre.
+- 1 instância de cura: você volta a si e pode voltar a fazer Ações Livres. Como exceção à Condição Incapacitado, o seu Vigor volta a ser recuperado no início de cada Rodada, mas o seu Vigor Máximo passa a ser 1;
+- 2 instâncias de cura: o seu Vigor Máximo passa a ser 3;
+- 3 instâncias de cura: você está estabilizado, e o restante da Condição Incapacitado é removido;
+- 3 instâncias de dano: você Morre.
 
-**Ferimentos Profundos**: caso você seja estabilizado, você tem um Ferimento Profundo. Ao receber três Ferimentos Profundos, você morre sem ficar Morrendo. Cada Descanso Longo remove um dos seus Ferimentos Profundos.
+As curas restauram seus PVs normalmente, e todo dano sofrido continua diminuindo os PVs que você tiver recuperado. As demais restrições desta Condição continuam até que você se estabilize.
 
-### Morto
+**Ferimentos Profundos**: caso você seja estabilizado, você recebe 1 Ferimento Profundo. Ao acumular 3 Ferimentos Profundos, você Morre sem ficar Morrendo. Cada Descanso Longo remove 1 dos seus Ferimentos Profundos.
 
-Uma criatura Morta se torna um Objeto. Ela não pode mais interagir com o mundo e perde sua agência própria. Para todos os critérios, ela deixa de participar ativamente do jogo. Uma criatura Morta ainda pode ser ressuscitada.
+## Morto
 
-### Petrificado
+Uma criatura Morta se torna um Objeto. Ela não pode mais interagir com o mundo e perde sua agência própria. Para todos os efeitos, ela deixa de participar ativamente do jogo. Uma criatura Morta ainda pode ser ressuscitada.
 
-Você é transformado, juntamente com qualquer objeto que esteja vestindo ou carregando, em uma substância sólida e inanimada (geralmente pedra). Seu peso é multiplicado por 10, e você para de envelhecer.
+## Petrificado
 
-Você está Incapacitado. Você tem 20 de Resistência a todos os tipos de dano, exceto Dano de Impacto, ao qual tem 5 de Fraqueza. Você é Imune a Dano Sanguíneo e Dano Venenoso.
+Você é transformado, juntamente com qualquer item que esteja vestindo ou carregando, em uma substância sólida e inanimada (geralmente pedra). Seu Peso é multiplicado por 10, e você para de envelhecer.
 
-Você é Imune a doenças, mas Venenos e doenças que já estão em seu corpo são apenas suspensos, não neutralizados. Mais detalhes sobre Venenos serão apresentados no Capítulo 4.5 - Itens Consumíveis.
+Você está Incapacitado. Seu Bloqueio a todos os tipos de dano, exceto Dano de Impacto, aumenta em 20, e seu Bloqueio a Dano de Impacto diminui em 5. Você é Imune a Dano Sanguíneo e Dano Venenoso. Seu Bloqueio Físico também aumenta em 10.
 
-### Sangramento
+Você é Imune a doenças, mas Venenos e doenças que já estão em seu corpo são apenas suspensos, não neutralizados. Confira mais detalhes sobre Venenos no Capítulo 4.5 - Itens Consumíveis.
 
-Você sofre 3 de Dano Sanguíneo Contínuo. Essa Condição possui Valores, assim como a Exaustão. Ao aumentar o seu Valor de Sangramento, o Dano Contínuo aumenta em 3, e tem efeito a partir do seu próximo Turno. Receber uma instância de cura reduz o Valor de Sangramento em 1.
+## Sangramento
+
+Você sofre 3 de Dano Sanguíneo Contínuo. Essa Condição possui Valores, assim como a Exaustão. Ao aumentar o seu Valor de Sangramento, o Dano Contínuo aumenta em 3, e esse aumento tem efeito a partir do seu próximo Turno. Receber 1 instância de cura reduz o Valor de Sangramento em 1.
 
 Caso você receba a Condição Sangramento quando já a tiver, o valor é aumentado em 1. Se não houver duração especificada, a Condição Sangramento dura por 2 Rodadas, mas a duração é restaurada ao ter o valor de Sangramento aumentado.

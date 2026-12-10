@@ -8,7 +8,7 @@ Você usa Pontos de Atributo para decidir os valores dos seus Atributos ao criar
 
 ## Limite de Atributo
 
-Por padrão, o valor máximo que um Atributo de um PDJ pode assumir depende do seu Nível. Esse valor máximo sobe conforme você avança de Nível e é chamado de Limite de Atributo. A partir do Nível 14, o Limite de Atributo deixa de existir, e você pode aumentar um Atributo quanto quiser. A tabela a seguir mostra qual é o valor do seu Limite de Atributo em um determinado Nível:
+Por padrão, o valor máximo que um Atributo de um PDJ pode assumir depende do seu Nível. Esse valor máximo sobe conforme você avança de Nível e é chamado de Limite de Atributo. A partir do Nível 14, o Limite de Atributo se torna 10 e para de subir. A tabela a seguir mostra qual é o valor do seu Limite de Atributo em um determinado Nível:
 
 |Nível|Limite de Atributo|
 |---|---|
@@ -19,9 +19,9 @@ Por padrão, o valor máximo que um Atributo de um PDJ pode assumir depende do s
 |8-9|7|
 |10-11|8|
 |12-13|9|
-|14+|Sem limite|
+|14 ou mais|10|
 
-Caso prefira uma fórmula, entre os Níveis 1 e 13, o Limite de Atributo é dado pelo seu Nível dividido por 2, acrescido de 3.
+Caso prefira uma fórmula, o Limite de Atributo é dado pelo seu Nível dividido por 2, acrescido de 3, com máximo de 10.
 
 Efeitos temporários que modifiquem o valor de um Atributo podem ultrapassar quaisquer limites, tanto positivos quanto negativos, incluindo o Limite de Atributo e o valor mínimo de -10.
 
@@ -31,15 +31,15 @@ Cada Atributo tem um Dado do Atributo, que depende do seu valor. Quanto maior o 
 
 |Valor|Valor negativo|Dado do Atributo|
 |---|---|---|
-|0 a 1|-1|d4|
-|2 a 3|-2 a -3|d6|
-|4 a 5|-4 a -5|d8|
-|6 a 7|-6 a -7|d10|
-|8 ou mais|-8 a -10|d12|
+|0 a 2|-1 a -2|d4|
+|3 a 4|-3 a -4|d6|
+|5 a 6|-5 a -6|d8|
+|7 a 8|-7 a -8|d10|
+|9 ou mais|-9 a -10|d12|
 
-Um Atributo de valor 0 ou positivo tem um dado positivo, que influencia positivamente o personagem. Um Atributo de valor negativo tem um dado negativo, que o influencia negativamente. O tamanho do dado de um Atributo negativo é definido pelo módulo do seu valor. Por exemplo, um Atributo com valor -4 tem um d8 negativo. Como esses dados são usados é explicado mais à frente.
+Um Atributo de valor 0 ou positivo tem um dado positivo, que influencia positivamente o personagem. Um Atributo de valor negativo tem um dado negativo, que o influencia negativamente. O dado de um Atributo negativo tem o mesmo tamanho do dado de um Atributo positivo de mesmo módulo. Por exemplo, um Atributo com valor -4 tem um d6 negativo, assim como um Atributo com valor 4 tem um d6. Como esses dados são usados é explicado mais à frente, no Capítulo 1.5 - Interações com o mundo.
 
-A partir do valor 8, o Dado do Atributo é sempre um d12. Evoluir o valor de um Atributo além disso não altera mais o dado, mas o valor continua influenciando outros aspectos do personagem. Efeitos temporários que modifiquem o valor de um Atributo também modificam o seu Dado do Atributo.
+A partir do valor 9, o Dado do Atributo é sempre um d12. Evoluir o valor de um Atributo além disso não altera mais o dado, mas o valor continua influenciando outros aspectos do personagem. Efeitos temporários que modifiquem o valor de um Atributo também modificam o seu Dado do Atributo.
 
 ## Descrição básica dos Atributos
 
@@ -49,7 +49,7 @@ Determina a tenacidade física. É o Atributo utilizado para calcular seus PVs M
 
 ### Sabedoria
 
-Determina o conhecimento e o vigor mental. É o Atributo utilizado para calcular seus PMs Máximos.
+Determina o conhecimento e a resistência mental. É o Atributo utilizado para calcular seus PMs Máximos.
 
 ### Força
 

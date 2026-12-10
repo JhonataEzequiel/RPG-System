@@ -36,7 +36,11 @@ O Vigor mede o esforço que uma criatura consegue empregar em combate durante um
 
 Tudo o que você faz em combate, com exceção das Ações Livres, custa uma quantidade de Vigor. O custo está descrito na regra de cada atividade, como Atacar, conjurar uma Magia, se mover ou usar uma Habilidade. Você só pode fazer algo se tiver Vigor suficiente para pagar o custo.
 
-Cada criatura tem o seu próprio Vigor. Ele é totalmente recuperado no início de cada Rodada, e o que sobrou da Rodada anterior é perdido.
+Cada criatura tem o seu próprio Vigor, e o limite dele é chamado de Vigor Máximo. O Vigor é totalmente recuperado no início de cada Rodada, voltando ao Vigor Máximo, e o que sobrou da Rodada anterior é perdido.
+
+### Vigor Temporário
+
+Assim como os PVs e os PMs, o Vigor também pode ser Temporário. O Vigor Temporário é uma quantidade extra de Vigor concedida por algum efeito, que se soma ao seu Vigor e pode ultrapassar o Vigor Máximo. Ao pagar um custo de Vigor, você gasta primeiro o Vigor Temporário e só depois o Vigor normal. Diferentemente do Vigor normal, o Vigor Temporário não é perdido no início de cada Rodada. Por padrão, ele acaba quando o Encontro termina, mas pode acabar mais cedo ou mais tarde, dependendo da fonte do efeito.
 
 ### Ações Livres
 
@@ -56,9 +60,11 @@ Um Ataque é definido como uma tentativa de uma criatura de acertar um alvo e ca
 
 ## Evasão
 
-Valor que define a CD do Teste necessário para que um Ataque acerte. A Evasão é calculada através de uma soma básica de diversos elementos. O valor base de Evasão é igual ao valor de Destreza, com um mínimo de 1. Após isso, acrescenta-se outras fontes, como efeitos temporários e outros equipamentos. A fórmula é a seguinte:
+Valor que define a CD do Teste necessário para que um Ataque acerte. A Evasão é calculada através de uma soma básica de diversos elementos. O valor base de Evasão é igual ao valor de Destreza mais 4. Após isso, acrescentam-se outras fontes, como efeitos temporários e equipamentos. A fórmula é a seguinte:
 
-**Evasão = Destreza + Outros**
+**Evasão = 4 + Destreza + Outros**
+
+A Evasão mínima é 0, podendo ser causada por uma Destreza negativa ou outros efeitos, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes. Com 0 de Evasão, os Ataques acertam, a não ser que o total do Teste para Atacar seja negativo, e um total de 5 ou superior ainda é considerado um Sucesso Crítico.
 
 ## Adjacência
 
@@ -71,7 +77,7 @@ Existem dois tipos de Ataque: os Ataques Mágicos e os Ataques Físicos. Ambos s
 - **Ataque Corpo a Corpo**: o atacante faz contato direto com o oponente, ou seja, o atacante vai até o oponente e tenta aplicar o dano.
 - **Ataque à Distância**: o atacante dispara um projétil e não faz contato direto com o oponente.
 
-**Magias em Área**: Magias que afetem mais de um alvo realizam apenas um Teste. Os alvos na área que tiverem um valor de Evasão inferior ao resultado do Teste são atingidos pelo Ataque Mágico.
+**Magias em Área**: Magias que afetem mais de um alvo realizam apenas um Teste. Os alvos na área que tiverem um valor de Evasão igual ou inferior ao resultado do Teste são atingidos pelo Ataque Mágico.
 
 ## Alcance de Ataques
 
@@ -83,7 +89,7 @@ Para um Ataque à Distância, isso depende da fonte do Ataque. Certas Armas e Ma
 
 Por padrão, caso um inimigo esteja no alcance de seus Ataques Corpo a Corpo e tente sair desse alcance, você pode executar um Ataque como uma Reação. Esse Ataque é chamado de Ataque de Oportunidade.
 
-Um Ataque de Oportunidade custa metade do Vigor que o Ataque normal custaria, com um mínimo de 1, e causa metade do dano que o Ataque normal causaria.
+Um Ataque de Oportunidade custa o mesmo Vigor que um Ataque normal e causa a mesma quantidade de dano se acertar. No entanto, caso o Ataque acerte, a criatura fica onde está, parando seu movimento atual e tendo o Deslocamento reduzido para 0 até o fim da Rodada (confira o Capítulo 1.8 - Movimentação para mais detalhes sobre o Deslocamento). Caso haja mais de uma criatura apta a realizar um Ataque de Oportunidade contra o mesmo alvo, o segundo só ocorre se o primeiro errar.
 
 ## Fórmula de dano
 
@@ -91,7 +97,7 @@ Ao causar uma instância de dano, ela pode ter um componente aleatório e també
 
 **Dano = Componente Aleatório + Bônus de Dano**
 
-## Armas e Objetos Equipados
+## Armas e itens equipados
 
 Alguns itens necessitam que você os segure em uma das mãos para que possam ser usados. Você pode segurar uma quantidade de itens igual à sua quantidade de mãos. Você pode soltar um item segurado com uma Ação Livre e gastar 1 de Vigor para apanhá-lo do chão. Para trocar um item equipado por outro que você possua, você gasta 1 de Vigor. Por padrão, uma criatura possui duas mãos, e todas as opções de criaturas que você pode escolher para jogar também possuem duas mãos. É comum que apenas alguns PDMs possuam mais de duas.
 
@@ -99,9 +105,9 @@ Alguns itens necessitam que você os segure em uma das mãos para que possam ser
 
 Caso uma criatura seja desarmada, ela perde o acesso à sua Arma. A depender do destino da Arma, ela pode ser recuperada.
 
-## Desviar
+## Guarda
 
-Você pode tentar Desviar de um Ataque. Desviar custa 2 de Vigor. Fazendo isso, você impõe uma Penalidade ao Ataque. Desviar é considerada uma Reação.
+Ao ser atingido por um Ataque, mas antes de saber o resultado do dano, você pode entrar em Guarda. Entrar em Guarda custa 1 de Vigor e é considerado uma Reação. Você adiciona o seu valor de Força, com mínimo de 0, ao Bloqueio Físico, ao Bloqueio Mágico, ao Bloqueio a Dano Ácido e ao Bloqueio a Dano Venenoso, que são explicados no Capítulo 1.7 - Dano. A duração é Instantânea, valendo somente para aquele Ataque, e você só pode entrar em Guarda uma vez por Ataque recebido.
 
 ## Empurrar
 
@@ -121,27 +127,27 @@ Itens Arremessáveis não precisam estar equipados, mas você precisa ter ao men
 
 ## Flanquear
 
-Caso um aliado seu esteja adjacente a uma criatura, você recebe um Benefício em Ataques contra ela se a Atacar fora do campo de visão dela.
+Caso um aliado seu esteja adjacente a uma criatura, você recebe 1 Benefício em Ataques contra ela se a Atacar fora do campo de visão dela.
 
 ## Cobertura
 
 Você pode se proteger atrás de elementos do cenário, ganhando alguns efeitos. Há dois tipos de Cobertura, a Parcial e a Total:
 
-- **Cobertura Parcial**: você está atrás de alguma estrutura que, por padrão, não cobre totalmente o seu corpo, sendo necessário que você se Esgueire (confira o Capítulo 1.8 - Movimentação) para que ela o cubra por completo, tornando-se uma Cobertura Total. Inimigos do outro lado da Cobertura Parcial recebem duas Penalidades para acertar Ataques contra você.
-- **Cobertura Total**: você está totalmente coberto atrás de uma estrutura e não pode ser detectado pela visão. Qualquer um que queira Atacar você precisa destruir a Cobertura primeiro, ou as tentativas de Ataque falham.
+- **Cobertura Parcial**: você está atrás de alguma estrutura que, por padrão, não cobre totalmente o seu corpo, sendo necessário que você se Esgueire (confira o Capítulo 1.8 - Movimentação) para que ela o cubra por completo, tornando-se uma Cobertura Total. Inimigos do outro lado da Cobertura Parcial recebem 2 Penalidades para acertar Ataques contra você.
+- **Cobertura Total**: você está totalmente coberto atrás de uma estrutura e não pode ser detectado pela Visão. Qualquer um que queira Atacar você precisa destruir a Cobertura primeiro, ou as tentativas de Ataque falham.
 
 ## Terreno Alto
 
-Caso você esteja posicionado pelo menos 3 metros acima de uma criatura, você terá um Benefício para acertar seus Ataques à Distância, e ela terá uma Penalidade para te acertar com quaisquer Ataques que ela possa realizar, incluindo Corpo a Corpo, caso ela tenha alcance suficiente. Você continua somando Benefícios para cada 3 metros além dos iniciais, até um máximo de 18 metros, e a criatura continua recebendo Penalidades até um máximo de 18 metros.
+Caso você esteja posicionado pelo menos 3 metros acima de uma criatura, você recebe 1 Benefício para acertar seus Ataques à Distância, e ela recebe 1 Penalidade para acertar você com quaisquer Ataques que ela possa realizar, incluindo Corpo a Corpo, caso ela tenha alcance suficiente. Você continua recebendo 1 Benefício adicional para cada 3 metros além dos iniciais, até um máximo de 18 metros, e a criatura continua recebendo 1 Penalidade adicional, também até um máximo de 18 metros.
 
 ## Áreas de Efeito
 
-Magias e outros efeitos podem afetar todas as criaturas dentro de uma região do espaço, chamada de Área de Efeito. Toda Área de Efeito possui um Ponto de Origem, o local de onde o efeito se propaga, e um formato. Os formatos são cinco: Cone, Cubo, Cilindro, Linha e Esfera. A descrição do efeito indica o formato, seu tamanho e, quando necessário, a direção em que ele se propaga.
+Magias e outros efeitos podem afetar todas as criaturas dentro de uma região do espaço, chamada de Área de Efeito. Toda Área de Efeito possui um ponto de origem, o local de onde o efeito se propaga, e um formato. Os formatos são cinco: Cone, Cubo, Cilindro, Linha e Esfera. A descrição do efeito indica o formato, seu tamanho e, quando necessário, a direção em que ele se propaga.
 
-Uma Área de Efeito se propaga em linha reta a partir do Ponto de Origem. Se algo bloquear completamente esse caminho, o efeito não passa por ali. Ao usar um Grid, o Ponto de Origem é sempre um vértice de quadradinho ou o centro de um.
+Uma Área de Efeito se propaga em linha reta a partir do ponto de origem. Se algo bloquear completamente esse caminho, o efeito não passa por ali. Ao usar um Grid, o ponto de origem é sempre um vértice de quadradinho ou o centro de um.
 
-- **Cone**: o efeito se estende em uma direção escolhida a partir do Ponto de Origem. A largura do Cone em qualquer ponto é igual à distância desse ponto até a origem. O tamanho do Cone indica o seu comprimento máximo. O Ponto de Origem não é incluído na área, a não ser que você escolha o contrário.
-- **Cubo**: você escolhe o Ponto de Origem, que fica em uma das faces do Cubo. O tamanho do Cubo é o comprimento de cada um dos seus lados. O Ponto de Origem não é incluído na área, a não ser que você escolha o contrário.
-- **Cilindro**: o Ponto de Origem é o centro de um círculo com raio definido pelo efeito. O círculo precisa estar no chão ou na altura do Ponto de Origem. O efeito se propaga em linha reta do centro até a borda do círculo, e a descrição indica a altura do Cilindro.
-- **Linha**: o efeito se estende em linha reta a partir do Ponto de Origem, até o comprimento indicado. A largura da Linha também é definida pelo efeito. O Ponto de Origem não é incluído na área, a não ser que você escolha o contrário.
-- **Esfera**: o efeito se estende para todas as direções a partir do Ponto de Origem, até uma distância igual ao raio da Esfera. O Ponto de Origem é incluído na área.
+- **Cone**: o efeito se estende em uma direção escolhida a partir do ponto de origem. A largura do Cone em qualquer ponto é igual à distância desse ponto até a origem. O tamanho do Cone indica o seu comprimento máximo. O ponto de origem não é incluído na área, a não ser que você escolha o contrário.
+- **Cubo**: você escolhe o ponto de origem, que fica em uma das faces do Cubo. O tamanho do Cubo é o comprimento de cada um dos seus lados. O ponto de origem não é incluído na área, a não ser que você escolha o contrário.
+- **Cilindro**: o ponto de origem é o centro de um círculo com raio definido pelo efeito. O círculo precisa estar no chão ou na altura do ponto de origem. O efeito se propaga em linha reta do centro até a borda do círculo, e a descrição indica a altura do Cilindro.
+- **Linha**: o efeito se estende em linha reta a partir do ponto de origem, até o comprimento indicado. A largura da Linha também é definida pelo efeito. O ponto de origem não é incluído na área, a não ser que você escolha o contrário.
+- **Esfera**: o efeito se estende para todas as direções a partir do ponto de origem, até uma distância igual ao raio da Esfera. O ponto de origem é incluído na área.
