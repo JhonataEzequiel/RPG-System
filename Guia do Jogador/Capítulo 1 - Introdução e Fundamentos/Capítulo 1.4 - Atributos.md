@@ -57,7 +57,7 @@ Dita o quão apto fisicamente um personagem é para conseguir realizar tarefas q
 
 ### Destreza
 
-Determina a agilidade e os reflexos de um personagem, assim como sua _finesse_ em combate.
+Determina a agilidade e os reflexos de um personagem, assim como sua precisão em combate.
 
 ### Arcano
 

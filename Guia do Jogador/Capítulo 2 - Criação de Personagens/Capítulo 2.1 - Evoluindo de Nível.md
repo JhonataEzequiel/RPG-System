@@ -1,64 +1,94 @@
 Existem duas maneiras de você aumentar o seu Nível. A primeira é através de Marcos de Campanha, e a segunda é utilizando Experiência. O Mestre pode utilizar apenas uma delas ou misturá-las da forma que preferir.
 
+As recompensas por subir de Nível, descritas no restante deste capítulo, só têm efeito após qualquer Descanso. É nele que você aloca os seus Pontos de Atributo e de Habilidade e ganha os seus PVs e PMs adicionais.
+
 ## Marcos de Campanha
 
 O Mestre decide quando os PDJs sobem de Nível. Um Marco de Campanha diz respeito a um momento particularmente decisivo que foi concluído pelos PDJs. O Mestre decide o que seria um Marco de Campanha, quantos Níveis os PDJs recebem e quais PDJs recebem o aumento.
 
 ## Experiência
 
-Você recebe XP concedida pelo Mestre ao eliminar Monstros e superar obstáculos. A quantidade de XP de que você necessita para subir de Nível pode variar, de acordo com o Modo de Evolução da Campanha que seu Mestre escolheu:
+Você recebe XP concedida pelo Mestre ao derrotar Criaturas e superar obstáculos. A quantidade de XP de que você necessita para subir de Nível depende do Modo de Evolução da Campanha que seu Mestre escolheu. Cada Modo possui um Fator Base:
 
-|Modo|XP por Nível|
+|Modo|Fator Base|
 |---|---|
-|Rápido|1000|
-|Moderado|1500|
-|Lento|2000|
+|Rápido|50|
+|Padrão|100|
+|Lento|150|
 
-Os valores da tabela indicam a XP necessária para subir cada Nível, e não um total acumulado. Uma vez atingida a quantidade requisitada, seu Nível aumenta, e você ganha as recompensas cabíveis por isso, descritas no restante deste capítulo. A XP sobressalente conta para o próximo Nível. Por exemplo, no Modo Moderado, ao receber 1600 XP, você sobe de Nível e já tem 100 XP para o seguinte. As recompensas por subir de Nível só têm efeito após qualquer Descanso.
+A XP necessária para subir do seu Nível atual para o próximo é dada pela seguinte fórmula:
+
+**XP necessária = Fator Base x NV²**
+
+Nela, NV é o seu Nível atual. A tabela a seguir mostra os valores já calculados para cada Modo:
+
+|Avanço|Rápido|Padrão|Lento|
+|---|---|---|---|
+|1 → 2|50|100|150|
+|2 → 3|200|400|600|
+|3 → 4|450|900|1.350|
+|4 → 5|800|1.600|2.400|
+|5 → 6|1.250|2.500|3.750|
+|6 → 7|1.800|3.600|5.400|
+|7 → 8|2.450|4.900|7.350|
+|8 → 9|3.200|6.400|9.600|
+|9 → 10|4.050|8.100|12.150|
+|10 → 11|5.000|10.000|15.000|
+|11 → 12|6.050|12.100|18.150|
+|12 → 13|7.200|14.400|21.600|
+|13 → 14|8.450|16.900|25.350|
+|14 → 15|9.800|19.600|29.400|
+|15 → 16|11.250|22.500|33.750|
+|16 → 17|12.800|25.600|38.400|
+|17 → 18|14.450|28.900|43.350|
+|18 → 19|16.200|32.400|48.600|
+|19 → 20|18.050|36.100|54.150|
+
+Os valores da tabela indicam a XP necessária para subir cada Nível, e não um total acumulado. Uma vez atingida a quantidade requisitada, seu Nível aumenta, e você ganha as recompensas cabíveis por isso, descritas no restante deste capítulo. A XP sobressalente conta para o próximo Nível. Por exemplo, no Modo Padrão, ao receber 110 de XP no NV 1, você sobe para o NV 2 e já tem 10 de XP para o NV 3.
 
 ### Aprendendo com os erros
 
-Sempre que tiver uma Falha Crítica em um Teste em combate, você recebe 50 de XP.
+Uma vez por Encontro, ao ter uma Falha Crítica em um Teste em combate, você recebe uma quantidade de XP igual a 5% da necessária para subir de Nível. Por exemplo, no Modo Padrão e no NV 3, são necessários 900 de XP para subir, então uma Falha Crítica concede 45 de XP.
 
-## Pontos de Atributo e Habilidade
+## Pontos de Atributo e de Habilidade
 
 Você recebe Pontos de Atributo e Pontos de Habilidade para utilizar da maneira que quiser. A tabela a seguir indica quantos pontos de cada tipo você ganha:
 
 |Nível novo alcançado|Pontos ganhos|
 |---|---|
 |5, 10, 15 ou 20|+2 Pontos de Atributo e +2 Pontos de Habilidade|
-|Outros|+1 Ponto de Atributo e +1 Ponto de Habilidade|
+|Demais Níveis|+1 Ponto de Atributo e +1 Ponto de Habilidade|
 
-Você pode optar por não gastar seus Pontos de Atributo ou Pontos de Habilidade quando evoluir de Nível, guardando-os para Níveis futuros. Você deve esperar até evoluir de Nível novamente para gastar os pontos guardados.
+Você pode optar por não gastar seus Pontos de Atributo ou Pontos de Habilidade no Descanso em que os recebe, guardando-os para Níveis futuros. Você só pode gastar os pontos guardados no Descanso seguinte a uma nova evolução de Nível.
 
 ## Vigor adicional
 
-Ao chegar a um Nível múltiplo de 5, o seu Vigor aumenta em 1, inclusive além do Nível 20.
+Ao chegar a um Nível múltiplo de 5, o seu Vigor Máximo aumenta em 1, inclusive além do Nível 20.
 
-## Pontos de Vida e Mana adicionais
+## Pontos de Vida e de Mana adicionais
 
-Ao evoluir de Nível, você ganha mais Pontos de Vida e Pontos de Mana. As regras a seguir valem para ambos, utilizando o dado e o Modificador correspondentes para cada (Dado de Vida e Con para os PVs, e Dado de Mana e Sab para os PMs). Você adiciona o resultado final aos PVs Máximos e PMs Máximos.
+Ao evoluir de Nível, você ganha mais Pontos de Vida e Pontos de Mana. As regras a seguir valem para ambos, utilizando o dado e o Atributo correspondentes para cada (Dado de Vida e Constituição para os PVs, e Dado de Mana e Sabedoria para os PMs). Você adiciona o resultado final aos PVs Máximos e PMs Máximos. No caso dos PVs, o resultado é multiplicado por 5 antes de ser adicionado.
 
 Você pode optar por adicionar novos pontos de duas maneiras: rolando o dado ou usando o valor médio dele.
 
-- Se optar por rolar o dado, você rola o seu dado e soma o resultado ao seu Modificador. Após isso, adiciona o total aos seus PVs Máximos ou PMs Máximos.
-- Se optar pelo valor médio, você soma a média do seu dado ao seu Modificador.
+- Se optar por rolar o dado, você rola o seu dado e soma o resultado ao valor do Atributo correspondente. Após isso, adiciona o total aos seus PVs Máximos ou PMs Máximos.
+- Se optar pelo valor médio, você soma a média do seu dado ao valor do Atributo correspondente, arredondando o total para baixo.
 
-Você não adiciona Modificadores negativos. O ganho de PVs ou PMs só é feito ao terminar de alocar seus novos Pontos de Atributo, caso deseje alocá-los em Constituição ou Sabedoria. Ou seja, é o Modificador já atualizado que se soma ao dado.
+Caso o valor do Atributo seja negativo, ele não é somado. O ganho de PVs ou PMs só é feito ao terminar de alocar seus novos Pontos de Atributo, caso deseje alocá-los em Constituição ou Sabedoria. Ou seja, é o valor já atualizado do Atributo que se soma ao dado.
 
-Ao evoluir de Nível, você também ganha um Dado de Vida e um Dado de Mana. Como as demais recompensas, eles só passam a valer após um Descanso: no próximo que você fizer, já pode usufruir deles, e a sua reserva de dados aumenta (veja o Capítulo 1.11 - Descansos).
+Ao evoluir de Nível, você também ganha um Dado de Vida e um Dado de Mana. Como as demais recompensas, eles só passam a valer após um Descanso: no próximo que você fizer, já pode usufruir deles, e a sua reserva de dados aumenta (confira o Capítulo 1.11 - Descansos).
 
-Ao aumentar seus PVs e PMs Máximos ao subir de Nível, você também recupera PVs e PMs de acordo com os valores aumentados. Por exemplo, caso você tenha 30 PVs Máximos, esteja com 15 PVs Atuais ao Descansar para subir de Nível, e seus PVs Máximos tenham aumentado em 5, você recupera 5 PVs Atuais gratuitamente. Essa recuperação conta como uma instância de cura (ou de restauração de Mana, no caso dos PMs).
+Ao aumentar seus PVs e PMs Máximos ao subir de Nível, você também recupera PVs e PMs de acordo com os valores aumentados. Por exemplo, caso você tenha 150 PVs Máximos, esteja com 75 PVs Atuais ao Descansar para subir de Nível, e seus PVs Máximos tenham aumentado em 25, você recupera 25 PVs Atuais gratuitamente. Essa recuperação conta como uma instância de cura (ou de restauração de Mana, no caso dos PMs).
 
 ## Pontos retroativos
 
-Ao aumentar seu Modificador de Constituição ou Sabedoria, você adiciona 1 PV Máximo ou 1 PM Máximo, respectivamente, para cada ponto aumentado no Modificador e para cada Nível abaixo do seu Nível atual. Por exemplo, caso você evolua sua Constituição de 9 para 10 no Nível 14, seu Modificador sobe de +4 para +5, e você adiciona 13 aos seus PVs Máximos. Se o seu Modificador subisse dois pontos, seriam 26.
+Ao aumentar seu valor de Constituição ou de Sabedoria, você adiciona 5 PVs Máximos ou 1 PM Máximo, respectivamente, para cada ponto aumentado no valor e para cada Nível abaixo do seu Nível atual. Por exemplo, caso você evolua sua Constituição de 9 para 10 no Nível 14, você adiciona 65 aos seus PVs Máximos. Se ela subisse de 8 para 10, seriam 130.
 
-Apenas os pontos acima de 0 são contabilizados, pois Modificadores negativos não são adicionados. Por exemplo, caso o seu Modificador suba de -1 para +2, apenas os 2 pontos positivos concedem PVs ou PMs retroativos.
+Apenas os pontos acima de 0 são contabilizados, pois valores negativos não são adicionados. Por exemplo, caso a sua Constituição suba de -1 para 2, apenas os 2 pontos acima de 0 concedem PVs retroativos (10 por Nível anterior).
 
 Esses pontos também são recuperados, nos mesmos termos do ganho por Nível.
 
-Efeitos temporários que aumentem o Modificador não surtem efeito nos PVs Máximos nem nos PMs Máximos.
+Efeitos temporários que aumentem o valor de Constituição ou de Sabedoria não surtem efeito nos PVs Máximos nem nos PMs Máximos.
 
 ## Ganho de Perícias adicionais
 
@@ -66,4 +96,4 @@ Além das Perícias adquiridas na criação do personagem (confira o Capítulo 2
 
 ## Além do Nível 20
 
-Caso o Mestre permita, é possível ir além do Nível 20. Nesse caso, os Pontos de Atributo e de Habilidade continuam sendo concedidos conforme a tabela deste capítulo, e a XP necessária para subir continua seguindo a tabela do Modo de Evolução da Campanha. Você continua adicionando PVs e PMs como normalmente fazia, e sua Proficiência sobe naturalmente conforme seu Nível avança. A partir do Nível 21, o Limite de Atributo passa a ser 20, ou seja, você pode aumentar um Atributo para além do valor 10.
+Caso o Mestre permita, é possível ir além do Nível 20. Nesse caso, os Pontos de Atributo e de Habilidade continuam sendo concedidos conforme a tabela deste capítulo, e a XP necessária para subir continua seguindo a fórmula do Modo de Evolução da Campanha, com NV sendo o seu Nível atual. Por exemplo, no Modo Padrão, subir do NV 20 para o NV 21 exige 100 x 20² = 40.000 de XP. Você continua adicionando PVs e PMs como normalmente fazia, e seu Bônus de Proficiência sobe naturalmente conforme seu Nível avança. A partir do Nível 21, o Limite de Atributo passa a ser 20, ou seja, você pode aumentar um Atributo para além do valor 10.

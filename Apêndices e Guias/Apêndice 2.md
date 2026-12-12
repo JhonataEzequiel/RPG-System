@@ -11,3 +11,9 @@ O Bônus de Teste de um Ataque Desarmado é dado por:
 - **Outros**: a soma de quaisquer outros bônus ou penalidades que você tenha no Ataque.
 
 Caso os seus Ataques Desarmados possuam Escalas, o Bônus de Teste passa a seguir a fórmula do Bônus de Teste da Arma (veja o Capítulo 4.2 - Armas), e o Modificador de Força ou de Destreza deixa de ser somado.
+
+
+Estas regras saíram do 1.x e precisam entrar quando chegarmos a eles:
+
+- **Equipamentos:** a fórmula com Escalas e Vigor, e que Atributos temporários não afetam as Escalas.
+- **Magias:** metade do dano em Área, Ação Livre contando como 1 de Vigor e o Amplificar.

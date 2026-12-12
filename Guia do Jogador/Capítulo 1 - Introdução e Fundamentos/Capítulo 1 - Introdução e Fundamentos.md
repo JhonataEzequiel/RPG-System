@@ -39,7 +39,7 @@ O livro é subdividido em capítulos. Cada capítulo trata de algum aspecto rele
 - **Capítulo 5 - Habilidades**: o coração do sistema. Você encontra a principal parte da construção do seu personagem aqui. As Habilidades são escolhidas por você, podendo mesclar quaisquer Habilidades que quiser, montando um personagem único.
 - **Capítulo 6 - Magias**: aqui você encontra as regras para conjuração de Magias e também uma lista contendo todas elas separadas por seus custos de Mana e também por Atributo necessário para conjurá-las, além de suas descrições e requisitos.
 - **Capítulo 7 - Exploração e cenário**: mecânicas e regras que ditam como a exploração do cenário deve ser feita.
-- **Capítulo 8 - Transformações**: algumas mecânicas opcionais caso queira jogar como uma criatura de natureza diferente.
+- **Capítulo 8 - Transformações**: algumas mecânicas opcionais caso queira jogar como uma Criatura de natureza diferente.
 - **Capítulo 9 - Glossário**: os termos-chave originais das siglas e formas resumidas e uma curta explicação de cada. Também contém explicações gerais úteis para uma pesquisa rápida.
 
 ### Nomenclatura Básica

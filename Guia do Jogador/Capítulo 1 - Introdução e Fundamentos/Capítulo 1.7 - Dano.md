@@ -25,11 +25,11 @@ Existem sete tipos de Dano Mágico, causados por efeitos mágicos, como as próp
 - **Dano Luminoso**: representa a energia positiva e bondosa.
 - **Dano Sombrio**: representa a energia negativa e maligna.
 - **Dano Psíquico**: representa o dano mental infligido em um oponente.
-- **Dano Sanguíneo**: afeta uma criatura internamente, manipulando o sangue dela de diversas maneiras.
+- **Dano Sanguíneo**: afeta uma Criatura internamente, manipulando o sangue dela de diversas maneiras.
 
 ## Bloqueios
 
-Toda criatura possui um valor de Bloqueio individual para cada um dos doze tipos de dano. Caso algum efeito influencie seu Bloqueio Físico ou Mágico, ele influencia todos os Bloqueios Físicos e Mágicos, respectivamente.
+Toda Criatura possui um valor de Bloqueio individual para cada um dos doze tipos de dano. Caso algum efeito influencie seu Bloqueio Físico ou Mágico, ele influencia todos os Bloqueios Físicos e Mágicos, respectivamente.
 
 Ao receber dano, o valor do Bloqueio é subtraído do dano, e só então o resultado é descontado dos seus PVs. Um Bloqueio não reduz o dano para menos que 0.
 
@@ -61,7 +61,7 @@ Ocorre quando um efeito que causa dano fica preso a uma determinada área. Ao sa
 
 ## Dano adicional
 
-Sempre que um efeito conceder dano adicional a uma instância de dano, seja um aumento no Bônus de Dano ou no componente aleatório, e não especificar o tipo, você escolhe um dos tipos capazes de serem causados pela fonte do dano principal, como a Arma, a Magia ou o Item Arremessável utilizados. A escolha é feita a cada instância de dano.
+Sempre que um efeito conceder dano adicional a uma instância de dano, seja um aumento no Dano Base ou no Bônus de Dano, e não especificar o tipo, você escolhe um dos tipos capazes de serem causados pela fonte do dano principal, como a Arma, a Magia ou o Item Arremessável utilizados. A escolha é feita a cada instância de dano.
 
 Caso o efeito especifique o tipo, restrinja as opções ou diga a quem cabe a escolha, o que ele determina prevalece. Se o dano adicional for Dano Contínuo, o tipo escolhido vale para todas as instâncias dele.
 
@@ -69,4 +69,4 @@ Esta regra não se aplica aos bônus de Escalas, cujo tipo segue o Capítulo 4.6
 
 ## Ataques Críticos
 
-Ao conseguir um Sucesso Crítico em um Ataque, a instância de dano causa dano adicional igual ao dobro do seu Nível. Esse dano faz parte da mesma instância e segue a regra de Dano adicional. Os Bloqueios do alvo se aplicam normalmente.
+Ao conseguir um Sucesso Crítico em um Ataque, a instância de dano causa dano adicional igual a 10 vezes o seu Nível. Esse dano faz parte da mesma instância e segue a regra de Dano adicional. Os Bloqueios do alvo se aplicam normalmente.

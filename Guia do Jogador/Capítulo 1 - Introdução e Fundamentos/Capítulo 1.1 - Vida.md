@@ -18,4 +18,4 @@ Restauração dos PVs causada por qualquer fonte. Instâncias de cura são o con
 
 ## Morte direta
 
-Caso você receba uma instância de dano maior ou igual ao dobro dos seus PVs Máximos, você morre instantaneamente. A explicação da Condição Morto se encontra no Capítulo 1.12 - Condições.
+Caso você receba uma instância de dano maior ou igual ao dobro dos seus PVs Máximos, você Morre instantaneamente. A explicação da Condição Morto se encontra no Capítulo 1.12 - Condições.

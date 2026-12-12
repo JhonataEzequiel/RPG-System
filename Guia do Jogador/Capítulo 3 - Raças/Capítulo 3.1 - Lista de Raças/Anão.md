@@ -1,10 +1,14 @@
-Anãos são uma Raça que tem um apreço gigantesco por cavernas, montanhas, tesouros, ferraria, bijuterias e artesanato. Conhecidos por sua ferocidade em combate e sua força de vontade, os Anãos se dão bem com a maioria dos povos do mundo.
+Anãos são uma Raça que tem um apreço gigantesco por cavernas, montanhas, tesouros, ferraria, joalheria e artesanato. Conhecidos por sua ferocidade em combate e sua força de vontade, os Anãos se dão bem com a maioria dos povos do mundo.
 
 ## Habilidades de Raça
 
-### Afinidade
+### Determinação
 
-Anãos são capazes de extrair o verdadeiro potencial mágico de vários itens. Eles são abençoados com esse dom por natureza.
+Determinado como é, um Anão dificilmente recua em combate, permanecendo sempre pronto.
 
-- **Afinidade** (Ativa | Alcance: Toque | Alvo: um item que possa ser vestido ou utilizado, como uma Armadura, uma Arma ou uma joia | Duração: até você retirar o efeito ou estar Morto | Requisitos de Uso: estar fora de combate; não ter outro item afetado por Afinidade): o item tocado por você concede +1 de Vigor a quem o estiver utilizando.
-- **Retirar Afinidade** (Ativa | Alcance: Ilimitado | Alvo: um item afetado por Afinidade | Duração: Instantânea | Requisitos de Uso: estar fora de combate): você retira o efeito de Afinidade de um item.
+- **Determinação** (Ação Livre | Alvo: você | Limite de Usos: uma vez por Encontro): durante o Turno dos inimigos, você pode realizar atividades como se fosse o seu Turno, além das Reações que já poderia usar, gastando o Vigor que você guardou. Você não pode gastar mais do que 3 de Vigor com essas atividades, e esse limite aumenta em 1 a cada cinco Níveis (5, 10, 15 etc.). Ao fim desse Turno, o efeito se encerra.
+
+### Joia Bruta
+
+- **Joia Bruta** (Passiva | Alvo: você): ao entrar em Guarda, você adiciona o dobro do seu Nível a todos os Bloqueios que ela concede.
+- **Guarda Gratuita** (Passiva | Alvo: você | Limite de Usos: uma vez por Encontro): você não gasta Vigor ao entrar em Guarda.

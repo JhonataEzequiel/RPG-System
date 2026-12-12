@@ -1,4 +1,4 @@
-Uma Condição é um estado que afeta uma criatura, concedendo efeitos positivos ou impondo efeitos negativos. Algumas Condições são neutras ou benéficas, enquanto outras são negativas. Uma Condição Negativa é toda Condição que aplique um malefício para quem estiver com ela.
+Uma Condição é um estado que afeta uma Criatura, concedendo efeitos positivos ou impondo efeitos negativos. Algumas Condições são neutras ou benéficas, enquanto outras são negativas. Uma Condição Negativa é toda Condição que aplique um malefício para quem estiver com ela.
 
 A duração de uma Condição e a forma de se livrar dela dependem do que a causou. Condições diferentes se acumulam, e seus efeitos se somam normalmente, mas receber a mesma Condição mais de uma vez não duplica os seus efeitos, a não ser que a descrição da Condição diga o contrário. Caso duas Condições tenham efeitos conflitantes, a que tiver mais efeitos negativos tem prioridade.
 
@@ -8,15 +8,15 @@ Seu Deslocamento é reduzido para 0, e o seu Vigor Máximo é reduzido em 1.
 
 ## Amedrontado
 
-Você recebe 1 Penalidade em Ataques, e seu Deslocamento é reduzido pela metade. Esses efeitos só valem em relação à fonte do seu amedrontamento.
+Você tem Desvantagem em Ataques, e seu Deslocamento é reduzido pela metade. Esses efeitos só valem em relação à fonte do seu amedrontamento.
 
 ## Atordoado
 
-Você recebe 1 Penalidade em todos os Testes até o fim do seu próximo Turno. A duração pode ser maior, a depender do que o deixou Atordoado, sendo especificada caso a caso.
+Você recebe Bônus de Teste -2 em todos os Testes até o fim do seu próximo Turno. A duração pode ser maior, a depender do que o deixou Atordoado, sendo especificada caso a caso.
 
 ## Caído
 
-A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você recebe 1 Penalidade em Ataques. Quaisquer Ataques direcionados a você recebem 1 Benefício. Você pode se levantar ao custo de 1 de Vigor.
+A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você tem Desvantagem em Ataques. Quaisquer Ataques direcionados a você têm Vantagem. Você pode se levantar ao custo de 1 de Vigor.
 
 ## Debilitado
 
@@ -24,7 +24,7 @@ Você perde um ou mais de seus sentidos e capacidades físicas básicas e falha 
 
 ## Encantado
 
-Você não pode realizar nenhuma ação hostil contra quem o Encantou ou contra os aliados do seu encantador. Quem o Encantou recebe 1 Benefício em Ataques contra você. Ao sofrer dano de quem o Encantou, o Encantamento é quebrado.
+Você não pode realizar nenhuma ação hostil contra quem o Encantou ou contra os aliados do seu encantador. Quem o Encantou tem Vantagem em Ataques contra você. Ao sofrer dano de quem o Encantou, o Encantamento é quebrado.
 
 ## Envenenado
 
@@ -32,22 +32,22 @@ Você está sofrendo Dano Venenoso Contínuo.
 
 ## Exausto
 
-O Valor de Exaustão vai de 1 a 6, e cada Valor aplica um efeito diferente. Os efeitos são cumulativos: cada Valor inclui os efeitos dos anteriores, e os acréscimos de Penalidades se somam (no Valor 3, por exemplo, o total é de 5 Penalidades em todos os Testes). A cada 24 horas sem fazer um Descanso Longo, o Valor de Exaustão aumenta em 1. A cada Descanso Longo feito, ele diminui em 1. Descansos Curtos ainda podem recuperar PVs e PMs, mas não reduzem o Valor de Exaustão.
+O Valor de Exaustão vai de 1 a 6, e cada Valor aplica um efeito diferente. Os efeitos são cumulativos: cada Valor inclui os efeitos dos anteriores, e os acréscimos de Bônus de Teste se somam (no Valor 3, por exemplo, você tem Desvantagem e Bônus de Teste -5 em todos os Testes). A cada 24 horas sem fazer um Descanso Longo, o Valor de Exaustão aumenta em 1. A cada Descanso Longo feito, ele diminui em 1. Descansos Curtos ainda podem recuperar PVs e PMs, mas não reduzem o Valor de Exaustão.
 
 |Valor de Exaustão|Efeito|
 |---|---|
-|1|+2 Penalidades em todos os Testes|
+|1|Desvantagem em todos os Testes|
 |2|Deslocamento reduzido pela metade|
-|3|+3 Penalidades em todos os Testes|
+|3|Bônus de Teste -5 em todos os Testes|
 |4|PVs Máximos reduzidos pela metade|
 |5|Deslocamento reduzido para 0|
 |6|Você Morre|
 
 ## Furtivo
 
-Ao estar Furtivo, você está escondido das criaturas das quais desejou se esconder. Você recebe 1 Benefício em Ataques contra elas.
+Ao estar Furtivo, você está escondido das Criaturas das quais desejou se esconder, conforme as regras de Percepção Passiva do Capítulo 1.14 - Perícias. Você tem Vantagem em Ataques contra elas.
 
-Você deixa de estar Furtivo ao realizar um Ataque, conjurar uma Magia, fazer um barulho maior que um sussurro ou fazer qualquer outra coisa que revele a sua posição. Somente você pode se retirar dessa Condição, e é por causa dessas ações que as criaturas passam a encontrar você. O Ataque que encerra a Condição ainda conta com o Benefício concedido.
+Você deixa de estar Furtivo ao realizar um Ataque, conjurar uma Magia, fazer um barulho maior que um sussurro ou fazer qualquer outra coisa que revele a sua posição. Somente você pode se retirar dessa Condição, e é por causa dessas ações que as Criaturas passam a encontrar você. O Ataque que encerra a Condição ainda conta com a Vantagem concedida.
 
 ## Incapacitado
 
@@ -74,7 +74,7 @@ As curas restauram seus PVs normalmente, e todo dano sofrido continua diminuindo
 
 ## Morto
 
-Uma criatura Morta se torna um Objeto. Ela não pode mais interagir com o mundo e perde sua agência própria. Para todos os efeitos, ela deixa de participar ativamente do jogo. Uma criatura Morta ainda pode ser ressuscitada.
+Quando uma Criatura Morre, ela se torna um Objeto. Ela não pode mais interagir com o mundo e perde sua agência própria. Para todos os efeitos, ela deixa de participar ativamente do jogo. Quem Morreu ainda pode ser ressuscitado.
 
 ## Petrificado
 
@@ -86,6 +86,6 @@ Você é Imune a doenças, mas Venenos e doenças que já estão em seu corpo s�
 
 ## Sangramento
 
-Você sofre 3 de Dano Sanguíneo Contínuo. Essa Condição possui Valores, assim como a Exaustão. Ao aumentar o seu Valor de Sangramento, o Dano Contínuo aumenta em 3, e esse aumento tem efeito a partir do seu próximo Turno. Receber 1 instância de cura reduz o Valor de Sangramento em 1.
+Você sofre 15 de Dano Sanguíneo Contínuo. Essa Condição possui Valores, assim como a Exaustão. Ao aumentar o seu Valor de Sangramento, o Dano Contínuo aumenta em 15, e esse aumento tem efeito a partir do seu próximo Turno. Receber 1 instância de cura reduz o Valor de Sangramento em 1.
 
 Caso você receba a Condição Sangramento quando já a tiver, o valor é aumentado em 1. Se não houver duração especificada, a Condição Sangramento dura por 2 Rodadas, mas a duração é restaurada ao ter o valor de Sangramento aumentado.

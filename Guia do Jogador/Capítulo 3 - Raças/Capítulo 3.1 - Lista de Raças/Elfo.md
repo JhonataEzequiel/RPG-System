@@ -1,16 +1,16 @@
 ## Alto Elfo
 
-Os Altos Elfos têm facilidade em aprender sobre temas diversos. São uma Raça culta, capaz de se adaptar através da maestria em aprendizagem, seja teórica ou prática. Os Descansos deles também são mais relaxantes do que o normal, refletindo sua natureza serena.
+Os Altos Elfos têm facilidade em aprender sobre temas diversos. São uma Raça culta, capaz de se adaptar por meio da maestria em aprendizagem, seja teórica ou prática. Os Descansos deles também são mais relaxantes do que o normal, refletindo a natureza serena deles.
 
 ## Habilidades de Raça
 
 ### Adaptação Élfica
 
-- **Adaptação Élfica** (Passiva): você aprende com seus erros. Ao falhar em um Teste, você recebe +1 no Bônus de Teste do seu próximo Teste. Esse bônus acumula a cada falha seguida, e metade dele é perdida ao passar em um Teste. Caso o bônus seja 1 e você passe no Teste, ele vira 0.
+- **Adaptação Élfica** (Passiva): você aprende com seus erros. Ao falhar em um Teste, você recebe Bônus de Teste +1 no seu próximo Teste. Esse bônus se acumula a cada falha consecutiva, e metade dele é perdida ao passar em um Teste. Caso o bônus seja 1 e você passe no Teste, ele vira 0.
 
 ### Descanso Élfico
 
-- **Descanso Élfico** (Passiva): a recuperação de PVs e PMs concedida em Descansos aumenta em 1d10 gratuitamente. A quantidade de horas Descansadas não influi nesta Habilidade.
+- **Descanso Élfico** (Passiva): a recuperação de PVs e PMs concedida em Descansos aumenta gratuitamente em um valor igual ao dobro do seu Nível. A quantidade de horas descansadas não influi nesta Habilidade.
 
 ## Elfo da Floresta
 
@@ -24,18 +24,16 @@ Os Elfos da Floresta vivem próximos a locais verdes e abundantes em natureza, n
 
 ### Olheiro
 
-- **Olheiro** (Passiva | Limite de Usos: uma vez por Encontro): você analisa o local ao seu redor antes de começar um Encontro, estando um passo à frente de seus inimigos e aliados. Seu primeiro Ataque de Oportunidade em um Encontro não custa Vigor.
+Você analisa o local ao seu redor antes de começar um Encontro, estando um passo à frente de seus inimigos e aliados.
 
-### Bem no Alvo
-
-- **Bem no Alvo** (Passiva): você tem +1 na Margem de Ameaça.
+- **Olheiro** (Passiva | Limite de Usos: uma vez por Encontro): você possui 3 de Vigor Máximo a mais no seu primeiro Turno em um Encontro.
 
 ## Elfo Negro
 
-Os Elfos Negros possuem tonalidades de pele mais acinzentadas ou levemente roxas, além de possuírem uma estatura um pouco superior à dos Elfos da Floresta, mas inferior à dos Altos Elfos, em média. Elfos Negros têm o movimento melhorado em relação às outras Raças.
+Os Elfos Negros possuem tonalidades de pele mais acinzentadas ou levemente roxas, além de terem uma estatura um pouco superior à dos Elfos da Floresta, mas inferior à dos Altos Elfos, em média. Elfos Negros têm o movimento melhorado em relação às outras Raças.
 
 ## Habilidades de Raça
 
 ### Teletransporte Curto
 
-- **Teletransporte Curto** (Ativa | Custo de Vigor: 1 | Custo de Mana: 4 PMs | Alcance: duas vezes o seu Deslocamento + 1,5 metro): você se teletransporta para um local livre que você consiga ver no alcance. Efeitos que diminuam o seu Deslocamento são ignorados nesse cálculo, e efeitos que o aumentem ampliam a distância máxima. O teletransporte não provoca Ataques de Oportunidade e, caso você esteja Agarrado, encerra essa Condição. Você também tem Vantagem no próximo Ataque que realizar após o teletransporte, caso Ataque no mesmo Turno em que o realizou.
+- **Teletransporte Curto** (Ativa | Custo de Vigor: 1 | Custo de Mana: X PMs | Alcance: duas vezes o seu Deslocamento mais 1,5 metro): você se teletransporta para um local livre que você consiga ver dentro do alcance. Efeitos que diminuam o seu Deslocamento são ignorados nesse cálculo, e efeitos que o aumentem ampliam a distância máxima. O teletransporte não provoca Ataques de Oportunidade e, caso você esteja Agarrado, encerra essa Condição. Você também tem Vantagem no próximo Ataque que realizar após o teletransporte, desde que seja no mesmo Turno.

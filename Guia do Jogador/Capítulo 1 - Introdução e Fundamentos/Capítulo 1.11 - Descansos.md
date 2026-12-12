@@ -6,12 +6,12 @@ Efeitos que dizem "uma vez por Descanso" são recarregados tanto em um Descanso 
 
 ## Descanso Curto
 
-Um Descanso Curto dura de 1 a 7 horas. A cada hora completa dele, você pode gastar até 5 Dados de Vida e até 5 Dados de Mana para se recuperar (confira o Capítulo 2 - Criação de personagens para mais informações). Cada Dado de Vida gasto recupera PVs, e cada Dado de Mana gasto recupera PMs, de acordo com o valor do dado. O total recuperado é a soma dos resultados.
+Um Descanso Curto dura de 1 a 7 horas. A cada hora completa dele, você pode gastar até 5 Dados de Vida e até 5 Dados de Mana para se recuperar (confira o Capítulo 2 - Criação de personagens para mais informações). Cada Dado de Vida gasto recupera PVs iguais a 5 vezes o valor do dado, e cada Dado de Mana gasto recupera PMs iguais ao valor do dado. O total recuperado é a soma dos resultados.
 
 Você pode escolher entre duas formas de recuperar:
 
-- **Rolando os dados**: você rola cada dado gasto e soma os resultados.
-- **Pela média**: você soma a média de cada dado gasto (confira a tabela de médias no Capítulo 2 - Criação de personagens), arredondando o total para baixo.
+- **Rolando os dados**: você rola cada dado gasto e soma os resultados. No caso dos Dados de Vida, multiplique a soma por 5.
+- **Pela média**: você soma a média de cada dado gasto (confira a tabela de médias no Capítulo 2 - Criação de personagens), arredondando o total para baixo. No caso dos Dados de Vida, multiplique o total arredondado por 5.
 
 Os dados gastos só voltam a ficar disponíveis em um Descanso Longo. Você não pode gastar mais dados do que possui.
 
@@ -25,6 +25,8 @@ Um Descanso Longo dura pelo menos 8 horas. Horas além das 8 não concedem nenhu
 - metade do seu total máximo de Dados de Vida e de Dados de Mana, mais 1 de cada.
 
 Você não pode ultrapassar o seu total máximo de Dados de Vida e de Dados de Mana.
+
+Se você for Iniciado em Magia, também pode trocar algumas das Magias que conhece ao terminar um Descanso Longo (confira o Capítulo 2 - Criação de personagens).
 
 Durante um Descanso Longo, você não pode gastar Dados de Vida nem Dados de Mana. Eles são gastos nos Descansos Curtos.
 

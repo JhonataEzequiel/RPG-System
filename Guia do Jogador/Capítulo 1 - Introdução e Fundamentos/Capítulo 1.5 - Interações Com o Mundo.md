@@ -1,4 +1,4 @@
-Durante a Campanha criada pelo Mestre, você pode interagir de diversas maneiras com o mundo, desde diálogos até lutas grandiosas, alterando até os planos iniciais que o Mestre tinha para uma Sessão ou para a Campanha inteira. Neste capítulo, você conhece as regras gerais dessas interações: os dados, os Testes e os Benefícios e Penalidades que os acompanham.
+Durante a Campanha criada pelo Mestre, você pode interagir de diversas maneiras com o mundo, desde diálogos até lutas grandiosas, alterando até os planos iniciais que o Mestre tinha para uma Sessão ou para a Campanha inteira. Neste capítulo, você conhece as regras gerais dessas interações: os dados, os Testes, os Bônus de Teste, a Vantagem, a Desvantagem, a Proficiência e o Bônus de Proficiência.
 
 ## Funcionamento dos dados
 
@@ -21,26 +21,50 @@ Um Teste genérico de um Atributo recebe seu nome. Por exemplo, um Teste de Dest
 
 O dado de um Atributo negativo é subtraído do total do Teste, em vez de somado. Por exemplo, com Sabedoria 4 (d6) e Arcano -4 (d6 negativo), um Teste de Sabedoria e Arcano rola 1d6 e 1d6, e o resultado é o primeiro menos o segundo. Se o seu total for negativo, ele é apenas uma falha.
 
-## Benefícios e Penalidades
+## Bônus de Teste
 
-Ao estar sob uma situação particularmente favorável, você recebe Benefícios em um determinado Teste. Analogamente, caso a situação esteja desfavorável, você recebe Penalidades.
+Um Bônus de Teste é qualquer valor fixo somado ao total de um Teste. Ele pode ser positivo ou negativo, e um Bônus de Teste negativo subtrai do total. Todos os Bônus de Teste que se aplicam a um mesmo Teste são somados entre si. Eles alteram apenas o total do Teste, e não os dados rolados, e são a forma mais comum de somar ou subtrair um valor fixo a ele.
 
-Cada Benefício soma 2 ao total do Teste, e cada Penalidade subtrai 2. Você mantém duas contagens separadas, a de Benefícios e a de Penalidades, que não têm limite de quantidade e só se anulam, uma a uma, na hora de calcular o total do Teste. Por exemplo, com 2 Benefícios e 1 Penalidade em um Teste, você fica com 1 Benefício, ou seja, +2. Eles alteram apenas o total do Teste, e não os dados rolados. Benefícios e Penalidades são a única forma de somar ou subtrair um valor fixo ao total de um Teste.
+Por exemplo, um efeito que diga "você recebe Bônus de Teste +2 em Testes de Força" soma 2 ao total de todos os seus Testes de Força, enquanto um que diga "Bônus de Teste -4 em Ataques" subtrai 4 do total de todos os seus Ataques.
 
-Os efeitos alteram essas contagens de duas formas: concedendo uma quantidade ("você recebe 1 Penalidade em Testes de Força") ou modificando uma contagem já existente ("suas Penalidades em Testes de Força aumentam em 1"). Em descrições curtas, um sinal de + antes de Benefícios ou Penalidades indica que a quantidade aumenta. Por exemplo, "+1 Penalidade em Testes de Força" significa receber 1 Penalidade a mais nesses Testes.
+## Vantagem e Desvantagem
 
-Algumas regras preveem momentos em que você pode receber Benefícios ou Penalidades. O Mestre, no entanto, pode conceder qualquer um dos dois quando achar que faz sentido.
+Ao estar sob uma situação particularmente favorável, você recebe Vantagem em um determinado Teste. Analogamente, caso a situação esteja desfavorável, você recebe Desvantagem.
+
+Com Vantagem, você rola o Teste inteiro duas vezes e fica com o maior total. Com Desvantagem, você rola o Teste inteiro duas vezes e fica com o menor total. Os Bônus de Teste valem igualmente nas duas rolagens.
+
+Vantagens não se acumulam: receber Vantagem de várias fontes equivale a ter apenas uma. O mesmo vale para as Desvantagens. Caso você tenha Vantagem e Desvantagem ao mesmo tempo, independentemente da quantidade de fontes de cada uma, elas se anulam e você rola o Teste normalmente.
+
+A Vantagem e a Desvantagem valem para qualquer Teste que você faz, inclusive as Salvaguardas. Elas não valem para a CD das Salvaguardas que você causa, pois não há rolagem.
+
+Algumas regras preveem momentos em que você pode receber Bônus de Teste, Vantagem ou Desvantagem. O Mestre, no entanto, pode conceder qualquer um deles quando achar que faz sentido.
 
 ## Críticos
 
-Se o total do Teste superar a CD em 5 ou mais, você tem um Sucesso Crítico. Se ficar 5 ou mais abaixo da CD, você tem uma Falha Crítica. Cada regra define o efeito adicional que acompanha um crítico. Benefícios e Penalidades influenciam nas suas chances de ter um Sucesso Crítico ou Falha Crítica.
+Se o total do Teste superar a CD em 5 ou mais, você tem um Sucesso Crítico. Se ficar 5 ou mais abaixo da CD, você tem uma Falha Crítica. Cada regra define o efeito adicional que acompanha um crítico. Bônus de Teste, Vantagem e Desvantagem influenciam nas suas chances de ter um Sucesso Crítico ou Falha Crítica. Com Vantagem ou Desvantagem, o crítico é determinado pelo total final escolhido.
+
+## Proficiência
+
+A Proficiência é a capacidade técnica de realizar uma atividade, utilizar um item, resistir a um efeito e assim por diante. Quem a possui é chamado de Proficiente naquilo. Por exemplo, ser Proficiente em Armaduras permite utilizá-las com eficácia, e ser Proficiente em uma Perícia, o que faz de você um Perito nela, permite se destacar nessa competência. A Proficiência é uma capacidade, e não um número: o quanto ela ajuda você em um Teste é dado pelo Bônus de Proficiência.
+
+Todas as Salvaguardas são Proficientes por natureza, como explicado a seguir. Nos demais casos, você só é Proficiente quando uma regra diz que é, como a de Perícias no Capítulo 1.14 - Perícias.
+
+### Bônus de Proficiência
+
+O Bônus de Proficiência representa o quanto a sua experiência o torna mais eficaz naquilo em que você é Proficiente. Ele cresce conforme você sobe de Nível e é dado pela seguinte fórmula:
+
+**Bônus de Proficiência = Nível + 2**
+
+Ao ser Proficiente em um Teste, você soma o seu Bônus de Proficiência ao total dele. Por ser um Bônus de Teste, ele altera apenas o total do Teste, e não os dados rolados.
 
 ## Salvaguardas
 
 Salvaguardas são Testes feitos com o intuito de resistir ou evitar um efeito, seja totalmente ou parcialmente. Elas são separadas pelos sete Atributos. Uma Salvaguarda é um Teste de um Atributo só, então você rola dois dados daquele Atributo. Por exemplo, em uma Salvaguarda de Destreza, com Destreza 4 (d6), você rola 2d6 e compara o total com a CD.
 
+Você sempre é Proficiente nas Salvaguardas que faz. Portanto, soma o seu Bônus de Proficiência ao total de toda Salvaguarda. O mesmo vale para as Salvaguardas que você causa: o seu Bônus de Proficiência também entra na CD.
+
 A CD padrão de uma Salvaguarda causada por você é dada pela seguinte fórmula:
 
-**CD = 4 + valor de um Atributo**
+**CD = 4 + valor de um Atributo + Bônus de Proficiência**
 
-O Atributo usado na CD depende do efeito. Muitos efeitos que causam Salvaguardas têm os seus próprios Requisitos de Atributos. Nesse caso, você escolhe um dos Atributos requisitados para somar à CD. Caso o efeito não tenha nenhum, você escolhe entre qualquer um dos sete Atributos. Por exemplo, ao causar uma Salvaguarda com um efeito que requisita Sabedoria ou Carisma, e tendo Sabedoria 3 e Carisma 5, você pode escolher o Carisma, e a CD é 9.
+O Atributo usado na CD depende do efeito. Muitos efeitos que causam Salvaguardas têm os seus próprios Requisitos de Atributos. Nesse caso, você escolhe um dos Atributos requisitados para somar à CD. Caso o efeito não tenha nenhum, você escolhe entre qualquer um dos sete Atributos. Por exemplo, ao causar uma Salvaguarda com um efeito que requisita Sabedoria ou Carisma, e tendo Sabedoria 3 e Carisma 5, você pode escolher o Carisma. No Nível 1, com Bônus de Proficiência 3, a CD é 12.

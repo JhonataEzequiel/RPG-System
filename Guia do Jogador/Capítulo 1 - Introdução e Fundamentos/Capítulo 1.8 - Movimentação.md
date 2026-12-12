@@ -4,7 +4,7 @@ Mover-se pelo mundo é parte essencial de qualquer aventura, seja para alcançar
 
 O Deslocamento é a medida, em metros, de quanto você consegue Andar. Você só pode se mover no seu Turno, a não ser que seja especificado o contrário. Há cinco tipos de Deslocamento: Terrestre, Aéreo, Aquático, Vertical e Subterrâneo. O mínimo que um Deslocamento qualquer pode atingir é 0 metro.
 
-Quando mais de um multiplicador afetar o seu Deslocamento, eles se multiplicam entre si. A exceção é quando mais de um efeito de Terreno Difícil (explicado mais a frente) esteja ativo ao mesmo tempo. Apenas um é contabilizado.
+Quando mais de um multiplicador afetar o seu Deslocamento, eles se multiplicam entre si. A exceção é quando mais de um efeito de Terreno Difícil (explicado mais à frente) esteja ativo ao mesmo tempo. Apenas um é contabilizado.
 
 ### Deslocamento Terrestre
 
@@ -12,7 +12,7 @@ O Deslocamento Terrestre é o padrão, normalmente chamado apenas de Deslocament
 
 ### Deslocamento Aéreo
 
-O Deslocamento Aéreo é concedido a qualquer criatura ou objeto capaz de voar, seja por meios naturais ou mágicos. Seu valor não é derivado do Deslocamento Terrestre e está especificado caso uma criatura ou objeto o possua. As regras de Terreno Alto se aplicam a criaturas que estejam voando acima da altura de outras.
+O Deslocamento Aéreo é concedido a qualquer Criatura ou Objeto capaz de voar, seja por meios naturais ou mágicos. Seu valor não é derivado do Deslocamento Terrestre e está especificado caso uma Criatura ou Objeto o possua. As regras de Terreno Alto se aplicam a Criaturas que estejam voando acima da altura de outras.
 
 ### Deslocamento Aquático
 
@@ -24,11 +24,11 @@ Ao escalar verticalmente uma superfície, o seu Deslocamento Terrestre é diminu
 
 ### Deslocamento Subterrâneo
 
-Algumas criaturas são capazes de cavar no chão e abrir túneis, se locomovendo pelo solo. Essa capacidade é chamada de Deslocamento Subterrâneo. Seu valor não é derivado do Deslocamento Terrestre e está especificado caso uma criatura ou objeto o possua.
+Algumas Criaturas são capazes de cavar no chão e abrir túneis, se locomovendo pelo solo. Essa capacidade é chamada de Deslocamento Subterrâneo. Seu valor não é derivado do Deslocamento Terrestre e está especificado caso uma Criatura ou Objeto o possua.
 
 ## Terreno Difícil
 
-O Terreno Difícil é uma circunstância que afeta o cenário em que um personagem está se deslocando. Ele pode afetar qualquer um dos tipos de Deslocamento. Terreno Difícil diminui pela metade o Deslocamento das criaturas afetadas.
+O Terreno Difícil é uma circunstância que afeta o cenário em que um personagem está se deslocando. Ele pode afetar qualquer um dos tipos de Deslocamento. Terreno Difícil diminui pela metade o Deslocamento das Criaturas afetadas.
 
 ## Andar, Correr e Desengajar
 
@@ -38,16 +38,16 @@ Ao Correr, você gasta 2 de Vigor e seu Deslocamento é dobrado. Desengajar cust
 
 ## Esgueirar
 
-Você pode se Esgueirar por um espaço grande o bastante para uma criatura de um Tamanho menor que o seu (veja o Capítulo 1.13 - Tamanho). Esgueirar é uma forma de Andar e custa os mesmos 1 de Vigor. Seu Deslocamento é reduzido pela metade ao se Esgueirar.
+Você pode se Esgueirar por um espaço grande o bastante para uma Criatura de um Tamanho menor que o seu (veja o Capítulo 1.13 - Tamanho e Peso). Esgueirar é uma forma de Andar e custa os mesmos 1 de Vigor. Seu Deslocamento é reduzido pela metade ao se Esgueirar.
 
 Você precisa escolher se Esgueirar no momento em que começa a Andar. Depois de já ter Andado, por menos que seja, não é possível passar a se Esgueirar.
 
 ## Pular
 
-Você pode Pular uma distância igual a metade do seu Deslocamento. Pular custa 2 de Vigor e pode ser utilizado para percorrer uma distância vertical ou ignorar obstáculos no chão.
+Você pode Pular uma distância igual à metade do seu Deslocamento. Pular custa 1 de Vigor e pode ser utilizado para percorrer uma distância vertical ou ignorar obstáculos no chão.
 
 ## Queda Livre
 
-Pequenas alturas não apresentam perigo. A distância de uma Queda Livre só começa a ser contabilizada a partir dos 4,5 metros, ou seja, quedas de até 4,5 metros não causam dano algum. Ao atingir o chão, você recebe 2 de Dano de Impacto para cada 3 metros completos de queda além dos 4,5 metros. Por exemplo, uma queda de 7,5 metros causa 2 de dano, uma de 10,5 metros causa 4, e assim por diante. Trechos incompletos de 3 metros são descartados, então uma queda de 6 metros ainda não causa dano.
+Pequenas alturas não apresentam perigo. A distância de uma Queda Livre só começa a ser contabilizada a partir dos 4,5 metros, ou seja, quedas de até 4,5 metros não causam dano algum. Ao atingir o chão, você recebe 10 de Dano de Impacto para cada 3 metros completos de queda além dos 4,5 metros. Por exemplo, uma queda de 7,5 metros causa 10 de dano, uma de 10,5 metros causa 20, e assim por diante. Trechos incompletos de 3 metros são descartados, então uma queda de 6 metros ainda não causa dano.
 
 A distância total percorrida em Queda Livre é dada pela quantidade de Turnos em Queda Livre multiplicada por 15 metros.
