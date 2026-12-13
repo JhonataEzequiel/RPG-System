@@ -44,9 +44,9 @@ O livro é subdividido em capítulos. Cada capítulo trata de algum aspecto rele
 
 ### Nomenclatura Básica
 
-O sistema faz uso de certos termos-chave. Tais termos são acompanhados de suas siglas ou forma resumida entre parênteses na primeira vez que forem mencionados nas regras. Isso evita que um mesmo termo seja repetido por extenso diversas vezes, tornando a leitura mais fluida.
+O sistema faz uso de certos termos-chave. Tais termos são, por vezes, acompanhados de suas siglas ou forma resumida entre parênteses na primeira vez que forem mencionados nas regras. Isso evita que um mesmo termo seja repetido por extenso diversas vezes, tornando a leitura mais fluida. Esses termos sempre são capitalizados, mas verbos e palavras associados a eles, não. Por exemplo, "Amedrontado" é capitalizado, enquanto "Amedrontou" não é.
 
-Você já viu um exemplo antes, quando os PDMs (Personagens do Mestre) e os PDJs (Personagens dos Jogadores) foram mencionados na seção "O Que É Necessário Para Jogar Este Jogo?". Um termo está no plural quando for acompanhado de um "s" minúsculo no final. Por exemplo, PDM é Personagem do Mestre, enquanto PDMs são Personagens do Mestre.
+Você já viu um exemplo antes, quando os PDMs (Personagens do Mestre) e os PDJs (Personagens dos Jogadores) foram mencionados na seção "O Que É Necessário Para Jogar Este Jogo?". Um termo em sigla está no plural quando for acompanhado de um "s" minúsculo no final. Por exemplo, PDM é Personagem do Mestre, enquanto PDMs são Personagens do Mestre.
 
 ### Regras e Conceitos
 

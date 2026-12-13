@@ -1,8 +1,8 @@
-Os Atributos são estatísticas que representam suas capacidades básicas de agência no mundo. Cada um representa uma característica diferente e dita a taxa de sucesso de suas diversas ações possíveis. A quantidade de Atributos no total é 7, sendo eles: Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma.
+Os Atributos são estatísticas que representam suas capacidades básicas de agência no mundo. Cada um representa uma característica diferente e dita a taxa de sucesso de suas diversas ações possíveis. A quantidade de Atributos no total é 8, sendo eles: Vitalidade, Vigor, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma.
 
 ## Valor do Atributo
 
-Cada Atributo possui um valor. O valor de um Atributo não tem máximo absoluto, e o mínimo é -10. Atributos com valor negativo deixam o personagem particularmente debilitado em certas áreas, enquanto valores altos representam os pontos fortes do personagem.
+Cada Atributo possui um valor. O valor de um Atributo não tem máximo absoluto, e o mínimo é 1. Atributos com valor baixo deixam o personagem particularmente debilitado em certas áreas, enquanto valores altos representam os pontos fortes do personagem.
 
 Você usa Pontos de Atributo para decidir os valores dos seus Atributos ao criar o seu personagem e ao subir de Nível. Esses aspectos são explicados em capítulos futuros.
 
