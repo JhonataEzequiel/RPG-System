@@ -8,6 +8,8 @@ Na maioria das vezes que você quiser fazer algo, é necessário rolar dados. O 
 
 Um Teste é sempre uma rolagem de dois dados. Você soma os resultados dos dois e compara o total com um número que indica a dificuldade do Teste, chamado de Classe de Dificuldade (CD). Se o total for igual ou superior à CD, você é bem-sucedido. Se for inferior, você falha.
 
+Os Ataques não exigem Teste de quem ataca. Quem se defende de um Ataque faz o Teste para Desviar, e a CD dele é a Precisão do atacante (confira o Capítulo 1.6 - Combate).
+
 ## Atributos nos Testes
 
 Todo Teste está atrelado a um ou dois Atributos, e os dados rolados são os Dados do Atributo deles (confira o Capítulo 1.4 - Atributos):
@@ -25,7 +27,7 @@ O dado de um Atributo negativo é subtraído do total do Teste, em vez de somado
 
 Um Bônus de Teste é qualquer valor fixo somado ao total de um Teste. Ele pode ser positivo ou negativo, e um Bônus de Teste negativo subtrai do total. Todos os Bônus de Teste que se aplicam a um mesmo Teste são somados entre si. Eles alteram apenas o total do Teste, e não os dados rolados, e são a forma mais comum de somar ou subtrair um valor fixo a ele.
 
-Por exemplo, um efeito que diga "você recebe Bônus de Teste +2 em Testes de Força" soma 2 ao total de todos os seus Testes de Força, enquanto um que diga "Bônus de Teste -4 em Ataques" subtrai 4 do total de todos os seus Ataques.
+Por exemplo, um efeito que diga "você recebe Bônus de Teste +2 em Testes de Força" soma 2 ao total de todos os seus Testes de Força, enquanto um que diga "Bônus de Teste -4 em Testes para Desviar" subtrai 4 do total de todos os seus Testes para Desviar.
 
 ## Vantagem e Desvantagem
 
@@ -37,11 +39,17 @@ Vantagens não se acumulam: receber Vantagem de várias fontes equivale a ter ap
 
 A Vantagem e a Desvantagem valem para qualquer Teste que você faz, inclusive as Salvaguardas. Elas não valem para a CD das Salvaguardas que você causa, pois não há rolagem.
 
+### Vantagem e Desvantagem em Ataques
+
+Como o Ataque não tem Teste, a Vantagem e a Desvantagem em Ataques são aplicadas ao Teste para Desviar do alvo, de forma invertida. Quando você tem Vantagem em um Ataque, o alvo tem Desvantagem no Teste para Desviar dele. Quando você tem Desvantagem, o alvo tem Vantagem. As regras de acúmulo e de cancelamento são as mesmas dos demais Testes. Contra Ataques que não podem ser Desviados, a Vantagem e a Desvantagem em Ataques não têm efeito.
+
 Algumas regras preveem momentos em que você pode receber Bônus de Teste, Vantagem ou Desvantagem. O Mestre, no entanto, pode conceder qualquer um deles quando achar que faz sentido.
 
 ## Críticos
 
 Se o total do Teste superar a CD em 5 ou mais, você tem um Sucesso Crítico. Se ficar 5 ou mais abaixo da CD, você tem uma Falha Crítica. Cada regra define o efeito adicional que acompanha um crítico. Bônus de Teste, Vantagem e Desvantagem influenciam nas suas chances de ter um Sucesso Crítico ou Falha Crítica. Com Vantagem ou Desvantagem, o crítico é determinado pelo total final escolhido.
+
+Como os Ataques não têm Teste, eles não têm Sucesso Crítico nem Falha Crítica. O Ataque Crítico é causado pela Postura Esgotada do alvo, como explicado no Capítulo 1.6 - Combate.
 
 ### Resultados garantidos
 
@@ -73,7 +81,7 @@ O Bônus de Proficiência representa o quanto a sua experiência o torna mais ef
 
 **Bônus de Proficiência = Nível + 2 + 2 x quantidade de graus acima de Treinado**
 
-Ao ser Proficiente em um Teste, você soma o seu Bônus de Proficiência ao total dele, usando o grau que você tem naquela Proficiência. Por ser um Bônus de Teste, ele altera apenas o total do Teste, e não os dados rolados.
+Ao ser Proficiente em um Teste, você soma o seu Bônus de Proficiência ao total dele, usando o grau que você tem naquela Proficiência. Por ser um Bônus de Teste, ele altera apenas o total do Teste, e não os dados rolados. Na Precisão dos seus Ataques, o Bônus de Proficiência também é somado ao valor dela, usando o grau que você tem no tipo do Ataque.
 
 Quando uma regra cita o Bônus de Proficiência sem dizer a qual Proficiência ele se refere, usa-se o Bônus de Proficiência do grau Treinado, a não ser que a regra diga o contrário. A exceção são as Salvaguardas causadas por Magias, explicada a seguir.
 

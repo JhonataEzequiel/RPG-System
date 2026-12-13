@@ -49,7 +49,7 @@ Quando nenhuma Perícia se aplica à atividade, o Mestre pede um Teste dos Atrib
 
 Algumas atividades já possuem regras próprias, como Empurrar (Capítulo 1.6 - Combate) e Pular (Capítulo 1.8 - Movimentação). Quando existe uma regra específica para o que você quer fazer, ela tem precedência, e o Mestre não pede um Teste de Perícia no lugar dela. Os Testes de Perícia cobrem o que a regra específica não cobre. Por exemplo, Empurrar serve para afastar uma Criatura, enquanto empurrar uma carga pesada ou arrombar uma porta são usos de Atletismo. Da mesma forma, Pular define a distância que você alcança normalmente, mas tentar pular além desse alcance, ou realizar um pulo sob uma situação de estresse, também pode exigir um Teste de Atletismo.
 
-Salvaguardas não são Testes de Perícia. Elas não pertencem a nenhuma Perícia, mesmo quando usam os mesmos Atributos, e por isso não são afetadas por efeitos que se referem a Perícias. Sobreviver a uma queda de pedras, por exemplo, é uma Salvaguarda, e não um Teste de Atletismo.
+Salvaguardas não são Testes de Perícia. Elas não pertencem a nenhuma Perícia, mesmo quando usam os mesmos Atributos, e por isso não são afetadas por efeitos que se referem a Perícias. Sobreviver a uma queda de pedras, por exemplo, é uma Salvaguarda, e não um Teste de Atletismo. O mesmo vale para o Teste para Desviar (confira o Capítulo 1.6 - Combate).
 
 ## Perícias em combate
 
@@ -61,7 +61,7 @@ Toda Criatura possui uma Percepção Passiva, que mede o quanto ela nota do que 
 
 **Percepção Passiva = 4 + Percepção**
 
-Como o nome de uma Perícia representa todo e qualquer bônus nela, a Percepção inclui o Bônus de Proficiência do seu grau, caso você seja Perito em Percepção, e quaisquer outros Bônus de Teste que você tenha nessa Perícia. Por não haver rolagem, a Percepção Passiva não inclui Vantagem nem Desvantagem. Assim como a Evasão, a Percepção Passiva mínima é 0, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes.
+Como o nome de uma Perícia representa todo e qualquer bônus nela, a Percepção inclui o Bônus de Proficiência do seu grau, caso você seja Perito em Percepção, e quaisquer outros Bônus de Teste que você tenha nessa Perícia. Por não haver rolagem, a Percepção Passiva não inclui Vantagem nem Desvantagem. Assim como a Precisão, a Percepção Passiva mínima é 0, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes.
 
 ### Ficando Furtivo
 
@@ -69,6 +69,6 @@ Ficar Furtivo é um uso da Perícia Furtividade. Você compara o total do Teste 
 
 ### Objetos e Criaturas escondidos
 
-Certos Objetos e Criaturas já estão escondidos ou Furtivos por natureza, como armadilhas, portas secretas e emboscadores. Eles possuem uma CD para ser percebido própria, definida na descrição de cada um. Se a sua Percepção Passiva for superior a essa CD, você os percebe. Caso contrário, eles passam despercebidos por você.
+Certos Objetos e Criaturas já estão escondidos ou Furtivos por natureza, como armadilhas e portas secretas. Eles possuem uma CD para ser percebido própria, definida na descrição de cada um. Se a sua Percepção Passiva for superior a essa CD, você os percebe. Caso contrário, eles passam despercebidos por você.
 
 Por exemplo, uma armadilha com CD para ser percebida 9 só é notada por quem tem Percepção Passiva 10 ou mais.

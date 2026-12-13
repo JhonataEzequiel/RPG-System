@@ -48,7 +48,7 @@ Os valores da tabela indicam a XP necessária para subir cada Nível, e não um 
 
 ### Aprendendo com os erros
 
-Uma vez por Encontro, ao ter uma Falha Crítica em um Teste em combate, você recebe uma quantidade de XP igual a 5% da necessária para subir de Nível. Por exemplo, no Modo Padrão e no NV 3, são necessários 900 de XP para subir, então uma Falha Crítica concede 45 de XP.
+Uma vez por Encontro, ao ter uma Falha Crítica em um Teste em combate, como no Teste para Desviar, você recebe uma quantidade de XP igual a 5% da necessária para subir de Nível. Por exemplo, no Modo Padrão e no NV 3, são necessários 900 de XP para subir, então uma Falha Crítica concede 45 de XP.
 
 ## Pontos de Atributo e de Habilidade
 
@@ -67,7 +67,7 @@ Ao chegar a um Nível múltiplo de 5, o seu Vigor Máximo aumenta em 1, inclusiv
 
 ## Pontos de Vida e de Mana adicionais
 
-Ao evoluir de Nível, você ganha mais Pontos de Vida e Pontos de Mana. As regras a seguir valem para ambos, utilizando o dado e o Atributo correspondentes para cada (Dado de Vida e Constituição para os PVs, e Dado de Mana e Sabedoria para os PMs). Você adiciona o resultado final aos PVs Máximos e PMs Máximos. No caso dos PVs, o resultado é multiplicado por 5 antes de ser adicionado.
+Ao evoluir de Nível, você ganha mais Pontos de Vida e Pontos de Mana. As regras a seguir valem para ambos, utilizando o dado e o Atributo correspondentes para cada (Dado de Vida e Constituição para os PVs, e Dado de Mana e Sabedoria para os PMs). Você adiciona o resultado final aos PVs Máximos e PMs Máximos. No caso dos PVs, o resultado é multiplicado por 2 antes de ser adicionado.
 
 Você pode optar por adicionar novos pontos de duas maneiras: rolando o dado ou usando o valor médio dele.
 
@@ -76,15 +76,17 @@ Você pode optar por adicionar novos pontos de duas maneiras: rolando o dado ou 
 
 Caso o valor do Atributo seja negativo, ele não é somado. O ganho de PVs ou PMs só é feito ao terminar de alocar seus novos Pontos de Atributo, caso deseje alocá-los em Constituição ou Sabedoria. Ou seja, é o valor já atualizado do Atributo que se soma ao dado.
 
+Por exemplo, ao subir de Nível com Dado de Vida 1d8 e 3 de Constituição, usando a média, você soma 4,5 + 3 = 7,5, arredondado para 7, e adiciona 7 x 2 = 14 aos seus PVs Máximos.
+
 Ao evoluir de Nível, você também ganha um Dado de Vida e um Dado de Mana. Como as demais recompensas, eles só passam a valer após um Descanso: no próximo que você fizer, já pode usufruir deles, e a sua reserva de dados aumenta (confira o Capítulo 1.11 - Descansos).
 
-Ao aumentar seus PVs e PMs Máximos ao subir de Nível, você também recupera PVs e PMs de acordo com os valores aumentados. Por exemplo, caso você tenha 150 PVs Máximos, esteja com 75 PVs Atuais ao Descansar para subir de Nível, e seus PVs Máximos tenham aumentado em 25, você recupera 25 PVs Atuais gratuitamente. Essa recuperação conta como uma instância de cura (ou de restauração de Mana, no caso dos PMs).
+Ao aumentar seus PVs e PMs Máximos ao subir de Nível, você também recupera PVs e PMs de acordo com os valores aumentados. Por exemplo, caso você tenha 150 PVs Máximos, esteja com 75 PVs Atuais ao descansar para subir de Nível, e seus PVs Máximos tenham aumentado em 25, você recupera 25 PVs Atuais gratuitamente. Essa recuperação conta como uma instância de cura (ou de restauração de Mana, no caso dos PMs).
 
 ## Pontos retroativos
 
-Ao aumentar seu valor de Constituição ou de Sabedoria, você adiciona 5 PVs Máximos ou 1 PM Máximo, respectivamente, para cada ponto aumentado no valor e para cada Nível abaixo do seu Nível atual. Por exemplo, caso você evolua sua Constituição de 9 para 10 no Nível 14, você adiciona 65 aos seus PVs Máximos. Se ela subisse de 8 para 10, seriam 130.
+Ao aumentar seu valor de Constituição ou de Sabedoria, você adiciona 2 PVs Máximos ou 1 PM Máximo, respectivamente, para cada ponto aumentado no valor e para cada Nível abaixo do seu Nível atual. Por exemplo, caso você evolua sua Constituição de 9 para 10 no Nível 14, você adiciona 26 aos seus PVs Máximos. Se ela subisse de 8 para 10, seriam 52.
 
-Apenas os pontos acima de 0 são contabilizados, pois valores negativos não são adicionados. Por exemplo, caso a sua Constituição suba de -1 para 2, apenas os 2 pontos acima de 0 concedem PVs retroativos (10 por Nível anterior).
+Apenas os pontos acima de 0 são contabilizados, pois valores negativos não são adicionados. Por exemplo, caso a sua Constituição suba de -1 para 2, apenas os 2 pontos acima de 0 concedem PVs retroativos (4 por Nível anterior).
 
 Esses pontos também são recuperados, nos mesmos termos do ganho por Nível.
 

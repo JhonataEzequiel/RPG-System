@@ -34,7 +34,7 @@ Se em algum lugar é dito que a duração de um efeito é de uma Rodada, isso si
 
 O Vigor mede o esforço que uma Criatura consegue empregar em combate durante uma Rodada.
 
-Tudo o que você faz em combate, com exceção das Ações Livres, custa uma quantidade de Vigor. O custo está descrito na regra de cada atividade, como Atacar, conjurar uma Magia, se mover, usar uma Habilidade ou realizar um Teste de Perícia (confira o Capítulo 1.14 - Perícias). Você só pode fazer algo se tiver Vigor suficiente para pagar o custo.
+Tudo o que você faz em combate é uma Ação (confira o Capítulo 1.16 - Ações) e, com exceção das Ações Livres, custa uma quantidade de Vigor. O custo está descrito na regra de cada atividade, como atacar, conjurar uma Magia, se mover, Desviar, usar uma Habilidade ou realizar um Teste de Perícia (confira o Capítulo 1.14 - Perícias). Você só pode fazer algo se tiver Vigor suficiente para pagar o custo.
 
 Cada Criatura tem o seu próprio Vigor, e o limite dele é chamado de Vigor Máximo. O Vigor é totalmente recuperado no início de cada Rodada, voltando ao Vigor Máximo, e o que sobrou da Rodada anterior é perdido.
 
@@ -48,7 +48,7 @@ Atividades que exigem pouquíssimo esforço são Ações Livres e não custam Vi
 
 ## Reações
 
-Uma Reação é algo que você pode fazer em qualquer momento, inclusive durante o Turno do grupo adversário, caso um gatilho seja ativado. O gatilho e o custo de Vigor mudam de acordo com a Reação, e ambos estão descritos na regra dela. Para realizar uma Reação, você precisa ter Vigor suficiente. Por isso, guardar Vigor durante o seu Turno é uma escolha: quem gasta tudo não tem como reagir.
+Uma Reação é algo que você pode fazer em qualquer momento, inclusive durante o Turno do grupo adversário, caso um gatilho seja ativado. O gatilho e o custo de Vigor mudam de acordo com a Reação, e ambos estão descritos na regra dela. Para realizar uma Reação, você precisa ter Vigor suficiente. Por isso, guardar Vigor durante o seu Turno é uma escolha: quem gasta tudo não tem como reagir. Desviar, entrar em Guarda e realizar um Ataque de Oportunidade são exemplos de Reações.
 
 ## Magias
 
@@ -56,15 +56,48 @@ Uma Magia é um desdobramento da realidade causado pela mente do usuário. Um us
 
 ## Ataques
 
-Um Ataque é definido como uma tentativa de uma Criatura de acertar um alvo e causar dano. Essa tentativa requer um Teste, e cada Ataque custa Vigor. O custo de Vigor de um Ataque Físico depende da Arma (confira o Capítulo 4.2 - Armas), e o de um Ataque Mágico depende da Magia. Os Atributos utilizados no Teste dependem da fonte do Ataque em si.
+Um Ataque é definido como uma tentativa de uma Criatura de atingir um alvo e causar dano. Quem ataca não faz Teste: o Ataque acerta, a não ser que o alvo consiga Desviar dele. Cada Ataque custa Vigor. O custo de Vigor de um Ataque Físico depende da Arma (confira o Capítulo 4.2 - Armas), e o de um Ataque Mágico depende da Magia. Os Atributos usados na Precisão dependem da fonte do Ataque em si.
 
-## Evasão
+## Precisão
 
-Valor que define a CD do Teste necessário para que um Ataque acerte. A Evasão é calculada por meio de uma soma básica de diversos elementos. O valor base de Evasão é igual ao valor de Destreza mais 4. Após isso, acrescentam-se outras fontes, como efeitos temporários e equipamentos. A fórmula é a seguinte:
+A Precisão é um valor passivo que define a CD do Teste que o alvo precisa fazer para Desviar do seu Ataque. Ela não exige rolagem e é calculada pela seguinte fórmula:
 
-**Evasão = 4 + Destreza + Outros**
+**Precisão = 4 + valor de um Atributo de Escala do Ataque + Bônus de Proficiência + Outros**
 
-A Evasão mínima é 0, podendo ser causada por uma Destreza negativa ou outros efeitos, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes. Com 0 de Evasão, os Ataques acertam, a não ser que o total do Teste para Atacar seja negativo, e um total de 5 ou superior ainda é considerado um Sucesso Crítico.
+O Atributo é um dos Atributos associados às Escalas da fonte do Ataque, à sua escolha. As Escalas das Armas estão no Capítulo 4.2 - Armas, e as das Magias, no Capítulo 6 - Magias. Caso a fonte do Ataque não tenha Escalas, como os Ataques Desarmados, você escolhe entre Força e Destreza.
+
+O Bônus de Proficiência é o do grau que você tem no tipo do Ataque: Armas Corpo a Corpo, Armas à Distância, Ataques Desarmados ou Ataques Mágicos (confira o Capítulo 1.5 - Interações com o mundo). Quem é Destreinado no tipo do Ataque soma 0. O valor de Outros reúne os efeitos temporários, os equipamentos e as demais fontes.
+
+A Precisão mínima é 0, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes. Por exemplo, no Nível 1, com Força 3 e Treinado em Armas Corpo a Corpo (Bônus de Proficiência 3), a Precisão de um Ataque com uma Arma que tenha Escala em Força é 4 + 3 + 3 = 10.
+
+Bônus de Teste não alteram a Precisão. Os efeitos que concedem "+1 de Precisão" ou "-1 de Precisão" alteram diretamente o valor dela.
+
+## Desviar
+
+Desviar é uma Reação que custa 2 de Vigor. O gatilho é ser alvo de um Ataque, e ela é usada antes de saber se o Ataque acerta. Você faz um Teste de Destreza, ou seja, rola dois dados do Dado do Atributo de Destreza, e compara o total com a Precisão do atacante. Caso você seja Proficiente em Desviar, soma o seu Bônus de Proficiência ao total, e o Teste ainda recebe os demais Bônus de Teste que se aplicarem.
+
+- **Falha Crítica**: o Ataque acerta normalmente, e você sofre 5 de dano à Postura adicional.
+- **Falha**: o Ataque acerta normalmente.
+- **Sucesso**: o Ataque erra. Você não sofre dano nem dano à Postura.
+- **Sucesso Crítico**: o Ataque erra, e o atacante sofre 5 de dano à Postura.
+
+Você pode escolher não Desviar, e o Ataque acerta. Só é possível Desviar uma vez por Ataque. Você não pode Desviar de um Ataque Crítico, nem enquanto estiver Incapacitado. Desviar também não se aplica a efeitos que causam Salvaguardas.
+
+Como o Ataque não tem Teste, a Vantagem e a Desvantagem de quem ataca são aplicadas ao Teste para Desviar do alvo, como explicado no Capítulo 1.5 - Interações com o mundo: Vantagem no Ataque dá Desvantagem ao alvo para Desviar, e Desvantagem no Ataque dá Vantagem a ele.
+
+## Postura
+
+A Postura mede o quanto uma Criatura consegue manter o equilíbrio e a defesa durante um combate. Toda Criatura começa com 30 de Postura Máxima, valor que Armaduras e outros efeitos podem aumentar. A Postura Atual começa igual à Máxima e é reduzida por Ataques. O mínimo da Postura Atual é 0.
+
+**Dano à Postura**: todo Ataque que acerta o alvo causa, além do dano normal, uma quantidade de dano à Postura definida pela fonte do Ataque. Nas Armas e nos Ataques Desarmados, ela é definida no Capítulo 4.2 - Armas, e, nos Itens Arremessáveis, no Capítulo 4.5 - Itens Consumíveis. Itens de arremesso improvisado, ou seja, qualquer item arremessado que não tenha regras próprias, causam 3 de dano à Postura. As Magias não causam dano à Postura, a não ser que a descrição delas diga o contrário. O dano à Postura não é reduzido por Bloqueios e não diminui os PVs. Um Ataque que o alvo Desviou não causa dano à Postura.
+
+**Postura Esgotada**: quando a Postura Atual de uma Criatura chega a 0, ela fica com a Postura Esgotada. O próximo Ataque que atingir essa Criatura, de qualquer atacante, é um Ataque Crítico. O dano à Postura que sobrar é perdido.
+
+**Recuperação**: a Postura Atual recupera 5 no início de cada Rodada, até o máximo da Postura Máxima. Ela também volta à Postura Máxima assim que o Ataque Crítico é resolvido e ao fim do Encontro.
+
+## Ataque Crítico
+
+Um Ataque Crítico ocorre quando o alvo está com a Postura Esgotada. Ele causa o dobro de dano, e o alvo não pode Desviar dele. As regras do dano estão no Capítulo 1.7 - Dano.
 
 ## Adjacência
 
@@ -77,7 +110,7 @@ Existem dois tipos de Ataque: os Ataques Mágicos e os Ataques Físicos. Ambos s
 - **Ataque Corpo a Corpo**: o atacante faz contato direto com o oponente, ou seja, o atacante vai até o oponente e tenta aplicar o dano.
 - **Ataque à Distância**: o atacante dispara um projétil e não faz contato direto com o oponente.
 
-**Magias em Área**: Magias que afetem mais de um alvo realizam apenas um Teste. Os alvos na área que tiverem um valor de Evasão igual ou inferior ao resultado do Teste são atingidos pelo Ataque Mágico. Caso você tenha Vantagem ou Desvantagem nesse Teste, ela vale para todos os alvos.
+**Magias em Área**: Magias que afetem mais de um alvo têm uma única Precisão. Cada alvo na área pode Desviar por conta própria, e quem não Desviar ou falhar é atingido pelo Ataque Mágico. Caso você tenha Vantagem ou Desvantagem nesse Ataque, ela vale para todos os alvos.
 
 ## Alcance de Ataques
 
@@ -97,6 +130,8 @@ Toda instância de dano tem um Dano Base e pode ter um Bônus de Dano. Ambos sã
 
 **Dano = Dano Base + Bônus de Dano**
 
+Em um Ataque Crítico, esse valor é dobrado (confira o Capítulo 1.7 - Dano).
+
 ## Armas e itens equipados
 
 Alguns itens necessitam que você os segure em uma das mãos para que possam ser usados. Você pode segurar uma quantidade de itens igual à sua quantidade de mãos. Você pode soltar um item segurado com uma Ação Livre e gastar 1 de Vigor para apanhá-lo do chão. Para trocar um item equipado por outro que você possua, você gasta 1 de Vigor. Por padrão, uma Criatura possui duas mãos, e todas as Raças que você pode escolher para jogar também possuem duas mãos. É comum que apenas alguns PDMs possuam mais de duas.
@@ -107,38 +142,38 @@ Caso uma Criatura seja desarmada, ela perde o acesso à sua Arma. A depender do 
 
 ## Guarda
 
-Ao ser atingido por um Ataque, mas antes de saber o resultado do dano, você pode entrar em Guarda. Entrar em Guarda custa 1 de Vigor e é considerado uma Reação. Você adiciona o seu valor de Força, com mínimo de 0, multiplicado pelo seu Nível, ao Bloqueio Físico, ao Bloqueio Mágico, ao Bloqueio a Dano Ácido e ao Bloqueio a Dano Venenoso, que são explicados no Capítulo 1.7 - Dano. A duração é Instantânea, valendo somente para aquele Ataque, e você só pode entrar em Guarda uma vez por Ataque recebido.
+Ao ser atingido por um Ataque, mas antes de saber o resultado do dano, você pode entrar em Guarda. Isso inclui os Ataques que você tentou Desviar e falhou. Entrar em Guarda custa 1 de Vigor e é considerado uma Reação. Você adiciona o seu valor de Força, com mínimo de 0, ao Bloqueio Físico, ao Bloqueio Mágico, ao Bloqueio a Dano Ácido e ao Bloqueio a Dano Venenoso, que são explicados no Capítulo 1.7 - Dano. A duração é Instantânea, valendo somente para aquele Ataque, e você só pode entrar em Guarda uma vez por Ataque recebido.
 
 ## Empurrar
 
-Você pode Empurrar uma Criatura-alvo que esteja Adjacente a você. Ela passa por uma Salvaguarda de Força. Em caso de falha, é empurrada 1,5 metro de distância por ponto no seu valor de Força. Empurrar custa 1 de Vigor. A CD da Salvaguarda é 4 + seu valor de Força + Bônus de Proficiência.
+Você pode Empurrar uma Criatura-alvo que esteja Adjacente a você. Ela passa por uma Salvaguarda de Força. Em caso de falha, é empurrada 1,5 metro de distância por ponto no seu valor de Força. Empurrar é uma Ação de Manobra com a Característica Movimento Forçado e custa 1 de Vigor. A CD da Salvaguarda é 4 + seu valor de Força + Bônus de Proficiência.
 
 ## Arremessar
 
-Qualquer item pode ser Arremessado. Arremessar um item com o intuito de ferir uma Criatura é um Ataque Físico à Distância. Você precisa superar a Evasão do alvo como em qualquer outro Ataque. Arremessar custa 2 de Vigor.
+Qualquer item pode ser arremessado. Arremessar um item com o intuito de ferir uma Criatura é um Ataque Físico à Distância. O alvo pode Desviar como em qualquer outro Ataque, e a Precisão usa o seu valor de Força ou de Destreza (à sua escolha). O Bônus de Proficiência é o da Arma arremessada, e itens que não são Armas não somam Bônus de Proficiência. Arremessar custa 2 de Vigor.
 
-O Dano Base e o Bônus de Dano de um Ataque com um item arremessado são definidos pelo próprio item. Por padrão, o Dano Base é 4, e o Bônus de Dano é 0. Os Itens Arremessáveis possuem regras próprias de dano e de efeitos, descritas em cada item (confira o Capítulo 4.5 - Itens Consumíveis para mais informações sobre os Itens Arremessáveis).
+O Dano Base e o Bônus de Dano de um Ataque com um item arremessado são definidos pelo próprio item. Por padrão, o Dano Base é 4, o Bônus de Dano é 0, e o dano à Postura é 3 (arremesso improvisado). Os Itens Arremessáveis possuem regras próprias de dano e de efeitos, descritas em cada item (confira o Capítulo 4.5 - Itens Consumíveis para mais informações sobre os Itens Arremessáveis).
 
 O alcance de um arremesso é de 1,5 metro para cada ponto no seu valor de Força ou no de Destreza (à sua escolha), acrescido de 1,5 metro. Valores negativos não entram no cálculo. Não é possível Arremessar um item além desse alcance.
 
-**Alcance de Arremesso = Força ou Destreza x 1,5 metro + 1,5 metro**
+**Alcance de arremesso = Força ou Destreza x 1,5 metro + 1,5 metro**
 
 Itens Arremessáveis não precisam estar equipados, mas você precisa ter ao menos uma mão desocupada para Arremessá-los. Para Arremessar outros tipos de item, como Armas ou Escudos, você precisa tê-los equipados, e o arremesso é feito com a mão que os segura. O item arremessado deixa de estar equipado e cai no local do impacto, a não ser que as regras do próprio item digam o contrário.
 
 ## Flanquear
 
-Caso um aliado seu esteja Adjacente a uma Criatura, você tem Vantagem em Ataques contra ela se a Atacar fora do campo de visão dela.
+Caso um aliado seu esteja Adjacente a uma Criatura, você tem Vantagem em Ataques contra ela se a atacar fora do campo de visão dela.
 
 ## Cobertura
 
 Você pode se proteger atrás de elementos do cenário, ganhando alguns efeitos. Há dois tipos de Cobertura, a Parcial e a Total:
 
-- **Cobertura Parcial**: você está atrás de alguma estrutura que, por padrão, não cobre totalmente o seu corpo, sendo necessário que você se Esgueire (confira o Capítulo 1.8 - Movimentação) para que ela o cubra por completo, tornando-se uma Cobertura Total. Inimigos do outro lado da Cobertura Parcial recebem Bônus de Teste -4 para acertar Ataques contra você.
-- **Cobertura Total**: você está totalmente coberto atrás de uma estrutura e não pode ser detectado pela Visão. Qualquer um que queira Atacar você precisa destruir a Cobertura primeiro, ou as tentativas de Ataque falham.
+- **Cobertura Parcial**: você está atrás de alguma estrutura que, por padrão, não cobre totalmente o seu corpo, sendo necessário que você se esgueire (confira o Capítulo 1.8 - Movimentação) para que ela o cubra por completo, tornando-se uma Cobertura Total. Inimigos do outro lado da Cobertura Parcial recebem -4 de Precisão em seus Ataques contra você.
+- **Cobertura Total**: você está totalmente coberto atrás de uma estrutura e não pode ser detectado pela Visão. Qualquer um que queira atacar você precisa destruir a Cobertura primeiro, ou as tentativas de Ataque falham.
 
 ## Terreno Alto
 
-Caso você esteja posicionado a pelo menos 3 metros acima de uma Criatura, você recebe Bônus de Teste +1 para acertar seus Ataques à Distância, e ela recebe Bônus de Teste -1 para acertar você com quaisquer Ataques que ela possa realizar, incluindo Corpo a Corpo, caso ela tenha alcance suficiente. Você continua recebendo +1 adicional para cada 3 metros além dos iniciais, até um máximo de 18 metros, e a Criatura continua recebendo -1 adicional, também até um máximo de 18 metros. O máximo, portanto, é de Bônus de Teste +6 para você e -6 para ela.
+Caso você esteja posicionado a pelo menos 3 metros acima de uma Criatura, você recebe +1 de Precisão em seus Ataques à Distância contra ela, e ela recebe -1 de Precisão em quaisquer Ataques contra você, incluindo Corpo a Corpo, caso ela tenha alcance suficiente. Você continua recebendo +1 adicional para cada 3 metros além dos iniciais, até um máximo de 18 metros, e a Criatura continua recebendo -1 adicional, também até um máximo de 18 metros. O máximo, portanto, é de +6 de Precisão para você e -6 para ela.
 
 ## Áreas de Efeito
 

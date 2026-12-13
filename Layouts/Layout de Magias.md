@@ -1,11 +1,13 @@
 Este documento define como toda Magia é escrita (Capítulo 6). Cada Magia tem uma linha de propriedades, com os dados dela, e uma descrição. Propriedades que a Magia não utiliza são omitidas.
 
+Toda Magia é uma Ação de Conjuração (confira o Capítulo 1.16 - Ações). Por isso, o tipo de Ação Conjuração nunca é escrito na Magia. A propriedade Conjuração, descrita a seguir, indica apenas o esforço necessário e se a Magia é uma Reação ou uma Ação Livre.
+
 ## Layout
 
 ```
 ### Nome da Magia
 
-**Requisitos de Atributos**: X | **Outros Requisitos**: Y | **Custo de Mana**: Z | **Conjuração**: W | **Alcance**: V | **Alvo**: U | **Duração**: T | **Limite de Usos**: L | **Servo Invocado**: S | **Requisitos de Uso**: R
+**Requisitos de Atributos**: X | **Outros Requisitos**: Y | **Custo de Mana**: Z | **Conjuração**: W | **Gatilho**: G | **Características**: C | **Alcance**: V | **Alvo**: U | **Duração**: T | **Limite de Usos**: L | **Servo Invocado**: S | **Requisitos de Uso**: R
 
 A Magia faz X. Os alvos fazem uma Salvaguarda de Atributo.
 
@@ -31,6 +33,8 @@ Os campos são sempre escritos na ordem da tabela.
 |Outros Requisitos|Todo requisito para conhecer a Magia que não seja de Atributos, como um Nível mínimo, ser Perito em uma Perícia ou ter uma Habilidade. Cada requisito é escrito no infinitivo, como em "ser Perito em Erudição". Havendo mais de um, são separados por ponto e vírgula. Só é cobrado no momento em que a Magia é aprendida. Omitido se não houver Outros Requisitos.|
 |Custo de Mana|O custo base da Magia em PMs, ou seja, o custo sem nenhuma Metamagia aplicada. Uma Magia de custo base 0 escreve "0 PM".|
 |Conjuração|O esforço necessário para conjurar a Magia: Ação Livre, uma quantidade de Vigor, como em "2 de Vigor", ou uma quantidade de minutos, para as Magias conjuradas fora de combate. Nas Magias de Reação, escreve-se "Reação" seguido do custo de Vigor, como em "Reação, 1 de Vigor".|
+|Gatilho|A situação que permite conjurar a Magia, escrita no infinitivo, como em "ser atingido por um Ataque". Só existe em Magias de Reação. Omitido nas demais.|
+|Características|As Características do Capítulo 1.16 - Ações que a Magia tem e que precisam ser escritas, separadas por vírgula, como em "Visual, Concentração". As Características implícitas (Hostil, Mental e Movimento Forçado) não são escritas. Omitido se não houver.|
 |Alcance|Apenas a distância até a qual a Magia pode ser conjurada: Adjacente, Deslocamento ou uma distância em metros, sempre múltipla de 1,5. O Deslocamento pode ser somado a uma distância, como em "9 metros + Deslocamento". Quando o alcance for o Deslocamento, escreve-se apenas "Deslocamento". Omitido quando a Magia afeta apenas você. Sempre que o alcance for Adjacente, você pode escolher ser o alvo, além de Criaturas Adjacentes.|
 |Alvo|Apenas quem ou o que é afetado, o que também define o tipo de Magia quanto aos alvos. Alvo Único: uma Criatura, um Objeto ou você. Área de Efeito: o formato e o tamanho da Área, como em "Criaturas em uma Esfera de 3 metros de raio". Múltiplos Alvos: a quantidade de alvos, como em "até três Criaturas". Não indica distância. Por padrão, o alvo é "uma Criatura". "Um aliado" ou "um inimigo" só são usados quando a temática da Magia exigir.|
 |Duração|Instantânea, 1 Rodada, 2 Rodadas, 3 Rodadas, 4 Rodadas, 1 Encontro ou uma quantidade específica de minutos ou horas.|
@@ -38,12 +42,18 @@ Os campos são sempre escritos na ordem da tabela.
 |Servo Invocado|O nome do servo, quando a Magia conjura, invoca ou revive uma Criatura sob o seu controle. As estatísticas dele ficam em uma tabela logo após a descrição. Omitido se a Magia não tiver servos.|
 |Requisitos de Uso|As condições que precisam estar cumpridas a cada vez que a Magia é conjurada, como itens, estado do personagem ou circunstância. Escrito no infinitivo, como em "estar com um Símbolo Sagrado". Havendo mais de uma condição, são separadas por ponto e vírgula. Omitido se não houver.|
 
+## Tipos de Ação adicionais
+
+O tipo Conjuração é sempre implícito. Quando uma Magia também conta como outro tipo de Ação, como uma Magia que move o conjurador e por isso é uma Ação de Movimentação, a descrição diz isso de forma explícita, no texto, como em "Esta Magia também é uma Ação de Movimentação". Esses casos são raros.
+
+O Ataque Mágico causado por uma Magia segue as regras de Ataque, mas a Magia continua sendo uma Ação de Conjuração (confira o Capítulo 1.16 - Ações).
+
 ## Descrição
 
 A descrição vem logo abaixo da linha de propriedades e traz tudo o que a Magia faz, além de informações adicionais. Ela é escrita diretamente como texto, sem o rótulo "Descrição". Algumas regras de escrita:
 
 - O texto é escrito em segunda pessoa, e "você" é quem conjura a Magia.
-- Dano é escrito em múltiplos de X e com o tipo, como em "X de Dano Ígneo" ou "2X de Dano Gélido". Cura é escrita em múltiplos de Y, como em "Y de PVs". X é o Dano Base de Magias (5 x Nível da canalização), e Y é a cura base (12 x Nível da canalização). As Escalas e os demais bônus de dano não são mencionados, pois já estão incluídos pela regra do Capítulo 6.
+- Dano é escrito em múltiplos de X e com o tipo, como em "X de Dano Ígneo" ou "2X de Dano Gélido". Cura é escrita em múltiplos de Y, como em "Y de PVs". X é o Dano Base de Magias, e Y é a cura base. Ambos dependem do Vigor da Magia e do Nível da canalização (confira o Capítulo 6 - Magias). As Escalas e os demais bônus de dano não são mencionados, pois já estão incluídos pela regra do Capítulo 6.
 - Dano Contínuo e Regeneração são escritos como tal, com o valor, o tipo e a duração. Um bônus próprio de uma Magia de Cura, como o valor de Vínculo ou o Bônus de Proficiência, é escrito junto aos dados, como em "Y + Vínculo".
 - Salvaguardas são escritas como "Salvaguarda de Atributo", sem a CD, pois ela segue a fórmula padrão do Capítulo 1.5, e sem siglas, como em "Salvaguarda de Destreza". A descrição diz qual é a Salvaguarda, e os quatro graus de sucesso são descritos logo depois, como explicado em "Salvaguardas e graus de sucesso".
 - Condições, dados, tipos de dano e demais detalhes vão na descrição.
@@ -87,7 +97,7 @@ O nome de cada arquivo segue o formato "Categoria - Requisito N", em que a categ
 
 Cada arquivo deve começar com uma tabela para consulta rápida. Ela segue os mesmos formatos das propriedades: os Atributos escritos por extenso e o Custo de Mana em PMs. Campos sem Requisitos de Atributos recebem "-".
 
-| Magia         | Custo de Mana | Requisitos de Atributos    |
-| ------------- | ------------- | -------------------------- |
-| Nome da Magia | X PMs         | 3 de Arcano e 2 de Vínculo |
-| Nome da Magia | X PMs         | -                          |
+|Magia|Custo de Mana|Requisitos de Atributos|
+|---|---|---|
+|Nome da Magia|X PMs|3 de Arcano e 2 de Vínculo|
+|Nome da Magia|X PMs|-|

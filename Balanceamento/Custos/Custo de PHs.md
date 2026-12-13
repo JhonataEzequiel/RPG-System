@@ -19,7 +19,9 @@ Uma Habilidade com vários efeitos soma o preço de cada um.
 
 ### 1.1 Descontos
 
-Alguns efeitos ruins e restrições conferem descontos às Habilidades. Os descontos percentuais se somam entre si.
+Alguns efeitos ruins e restrições conferem descontos às Habilidades. Os descontos percentuais são multiplicativos: aplique o primeiro ao Preço Bruto, o segundo ao resultado do primeiro, e assim por diante. A ordem não altera o resultado. Um acréscimo percentual também multiplica (um acréscimo de 1/10 multiplica o valor por 1,1).
+
+Por exemplo, uma Habilidade de 4 PH que requer 1 de Vigor (1/4) e só vale uma vez por Turno (1/4) custa 4 x 3/4 x 3/4 = 2,25 PH, arredondados para 2 PH.
 
 **Custo de Vigor**
 
@@ -47,7 +49,7 @@ Alguns efeitos ruins e restrições conferem descontos às Habilidades. Os desco
 |Requer uma Salvaguarda: o Sucesso e o Sucesso Crítico negam o efeito, e a Falha e a Falha Crítica o aplicam por inteiro|reduz 1/4 do custo total|
 |Requer uma Salvaguarda como na primeira linha, mas a Falha Crítica dobra o efeito|acrescenta 1/10 do custo total|
 
-Para qualquer outra combinação de resultados, calcule o fator pela fórmula de Fator das Salvaguardas do documento Custos de Mana, usando preços em PH, e o desconto é 1 menos o fator (se o resultado for negativo, é um acréscimo).
+Para qualquer outra combinação de resultados, calcule o fator pela fórmula de Fator das Salvaguardas do documento Custos de Mana, usando preços em PH, e o preço é multiplicado por esse fator.
 
 **Restrições**
 
@@ -87,6 +89,7 @@ Cada grau acima de Treinado soma 2 ao Bônus de Proficiência. O preço de aumen
 |---|---|
 |uma Perícia|0,24 PH|
 |um tipo de Ataque (Corpo a Corpo, à Distância, Mágico ou Desarmado)|1,2 PH|
+|Desviar|2 PH|
 |Salvaguardas de um Atributo|0,3 PH|
 |todas as Salvaguardas|2,1 PH|
 
@@ -96,30 +99,30 @@ Cada grau acima de Treinado soma 2 ao Bônus de Proficiência. O preço de aumen
 
 |Efeito|Preço|
 |---|---|
-|+1 de Bônus de Teste em Ataques|0,8 PH|
-|+1 de Evasão|1 PH|
-|+5 de dano (em qualquer fonte, seja Ataque Físico ou Mágico, ou outra fonte)|0,1 PH|
-|+5 de dano em Ataques Críticos|0,07 PH|
+|+1 de Precisão|0,8 PH|
+|+1 em Desviar|1 PH|
+|+1 de dano (em qualquer fonte, seja Ataque Físico ou Mágico, ou outra fonte)|0,1 PH|
+|+1 de dano em Ataques Críticos|0,03 PH|
 |+1 de CD de Salvaguardas causadas|0,6 PH|
 |+1 de Bônus de Teste em Salvaguardas de um Atributo|0,15 PH|
-|+5 de Bloqueio (isolado)|0,15 PH|
-|+5 de Bloqueio (Físico ou Mágico)|0,25 PH|
-|+5 de Bloqueio (Físico e Mágico)|0,375 PH|
-|+5 de todos os Bloqueios (Físico, Mágico, Ácido e Venenoso)|0,675 PH|
+|+1 de Bloqueio (isolado)|0,15 PH|
+|+1 de Bloqueio (Físico ou Mágico)|0,25 PH|
+|+1 de Bloqueio (Físico e Mágico)|0,375 PH|
+|+1 de todos os Bloqueios (Físico, Mágico, Ácido e Venenoso)|0,675 PH|
 |+1 em Teste de Perícia|0,12 PH|
 |+1 em um Atributo|1 PH|
 |+1 no Atributo de menor valor|0,5 PH|
 |+1 de Vigor Máximo|1 PH|
 |+1,5 metro de Deslocamento Terrestre|0,3 PH|
-|+1,5 metro de alcance corpo a corpo|0,6 PH|
+|+1,5 metro de alcance Corpo a Corpo|0,6 PH|
 |+1,5 metro de alcance de Ataques à Distância (a partir de +30 metros é gratuito)|0,1 PH|
-|+5 PVs Máximos|0,15 PH|
+|+1 PV Máximo|0,05 PH|
 |+1 PM Máximo|0,15 PH|
-|+5 PVs Máximos por Nível|1 PH|
+|+1 PV Máximo por Nível|0,5 PH|
 |+1 PM Máximo por Nível|1 PH|
-|5 de Regeneração de PV (por Turno)|0,5 PH|
-|1 de Regeneração de PM (por Turno)|1 PH|
-|5 PVs Temporários por Descanso|0,03 PH|
+|1 de Regeneração de PV (por Turno)|1 PH|
+|1 de Regeneração de PM (por Turno)|2 PH|
+|1 PV Temporário por Descanso|0,03 PH|
 |1 PM Temporário por Descanso|0,06 PH|
 |+1 Idioma|0,1 PH|
 |+1,5 metro de Visão no Escuro|0,08 PH|
@@ -128,7 +131,7 @@ Cada grau acima de Treinado soma 2 ao Bônus de Proficiência. O preço de aumen
 |+1,5 metro de Deslocamento Vertical|0,15 PH|
 |+1,5 metro de Deslocamento Subterrâneo|0,3 PH|
 |+1,5 metro de Deslocamento Aéreo|0,3 PH|
-|Imunidade a dano de Queda Livre|0,3 PH|
+|Imunidade a dano de Queda Livre|0,1 PH|
 |Efeito utilitário menor|0,3 PH|
 
 Efeitos utilitários menores são efeitos situacionais, sem impacto direto no combate e que não são Condições, como respirar debaixo d'água, escalar paredes ou falar com animais.
@@ -143,14 +146,14 @@ Efeitos utilitários menores são efeitos situacionais, sem impacto direto no co
 
 Alguns efeitos garantem o resultado de Testes. Um efeito que diga que o alvo sempre falha ou sempre é bem-sucedido garante uma Falha ou um Sucesso normais, e apenas um efeito que cite o crítico garante uma Falha Crítica ou um Sucesso Crítico (Capítulo 1.5). Os preços partem de pontos equivalentes do Bônus de Teste: Falha ou Sucesso garantidos valem 8 pontos, e um crítico garantido vale 12 pontos (1,5 vez). Cada ponto custa o preço do bônus equivalente da seção 2.1, e os resultados custam o mesmo quando beneficiam ou prejudicam. Os preços a seguir são permanentes, e efeitos temporários seguem a seção 2.5.
 
-|Efeito|Uma Perícia|Ataques|Salvaguardas de um Atributo|Uma Salvaguarda específica|
+|Efeito|Uma Perícia|Desviar|Salvaguardas de um Atributo|Uma Salvaguarda específica|
 |---|---|---|---|---|
-|Sempre Falha|0,96 PH|6,4 PH|1,2 PH|0,6 PH|
-|Sempre Sucesso|0,96 PH|6,4 PH|1,2 PH|0,6 PH|
-|Sempre Falha Crítica|1,44 PH|9,6 PH|1,8 PH|0,9 PH|
-|Sempre Sucesso Crítico|1,44 PH|11 PH|1,8 PH|0,9 PH|
+|Sempre Falha|0,96 PH|8 PH|1,2 PH|0,6 PH|
+|Sempre Sucesso|0,96 PH|8 PH|1,2 PH|0,6 PH|
+|Sempre Falha Crítica|1,44 PH|12 PH|1,8 PH|0,9 PH|
+|Sempre Sucesso Crítico|1,44 PH|12 PH|1,8 PH|0,9 PH|
 
-"Ataques" inclui todos os Ataques do alvo, Físicos e Mágicos. "Uma Salvaguarda específica" é uma única Salvaguarda, como a próxima que o alvo fizer ou a causada por um efeito específico, e custa metade do preço das Salvaguardas de um Atributo. O Sucesso Crítico em Ataques inclui o dano adicional do Ataque Crítico (10 x Nível), calculado com o Nível 10 de referência: 100 de dano, ou 1,4 PH.
+"Desviar" inclui todos os Testes para Desviar do alvo, contra Ataques Físicos e Mágicos. "Uma Salvaguarda específica" é uma única Salvaguarda, como a próxima que o alvo fizer ou a causada por um efeito específico, e custa metade do preço das Salvaguardas de um Atributo.
 
 ### 2.2 Efeitos de Magia
 
@@ -159,7 +162,7 @@ Alguns efeitos garantem o resultado de Testes. Um efeito que diga que o alvo sem
 |+1 Magia conhecida|0,25 PH|
 |Reduz em 1 PM o custo de todas as suas Magias|1,8 PH|
 |Reduz em 1 PM o custo das suas Magias de uma categoria|0,9 PH|
-|+5 de cura em todas as suas Magias de cura|0,5 PH|
+|+1 de cura em todas as suas Magias de cura|0,5 PH|
 |Metamagia Amplificar em alvo único sem custo adicional de PMs|1 PH|
 |Metamagia Amplificar em Área ou Múltiplos Alvos sem custo adicional de PMs|3 PH|
 |Outra Metamagia sem custo adicional de PMs|0,5 PH por PM do custo da Metamagia|
@@ -172,28 +175,28 @@ Os preços de cura e Mana usados aqui são derivados do Custo de Moedas.
 
 |Valor 1 de|Custo|
 |---|---|
-|5 de Dano Causado|1x|
-|5 PVs recuperados|1,5x|
-|PMs recuperados|3x|
+|1 de Dano causado|1x|
+|1 PV recuperado|1,5x|
+|1 PM recuperado|3x|
 
 |Efeito|Preço|
 |---|---|
-|5 de dano|0,1 PH|
-|1 instância adicional do dano de um Ataque, no mesmo Teste|2 PH|
-|5 de cura|0,15 PH|
+|1 de dano|0,1 PH|
+|1 instância adicional do dano de um Ataque, no mesmo Ataque|2 PH|
+|1 de cura|0,15 PH|
 |1 PM restaurado|0,3 PH|
 |Empurrar ou puxar o alvo à força (1,5 metro)|0,1 PH|
 |Teletransporte (1,5 metro)|0,1 PH|
 |Remover uma Condição negativa|metade do preço da Condição por 1 Encontro (em Condições com valores, veja a observação a seguir)|
-|5 de PV em um servo invocado|0,04 PH|
-|1 de Evasão em um servo invocado|0,1 PH|
-|5 de Bloqueio em um servo invocado|0,06 PH|
-|5 de dano em um servo invocado|0,04 PH|
-|1 de Bônus de Teste em Ataques em um servo invocado|0,1 PH|
+|1 PV em um servo invocado|0,04 PH|
+|1 em Desviar de um servo invocado|0,1 PH|
+|1 de Bloqueio em um servo invocado|0,06 PH|
+|1 de dano em um servo invocado|0,04 PH|
+|1 de Precisão de um servo invocado|0,1 PH|
 |1,5 metro de Deslocamento em um servo invocado|0,1 PH|
 |1 de Vigor de um servo invocado por Rodada|0,8 PH|
 
-Instâncias adicionais de um Ataque, como em "causa o dano de 3 Ataques", compartilham um único Teste. A primeira instância é paga pelo custo de Vigor do Ataque, e cada uma das demais custa 2 PH antes dos descontos.
+Instâncias adicionais de um Ataque, como em "causa o dano de 3 Ataques", compartilham o mesmo Ataque, e um único Teste para Desviar vale para todas. A primeira instância é paga pelo custo de Vigor do Ataque, e cada uma das demais custa 2 PH antes dos descontos.
 
 Em Condições com valores, remover a Condição inteira usa o preço do valor que o alvo tem, e reduzir o valor custa metade da diferença entre o preço do valor atual e o do valor reduzido, por 1 Encontro.
 
@@ -201,15 +204,15 @@ Em Condições com valores, remover a Condição inteira usa o preço do valor q
 
 Efeitos que se aplicam uma vez por Rodada durante a duração. Eles não seguem a tabela de fatores da seção 2.5.
 
-Os multiplicadores de preço por duração são: 1 Rodada, 1x; 2 Rodadas, 1,5x; 3 Rodadas, 2x; 4 Rodadas, 3x; 1 Encontro, 5x; 1 hora, 15x; mais de 1 hora, 30x. Esses valores são o padrão, mas alguns efeitos podem se diferenciar.
+Os multiplicadores de preço por duração são: 1 Rodada, 1x; 2 Rodadas, 1,5x; 3 Rodadas, 2x; 4 Rodadas, 3x; 1 Encontro, 5x; 1 hora, 15x; mais de 1 hora, 30x. Esses valores são o padrão, mas alguns efeitos podem se diferenciar. Como 1 Encontro conta como 4 Rodadas, o Dano Contínuo, o Dano Persistente em Área e a Regeneração usam o multiplicador 4x nessa duração.
 
 |Efeito|1 Rodada|2 Rodadas|3 Rodadas|4 Rodadas|1 Encontro|
 |---|---|---|---|---|---|
-|5 de Dano Contínuo|0,1 PH|0,15 PH|0,2 PH|0,3 PH|0,5 PH|
-|5 de Dano Persistente em Área (multiplica pela Área)|0,1 PH|0,15 PH|0,2 PH|0,3 PH|0,5 PH|
-|5 de Regeneração de PV|0,15 PH|0,225 PH|0,3 PH|0,45 PH|0,75 PH|
-|1 de Regeneração de PM|0,3 PH|0,45 PH|0,6 PH|0,9 PH|1,5 PH|
-|5 PVs Temporários|0,12 PH|0,18 PH|0,24 PH|0,36 PH|0,6 PH|
+|1 de Dano Contínuo|0,1 PH|0,15 PH|0,2 PH|0,3 PH|0,4 PH|
+|1 de Dano Persistente em Área (multiplica pela Área)|0,1 PH|0,15 PH|0,2 PH|0,3 PH|0,4 PH|
+|1 de Regeneração de PV|0,15 PH|0,225 PH|0,3 PH|0,45 PH|0,6 PH|
+|1 de Regeneração de PM|0,3 PH|0,45 PH|0,6 PH|0,9 PH|1,2 PH|
+|1 PV Temporário|0,12 PH|0,18 PH|0,24 PH|0,36 PH|0,6 PH|
 |1 PM Temporário|0,24 PH|0,36 PH|0,48 PH|0,72 PH|1,2 PH|
 |1 de Vigor Temporário|0,1 PH|0,12 PH|0,14 PH|0,16 PH|0,2 PH|
 
@@ -229,7 +232,7 @@ Os bônus e as penalidades temporários da seção 2.1 custam o preço permanent
 |1 hora|0,9x|
 |Mais de 1 hora|1x|
 
-As Condições aplicadas a outras Criaturas seguem a tabela a seguir. Cada preço é o equivalente permanente da Condição, calculado com os preços da seção 2.1 (Vantagem e Desvantagem valem 3 pontos), multiplicado pelo fator de duração da tabela anterior. Os equivalentes usados são: Caído, 4,7 PH; Agarrado, 2,8 PH; Incapacitado, 19 PH; Petrificado, 28,5 PH; Furtivo e Invisível, 3 PH cada. Os cálculos usam um Deslocamento de referência de 9 metros e cerca de 500 PVs Máximos, como no Nível 10.
+As Condições aplicadas a outras Criaturas seguem a tabela a seguir. Cada preço é o equivalente permanente da Condição, calculado com os preços da seção 2.1 (Vantagem e Desvantagem valem 3 pontos), multiplicado pelo fator de duração da tabela anterior. Os equivalentes usados são: Caído, 4,7 PH; Agarrado, 2,8 PH; Incapacitado, 19 PH; Petrificado, 28,5 PH; Furtivo e Invisível, 3 PH cada. Os cálculos usam um Deslocamento de referência de 9 metros e cerca de 100 PVs Máximos, como no Nível 10.
 
 |Condição aplicada|1 Rodada|2 Rodadas|3 Rodadas|4 Rodadas|1 Encontro|
 |---|---|---|---|---|---|
@@ -242,7 +245,7 @@ As Condições aplicadas a outras Criaturas seguem a tabela a seguir. Cada preç
 
 As Condições com valores seguem a tabela a seguir. O preço de cada valor já inclui os efeitos dos valores anteriores, e os equivalentes permanentes, antes do fator de duração, são:
 
-- **Amedrontado**: 0,8 PH por ponto de penalidade em Ataques e 0,3 PH por 1,5 metro de Deslocamento reduzido (no valor 4, o Deslocamento chega a 0, contado como 9 metros). Valores 1 a 4: 1,9 PH; 4,1 PH; 6,6 PH; 8,2 PH.
+- **Amedrontado**: 0,8 PH por ponto de penalidade na Precisão e 0,3 PH por 1,5 metro de Deslocamento reduzido (no valor 4, o Deslocamento chega a 0, contado como 9 metros). Valores 1 a 4: 1,9 PH; 4,1 PH; 6,6 PH; 8,2 PH.
 - **Atordoado**: 2,35 PH por ponto de valor, que é a penalidade em todos os Testes. Valores 1 a 5: 2,35 PH; 4,7 PH; 7,05 PH; 9,4 PH; 11,75 PH.
 - **Debilitado**: 0,12 PH por ponto de penalidade nos valores de 1 a 3 (0,36 PH; 0,6 PH; 0,84 PH). Os valores 4 e 5 são os resultados garantidos de uma Perícia (0,96 PH e 1,44 PH). A Voz não tem valores e custa 0,96 PH.
 - **Encantado**: 4,2 PH no valor 1 e 8,4 PH no valor 2.
@@ -269,9 +272,9 @@ As Condições com valores seguem a tabela a seguir. O preço de cada valor já 
 
 A Condição Morto não tem preço neste documento, pois o custo máximo de uma Habilidade é 3 PHs, e matar uma Criatura diretamente custaria muito mais que isso.
 
-A Condição Exausto dura até um Descanso Longo. O preço é pelo Valor de Exaustão aplicado, já incluindo os efeitos dos Valores anteriores, e segue o mesmo cálculo com fator 1x, já que a duração é de mais de 1 hora.
+A Condição Exausto dura até um Descanso Longo. O preço é pelo valor de exaustão aplicado, já incluindo os efeitos dos valores anteriores, e segue o mesmo cálculo com fator 1x, já que a duração é de mais de 1 hora.
 
-|Valor de Exaustão|Preço|
+|Valor de exaustão|Preço|
 |---|---|
 |1|7 PH|
 |2|7,9 PH|
@@ -286,7 +289,7 @@ O multiplicador de Área vale para o preço de todos os efeitos que afetam as Cr
 O multiplicador depende do peso de Área de cada efeito, que mede o quanto ele pesa no combate. Quanto mais leve o efeito, mais devagar o preço cresce com o tamanho da Área. Uma Habilidade com efeitos de pesos diferentes aplica a cada um o seu próprio multiplicador.
 
 - **Pleno**: dano, cura, restauração de Mana, Dano Contínuo, Dano Persistente em Área, Regeneração, PVs, PMs e Vigor Temporários, Bloqueios, Bloqueios negativos, Imunidades e as Condições Agarrado, Atordoado, Encantado, Incapacitado, Petrificado, Exausto.
-- **Reduzido**: as demais Condições, bônus e penalidades (Bônus de Teste, Evasão, Atributos, Perícias e Salvaguardas), Deslocamento, empurrar, puxar e teletransporte.
+- **Reduzido**: as demais Condições, bônus e penalidades (Bônus de Teste, Precisão, Desviar, Atributos, Perícias e Salvaguardas), Deslocamento, empurrar, puxar e teletransporte.
 - **Mínimo**: efeitos utilitários, como os efeitos utilitários menores da seção 2.1.
 
 Multiplicadores:
@@ -325,7 +328,7 @@ Para impedir preços muito baixos ou negativos, o preço final **nunca fica abai
 
 A fórmula é:
 
-**Preço Final = max((Preço Bruto - Descontos em Porcentagem) - Descontos Fixos, 25% do Preço Bruto)**
+**Preço Final = max(Preço Bruto x (1 − desconto 1) x (1 − desconto 2) x … − Descontos Fixos, 25% do Preço Bruto)**
 
 Em seguida, aplica-se o arredondamento descrito no início deste documento, com mínimo de 1 PH e máximo de 3 PHs por Habilidade. As Habilidades de Raça são uma exceção (veja a seção 4).
 

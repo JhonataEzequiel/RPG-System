@@ -9,16 +9,16 @@ Este documento define como toda Habilidade é escrita, tanto as adquiridas com P
 
 Descrição geral: regras que valem para todos os efeitos da Habilidade.
 
-- **Nome do Efeito 1** (Ativa | Custo de Vigor: X | Custo de Mana: Y | Alcance: Z | Alvo: W | Duração: V | Limite de Usos: U | Requisitos de Uso: R): descrição do efeito, incluindo a Salvaguarda, se houver.
+- **Nome do Efeito 1** (Ativa | Tipo de Ação | Características: C | Custo de Vigor: X | Custo de Mana: Y | Alcance: Z | Alvo: W | Duração: V | Limite de Usos: U | Requisitos de Uso: R): descrição do efeito, incluindo a Salvaguarda, se houver.
   - **Falha Crítica**: o que acontece.
   - **Falha**: o que acontece.
   - **Sucesso**: o que acontece.
   - **Sucesso Crítico**: o que acontece.
   - **Nome da Intensificação** (Custo de Mana adicional: Y): descrição da intensificação.
-- **Nome do Efeito 2** (Ativa | Custo de Vigor: X | Alcance: Z): descrição do efeito.
-- **Nome do Efeito 3** (Reação | Gatilho: T | Custo de Vigor: X | Alcance: Z | Alvo: W): descrição do efeito.
-- **Nome do Efeito 4** (Ação Livre | Alcance: Z | Alvo: W | Duração: V): descrição do efeito.
-- **Nome do Efeito 5** (Passiva | Alvo: W | Duração: V | Requisitos de Uso: R): descrição do efeito.
+- **Nome do Efeito 2** (Ativa | Movimentação, Ataque | Custo de Vigor: X | Alcance: Z): descrição do efeito.
+- **Nome do Efeito 3** (Ativa | Reação, Ataque | Gatilho: T | Custo de Vigor: X | Alcance: Z | Alvo: W): descrição do efeito.
+- **Nome do Efeito 4** (Ativa | Ação Livre | Alcance: Z | Alvo: W | Duração: V): descrição do efeito.
+- **Nome do Efeito 5** (Passiva | Características: C | Alvo: W | Duração: V | Requisitos de Uso: R): descrição do efeito.
 
 Texto extra: explicações ou regras que valem para todos os efeitos da Habilidade, mas não se enquadram na descrição geral.
 ```
@@ -58,16 +58,42 @@ Cada efeito é um item da lista, com os seus próprios campos entre parênteses.
 
 |Campo|Aplica-se a|Preenchimento|
 |---|---|---|
-|Tipo (Ativa, Reação, Ação Livre ou Passiva)|Todo efeito|Sempre o primeiro item. A Ativa é usada por você e custa Vigor. A Reação é usada quando o seu Gatilho ocorre e custa Vigor (confira o Capítulo 1.6 - Combate). A Ação Livre é usada por você e não custa Vigor. A Passiva não é usada e não custa nada.|
+|Tipo (Ativa ou Passiva)|Todo efeito|Sempre o primeiro item. A Ativa é usada por você, é uma Ação (confira o Capítulo 1.16 - Ações) e, em geral, custa Vigor. A Passiva não é usada, não é uma Ação e não custa nada.|
+|Tipo de Ação|Ativa|Sempre o segundo item de um efeito Ativo. Um ou mais tipos de Ação do Capítulo 1.16 - Ações: Movimentação, Ataque, Conjuração, Manobra, Interação, Perícia ou Genérica, além de Reação ou Ação Livre. Havendo mais de um, são separados por vírgula, com Reação ou Ação Livre sempre primeiro. Uma Ação que não seja Reação nem Ação Livre e não se encaixe em nenhum outro tipo é Genérica. Omitido em efeitos Passivos.|
 |Gatilho|Reação|A situação que permite usar a Reação, escrita no infinitivo, como em "ser atingido por um Ataque".|
-|Custo de Vigor|Ativa e Reação|A quantidade de Vigor.|
-|Custo de Mana|Ativa, Reação e Ação Livre|A quantidade de PMs.|
+|Características|Todo efeito|As Características do Capítulo 1.16 - Ações que o efeito tem e que precisam ser escritas, separadas por vírgula, como em "Visual, Ruidosa". As Características implícitas (Hostil, Mental e Movimento Forçado) não são escritas. Omitido se não houver.|
+|Custo de Vigor|Ativa, exceto Ação Livre|A quantidade de Vigor.|
+|Custo de Mana|Ativa|A quantidade de PMs.|
 |Alcance|Todo efeito|Apenas a distância até a qual o efeito pode ser usado: Adjacente, uma distância em metros, Deslocamento, uma fórmula que resulte em uma distância ou Ilimitado.|
 |Alvo|Todo efeito|Apenas quem ou o que é afetado: você, uma Criatura, múltiplas Criaturas, um Objeto, uma Área de Efeito (formato e tamanho) etc. Não indica distância.|
 |Duração|Todo efeito|Instantânea, uma quantidade de Rodadas, um Encontro, uma quantidade de horas ou de dias etc.|
 |Limite de Usos|Todo efeito|Quantas vezes o efeito pode ser usado e a cada quanto tempo, como uma vez por Turno, por Rodada, por Encontro, por Descanso, por Descanso Curto ou por Descanso Longo. Em um efeito Passivo, que não é usado, o limite se refere a quantas vezes ele pode ter efeito.|
 |Requisitos de Uso|Todo efeito|As condições que precisam estar cumpridas para usar o efeito ou, se ele for Passivo, para que ele tenha efeito: itens, estado do personagem ou circunstância. Escrito no infinitivo, como em "estar com uma Arma que cause Dano Perfurante equipada". Quando o requisito for uma Arma com um Traço, segue o formato descrito em "Armas com Traço". Havendo mais de uma condição, são separadas por ponto e vírgula. Omitido se não houver.|
 |Custo de Mana adicional|Intensificação|A quantidade de PMs pagos além do custo do efeito que a Intensificação modifica. É o único campo de uma Intensificação.|
+
+## Tipo de Ação
+
+O tipo de Ação diz como o efeito se encaixa nas regras do jogo, pois outras regras podem se referir a um tipo inteiro de Ação. Por exemplo:
+
+```
+- **Investida** (Ativa | Movimentação, Ataque | Custo de Vigor: 3 | Alcance: Deslocamento | Alvo: uma Criatura): descrição do efeito.
+- **Contragolpe** (Ativa | Reação, Ataque | Gatilho: ser atingido por um Ataque Corpo a Corpo | Custo de Vigor: 2 | Alcance: Adjacente | Alvo: uma Criatura): descrição do efeito.
+- **Palavra Rápida** (Ativa | Ação Livre | Alcance: 9 metros | Alvo: um aliado): descrição do efeito.
+```
+
+Um efeito Ativo com dois tipos de Ação conta como os dois para todos os efeitos. O custo de Vigor do efeito é o único pago, e não o das Ações básicas de cada tipo.
+
+Uma Habilidade que conjura uma Magia usa o tipo Conjuração. O Ataque Mágico causado por uma Magia continua sendo um Ataque para as regras de Ataque, como explicado no Capítulo 1.16 - Ações.
+
+## Características
+
+As Características descrevem a natureza do efeito e podem ser usadas por outras regras, como as Imunidades (confira o Capítulo 1.16 - Ações). Elas ficam logo depois do tipo de Ação e do Gatilho, quando houver. Efeitos Passivos também podem ter Características. As Características implícitas, que o efeito tem automaticamente, como Hostil em um efeito que causa dano, não são escritas. Por exemplo:
+
+```
+- **Cântico Hipnótico** (Ativa | Genérica | Características: Sonora | Custo de Vigor: 2 | Alcance: 9 metros | Alvo: uma Criatura | Duração: 1 Rodada): descrição do efeito.
+```
+
+Como esse efeito causa a Condição Encantado, ele também é Mental, mas isso não é escrito.
 
 ## Requisitos de Uso
 
@@ -78,8 +104,8 @@ O Requisito de Uso pertence ao efeito, e não à Habilidade. Uma Habilidade com 
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Força e 1 de Constituição
 
-- **Linha de Frente** (Ativa | Custo de Vigor: 1 | Alvo: você | Requisitos de Uso: ter um aliado a até 18 metros de você; estar usando uma Armadura com Peso superior a 6): descrição do efeito.
-- **Desativar Linha de Frente** (Ativa | Custo de Vigor: 1): descrição do efeito.
+- **Linha de Frente** (Ativa | Genérica | Custo de Vigor: 1 | Alvo: você | Requisitos de Uso: ter um aliado a até 18 metros de você; estar usando uma Armadura com Peso superior a 6): descrição do efeito.
+- **Desativar Linha de Frente** (Ativa | Genérica | Custo de Vigor: 1): descrição do efeito.
 ```
 
 Itens, equipamentos, estados do personagem e circunstâncias exigidos para usar um efeito sempre vão em Requisitos de Uso, e nunca no cabeçalho nem na descrição geral.
@@ -98,7 +124,7 @@ Todo efeito que causa uma Salvaguarda descreve o que acontece em cada um dos qua
 Exemplo:
 
 ```
-- **Grito Aterrador** (Ativa | Custo de Vigor: 2 | Alcance: 9 metros | Alvo: uma Criatura | Duração: 1 Rodada): o alvo faz uma Salvaguarda de Sabedoria.
+- **Grito Aterrador** (Ativa | Genérica | Características: Sonora, Ruidosa | Custo de Vigor: 2 | Alcance: 9 metros | Alvo: uma Criatura | Duração: 1 Rodada): o alvo faz uma Salvaguarda de Sabedoria.
   - **Falha Crítica**: o alvo fica Amedrontado 2.
   - **Falha**: o alvo fica Amedrontado 1.
   - **Sucesso**: nada acontece.
@@ -117,7 +143,7 @@ Quando um efeito depende de uma Arma com um Traço específico, o Requisito de U
 Exemplo de um efeito Ativo, que só funciona se o Ataque for feito com uma Arma com o Traço Haste:
 
 ```
-- **Guarda Longa** (Ativa | Custo de Vigor: 2 | Alvo: uma Criatura | Requisitos de Uso: uma Arma com o Traço Haste): descrição do efeito.
+- **Guarda Longa** (Ativa | Ataque | Custo de Vigor: 2 | Alvo: uma Criatura | Requisitos de Uso: uma Arma com o Traço Haste): descrição do efeito.
 ```
 
 Se o personagem empunhar uma Arma com o Traço Haste em uma mão e uma Adaga na outra, e fizer o Ataque com a Adaga, o efeito não vale. Para efeitos Passivos que não estejam ligados a uma atividade, basta ter a Arma equipada.
@@ -125,6 +151,7 @@ Se o personagem empunhar uma Arma com o Traço Haste em uma mão e uma Adaga na 
 ## Regras de escrita
 
 - Campos que não se aplicam a um efeito são omitidos.
+- Todo efeito Ativo tem pelo menos um tipo de Ação. Efeitos Passivos não têm.
 - Requisitos de Uso que exigem uma Arma com Traço são escritos como "uma Arma com o Traço X" (confira a seção "Armas com Traço").
 - Quando mais de um efeito da mesma Habilidade tem o mesmo Requisito de Uso, ele é repetido em cada um deles. Efeitos sem o requisito não o recebem.
 - Requisitos de aquisição que não sejam de Atributos nem de Habilidades, como um Nível mínimo ou ser Perito em uma Perícia, ficam no campo Outros Requisitos do cabeçalho, e não na descrição geral.

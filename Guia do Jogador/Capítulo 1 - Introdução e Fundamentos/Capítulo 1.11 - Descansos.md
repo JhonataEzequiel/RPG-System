@@ -6,12 +6,12 @@ Efeitos que dizem "uma vez por Descanso" são recarregados tanto em um Descanso 
 
 ## Descanso Curto
 
-Um Descanso Curto dura de 1 a 7 horas. A cada hora completa dele, você pode gastar até 5 Dados de Vida e até 5 Dados de Mana para se recuperar (confira o Capítulo 2 - Criação de personagens para mais informações). Cada Dado de Vida gasto recupera PVs iguais a 5 vezes o valor do dado, e cada Dado de Mana gasto recupera PMs iguais ao valor do dado. O total recuperado é a soma dos resultados.
+Um Descanso Curto dura de 1 a 7 horas. A cada hora completa dele, você pode gastar até 5 Dados de Vida e até 5 Dados de Mana para se recuperar (confira o Capítulo 2 - Criação de personagens para mais informações). Cada Dado de Vida gasto recupera PVs iguais a 2 vezes o valor do dado, e cada Dado de Mana gasto recupera PMs iguais ao valor do dado. O total recuperado é a soma dos resultados.
 
 Você pode escolher entre duas formas de recuperar:
 
-- **Rolando os dados**: você rola cada dado gasto e soma os resultados. No caso dos Dados de Vida, multiplique a soma por 5.
-- **Pela média**: você soma a média de cada dado gasto (confira a tabela de médias no Capítulo 2 - Criação de personagens), arredondando o total para baixo. No caso dos Dados de Vida, multiplique o total arredondado por 5.
+- **Rolando os dados**: você rola cada dado gasto e soma os resultados. No caso dos Dados de Vida, multiplique a soma por 2.
+- **Pela média**: você soma a média de cada dado gasto (confira a tabela de médias no Capítulo 2 - Criação de personagens), arredondando o total para baixo. No caso dos Dados de Vida, multiplique o total arredondado por 2.
 
 Os dados gastos só voltam a ficar disponíveis em um Descanso Longo. Você não pode gastar mais dados do que possui.
 
@@ -30,10 +30,10 @@ Se você for Iniciado em Magia, também pode trocar algumas das Magias que conhe
 
 Durante um Descanso Longo, você não pode gastar Dados de Vida nem Dados de Mana. Eles são gastos nos Descansos Curtos.
 
-Um Descanso Longo inteiro conta como uma única instância de cura e uma única instância de restauração de Mana. Ele também reduz o seu Valor de Exaustão e remove 1 Ferimento Profundo (confira o Capítulo 1.12 - Condições). Você só se beneficia de um Descanso Longo a cada 24 horas.
+Um Descanso Longo inteiro conta como uma única instância de cura e uma única instância de restauração de Mana. Ele também reduz o seu valor de exaustão e remove 1 Ferimento Profundo (confira o Capítulo 1.12 - Condições). Você só se beneficia de um Descanso Longo a cada 24 horas.
 
 Caso um Descanso Longo seja interrompido, as horas completas já descansadas contam como um Descanso Curto.
 
 ## Temporários e controle do Mestre
 
-Ao completar a primeira hora de um Descanso, Curto ou Longo, seus PVs e PMs Temporários sem duração especificada acabam. Não há limite de Descansos Curtos, mas o Mestre controla quanto tempo os PDJs podem Descansar.
+Ao completar a primeira hora de um Descanso, Curto ou Longo, seus PVs e PMs Temporários sem duração especificada acabam. Não há limite de Descansos Curtos, mas o Mestre controla quanto tempo os PDJs podem descansar.

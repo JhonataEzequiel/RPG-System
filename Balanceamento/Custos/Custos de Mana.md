@@ -8,23 +8,23 @@ Este documento calcula o preço, em PMs, de certos efeitos. O principal intuito 
 
 |Valor 1 de|Custo|
 |---|---|
-|5 de Dano Causado|1x|
-|5 PVs recuperados|1,5x|
-|PMs recuperados|3x|
+|1 de Dano causado|1x|
+|1 PV recuperado|1,5x|
+|1 PM recuperado|3x|
 
 **Bloqueios e dano**: se causar 1 de um tipo de dano custa X, 1 de Bloqueio a um tipo de dano específico custa 1,25x, pois o Bloqueio é passivo e não requer Teste para ser utilizado. Para 1 de Bloqueio Físico ou Mágico, a proporção é de 2x, e para 1 de Bloqueio Físico e Mágico ao mesmo tempo, de 3x. Resumindo:
 
-|Valor por 5 de dano causado|5 de Bloqueio específico|5 de Bloqueio Físico ou Mágico|5 de Bloqueio Físico e Mágico|
+|Valor por 1 de dano causado|1 de Bloqueio específico|1 de Bloqueio Físico ou Mágico|1 de Bloqueio Físico e Mágico|
 |---|---|---|---|
 |1x|1,25x|2x|3x|
 
 ### Escalas e Dano Mágico
 
-Assim como as Armas, um conjurador terá acesso a Escalas. Elas seguirão a mesma ideia das Armas, não das Armaduras. O bônus de cada Escala é o valor do Atributo multiplicado pela letra (E = 1x, D = 2x, C = 3x, B = 4x, A = 5x, S = 6x), e o conjurador pode ter acesso a até duas Escalas ao mesmo tempo. A diferença principal é que as Escalas de conjuração são limitadas a 4 dos 7 Atributos, ou seja, alguns Atributos não podem ter Escalas que influenciam nas Magias. Os Atributos possíveis são: Sabedoria, Arcano, Vínculo e Carisma. Efeitos temporários em Atributos não alteram o bônus das Escalas.
+Assim como as Armas, um conjurador terá acesso a Escalas. Elas seguirão a mesma ideia das Armas, não das Armaduras. Cada Escala concede um bônus a cada valor par do Atributo associado (2, 4, 6 etc.), de acordo com a letra (E = +1, D = +2, C = +3, B = +4, A = +5, S = +6), e o conjurador pode ter acesso a até duas Escalas ao mesmo tempo. A diferença principal é que as Escalas de conjuração são limitadas a 4 dos 7 Atributos, ou seja, alguns Atributos não podem ter Escalas que influenciam nas Magias. Os Atributos possíveis são: Sabedoria, Arcano, Vínculo e Carisma. Efeitos temporários em Atributos não alteram o bônus das Escalas.
 
 Runas também poderão ser aplicadas nesse cálculo, o que será discutido mais à frente neste documento.
 
-Como o custo de Escalas e Runas são pagos de maneira externa, eles não serão contabilizados nos custos de Mana, mesmo sendo a maior parte do dano de Magias de Dano.
+Como os custos de Escalas e Runas são pagos de maneira externa, eles não serão contabilizados nos custos de Mana, mesmo sendo a maior parte do dano de Magias de Dano.
 
 #### Funcionamento mecânico das Escalas
 
@@ -32,7 +32,7 @@ Para canalizar, o conjurador precisa ter ao menos uma mão livre. Na Canalizaç�
 
 Existirão duas maneiras de conjurar Magias: a Canalização Instrumental e a Canalização Pessoal.
 
-**Canalização Instrumental**: as Escalas estão presentes em um instrumento, seja ele um Cajado, uma Varinha, um Símbolo Sagrado de uma divindade, ou qualquer coisa do gênero. O Cajado necessita de minérios e materiais, assim como as Armas e Armaduras (os materiais são os mesmos, assim como os custos e regras para evoluí-lo de Nível). Um ferreiro mágico é necessário para realizar a evolução. Ele é um mago capaz de alterar objetos, incorporando os minérios e materiais encontrados. Também é possível trocar a afinidade do instrumento, trocando o Atributo que possui a Escala, seguindo a mesma regra da troca de Escala das Armas. Runas também seguem as mesmas regras, ou seja, um instrumento de conjuração pode ter Runas também, e a quantidade aumenta conforme o Nível dele sobe.
+**Canalização Instrumental**: as Escalas estão presentes em um instrumento, seja ele um Cajado, uma Varinha, um Símbolo Sagrado de uma divindade, ou qualquer coisa do gênero. O Cajado necessita de minérios e materiais, assim como as Armas e Armaduras (os materiais são os mesmos, assim como os custos e regras para evoluí-lo de Nível). Um ferreiro mágico é necessário para realizar a evolução. Ele é um mago capaz de alterar Objetos, incorporando os minérios e materiais encontrados. Também é possível trocar a afinidade do instrumento, trocando o Atributo que possui a Escala, seguindo a mesma regra da troca de Escala das Armas. Runas também seguem as mesmas regras, ou seja, um instrumento de conjuração pode ter Runas também, e a quantidade aumenta conforme o Nível dele sobe.
 
 - Vantagem desse método: caso um conjurador de Nível baixo encontre um Cajado poderoso, por exemplo, ele pode usufruir de seus poderes.
 - Desvantagem: um conjurador que perde seu instrumento de conjuração perde acesso às Escalas dele.
@@ -56,7 +56,7 @@ Os Materiais equivalentes necessários para a Canalização Pessoal são:
 
 Eles possuem o mesmo preço e raridade.
 
-Magias que têm um requisito adicional (como um item) não têm o custo diminuído, pois fazem parte da fantasia.
+Magias que têm um requisito adicional (como um item) não têm o custo diminuído, pois o requisito faz parte da fantasia.
 
 #### Funcionamento das Metamagias
 
@@ -70,14 +70,31 @@ Dentre todos os tipos de Magia, é bom destacar dois: Magias de Dano e Magias de
 
 O dano e a cura não são rolados. Ambos crescem com o Nível da canalização, seja ela Instrumental ou Pessoal:
 
-- **Dano Base (X)**: 5 x Nível da canalização. O dano de uma Magia é **(Dano Base + Escalas) x (Vigor ÷ 2) + Bônus de Dano**, arredondado para baixo. Assim, um Truque de 3 de Vigor no Nível 1 tem 7 de dano antes das Escalas.
-- **Cura base (Y)**: 12 x Nível da canalização. Uma Magia de Cura recupera Y PVs, sem Escalas, mas Habilidades e efeitos podem aumentar esse valor.
+- **Dano Base (X)**: depende do Vigor da Magia e do Nível da canalização. O dano de uma Magia é **Dano Base + Escalas + Bônus de Dano**.
+- **Cura base (Y)**: tem o mesmo valor de X para o mesmo Vigor e o mesmo Nível. Uma Magia de Cura recupera Y PVs, sem Escalas, mas Habilidades e efeitos podem aumentar esse valor.
+
+|Nível da canalização|Bônus de Nível|1 de Vigor|2 de Vigor|3 de Vigor|4 de Vigor|
+|---|---|---|---|---|---|
+|1|+0|2|4|7|11|
+|2|+1|3|5|8|12|
+|3|+2|4|6|9|13|
+|4|+4|6|8|11|15|
+|5|+6|8|10|13|17|
+|6|+9|11|13|16|20|
+|7|+12|14|16|19|23|
+|8|+16|18|20|23|27|
+|9|+20|22|24|27|31|
+|10|+25|27|29|32|36|
+
+Cada ponto de Vigor acima de 4 soma 4 a X e a Y. Magias de Ação Livre e Magias conjuradas em minutos usam a coluna de 1 de Vigor.
+
+O bônus de Nível é o mesmo acumulado pelas Armas (veja o documento Custo de Moedas, seção 3.3.1). Assim, um Truque de 3 de Vigor no Nível 1 tem 7 de dano antes das Escalas.
 
 O preço base é de **1 PM** para X de dano e de **1,5 PM** para Y de cura. Esse preço é antes dos descontos e vale para alvo único a até 9 metros. Em Magias de Área, ele é multiplicado pelo multiplicador de Área (seção 3) e, em Magias de Múltiplos Alvos, pela quantidade de alvos.
 
-Magias em Área causam metade do dano: o resultado de (Dano Base + Escalas) x (Vigor ÷ 2) é dividido por 2, e o Bônus de Dano é somado depois.
+Magias em Área causam metade do dano: o resultado de (Dano Base + Escalas) é dividido por 2 e arredondado para baixo, e o Bônus de Dano é somado depois.
 
-Para o cálculo das Escalas, uma Magia de Ação Livre conta como se custasse 1 de Vigor. Ela não recebe o desconto de 1 de Vigor da seção 5.
+Embora use a coluna de 1 de Vigor, uma Magia de Ação Livre não recebe o desconto de 1 de Vigor da seção 5.
 
 ### Truques
 
@@ -107,19 +124,19 @@ Algumas características da Magia têm custo e estão listadas na tabela a segui
 |Característica|Custo em PMs|
 |---|---|
 |+1,5 metro de alcance|1|
-|+5 de Bloqueio isolado|0,5|
-|+5 de Bloqueio Físico ou Mágico|0,8|
-|+5 de Bloqueio Físico e Mágico|1,2|
-|+5 de todos os Bloqueios (Físico, Mágico, Ácido e Venenoso)|2,2|
-|-5 de Bloqueio isolado (o alvo sofre debuff)|0,5|
-|-5 de Bloqueio Físico ou Mágico (o alvo sofre debuff)|0,8|
-|-5 de Bloqueio Físico e Mágico (o alvo sofre debuff)|1,2|
-|-5 de todos os Bloqueios (Físico, Mágico, Ácido e Venenoso; o alvo sofre debuff)|2,2|
-|+5 de Dano Contínuo|1|
-|+5 de Regeneração|1,5|
+|+1 de Bloqueio isolado|0,5|
+|+1 de Bloqueio Físico ou Mágico|0,8|
+|+1 de Bloqueio Físico e Mágico|1,2|
+|+1 de todos os Bloqueios (Físico, Mágico, Ácido e Venenoso)|2,2|
+|-1 de Bloqueio isolado (o alvo sofre debuff)|0,5|
+|-1 de Bloqueio Físico ou Mágico (o alvo sofre debuff)|0,8|
+|-1 de Bloqueio Físico e Mágico (o alvo sofre debuff)|1,2|
+|-1 de todos os Bloqueios (Físico, Mágico, Ácido e Venenoso; o alvo sofre debuff)|2,2|
+|+1 de Dano Contínuo|1|
+|+1 de Regeneração|1,5|
 |+1,5 metro de Deslocamento|1|
 |-1,5 metro de Deslocamento (o alvo desacelera)|1|
-|+1 de Bônus de Teste em Ataques|3|
+|+1 de Precisão|3|
 |+1 de Bônus de Teste em Perícias/Salvaguardas|2|
 
 #### Alcance
@@ -139,7 +156,7 @@ O multiplicador de Área vale para o preço de todos os efeitos que afetam as Cr
 O multiplicador depende do peso de Área de cada efeito, que mede o quanto ele pesa no combate. Quanto mais leve o efeito, mais devagar o preço cresce com o tamanho da Área. Uma Magia com efeitos de pesos diferentes aplica a cada um o seu próprio multiplicador.
 
 - **Pleno**: dano, cura, restauração de Mana, Dano Contínuo, Dano Persistente em Área, Regeneração, PVs, PMs e Vigor Temporários, Bloqueios, Bloqueios negativos, Imunidades e as Condições Agarrado, Atordoado, Encantado, Incapacitado, Petrificado, Exausto e Morto.
-- **Reduzido**: as demais Condições, bônus e penalidades (Bônus de Teste, Evasão, Atributos, Perícias e Salvaguardas), Deslocamento, empurrar, puxar e teletransporte.
+- **Reduzido**: as demais Condições, bônus e penalidades (Bônus de Teste, Precisão, Desviar, Atributos, Perícias e Salvaguardas), Deslocamento, empurrar, puxar e teletransporte.
 - **Mínimo**: efeitos utilitários, precificados pelos Patamares da seção Efeitos utilitários.
 
 Multiplicadores:
@@ -195,7 +212,7 @@ O preço de um efeito pressupõe que ele ocorre sempre e por toda a duração. T
 - Cada fator vale para o efeito a que se refere, e não para a Magia inteira. Por exemplo, em uma Magia cuja Salvaguarda nega uma Condição, mas cujo dano é sempre recebido, o fator de 0,75 se aplica apenas à Condição.
 - Os fatores de um mesmo efeito se multiplicam entre si, e o resultado nunca fica abaixo de 0,50.
 - Em Ataques, Falhas Críticas com efeitos pré-estabelecidos pela Magia não alteram o fator. Em Salvaguardas, os quatro graus de sucesso entram no fator pela fórmula de Fator das Salvaguardas.
-- Ao se conceder os efeitos de uma Arma, Armadura ou Escudo, mesmo que não sejam um item conjurado em si, eles substituem a forma padrão. Uma Armadura com duas Escalas, por exemplo, seria por vezes muito mais cara se a fórmula padrão fosse seguida. Por isso, caso o requisito de uso da Magia seja não estar com uma Armadura equipada, ela custará bem menos, podendo ser de um patamar Menor ou Moderado, de acordo com a seção Efeitos utilitários. Para Armas e Escudos, estar com as mãos necessárias desocupadas torna a Magia mais barata, porque é como se estivesse sendo entregue uma Arma, não causando dano em si com a Magia. Ela ainda exige Ataques, que exigem Testes, e assim por diante.
+- Ao se conceder os efeitos de uma Arma, Armadura ou Escudo, mesmo que não sejam um item conjurado em si, eles substituem a forma padrão. Uma Armadura com duas Escalas, por exemplo, seria por vezes muito mais cara se a fórmula padrão fosse seguida. Por isso, caso o requisito de uso da Magia seja não estar com uma Armadura equipada, ela custará bem menos, podendo ser de um patamar Menor ou Moderado, de acordo com a seção Efeitos utilitários. Para Armas e Escudos, estar com as mãos necessárias desocupadas torna a Magia mais barata, porque é como se estivesse sendo entregue uma Arma, não causando dano em si com a Magia. Ela ainda exige Ataques, que custam Vigor, podem ser desviados, e assim por diante.
 
 #### Fator das Salvaguardas
 
@@ -217,7 +234,9 @@ Algumas Magias só funcionam, ou só falham, dependendo do valor de um Atributo 
 
 ## 5. Descontos
 
-Os descontos percentuais abaixo se somam, até o máximo de 50%.
+Os descontos percentuais abaixo são multiplicativos: aplique o primeiro ao custo, o segundo ao resultado do primeiro, e assim por diante. A ordem não altera o resultado. Juntos, eles podem reduzir o custo em no máximo 50%. Arredonde apenas no final.
+
+Por exemplo, uma Magia de 10 PMs que custa 1 de Vigor (-10%) e pode ser usada uma vez por Descanso Longo (-30%) custa 10 x 0,9 x 0,7 = 6,3 PMs, arredondados para 6 PMs.
 
 |Condição|Desconto|
 |---|---|
@@ -235,24 +254,26 @@ Desconto fixo, aplicado depois dos percentuais:
 |---|---|
 |Sacrifício de PV (-1)|-0,5 PM|
 
+O desconto por Sacrifício de PV reduz, no máximo, metade do custo que restar depois dos descontos percentuais.
+
 ## 6. Efeitos
 
 ### 6.1 Efeitos instantâneos
 
 |Efeito|Custo|
 |---|---|
-|1 instância adicional do dano de um Ataque, no mesmo Teste|20 PMs|
+|1 instância adicional do dano de um Ataque, no mesmo Ataque|20 PMs|
 |Empurrar ou puxar o alvo (1,5 metro)|0,25 PM|
 |Teletransporte (1,5 metro)|0,25 PM|
 |Remover uma Condição negativa|1/4 do preço da Condição por 1 Encontro|
 |Condição Morto aplicada|200 PMs|
-|Reviver uma Criatura Morta (retorna com 1 de vida)|100 PMs|
+|Reviver uma Criatura Morta (retorna com 1 PV)|100 PMs|
 |Reviver uma Criatura Morta (retorna com 50% de vida)|125 PMs|
 |Reviver uma Criatura Morta (retorna com 100% de vida)|150 PMs|
-|+5 PVs Máximos em um servo invocado|0,1 PM|
-|+1 de Evasão em um servo invocado|0,25 PM|
-|+5 de dano em um servo invocado|0,1 PM|
-|+1 de Bônus de Teste em Ataques de um servo invocado|0,25 PM|
+|+1 PV Máximo em um servo invocado|0,1 PM|
+|+1 em Desviar de um servo invocado|0,25 PM|
+|+1 de dano em um servo invocado|0,1 PM|
+|+1 de Precisão de um servo invocado|0,25 PM|
 |+1,5 metro de Deslocamento em um servo invocado|0,25 PM|
 |+1 de Vigor de um servo invocado|3 PMs|
 
@@ -260,40 +281,40 @@ Em Condições com valores, remover a Condição inteira usa o preço do valor q
 
 Servos invocados sempre duram 1 Encontro e sempre agem no mesmo Turno do mestre deles (o conjurador que os invocou).
 
-Instâncias adicionais de um Ataque, como em "causa o dano de 3 Ataques", compartilham um único Teste. A primeira instância é paga pelo custo de Vigor do Ataque, e cada uma das demais custa 20 PMs. Os fatores de Área e de múltiplos alvos se aplicam normalmente.
+Instâncias adicionais de um Ataque, como em "causa o dano de 3 Ataques", compartilham o mesmo Ataque, e um único Teste para Desviar vale para todas. A primeira instância é paga pelo custo de Vigor do Ataque, e cada uma das demais custa 20 PMs. Os fatores de Área e de múltiplos alvos se aplicam normalmente.
 
 ### 6.2 Efeitos temporários
 
 Esses efeitos se referem a buffs e debuffs que podem ser aplicados em aliados ou inimigos.
 
-Os multiplicadores de preço por duração são: 1 Rodada, 1x; 2 Rodadas, 1,25x; 3 Rodadas, 1,5x; 4 Rodadas, 1,75x; 1 Encontro, 2,5x. Esses valores são o padrão, mas alguns podem se diferenciar. Os efeitos que se aplicam uma vez por Rodada (Dano Contínuo, Dano Persistente em Área e Regeneração) usam os multiplicadores 1x, 2x, 3x, 4x e 5x, respectivamente.
+Os multiplicadores de preço por duração são: 1 Rodada, 1x; 2 Rodadas, 1,25x; 3 Rodadas, 1,5x; 4 Rodadas, 1,75x; 1 Encontro, 2,5x. Esses valores são o padrão, mas alguns podem se diferenciar. Os efeitos que se aplicam uma vez por Rodada (Dano Contínuo, Dano Persistente em Área e Regeneração) usam os multiplicadores 1x, 2x, 3x, 4x e 4x, respectivamente, pois 1 Encontro conta como 4 Rodadas.
 
 |Efeito|1 Rodada|2 Rodadas|3 Rodadas|4 Rodadas|1 Encontro|
 |---|---|---|---|---|---|
-|+5 de dano|0,1 PM|0,125 PM|0,15 PM|0,175 PM|0,25 PM|
-|+5 de Bloqueio isolado|0,1 PM|0,125 PM|0,15 PM|0,175 PM|0,25 PM|
-|+5 de Bloqueio Mágico/Físico|0,2 PM|0,25 PM|0,3 PM|0,35 PM|0,5 PM|
-|+5 de Bloqueio Físico e Mágico|0,3 PM|0,375 PM|0,45 PM|0,525 PM|0,75 PM|
-|+5 de todos os Bloqueios (Físico, Mágico, Ácido e Venenoso)|0,5 PM|0,625 PM|0,75 PM|0,875 PM|1,25 PM|
-|-5 de Bloqueio isolado|0,1 PM|0,125 PM|0,15 PM|0,175 PM|0,25 PM|
-|-5 de Bloqueio Mágico/Físico|0,2 PM|0,25 PM|0,3 PM|0,35 PM|0,5 PM|
-|-5 de Bloqueio Físico e Mágico|0,3 PM|0,375 PM|0,45 PM|0,525 PM|0,75 PM|
-|-5 de todos os Bloqueios (Físico, Mágico, Ácido e Venenoso)|0,5 PM|0,625 PM|0,75 PM|0,875 PM|1,25 PM|
+|+1 de dano|0,1 PM|0,125 PM|0,15 PM|0,175 PM|0,25 PM|
+|+1 de Bloqueio isolado|0,1 PM|0,125 PM|0,15 PM|0,175 PM|0,25 PM|
+|+1 de Bloqueio Mágico/Físico|0,2 PM|0,25 PM|0,3 PM|0,35 PM|0,5 PM|
+|+1 de Bloqueio Físico e Mágico|0,3 PM|0,375 PM|0,45 PM|0,525 PM|0,75 PM|
+|+1 de todos os Bloqueios (Físico, Mágico, Ácido e Venenoso)|0,5 PM|0,625 PM|0,75 PM|0,875 PM|1,25 PM|
+|-1 de Bloqueio isolado|0,1 PM|0,125 PM|0,15 PM|0,175 PM|0,25 PM|
+|-1 de Bloqueio Mágico/Físico|0,2 PM|0,25 PM|0,3 PM|0,35 PM|0,5 PM|
+|-1 de Bloqueio Físico e Mágico|0,3 PM|0,375 PM|0,45 PM|0,525 PM|0,75 PM|
+|-1 de todos os Bloqueios (Físico, Mágico, Ácido e Venenoso)|0,5 PM|0,625 PM|0,75 PM|0,875 PM|1,25 PM|
 |+1,5 metro de alcance de Ataques|2 PMs|2,5 PMs|3 PMs|3,5 PMs|5 PMs|
 |+1,5 metro de Deslocamento / -1,5 metro no alvo|1 PM|1,25 PM|1,5 PM|1,75 PM|2,5 PMs|
 |Deslocamento do alvo reduzido pela metade|3 PMs|3,75 PMs|4,5 PMs|5,25 PMs|7,5 PMs|
-|Deslocamento de Voo/Subterrâneo (1,5 metro)|1 PM|1,25 PM|1,5 PM|1,75 PM|2,5 PMs|
+|Deslocamento Aéreo/Subterrâneo (1,5 metro)|1 PM|1,25 PM|1,5 PM|1,75 PM|2,5 PMs|
 |+1 em Teste de Perícia|0,25 PM|0,3125 PM|0,375 PM|0,4375 PM|0,625 PM|
 |+1 em um Atributo|0,5 PM|0,625 PM|0,75 PM|0,875 PM|1,25 PM|
-|+1 de Bônus de Teste de Ataque / retirar 1 do alvo|1 PM|1,25 PM|1,5 PM|1,75 PM|2,5 PMs|
-|+1 de Evasão / retirar 1 de Evasão do alvo|1 PM|1,25 PM|1,5 PM|1,75 PM|2,5 PMs|
-|5 PVs Temporários|0,3 PM|0,375 PM|0,45 PM|0,525 PM|0,75 PM|
+|+1 de Precisão / -1 de Precisão no alvo|1 PM|1,25 PM|1,5 PM|1,75 PM|2,5 PMs|
+|+1 em Desviar / -1 em Desviar no alvo|1 PM|1,25 PM|1,5 PM|1,75 PM|2,5 PMs|
+|1 PV Temporário|0,3 PM|0,375 PM|0,45 PM|0,525 PM|0,75 PM|
 |1 PM Temporário|0,6 PM|0,75 PM|0,9 PM|1,05 PM|1,5 PM|
 |1 de Vigor Temporário|0,5 PM|0,6 PM|0,7 PM|0,8 PM|1 PM|
-|5 de Regeneração de PV|0,5 PM|1 PM|1,5 PM|2 PMs|2,5 PMs|
-|1 de Regeneração de PM|1 PM|2 PMs|3 PMs|4 PMs|5 PMs|
-|5 de Dano Contínuo|0,25 PM|0,5 PM|0,75 PM|1 PM|1,25 PM|
-|5 de Dano Persistente em Área (multiplica pela Área)|0,25 PM|0,5 PM|0,75 PM|1 PM|1,25 PM|
+|1 de Regeneração de PV|0,5 PM|1 PM|1,5 PM|2 PMs|2 PMs|
+|1 de Regeneração de PM|1 PM|2 PMs|3 PMs|4 PMs|4 PMs|
+|1 de Dano Contínuo|0,25 PM|0,5 PM|0,75 PM|1 PM|1 PM|
+|1 de Dano Persistente em Área (multiplica pela Área)|0,25 PM|0,5 PM|0,75 PM|1 PM|1 PM|
 
 O Vigor Temporário é gasto uma única vez e não é renovado a cada Rodada, como o Vigor Máximo. Por isso, o preço dele cresce devagar com a duração, em vez de seguir os multiplicadores acima. O valor de 1 Rodada, 0,5 PM, parte de dois pontos de referência: 1 de Vigor vale cerca de 10% do preço de uma Magia típica de 5 PMs, como no desconto de 1 de Vigor da seção 5, e 1 de Vigor de um servo invocado custa 3 PMs por um Encontro inteiro (seção 6.1). Para durações maiores que 1 Encontro, siga a seção 6.4.
 
@@ -312,7 +333,7 @@ As Condições seguem os mesmos multiplicadores de duração da seção 6.2.
 
 Condições com valores seguem a tabela a seguir. O preço de cada valor já inclui os efeitos dos valores anteriores, e os valores seguem a mesma regra dos multiplicadores de duração. Os preços partem dos efeitos equivalentes da seção 6.2:
 
-- **Amedrontado**: 1 PM por ponto de penalidade em Ataques e 1 PM por 1,5 metro de Deslocamento reduzido (no valor 4, o Deslocamento chega a 0, contado como 9 metros), com fator de 2/3 por só valer em relação à fonte do medo, arredondado para os 0,5 PM mais próximos.
+- **Amedrontado**: 1 PM por ponto de penalidade na Precisão e 1 PM por 1,5 metro de Deslocamento reduzido (no valor 4, o Deslocamento chega a 0, contado como 9 metros), com fator de 2/3 por só valer em relação à fonte do medo, arredondado para os 0,5 PM mais próximos.
 - **Atordoado**: 1,5 PM por ponto de valor, que é a penalidade em todos os Testes.
 - **Debilitado**: 0,25 PM por ponto de penalidade nos valores de 1 a 3. Os valores 4 e 5 são os resultados garantidos de uma Perícia (seção 6.5). A Voz não tem valores e custa o mesmo que o valor 4.
 - **Encantado**: o valor 1 custa metade do valor 2, que equivale ao preço da versão anterior da Condição.
@@ -337,9 +358,9 @@ Condições com valores seguem a tabela a seguir. O preço de cada valor já inc
 |Encantado 1|3,5 PMs|4,375 PMs|5,25 PMs|6,125 PMs|8,75 PMs|
 |Encantado 2|7 PMs|8,75 PMs|10,5 PMs|12,25 PMs|17,5 PMs|
 
-A Condição Exausto dura até um Descanso Longo. O preço é pelo Valor de Exaustão aplicado, já incluindo os efeitos dos Valores anteriores.
+A Condição Exausto dura até um Descanso Longo. O preço é pelo valor de exaustão aplicado, já incluindo os efeitos dos valores anteriores.
 
-|Valor de Exaustão|Custo|
+|Valor de exaustão|Custo|
 |---|---|
 |1|10 PMs|
 |2|20 PMs|
@@ -365,7 +386,7 @@ Para efeitos de bônus e penalidades, Condições, PVs, PMs e Vigor Temporários
 ### 6.5 Equivalências
 
 - **Vantagem ou Desvantagem**: valem 3 pontos do bônus equivalente. Por exemplo, Vantagem em Testes de uma Perícia vale 3 x o preço de +1 em Teste de Perícia.
-- **Imunidade a um tipo de dano**: custa como 250 pontos de Bloqueio isolado.
+- **Imunidade a um tipo de dano**: custa como 50 pontos de Bloqueio isolado.
 - **Imunidade a uma Condição negativa**: custa metade do preço da Condição, na mesma duração. Em Condições com valores, usa-se o preço do maior valor.
 - **Valores de referência**: efeitos que somam o Bônus de Proficiência, o Nível ou um valor de Atributo são cobrados com os valores do Nível 10: Bônus de Proficiência 12 (grau Treinado), Nível 10 e valor de Atributo 8 (o Limite de Atributo do Nível 10). Uma instância adicional do dano de um Ataque custa 20 PMs.
 - **Efeitos sem preço na tabela**: efeitos que não têm linha nas seções anteriores e que não são dano, cura, bônus, penalidade nem Condição são enquadrados em um Patamar da seção Efeitos utilitários.
@@ -374,14 +395,14 @@ Para efeitos de bônus e penalidades, Condições, PVs, PMs e Vigor Temporários
 
 Alguns efeitos garantem o resultado de Testes. Um efeito que diga que o alvo sempre falha ou sempre é bem-sucedido garante uma Falha ou um Sucesso normais, e apenas um efeito que cite o crítico garante uma Falha Crítica ou um Sucesso Crítico (Capítulo 1.5). Os preços partem de pontos equivalentes do Bônus de Teste: Falha ou Sucesso garantidos valem 12 pontos, e um crítico garantido vale 18 pontos (1,5 vez). Cada ponto custa o preço do bônus equivalente da seção 6.2, e os resultados são cobrados pelo mesmo preço quando beneficiam ou prejudicam.
 
-|Efeito|Uma Perícia|Ataques|Salvaguardas de um Atributo|Uma Salvaguarda específica|
+|Efeito|Uma Perícia|Desviar|Salvaguardas de um Atributo|Uma Salvaguarda específica|
 |---|---|---|---|---|
 |Sempre Falha|3 PMs|12 PMs|2,4 PMs|1,2 PM|
 |Sempre Sucesso|3 PMs|12 PMs|2,4 PMs|1,2 PM|
 |Sempre Falha Crítica|4,5 PMs|18 PMs|3,6 PMs|1,8 PM|
-|Sempre Sucesso Crítico|4,5 PMs|20 PMs|3,6 PMs|1,8 PM|
+|Sempre Sucesso Crítico|4,5 PMs|18 PMs|3,6 PMs|1,8 PM|
 
-Os preços são por 1 Rodada e seguem os multiplicadores de duração da seção 6.2 e da seção 6.4. "Ataques" inclui todos os Ataques do alvo, Físicos e Mágicos. "Uma Salvaguarda específica" é uma única Salvaguarda, como a próxima que o alvo fizer ou a causada por um efeito específico, e custa metade do preço das Salvaguardas de um Atributo, como no fator de efeitos que só funcionam na próxima coisa que o alvo faz. O Sucesso Crítico em Ataques inclui o dano adicional do Ataque Crítico (10 x Nível), calculado com o Nível 10 de referência: 100 de dano, ou 2 PMs.
+Os preços são por 1 Rodada e seguem os multiplicadores de duração da seção 6.2 e da seção 6.4. "Desviar" inclui todos os Testes para Desviar do alvo, contra Ataques Físicos e Mágicos. "Uma Salvaguarda específica" é uma única Salvaguarda, como a próxima que o alvo fizer ou a causada por um efeito específico, e custa metade do preço das Salvaguardas de um Atributo, como no fator de efeitos que só funcionam na próxima coisa que o alvo faz.
 
 ### 6.6 Efeitos utilitários
 

@@ -24,7 +24,7 @@ Existem sete tipos de Dano Mágico, causados por efeitos mágicos, como as próp
 - **Dano Gélido**: representa o elemento gelo.
 - **Dano Luminoso**: representa a energia positiva e bondosa.
 - **Dano Sombrio**: representa a energia negativa e maligna.
-- **Dano Psíquico**: representa o dano mental infligido em um oponente.
+- **Dano Psíquico**: representa o dano mental infligido em um oponente. Esse dano tem a Característica Mental (confira o Capítulo 1.16 - Ações).
 - **Dano Sanguíneo**: afeta uma Criatura internamente, manipulando o sangue dela de diversas maneiras.
 
 ## Bloqueios
@@ -43,7 +43,7 @@ Ser Imune a um determinado tipo de dano ou efeito faz com que você não mais se
 
 ## Absorção
 
-Ser capaz de Absorver um tipo de dano significa que, ao receber dano daquele tipo, você recuperará PVs ao invés de perder PVs. A quantidade recuperada é a mesma que deveria ser perdida, caso não tivesse a Absorção. A recuperação conta como uma instância de cura.
+Ser capaz de absorver um tipo de dano significa que, ao receber dano daquele tipo, você recuperará PVs ao invés de perder PVs. A quantidade recuperada é a mesma que deveria ser perdida, caso não tivesse a Absorção. A recuperação conta como uma instância de cura.
 
 ## Dano Contínuo
 
@@ -69,4 +69,4 @@ Esta regra não se aplica aos bônus de Escalas, cujo tipo segue o Capítulo 4.6
 
 ## Ataques Críticos
 
-Ao conseguir um Sucesso Crítico em um Ataque, a instância de dano causa dano adicional igual a 10 vezes o seu Nível. Esse dano faz parte da mesma instância e segue a regra de Dano adicional. Os Bloqueios do alvo se aplicam normalmente.
+Um Ataque Crítico ocorre quando o alvo está com a Postura Esgotada (confira o Capítulo 1.6 - Combate). Nele, a instância de dano causa o dobro do dano: cada parte do dano, seja o Dano Base, as Escalas, o Bônus de Dano ou o dano adicional, é multiplicada por 2, mantendo o seu tipo. A multiplicação acontece antes dos Bloqueios, e os Bloqueios do alvo se aplicam normalmente ao resultado. O alvo de um Ataque Crítico não pode Desviar dele.

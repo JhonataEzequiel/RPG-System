@@ -40,7 +40,7 @@ Ao Correr, você gasta 2 de Vigor e seu Deslocamento é dobrado. Desengajar cust
 
 Você pode se Esgueirar por um espaço grande o bastante para uma Criatura de um Tamanho menor que o seu (veja o Capítulo 1.13 - Tamanho e Peso). Esgueirar é uma forma de Andar e custa os mesmos 1 de Vigor. Seu Deslocamento é reduzido pela metade ao se Esgueirar.
 
-Você precisa escolher se Esgueirar no momento em que começa a Andar. Depois de já ter Andado, por menos que seja, não é possível passar a se Esgueirar.
+Você precisa escolher se Esgueirar no momento em que começa a Andar. Depois de já ter andado, por menos que seja, não é possível passar a se Esgueirar.
 
 ## Pular
 
@@ -48,6 +48,6 @@ Você pode Pular uma distância igual à metade do seu Deslocamento. Pular custa
 
 ## Queda Livre
 
-Pequenas alturas não apresentam perigo. A distância de uma Queda Livre só começa a ser contabilizada a partir dos 4,5 metros, ou seja, quedas de até 4,5 metros não causam dano algum. Ao atingir o chão, você recebe 10 de Dano de Impacto para cada 3 metros completos de queda além dos 4,5 metros. Por exemplo, uma queda de 7,5 metros causa 10 de dano, uma de 10,5 metros causa 20, e assim por diante. Trechos incompletos de 3 metros são descartados, então uma queda de 6 metros ainda não causa dano.
+Pequenas alturas não apresentam perigo. A distância de uma Queda Livre só começa a ser contabilizada a partir dos 4,5 metros, ou seja, quedas de até 4,5 metros não causam dano algum. Ao atingir o chão, você recebe 3 de Dano de Impacto para cada 3 metros completos de queda além dos 4,5 metros. Por exemplo, uma queda de 7,5 metros causa 3 de dano, uma de 10,5 metros causa 6, e assim por diante. Trechos incompletos de 3 metros são descartados, então uma queda de 6 metros ainda não causa dano.
 
 A distância total percorrida em Queda Livre é dada pela quantidade de Turnos em Queda Livre multiplicada por 15 metros.

@@ -1,4 +1,4 @@
-Os Atributos são estatísticas que representam suas capacidades básicas de agência no mundo. Cada um representa uma característica diferente e dita a taxa de sucesso de suas diversas ações possíveis. A quantidade de Atributos no total é 8, sendo eles: Vitalidade, Vigor, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma.
+Os Atributos são estatísticas que representam suas capacidades básicas de agência no mundo. Cada um representa uma característica diferente e dita a taxa de sucesso de suas diversas ações possíveis. A quantidade de Atributos no total é 7, sendo eles: Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma.
 
 ## Valor do Atributo
 
@@ -53,11 +53,11 @@ Determina o conhecimento e a resistência mental. É o Atributo utilizado para c
 
 ### Força
 
-Dita o quão apto fisicamente um personagem é para conseguir realizar tarefas que exijam uma quantidade alta de força física.
+Dita o quão apto fisicamente um personagem é para conseguir realizar tarefas que exijam uma quantidade alta de força física. Também define o quanto a sua Guarda é eficaz.
 
 ### Destreza
 
-Determina a agilidade e os reflexos de um personagem, assim como sua precisão em combate.
+Determina a agilidade e os reflexos de um personagem, assim como a sua capacidade de Desviar de Ataques.
 
 ### Arcano
 

@@ -1,4 +1,4 @@
-A criação de um personagem é o primeiro passo de qualquer Campanha. Neste capítulo, você vê todas as escolhas que definem o seu PDJ no Nível 1, na ordem em que normalmente são feitas: Conceito, Raça, Atributos, Dados de Vida e de Mana, Vigor, Origem, Habilidades, PVs, PMs e equipamento iniciais, além da iniciação em Magia.
+A criação de um personagem é o primeiro passo de qualquer Campanha. Neste capítulo, você vê todas as escolhas que definem o seu PDJ no Nível 1, na ordem em que normalmente são feitas: Conceito, Raça, Atributos, Dados de Vida e de Mana, Vigor, Postura, Origem, Habilidades, PVs, PMs e equipamento iniciais, além da iniciação em Magia.
 
 ## Conceito
 
@@ -29,6 +29,10 @@ Os Dados de Vida e de Mana se acumulam. Você ganha 1 de cada a cada Nível, ou 
 ## Vigor inicial
 
 Você começa com 6 de Vigor Máximo.
+
+## Postura inicial
+
+Você começa com 30 de Postura Máxima, como toda Criatura. Armaduras e outros efeitos podem aumentá-la. A Postura é explicada no Capítulo 1.6 - Combate.
 
 ## Origem
 
@@ -71,7 +75,10 @@ Cada nova Proficiência custa 1 Ponto de Origem e concede o grau Treinado nela. 
 - Armas à Distância;
 - Ataques Desarmados;
 - Ataques Mágicos;
+- Desviar;
 - uma Perícia, tornando-se Perito nela. Você pode escolher essa opção múltiplas vezes, selecionando uma Perícia diferente a cada vez.
+
+As Proficiências em Armas, Ataques Desarmados e Ataques Mágicos somam o Bônus de Proficiência à Precisão dos seus Ataques, e a Proficiência em Desviar o soma ao Teste para Desviar (confira o Capítulo 1.6 - Combate).
 
 ### Trocar por Pontos de Habilidade ou de Atributo
 
@@ -87,11 +94,11 @@ Os Pontos de Habilidade também podem ser gastos para se tornar Perito em Períc
 
 ## PVs e PMs Máximos
 
-Seus PVs Máximos iniciais são a soma do valor máximo do seu Dado de Vida com o seu valor de Constituição, multiplicada por 5. A Constituição só é somada se for positiva.
+Seus PVs Máximos iniciais são 20 somados ao valor máximo do seu Dado de Vida e ao seu valor de Constituição. A Constituição só é somada se for positiva.
 
 Seus PMs Máximos iniciais são o valor máximo do seu Dado de Mana, acrescido do seu valor de Sabedoria, também apenas se ele for positivo.
 
-Por exemplo, com Dado de Vida 1d8 e 1 de Constituição, seus PVs Máximos iniciais são (8 + 1) x 5 = 45.
+Por exemplo, com Dado de Vida 1d8 e 1 de Constituição, seus PVs Máximos iniciais são 20 + 8 + 1 = 29.
 
 ## Equipamento inicial
 
