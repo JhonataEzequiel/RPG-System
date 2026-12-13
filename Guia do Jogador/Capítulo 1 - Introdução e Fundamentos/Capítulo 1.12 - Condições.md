@@ -1,6 +1,8 @@
 Uma Condição é um estado que afeta uma Criatura, concedendo efeitos positivos ou impondo efeitos negativos. Algumas Condições são neutras ou benéficas, enquanto outras são negativas. Uma Condição Negativa é toda Condição que aplique um malefício para quem estiver com ela.
 
-A duração de uma Condição e a forma de se livrar dela dependem do que a causou. Condições diferentes se acumulam, e seus efeitos se somam normalmente, mas receber a mesma Condição mais de uma vez não duplica os seus efeitos, a não ser que a descrição da Condição diga o contrário. Caso duas Condições tenham efeitos conflitantes, a que tiver mais efeitos negativos tem prioridade.
+A grande maioria das Condições possui valores. Cada valor da Condição é representado pelo seu nome, seguido do valor em que está. Por exemplo: Amedrontado 1 significa Condição Amedrontado de valor 1.
+
+A duração de uma Condição e a forma de se livrar dela dependem do que a causou. Condições diferentes se acumulam, e seus efeitos se somam normalmente, mas receber a mesma Condição mais de uma vez apenas aumenta o seu valor. Caso uma Condição não possua valores e você a receba novamente, nada adicional acontece. Caso duas Condições diferentes tenham efeitos que se intersectam e sejam idênticos, permanecem os efeitos que tiverem a maior duração, e os outros efeitos se somam.
 
 ## Agarrado
 
@@ -8,11 +10,18 @@ Seu Deslocamento é reduzido para 0, e o seu Vigor Máximo é reduzido em 1.
 
 ## Amedrontado
 
-Você tem Desvantagem em Ataques, e seu Deslocamento é reduzido pela metade. Esses efeitos só valem em relação à fonte do seu amedrontamento.
+Ao estar Amedrontado, suas tentativas de ofensiva pioram em relação a quem ou ao que o Amedrontou. Caso o Amedrontamento não tenha sido causado por algo ou alguém, os efeitos são válidos para tudo, enquanto a Condição durar.
+
+|Valor de Amedrontado|Efeito|
+|---|---|
+|1|Bônus de Teste -2 em Ataques, -1,5 metro de Deslocamento|
+|2|Bônus de Teste -4 em Ataques, -4,5 metros de Deslocamento|
+|3|Bônus de Teste -6 em Ataques, -9 metros de Deslocamento|
+|4|Bônus de Teste -8 em Ataques, Deslocamento reduzido a 0|
 
 ## Atordoado
 
-Você recebe Bônus de Teste -2 em todos os Testes até o fim do seu próximo Turno. A duração pode ser maior, a depender do que o deixou Atordoado, sendo especificada caso a caso.
+Você se sente tonto e com dificuldades de executar ações. Você subtrai o valor de Atordoado que tiver de todos os Testes que realizar. O valor máximo que Atordoado pode assumir é 5.
 
 ## Caído
 
@@ -20,11 +29,24 @@ A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, 
 
 ## Debilitado
 
-Você perde um ou mais de seus sentidos e capacidades físicas básicas e falha em quaisquer Testes relacionados a eles. As opções possíveis são Visão, Audição, Olfato, Paladar, Tato e Voz.
+Você tem um ou mais dos seus Sentidos afetados negativamente (confira o Capítulo 1.15 - Sentidos e corpo). Essa Condição se aplica isoladamente a cada um dos seus Sentidos. Ela possui valores para todos eles, menos a Voz. A Condição é escrita com o Sentido afetado entre parênteses, seguido do valor, como em Debilitado (Tato) 1. Como a Voz não possui valores, ela é escrita apenas como Debilitado (Voz): se você estiver com a Voz Debilitada, você não poderá falar nem emitir sons vocais.
+
+|Valor de Debilitado|Efeito|
+|---|---|
+|1|Bônus de Teste -3 em Testes relacionados ao Sentido Debilitado|
+|2|Bônus de Teste -5 em Testes relacionados ao Sentido Debilitado|
+|3|Bônus de Teste -7 em Testes relacionados ao Sentido Debilitado|
+|4|Falha automática em Testes relacionados ao Sentido Debilitado|
+|5|Falha Crítica automática em Testes relacionados ao Sentido Debilitado|
 
 ## Encantado
 
-Você não pode realizar nenhuma ação hostil contra quem o Encantou ou contra os aliados do seu encantador. Quem o Encantou tem Vantagem em Ataques contra você. Ao sofrer dano de quem o Encantou, o Encantamento é quebrado.
+Você tem certas ações restritas contra quem o Encantou. Quanto maior o valor do Encantamento, mais restritivo você estará. Quaisquer ações não descritas podem ser realizadas. Todos os valores de Encantamento fazem com que você tenha Desvantagem em Salvaguardas impostas a você por quem o Encantou.
+
+|Valor de Encantamento|Ações proibidas|
+|---|---|
+|1|Atacar, ou causar qualquer instância de dano de outra maneira. Dano Contínuo ou Persistente não contam, assim como qualquer tipo de dano que já tenha sido preparado para ser causado depois, como uma Armadilha que você armou.|
+|2|Fazer quem o Encantou passar por uma Salvaguarda de alguma forma, ou seja, efeitos que causam uma Salvaguarda não podem mais ser causados por você.|
 
 ## Envenenado
 
@@ -80,12 +102,12 @@ Quando uma Criatura Morre, ela se torna um Objeto. Ela não pode mais interagir 
 
 Você é transformado, juntamente com qualquer item que esteja vestindo ou carregando, em uma substância sólida e inanimada (geralmente pedra). Seu Peso é multiplicado por 10, e você para de envelhecer.
 
-Você está Incapacitado. Seu Bloqueio a todos os tipos de dano, exceto Dano de Impacto, aumenta em 20, e seu Bloqueio a Dano de Impacto diminui em 5. Você é Imune a Dano Sanguíneo e Dano Venenoso. Seu Bloqueio Físico também aumenta em 10.
+Você está Incapacitado. Seu Bloqueio a todos os tipos de dano, exceto Dano de Impacto, aumenta em 100, e seu Bloqueio a Dano de Impacto diminui em 20. Você é Imune a Dano Sanguíneo e Dano Venenoso.
 
-Você é Imune a doenças, mas Venenos e doenças que já estão em seu corpo são apenas suspensos, não neutralizados. Confira mais detalhes sobre Venenos no Capítulo 4.5 - Itens Consumíveis.
+Você é Imune a Doenças, mas Venenos e Doenças que já estão em seu corpo são apenas suspensos, não neutralizados. Confira mais detalhes sobre Venenos no Capítulo 4.5 - Itens Consumíveis, e sobre Doenças no Capítulo 1.15 - Sentidos e corpo.
 
 ## Sangramento
 
-Você sofre 15 de Dano Sanguíneo Contínuo. Essa Condição possui Valores, assim como a Exaustão. Ao aumentar o seu Valor de Sangramento, o Dano Contínuo aumenta em 15, e esse aumento tem efeito a partir do seu próximo Turno. Receber 1 instância de cura reduz o Valor de Sangramento em 1.
+Você sofre 15 de Dano Sanguíneo Contínuo. Essa Condição possui valores. Ao aumentar o seu valor de Sangramento, o Dano Contínuo aumenta em 15, e esse aumento tem efeito a partir do seu próximo Turno. Receber 1 instância de cura reduz o valor de Sangramento em 1.
 
 Caso você receba a Condição Sangramento quando já a tiver, o valor é aumentado em 1. Se não houver duração especificada, a Condição Sangramento dura por 2 Rodadas, mas a duração é restaurada ao ter o valor de Sangramento aumentado.

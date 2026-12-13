@@ -40,7 +40,7 @@ Você tem 7 Pontos de Origem. Cada escolha que você fizer relacionada à sua Or
 |---|---|---|
 |Escolher o Dado de Vida|Varia de acordo com o dado escolhido|Seu Dado de Vida|
 |Escolher o Dado de Mana|Varia de acordo com o dado escolhido|Seu Dado de Mana|
-|Nova Proficiência|1 ponto por Proficiência|Você se torna Proficiente em algo à sua escolha|
+|Nova Proficiência|1 ponto por Proficiência|Você se torna Proficiente (Treinado) em algo à sua escolha|
 |Pontos de Habilidade|1 ponto por Ponto de Habilidade|Você recebe 1 Ponto de Habilidade|
 |Pontos de Atributo|1 ponto por Ponto de Atributo|Você recebe 1 Ponto de Atributo|
 
@@ -60,11 +60,11 @@ Cada escolha é feita individualmente, ou seja, uma escolha para o seu Dado de V
 
 ### Perícias gratuitas
 
-Você é Perito em 4 Perícias, à sua escolha, de maneira gratuita, sem precisar gastar Pontos de Origem para isso.
+Você é Perito em 4 Perícias, à sua escolha, com o grau Treinado, de maneira gratuita, sem precisar gastar Pontos de Origem para isso.
 
 ### Proficiências
 
-Cada nova Proficiência custa 1 Ponto de Origem. Você pode se tornar Proficiente em:
+Cada nova Proficiência custa 1 Ponto de Origem e concede o grau Treinado nela. Os Pontos de Origem não concedem graus mais altos (confira os graus de Proficiência no Capítulo 1.5 - Interações com o mundo). Você pode se tornar Proficiente em:
 
 - Armaduras;
 - Armas Corpo a Corpo;

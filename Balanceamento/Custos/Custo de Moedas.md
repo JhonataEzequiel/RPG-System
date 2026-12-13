@@ -118,6 +118,7 @@ Os multiplicadores de preço por duração são: 1 Rodada, 1x; 2 Rodadas, 1,5x; 
 |5 de Dano Contínuo|7 PP 5 PC|1 PO 1 PP 3 PC|1 PO 5 PP|2 PO 2 PP 5 PC|3 PO 7 PP 5 PC|11 PO 2 PP 5 PC|22 PO 5 PP|
 |5 de PV Temporário|7 PP 5 PC|1 PO 1 PP 3 PC|1 PO 5 PP|2 PO 2 PP 5 PC|3 PO 7 PP 5 PC|11 PO 2 PP 5 PC|22 PO 5 PP|
 |1 de PM Temporário|1 PO 5 PP|2 PO 2 PP 5 PC|3 PO|4 PO 5 PP|7 PO 5 PP|22 PO 5 PP|45 PO|
+|1 de Vigor Temporário|1 PO 2 PP 5 PC|1 PO 5 PP|1 PO 7 PP 5 PC|2 PO|2 PO 5 PP|3 PO 7 PP 5 PC|5 PO|
 |5 de Regeneração de PV|1 PO 5 PP|2 PO 2 PP 5 PC|3 PO|4 PO 5 PP|7 PO 5 PP|22 PO 5 PP|45 PO|
 |1 de Regeneração de PM|3 PO|4 PO 5 PP|6 PO|9 PO|15 PO|45 PO|90 PO|
 |+1 em Bônus de Teste de Ataques|3 PO|4 PO 5 PP|6 PO|9 PO|15 PO|45 PO|90 PO|
@@ -135,6 +136,8 @@ Outros efeitos menores são efeitos situacionais ou de utilidade, sem impacto di
 Os preços de Bloqueio partem do preço permanente da seção 2.1, que é o teto: o valor de mais de uma hora é igual ao permanente, e os demais seguem os multiplicadores acima.
 
 Os PVs Temporários custam metade da Regeneração, pois não contam como instância de cura, ou seja, não diminuem o poder da Condição Morrendo nem se beneficiam de Habilidades e efeitos que melhorem as curas.
+
+O Vigor Temporário é gasto uma única vez e não é renovado a cada Rodada, como o Vigor Máximo. Por isso, o preço dele cresce devagar com a duração, em vez de seguir os multiplicadores acima. Os valores seguem a proporção usada nos demais efeitos temporários entre PMs e PO, de 2,5 PO para cada PM do documento Custos de Mana, e usam o preço de 1 Encontro como base para 1 hora (1,5x) e mais de uma hora (2x). Sem duração especificada, o Vigor Temporário dura 1 Encontro.
 
 ### 2.4 Dano Persistente em Área
 

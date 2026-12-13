@@ -43,28 +43,61 @@ Algumas regras preveem momentos em que você pode receber Bônus de Teste, Vanta
 
 Se o total do Teste superar a CD em 5 ou mais, você tem um Sucesso Crítico. Se ficar 5 ou mais abaixo da CD, você tem uma Falha Crítica. Cada regra define o efeito adicional que acompanha um crítico. Bônus de Teste, Vantagem e Desvantagem influenciam nas suas chances de ter um Sucesso Crítico ou Falha Crítica. Com Vantagem ou Desvantagem, o crítico é determinado pelo total final escolhido.
 
+### Resultados garantidos
+
+Alguns efeitos garantem o resultado de um Teste. Um efeito que diga que você sempre falha em determinados Testes causa uma Falha, e não uma Falha Crítica, e um efeito que diga que você sempre é bem-sucedido causa um Sucesso, e não um Sucesso Crítico. Apenas um efeito que cite o crítico de forma explícita, como "você sempre tem um Sucesso Crítico" ou "você sempre tem uma Falha Crítica", garante um crítico. Um resultado garantido vale independentemente do total do Teste.
+
 ## Proficiência
 
-A Proficiência é a capacidade técnica de realizar uma atividade, utilizar um item, resistir a um efeito e assim por diante. Quem a possui é chamado de Proficiente naquilo. Por exemplo, ser Proficiente em Armaduras permite utilizá-las com eficácia, e ser Proficiente em uma Perícia, o que faz de você um Perito nela, permite se destacar nessa competência. A Proficiência é uma capacidade, e não um número: o quanto ela ajuda você em um Teste é dado pelo Bônus de Proficiência.
+A Proficiência é a capacidade técnica de realizar uma atividade, utilizar um item, resistir a um efeito e assim por diante. Quem a possui é chamado de Proficiente naquilo. Por exemplo, ser Proficiente em Armaduras permite utilizá-las com eficácia, e ser Proficiente em uma Perícia, o que faz de você um Perito nela, permite se destacar nessa competência. A Proficiência é uma capacidade, e não um número: o quanto ela ajuda você em um Teste depende do grau dela e do Bônus de Proficiência que esse grau concede.
 
 Todas as Salvaguardas são Proficientes por natureza, como explicado a seguir. Nos demais casos, você só é Proficiente quando uma regra diz que é, como a de Perícias no Capítulo 1.14 - Perícias.
 
+### Graus de Proficiência
+
+Toda Proficiência tem um grau, que mede o quanto você domina aquilo. Os graus, do menor para o maior, são Destreinado, Treinado, Especialista, Mestre e Lendário. Quem não é Proficiente em algo é Destreinado naquilo, e ser Proficiente significa ter, no mínimo, o grau Treinado. Cada Proficiência tem o seu próprio grau, de modo que você pode, por exemplo, ser Treinado em Armas Corpo a Corpo e Especialista em Atletismo.
+
+Uma Proficiência sempre é obtida no grau Treinado. O grau só aumenta por meio de regras e efeitos que digam que o aumentam, como as Habilidades (confira o Capítulo 5 - Habilidades), e sempre um grau por vez, na ordem acima, sem pular nenhum.
+
+|Grau|Bônus de Proficiência|
+|---|---|
+|Destreinado|0|
+|Treinado|Nível + 2|
+|Especialista|Nível + 4|
+|Mestre|Nível + 6|
+|Lendário|Nível + 8|
+
 ### Bônus de Proficiência
 
-O Bônus de Proficiência representa o quanto a sua experiência o torna mais eficaz naquilo em que você é Proficiente. Ele cresce conforme você sobe de Nível e é dado pela seguinte fórmula:
+O Bônus de Proficiência representa o quanto a sua experiência o torna mais eficaz naquilo em que você é Proficiente. Ele cresce conforme você sobe de Nível e conforme o grau da sua Proficiência aumenta, como mostra a tabela anterior. A fórmula é:
 
-**Bônus de Proficiência = Nível + 2**
+**Bônus de Proficiência = Nível + 2 + 2 x quantidade de graus acima de Treinado**
 
-Ao ser Proficiente em um Teste, você soma o seu Bônus de Proficiência ao total dele. Por ser um Bônus de Teste, ele altera apenas o total do Teste, e não os dados rolados.
+Ao ser Proficiente em um Teste, você soma o seu Bônus de Proficiência ao total dele, usando o grau que você tem naquela Proficiência. Por ser um Bônus de Teste, ele altera apenas o total do Teste, e não os dados rolados.
+
+Quando uma regra cita o Bônus de Proficiência sem dizer a qual Proficiência ele se refere, usa-se o Bônus de Proficiência do grau Treinado, a não ser que a regra diga o contrário. A exceção são as Salvaguardas causadas por Magias, explicada a seguir.
 
 ## Salvaguardas
 
 Salvaguardas são Testes feitos com o intuito de resistir ou evitar um efeito, seja totalmente ou parcialmente. Elas são separadas pelos sete Atributos. Uma Salvaguarda é um Teste de um Atributo só, então você rola dois dados daquele Atributo. Por exemplo, em uma Salvaguarda de Destreza, com Destreza 4 (d6), você rola 2d6 e compara o total com a CD.
 
-Você sempre é Proficiente nas Salvaguardas que faz. Portanto, soma o seu Bônus de Proficiência ao total de toda Salvaguarda. O mesmo vale para as Salvaguardas que você causa: o seu Bônus de Proficiência também entra na CD.
+Você sempre é Proficiente nas Salvaguardas que faz, no mínimo com o grau Treinado. Portanto, soma o seu Bônus de Proficiência ao total de toda Salvaguarda, usando o grau que você tem nela. O mesmo vale para as Salvaguardas que você causa: o Bônus de Proficiência também entra na CD. Nas Salvaguardas causadas por Magias, é o do grau que você tem em Ataques Mágicos. Nas demais, a não ser que o efeito diga o contrário, é o do grau Treinado.
 
 A CD padrão de uma Salvaguarda causada por você é dada pela seguinte fórmula:
 
 **CD = 4 + valor de um Atributo + Bônus de Proficiência**
 
 O Atributo usado na CD depende do efeito. Muitos efeitos que causam Salvaguardas têm os seus próprios Requisitos de Atributos. Nesse caso, você escolhe um dos Atributos requisitados para somar à CD. Caso o efeito não tenha nenhum, você escolhe entre qualquer um dos sete Atributos. Por exemplo, ao causar uma Salvaguarda com um efeito que requisita Sabedoria ou Carisma, e tendo Sabedoria 3 e Carisma 5, você pode escolher o Carisma. No Nível 1, com Bônus de Proficiência 3, a CD é 12.
+
+### Graus de sucesso das Salvaguardas
+
+Toda Salvaguarda tem quatro resultados possíveis, chamados de graus de sucesso, que seguem a regra dos Críticos:
+
+|Grau de sucesso|Total da Salvaguarda|
+|---|---|
+|Falha Crítica|5 ou mais abaixo da CD|
+|Falha|inferior à CD, mas menos de 5 abaixo dela|
+|Sucesso|igual ou superior à CD, mas menos de 5 acima dela|
+|Sucesso Crítico|5 ou mais acima da CD|
+
+Todo efeito que cause uma Salvaguarda descreve o que acontece em cada um dos quatro graus. Com Vantagem ou Desvantagem, o grau é determinado pelo total final escolhido. As regras de resultados garantidos valem para as Salvaguardas: se um efeito diz que você sempre falha ou sempre é bem-sucedido em uma Salvaguarda, o grau é Falha ou Sucesso, respectivamente.

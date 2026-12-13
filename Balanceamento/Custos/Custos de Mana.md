@@ -138,7 +138,7 @@ O multiplicador de Área vale para o preço de todos os efeitos que afetam as Cr
 
 O multiplicador depende do peso de Área de cada efeito, que mede o quanto ele pesa no combate. Quanto mais leve o efeito, mais devagar o preço cresce com o tamanho da Área. Uma Magia com efeitos de pesos diferentes aplica a cada um o seu próprio multiplicador.
 
-- **Pleno**: dano, cura, restauração de Mana, Dano Contínuo, Dano Persistente em Área, Regeneração, PVs e PMs Temporários, Bloqueios, Bloqueios negativos, Imunidades e as Condições Agarrado, Atordoado, Encantado, Incapacitado, Petrificado, Exausto e Morto.
+- **Pleno**: dano, cura, restauração de Mana, Dano Contínuo, Dano Persistente em Área, Regeneração, PVs, PMs e Vigor Temporários, Bloqueios, Bloqueios negativos, Imunidades e as Condições Agarrado, Atordoado, Encantado, Incapacitado, Petrificado, Exausto e Morto.
 - **Reduzido**: as demais Condições, bônus e penalidades (Bônus de Teste, Evasão, Atributos, Perícias e Salvaguardas), Deslocamento, empurrar, puxar e teletransporte.
 - **Mínimo**: efeitos utilitários, precificados pelos Patamares da seção Efeitos utilitários.
 
@@ -178,8 +178,10 @@ O preço de um efeito pressupõe que ele ocorre sempre e por toda a duração. T
 |Dano em alvo único sem Ataque Mágico e sem Salvaguarda|1,05|
 |Dano em múltiplos alvos com Ataque Mágico|1,05|
 |Efeito não danoso que exige acertar um Ataque Mágico|0,90|
-|Salvaguarda que reduz o dano à metade em caso de sucesso|0,85|
-|Salvaguarda que nega o efeito em caso de sucesso|0,75|
+|Salvaguarda: o Sucesso Crítico anula o efeito, o Sucesso o reduz à metade, e a Falha e a Falha Crítica o aplicam por inteiro|0,85|
+|Salvaguarda: o Sucesso e o Sucesso Crítico anulam o efeito, e a Falha e a Falha Crítica o aplicam por inteiro|0,75|
+|Salvaguarda como na primeira linha, mas a Falha Crítica dobra o efeito|1,10|
+|Salvaguarda com outros resultados|fórmula de Fator das Salvaguardas|
 |O alvo repete a Salvaguarda sem custo|0,80|
 |O alvo repete a Salvaguarda gastando 1 de Vigor|0,95|
 |O efeito se encerra caso o alvo sofra dano ou seja alvo de um Ataque|0,85|
@@ -192,8 +194,18 @@ O preço de um efeito pressupõe que ele ocorre sempre e por toda a duração. T
 
 - Cada fator vale para o efeito a que se refere, e não para a Magia inteira. Por exemplo, em uma Magia cuja Salvaguarda nega uma Condição, mas cujo dano é sempre recebido, o fator de 0,75 se aplica apenas à Condição.
 - Os fatores de um mesmo efeito se multiplicam entre si, e o resultado nunca fica abaixo de 0,50.
-- Falhas Críticas com efeitos pré-estabelecidos pela Magia não alteram o fator.
+- Em Ataques, Falhas Críticas com efeitos pré-estabelecidos pela Magia não alteram o fator. Em Salvaguardas, os quatro graus de sucesso entram no fator pela fórmula de Fator das Salvaguardas.
 - Ao se conceder os efeitos de uma Arma, Armadura ou Escudo, mesmo que não sejam um item conjurado em si, eles substituem a forma padrão. Uma Armadura com duas Escalas, por exemplo, seria por vezes muito mais cara se a fórmula padrão fosse seguida. Por isso, caso o requisito de uso da Magia seja não estar com uma Armadura equipada, ela custará bem menos, podendo ser de um patamar Menor ou Moderado, de acordo com a seção Efeitos utilitários. Para Armas e Escudos, estar com as mãos necessárias desocupadas torna a Magia mais barata, porque é como se estivesse sendo entregue uma Arma, não causando dano em si com a Magia. Ela ainda exige Ataques, que exigem Testes, e assim por diante.
+
+#### Fator das Salvaguardas
+
+Como toda Salvaguarda tem quatro graus de sucesso, o fator dela depende do que acontece em cada um. O preço do efeito é calculado para o grau Falha, e o fator mede quanto desse efeito, em média, de fato ocorre:
+
+**Fator = 0,25 x F(Falha Crítica) + 0,50 x F(Falha) + 0,20 x F(Sucesso) + 0,05 x F(Sucesso Crítico)**
+
+F(grau) é o preço do efeito naquele grau dividido pelo preço do efeito na Falha. Se nada acontece no grau, F é 0, e se o efeito dobra, F é 2. Os pesos refletem uma CD típica, em que cerca de 75% das Salvaguardas falham. Os fatores da tabela são casos particulares dessa fórmula, e ela só se aplica ao efeito que depende da Salvaguarda.
+
+Por exemplo, uma Magia de dano com 2X na Falha Crítica, X na Falha, 0,5X no Sucesso e nada no Sucesso Crítico tem fator 0,25 x 2 + 0,50 x 1 + 0,20 x 0,5 + 0 = 1,10. Já uma Magia que causa Amedrontado 3 na Falha Crítica, Amedrontado 2 na Falha, Amedrontado 1 no Sucesso e nada no Sucesso Crítico, por 1 Rodada, tem preços de 8, 4,5 e 2 PMs nos três primeiros graus (seção 6.3), ou seja, F de aproximadamente 1,78, 1 e 0,44, e fator de aproximadamente 1,03.
 
 #### Restrições de alvo
 
@@ -244,6 +256,8 @@ Desconto fixo, aplicado depois dos percentuais:
 |+1,5 metro de Deslocamento em um servo invocado|0,25 PM|
 |+1 de Vigor de um servo invocado|3 PMs|
 
+Em Condições com valores, remover a Condição inteira usa o preço do valor que o alvo tem, e reduzir o valor custa 1/4 da diferença entre o preço do valor atual e o do valor reduzido, por 1 Encontro.
+
 Servos invocados sempre duram 1 Encontro e sempre agem no mesmo Turno do mestre deles (o conjurador que os invocou).
 
 Instâncias adicionais de um Ataque, como em "causa o dano de 3 Ataques", compartilham um único Teste. A primeira instância é paga pelo custo de Vigor do Ataque, e cada uma das demais custa 20 PMs. Os fatores de Área e de múltiplos alvos se aplicam normalmente.
@@ -275,10 +289,13 @@ Os multiplicadores de preço por duração são: 1 Rodada, 1x; 2 Rodadas, 1,25x;
 |+1 de Evasão / retirar 1 de Evasão do alvo|1 PM|1,25 PM|1,5 PM|1,75 PM|2,5 PMs|
 |5 PVs Temporários|0,3 PM|0,375 PM|0,45 PM|0,525 PM|0,75 PM|
 |1 PM Temporário|0,6 PM|0,75 PM|0,9 PM|1,05 PM|1,5 PM|
+|1 de Vigor Temporário|0,5 PM|0,6 PM|0,7 PM|0,8 PM|1 PM|
 |5 de Regeneração de PV|0,5 PM|1 PM|1,5 PM|2 PMs|2,5 PMs|
 |1 de Regeneração de PM|1 PM|2 PMs|3 PMs|4 PMs|5 PMs|
 |5 de Dano Contínuo|0,25 PM|0,5 PM|0,75 PM|1 PM|1,25 PM|
 |5 de Dano Persistente em Área (multiplica pela Área)|0,25 PM|0,5 PM|0,75 PM|1 PM|1,25 PM|
+
+O Vigor Temporário é gasto uma única vez e não é renovado a cada Rodada, como o Vigor Máximo. Por isso, o preço dele cresce devagar com a duração, em vez de seguir os multiplicadores acima. O valor de 1 Rodada, 0,5 PM, parte de dois pontos de referência: 1 de Vigor vale cerca de 10% do preço de uma Magia típica de 5 PMs, como no desconto de 1 de Vigor da seção 5, e 1 de Vigor de um servo invocado custa 3 PMs por um Encontro inteiro (seção 6.1). Para durações maiores que 1 Encontro, siga a seção 6.4.
 
 ### 6.3 Condições
 
@@ -288,14 +305,37 @@ As Condições seguem os mesmos multiplicadores de duração da seção 6.2.
 |---|---|---|---|---|---|
 |Caído|2 PMs|2,5 PMs|3 PMs|3,5 PMs|5 PMs|
 |Agarrado|3 PMs|3,75 PMs|4,5 PMs|5,25 PMs|7,5 PMs|
-|Amedrontado|4 PMs|5 PMs|6 PMs|7 PMs|10 PMs|
-|Atordoado|3 PMs|3,75 PMs|4,5 PMs|5,25 PMs|7,5 PMs|
-|Debilitado (1 sentido)|3 PMs|3,75 PMs|4,5 PMs|5,25 PMs|7,5 PMs|
-|Encantado|7 PMs|8,75 PMs|10,5 PMs|12,25 PMs|17,5 PMs|
 |Incapacitado|15 PMs|18,75 PMs|22,5 PMs|26,25 PMs|37,5 PMs|
 |Petrificado|15 PMs|18,75 PMs|22,5 PMs|26,25 PMs|37,5 PMs|
 |Furtivo|2 PMs|2,5 PMs|3 PMs|3,5 PMs|5 PMs|
 |Invisível|3 PMs|3,75 PMs|4,5 PMs|5,25 PMs|7,5 PMs|
+
+Condições com valores seguem a tabela a seguir. O preço de cada valor já inclui os efeitos dos valores anteriores, e os valores seguem a mesma regra dos multiplicadores de duração. Os preços partem dos efeitos equivalentes da seção 6.2:
+
+- **Amedrontado**: 1 PM por ponto de penalidade em Ataques e 1 PM por 1,5 metro de Deslocamento reduzido (no valor 4, o Deslocamento chega a 0, contado como 9 metros), com fator de 2/3 por só valer em relação à fonte do medo, arredondado para os 0,5 PM mais próximos.
+- **Atordoado**: 1,5 PM por ponto de valor, que é a penalidade em todos os Testes.
+- **Debilitado**: 0,25 PM por ponto de penalidade nos valores de 1 a 3. Os valores 4 e 5 são os resultados garantidos de uma Perícia (seção 6.5). A Voz não tem valores e custa o mesmo que o valor 4.
+- **Encantado**: o valor 1 custa metade do valor 2, que equivale ao preço da versão anterior da Condição.
+
+|Condição aplicada|1 Rodada|2 Rodadas|3 Rodadas|4 Rodadas|1 Encontro|
+|---|---|---|---|---|---|
+|Amedrontado 1|2 PMs|2,5 PMs|3 PMs|3,5 PMs|5 PMs|
+|Amedrontado 2|4,5 PMs|5,625 PMs|6,75 PMs|7,875 PMs|11,25 PMs|
+|Amedrontado 3|8 PMs|10 PMs|12 PMs|14 PMs|20 PMs|
+|Amedrontado 4|9,5 PMs|11,875 PMs|14,25 PMs|16,625 PMs|23,75 PMs|
+|Atordoado 1|1,5 PM|1,875 PM|2,25 PMs|2,625 PMs|3,75 PMs|
+|Atordoado 2|3 PMs|3,75 PMs|4,5 PMs|5,25 PMs|7,5 PMs|
+|Atordoado 3|4,5 PMs|5,625 PMs|6,75 PMs|7,875 PMs|11,25 PMs|
+|Atordoado 4|6 PMs|7,5 PMs|9 PMs|10,5 PMs|15 PMs|
+|Atordoado 5|7,5 PMs|9,375 PMs|11,25 PMs|13,125 PMs|18,75 PMs|
+|Debilitado (Sentido) 1|0,75 PM|0,9375 PM|1,125 PM|1,3125 PM|1,875 PM|
+|Debilitado (Sentido) 2|1,25 PM|1,5625 PM|1,875 PM|2,1875 PMs|3,125 PMs|
+|Debilitado (Sentido) 3|1,75 PM|2,1875 PMs|2,625 PMs|3,0625 PMs|4,375 PMs|
+|Debilitado (Sentido) 4|3 PMs|3,75 PMs|4,5 PMs|5,25 PMs|7,5 PMs|
+|Debilitado (Sentido) 5|4,5 PMs|5,625 PMs|6,75 PMs|7,875 PMs|11,25 PMs|
+|Debilitado (Voz)|3 PMs|3,75 PMs|4,5 PMs|5,25 PMs|7,5 PMs|
+|Encantado 1|3,5 PMs|4,375 PMs|5,25 PMs|6,125 PMs|8,75 PMs|
+|Encantado 2|7 PMs|8,75 PMs|10,5 PMs|12,25 PMs|17,5 PMs|
 
 A Condição Exausto dura até um Descanso Longo. O preço é pelo Valor de Exaustão aplicado, já incluindo os efeitos dos Valores anteriores.
 
@@ -310,7 +350,7 @@ A Condição Exausto dura até um Descanso Longo. O preço é pelo Valor de Exau
 
 ### 6.4 Durações longas
 
-Para efeitos de bônus e penalidades, Condições, PVs e PMs Temporários e efeitos utilitários, multiplique o preço da coluna de 1 Encontro. PVs e PMs Temporários sem duração especificada contam como 1 hora. Dano Contínuo, Dano Persistente em Área e Regeneração não possuem durações maiores que 1 Encontro.
+Para efeitos de bônus e penalidades, Condições, PVs, PMs e Vigor Temporários e efeitos utilitários, multiplique o preço da coluna de 1 Encontro. PVs e PMs Temporários sem duração especificada contam como 1 hora, e o Vigor Temporário, como 1 Encontro. Dano Contínuo, Dano Persistente em Área e Regeneração não possuem durações maiores que 1 Encontro.
 
 |Duração|Multiplicador|
 |---|---|
@@ -326,9 +366,22 @@ Para efeitos de bônus e penalidades, Condições, PVs e PMs Temporários e efei
 
 - **Vantagem ou Desvantagem**: valem 3 pontos do bônus equivalente. Por exemplo, Vantagem em Testes de uma Perícia vale 3 x o preço de +1 em Teste de Perícia.
 - **Imunidade a um tipo de dano**: custa como 250 pontos de Bloqueio isolado.
-- **Imunidade a uma Condição negativa**: custa metade do preço da Condição, na mesma duração.
-- **Valores de referência**: efeitos que somam o Bônus de Proficiência, o Nível ou um valor de Atributo são cobrados com os valores do Nível 10: Bônus de Proficiência 12, Nível 10 e valor de Atributo 8 (o Limite de Atributo do Nível 10). Uma instância adicional do dano de um Ataque custa 20 PMs.
+- **Imunidade a uma Condição negativa**: custa metade do preço da Condição, na mesma duração. Em Condições com valores, usa-se o preço do maior valor.
+- **Valores de referência**: efeitos que somam o Bônus de Proficiência, o Nível ou um valor de Atributo são cobrados com os valores do Nível 10: Bônus de Proficiência 12 (grau Treinado), Nível 10 e valor de Atributo 8 (o Limite de Atributo do Nível 10). Uma instância adicional do dano de um Ataque custa 20 PMs.
 - **Efeitos sem preço na tabela**: efeitos que não têm linha nas seções anteriores e que não são dano, cura, bônus, penalidade nem Condição são enquadrados em um Patamar da seção Efeitos utilitários.
+
+#### Resultados garantidos
+
+Alguns efeitos garantem o resultado de Testes. Um efeito que diga que o alvo sempre falha ou sempre é bem-sucedido garante uma Falha ou um Sucesso normais, e apenas um efeito que cite o crítico garante uma Falha Crítica ou um Sucesso Crítico (Capítulo 1.5). Os preços partem de pontos equivalentes do Bônus de Teste: Falha ou Sucesso garantidos valem 12 pontos, e um crítico garantido vale 18 pontos (1,5 vez). Cada ponto custa o preço do bônus equivalente da seção 6.2, e os resultados são cobrados pelo mesmo preço quando beneficiam ou prejudicam.
+
+|Efeito|Uma Perícia|Ataques|Salvaguardas de um Atributo|Uma Salvaguarda específica|
+|---|---|---|---|---|
+|Sempre Falha|3 PMs|12 PMs|2,4 PMs|1,2 PM|
+|Sempre Sucesso|3 PMs|12 PMs|2,4 PMs|1,2 PM|
+|Sempre Falha Crítica|4,5 PMs|18 PMs|3,6 PMs|1,8 PM|
+|Sempre Sucesso Crítico|4,5 PMs|20 PMs|3,6 PMs|1,8 PM|
+
+Os preços são por 1 Rodada e seguem os multiplicadores de duração da seção 6.2 e da seção 6.4. "Ataques" inclui todos os Ataques do alvo, Físicos e Mágicos. "Uma Salvaguarda específica" é uma única Salvaguarda, como a próxima que o alvo fizer ou a causada por um efeito específico, e custa metade do preço das Salvaguardas de um Atributo, como no fator de efeitos que só funcionam na próxima coisa que o alvo faz. O Sucesso Crítico em Ataques inclui o dano adicional do Ataque Crítico (10 x Nível), calculado com o Nível 10 de referência: 100 de dano, ou 2 PMs.
 
 ### 6.6 Efeitos utilitários
 

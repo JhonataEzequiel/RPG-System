@@ -14,9 +14,9 @@ O nome de uma Perícia representa, ao mesmo tempo, a competência e todo e qualq
 
 ## Proficiência em Perícias
 
-Você pode ser Proficiente em Perícias (confira a Proficiência e o Bônus de Proficiência no Capítulo 1.5 - Interações com o mundo). Quem é Proficiente em uma Perícia é chamado de Perito nela, e isso não representa nenhum grau acima da Proficiência. Em um Teste de uma Perícia na qual você é Perito, soma o seu Bônus de Proficiência ao total. Esse bônus não depende dos Atributos usados: se o Mestre trocar os Atributos do Teste, o Bônus de Proficiência continua valendo, pois o Teste ainda é da mesma Perícia. A quantidade de Perícias em que você é Perito e a forma de adquirir mais estão no Capítulo 2 - Criação de personagens.
+Você pode ser Proficiente em Perícias (confira a Proficiência, os graus de Proficiência e o Bônus de Proficiência no Capítulo 1.5 - Interações com o mundo). Quem é Proficiente em uma Perícia é chamado de Perito nela. Ser Perito não indica um grau específico: um Perito pode ter o grau Treinado, Especialista, Mestre ou Lendário na Perícia, e quem é Destreinado nela não é Perito. Em um Teste de uma Perícia na qual você é Perito, soma o Bônus de Proficiência do seu grau nela ao total. Esse bônus não depende dos Atributos usados: se o Mestre trocar os Atributos do Teste, o Bônus de Proficiência continua valendo, pois o Teste ainda é da mesma Perícia. A quantidade de Perícias em que você é Perito, todas obtidas no grau Treinado, e a forma de adquirir mais estão no Capítulo 2 - Criação de personagens.
 
-**Exemplo**: você é Perito em Intimidação, que usa Carisma e Força. No Nível 5, com Bônus de Proficiência 7, Carisma 4 (d6) e Força 2 (d4), você rola 1d6 e 1d4 e soma 7 ao total. Se o Mestre pedir apenas Força para o Teste, você rola 2d4 e soma os mesmos 7.
+**Exemplo**: você é Perito em Intimidação, com o grau Treinado, que usa Carisma e Força. No Nível 5, com Bônus de Proficiência 7, Carisma 4 (d6) e Força 2 (d4), você rola 1d6 e 1d4 e soma 7 ao total. Se o Mestre pedir apenas Força para o Teste, você rola 2d4 e soma os mesmos 7. Se você fosse Especialista em Intimidação, o Bônus de Proficiência seria 9.
 
 ## Lista de Perícias
 
@@ -61,7 +61,7 @@ Toda Criatura possui uma Percepção Passiva, que mede o quanto ela nota do que 
 
 **Percepção Passiva = 4 + Percepção**
 
-Como o nome de uma Perícia representa todo e qualquer bônus nela, a Percepção inclui o seu Bônus de Proficiência, caso você seja Perito em Percepção, e quaisquer outros Bônus de Teste que você tenha nessa Perícia. Por não haver rolagem, a Percepção Passiva não inclui Vantagem nem Desvantagem. Assim como a Evasão, a Percepção Passiva mínima é 0, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes.
+Como o nome de uma Perícia representa todo e qualquer bônus nela, a Percepção inclui o Bônus de Proficiência do seu grau, caso você seja Perito em Percepção, e quaisquer outros Bônus de Teste que você tenha nessa Perícia. Por não haver rolagem, a Percepção Passiva não inclui Vantagem nem Desvantagem. Assim como a Evasão, a Percepção Passiva mínima é 0, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes.
 
 ### Ficando Furtivo
 

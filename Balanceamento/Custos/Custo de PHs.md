@@ -8,12 +8,12 @@ A moeda base é 1 PH. Alguns valores já são definidos pelas regras do Capítul
 
 |Efeito|Preço|
 |---|---|
-|Proficiência (Armaduras, Armas Corpo a Corpo, Armas à Distância, Ataques Mágicos)|1 PH|
-|Perito em uma Perícia|1 PH|
+|Proficiência, no grau Treinado (Armaduras, Armas Corpo a Corpo, Armas à Distância, Ataques Mágicos)|1 PH|
+|Perito em uma Perícia, no grau Treinado|1 PH|
 |Aumentar o Dado de Vida ou de Mana em 1 grau em relação ao dado anterior|1 PH|
 |+1 Ponto de Atributo|1 PH|
 
-Efeitos que dependem do Bônus de Proficiência, do Nível ou de um valor de Atributo usam os valores de referência do Nível 10: Bônus de Proficiência 12, Nível 10 e valor 8 (o Limite de Atributo do Nível 10).
+Efeitos que dependem do Bônus de Proficiência, do Nível ou de um valor de Atributo usam os valores de referência do Nível 10: Bônus de Proficiência 12 (grau Treinado), Nível 10 e valor 8 (o Limite de Atributo do Nível 10).
 
 Uma Habilidade com vários efeitos soma o preço de cada um.
 
@@ -43,8 +43,11 @@ Alguns efeitos ruins e restrições conferem descontos às Habilidades. Os desco
 
 |Efeito|Desconto|
 |---|---|
-|Requer uma Salvaguarda e o dano cai à metade em caso de sucesso ou o efeito é negado parcialmente|reduz 1/8 do custo total|
-|Requer uma Salvaguarda e o efeito é negado em caso de sucesso|reduz 1/4 do custo total|
+|Requer uma Salvaguarda: o Sucesso reduz o efeito à metade (ou o nega parcialmente), o Sucesso Crítico o nega, e a Falha e a Falha Crítica o aplicam por inteiro|reduz 1/8 do custo total|
+|Requer uma Salvaguarda: o Sucesso e o Sucesso Crítico negam o efeito, e a Falha e a Falha Crítica o aplicam por inteiro|reduz 1/4 do custo total|
+|Requer uma Salvaguarda como na primeira linha, mas a Falha Crítica dobra o efeito|acrescenta 1/10 do custo total|
+
+Para qualquer outra combinação de resultados, calcule o fator pela fórmula de Fator das Salvaguardas do documento Custos de Mana, usando preços em PH, e o desconto é 1 menos o fator (se o resultado for negativo, é um acréscimo).
 
 **Restrições**
 
@@ -75,6 +78,17 @@ Quanto maior o requisito, menor o custo. Os Requisitos de Atributos se somam.
 |Habilidade|desconta 0,2 PH por PH de custo da Habilidade|
 
 Por exemplo, uma Habilidade que exige 5 de Destreza e 5 de Força desconta 1 PH.
+
+### 1.2 Graus de Proficiência
+
+Cada grau acima de Treinado soma 2 ao Bônus de Proficiência. O preço de aumentar um grau é o de um bônus de +2 equivalente da seção 2.1. Os preços de Ataques já incluem o desconto de 1/4 por valerem para um só tipo de Ataque, e não recebem esse desconto de novo.
+
+|Aumentar em 1 grau a Proficiência em|Preço|
+|---|---|
+|uma Perícia|0,24 PH|
+|um tipo de Ataque (Corpo a Corpo, à Distância, Mágico ou Desarmado)|1,2 PH|
+|Salvaguardas de um Atributo|0,3 PH|
+|todas as Salvaguardas|2,1 PH|
 
 ## 2. Efeitos
 
@@ -123,7 +137,20 @@ Efeitos utilitários menores são efeitos situacionais, sem impacto direto no co
 
 - **Vantagem ou Desvantagem**: valem 3 pontos do bônus equivalente. Por exemplo, Vantagem em Testes de uma Perícia vale 3 x 0,12 PH.
 - **Imunidade a um tipo de dano**: custa 4 PH (ou seja, tem que ter algum desconto).
-- **Imunidade a uma Condição negativa**: custa metade do preço da Condição por 1 Rodada (seção 2.5).
+- **Imunidade a uma Condição negativa**: custa metade do preço da Condição por 1 Rodada (seção 2.5). Em Condições com valores, usa-se o preço do maior valor.
+
+#### Resultados garantidos
+
+Alguns efeitos garantem o resultado de Testes. Um efeito que diga que o alvo sempre falha ou sempre é bem-sucedido garante uma Falha ou um Sucesso normais, e apenas um efeito que cite o crítico garante uma Falha Crítica ou um Sucesso Crítico (Capítulo 1.5). Os preços partem de pontos equivalentes do Bônus de Teste: Falha ou Sucesso garantidos valem 8 pontos, e um crítico garantido vale 12 pontos (1,5 vez). Cada ponto custa o preço do bônus equivalente da seção 2.1, e os resultados custam o mesmo quando beneficiam ou prejudicam. Os preços a seguir são permanentes, e efeitos temporários seguem a seção 2.5.
+
+|Efeito|Uma Perícia|Ataques|Salvaguardas de um Atributo|Uma Salvaguarda específica|
+|---|---|---|---|---|
+|Sempre Falha|0,96 PH|6,4 PH|1,2 PH|0,6 PH|
+|Sempre Sucesso|0,96 PH|6,4 PH|1,2 PH|0,6 PH|
+|Sempre Falha Crítica|1,44 PH|9,6 PH|1,8 PH|0,9 PH|
+|Sempre Sucesso Crítico|1,44 PH|11 PH|1,8 PH|0,9 PH|
+
+"Ataques" inclui todos os Ataques do alvo, Físicos e Mágicos. "Uma Salvaguarda específica" é uma única Salvaguarda, como a próxima que o alvo fizer ou a causada por um efeito específico, e custa metade do preço das Salvaguardas de um Atributo. O Sucesso Crítico em Ataques inclui o dano adicional do Ataque Crítico (10 x Nível), calculado com o Nível 10 de referência: 100 de dano, ou 1,4 PH.
 
 ### 2.2 Efeitos de Magia
 
@@ -157,7 +184,7 @@ Os preços de cura e Mana usados aqui são derivados do Custo de Moedas.
 |1 PM restaurado|0,3 PH|
 |Empurrar ou puxar o alvo à força (1,5 metro)|0,1 PH|
 |Teletransporte (1,5 metro)|0,1 PH|
-|Remover uma Condição negativa|metade do preço da Condição por 1 Encontro|
+|Remover uma Condição negativa|metade do preço da Condição por 1 Encontro (em Condições com valores, veja a observação a seguir)|
 |5 de PV em um servo invocado|0,04 PH|
 |1 de Evasão em um servo invocado|0,1 PH|
 |5 de Bloqueio em um servo invocado|0,06 PH|
@@ -167,6 +194,8 @@ Os preços de cura e Mana usados aqui são derivados do Custo de Moedas.
 |1 de Vigor de um servo invocado por Rodada|0,8 PH|
 
 Instâncias adicionais de um Ataque, como em "causa o dano de 3 Ataques", compartilham um único Teste. A primeira instância é paga pelo custo de Vigor do Ataque, e cada uma das demais custa 2 PH antes dos descontos.
+
+Em Condições com valores, remover a Condição inteira usa o preço do valor que o alvo tem, e reduzir o valor custa metade da diferença entre o preço do valor atual e o do valor reduzido, por 1 Encontro.
 
 ### 2.4 Efeitos persistentes
 
@@ -182,6 +211,9 @@ Os multiplicadores de preço por duração são: 1 Rodada, 1x; 2 Rodadas, 1,5x; 
 |1 de Regeneração de PM|0,3 PH|0,45 PH|0,6 PH|0,9 PH|1,5 PH|
 |5 PVs Temporários|0,12 PH|0,18 PH|0,24 PH|0,36 PH|0,6 PH|
 |1 PM Temporário|0,24 PH|0,36 PH|0,48 PH|0,72 PH|1,2 PH|
+|1 de Vigor Temporário|0,1 PH|0,12 PH|0,14 PH|0,16 PH|0,2 PH|
+
+O Vigor Temporário é gasto uma única vez e não é renovado a cada Rodada, como o Vigor Máximo. Por isso, o preço dele cresce devagar com a duração, em vez de seguir os multiplicadores acima. O valor de 1 Rodada, 0,1 PH, é o mesmo de +1 de Vigor Máximo por 1 Rodada (seção 2.5), e a duração maior soma apenas a flexibilidade de escolher quando gastá-lo. Para durações maiores que 1 Encontro, o preço é de 0,3 PH por 1 hora e de 0,4 PH por mais de 1 hora. Sem duração especificada, o Vigor Temporário dura 1 Encontro.
 
 ### 2.5 Efeitos temporários e Condições
 
@@ -197,20 +229,43 @@ Os bônus e as penalidades temporários da seção 2.1 custam o preço permanent
 |1 hora|0,9x|
 |Mais de 1 hora|1x|
 
-As Condições aplicadas a outras Criaturas seguem a tabela a seguir. Cada preço é o equivalente permanente da Condição, calculado com os preços da seção 2.1 (Vantagem e Desvantagem valem 3 pontos), multiplicado pelo fator de duração da tabela anterior. Os equivalentes usados são: Caído, 4,7 PH; Agarrado, 2,8 PH; Amedrontado, 3,3 PH; Atordoado, 4,7 PH; Debilitado (um sentido), 0,6 PH; Encantado, 8,4 PH; Incapacitado, 19 PH; Petrificado, 28,5 PH; Furtivo e Invisível, 3 PH cada. Os cálculos usam um Deslocamento de referência de 9 metros e cerca de 500 PVs Máximos, como no Nível 10.
+As Condições aplicadas a outras Criaturas seguem a tabela a seguir. Cada preço é o equivalente permanente da Condição, calculado com os preços da seção 2.1 (Vantagem e Desvantagem valem 3 pontos), multiplicado pelo fator de duração da tabela anterior. Os equivalentes usados são: Caído, 4,7 PH; Agarrado, 2,8 PH; Incapacitado, 19 PH; Petrificado, 28,5 PH; Furtivo e Invisível, 3 PH cada. Os cálculos usam um Deslocamento de referência de 9 metros e cerca de 500 PVs Máximos, como no Nível 10.
 
 |Condição aplicada|1 Rodada|2 Rodadas|3 Rodadas|4 Rodadas|1 Encontro|
 |---|---|---|---|---|---|
 |Caído|0,47 PH|0,94 PH|1,41 PH|1,88 PH|3,29 PH|
 |Agarrado|0,28 PH|0,56 PH|0,84 PH|1,12 PH|1,96 PH|
-|Amedrontado|0,33 PH|0,66 PH|0,99 PH|1,32 PH|2,31 PH|
-|Atordoado|0,47 PH|0,94 PH|1,41 PH|1,88 PH|3,29 PH|
-|Debilitado (um sentido)|0,06 PH|0,12 PH|0,18 PH|0,24 PH|0,42 PH|
-|Encantado|0,84 PH|1,68 PH|2,52 PH|3,36 PH|5,88 PH|
 |Incapacitado|1,9 PH|3,8 PH|5,7 PH|7,6 PH|13,3 PH|
 |Petrificado|2,85 PH|5,7 PH|8,55 PH|11,4 PH|19,95 PH|
 |Furtivo|0,3 PH|0,6 PH|0,9 PH|1,2 PH|2,1 PH|
 |Invisível|0,3 PH|0,6 PH|0,9 PH|1,2 PH|2,1 PH|
+
+As Condições com valores seguem a tabela a seguir. O preço de cada valor já inclui os efeitos dos valores anteriores, e os equivalentes permanentes, antes do fator de duração, são:
+
+- **Amedrontado**: 0,8 PH por ponto de penalidade em Ataques e 0,3 PH por 1,5 metro de Deslocamento reduzido (no valor 4, o Deslocamento chega a 0, contado como 9 metros). Valores 1 a 4: 1,9 PH; 4,1 PH; 6,6 PH; 8,2 PH.
+- **Atordoado**: 2,35 PH por ponto de valor, que é a penalidade em todos os Testes. Valores 1 a 5: 2,35 PH; 4,7 PH; 7,05 PH; 9,4 PH; 11,75 PH.
+- **Debilitado**: 0,12 PH por ponto de penalidade nos valores de 1 a 3 (0,36 PH; 0,6 PH; 0,84 PH). Os valores 4 e 5 são os resultados garantidos de uma Perícia (0,96 PH e 1,44 PH). A Voz não tem valores e custa 0,96 PH.
+- **Encantado**: 4,2 PH no valor 1 e 8,4 PH no valor 2.
+
+|Condição aplicada|1 Rodada|2 Rodadas|3 Rodadas|4 Rodadas|1 Encontro|
+|---|---|---|---|---|---|
+|Amedrontado 1|0,19 PH|0,38 PH|0,57 PH|0,76 PH|1,33 PH|
+|Amedrontado 2|0,41 PH|0,82 PH|1,23 PH|1,64 PH|2,87 PH|
+|Amedrontado 3|0,66 PH|1,32 PH|1,98 PH|2,64 PH|4,62 PH|
+|Amedrontado 4|0,82 PH|1,64 PH|2,46 PH|3,28 PH|5,74 PH|
+|Atordoado 1|0,24 PH|0,47 PH|0,71 PH|0,94 PH|1,65 PH|
+|Atordoado 2|0,47 PH|0,94 PH|1,41 PH|1,88 PH|3,29 PH|
+|Atordoado 3|0,71 PH|1,41 PH|2,12 PH|2,82 PH|4,94 PH|
+|Atordoado 4|0,94 PH|1,88 PH|2,82 PH|3,76 PH|6,58 PH|
+|Atordoado 5|1,18 PH|2,35 PH|3,53 PH|4,7 PH|8,23 PH|
+|Debilitado (Sentido) 1|0,04 PH|0,07 PH|0,11 PH|0,14 PH|0,25 PH|
+|Debilitado (Sentido) 2|0,06 PH|0,12 PH|0,18 PH|0,24 PH|0,42 PH|
+|Debilitado (Sentido) 3|0,08 PH|0,17 PH|0,25 PH|0,34 PH|0,59 PH|
+|Debilitado (Sentido) 4|0,1 PH|0,19 PH|0,29 PH|0,38 PH|0,67 PH|
+|Debilitado (Sentido) 5|0,14 PH|0,29 PH|0,43 PH|0,58 PH|1,01 PH|
+|Debilitado (Voz)|0,1 PH|0,19 PH|0,29 PH|0,38 PH|0,67 PH|
+|Encantado 1|0,42 PH|0,84 PH|1,26 PH|1,68 PH|2,94 PH|
+|Encantado 2|0,84 PH|1,68 PH|2,52 PH|3,36 PH|5,88 PH|
 
 A Condição Morto não tem preço neste documento, pois o custo máximo de uma Habilidade é 3 PHs, e matar uma Criatura diretamente custaria muito mais que isso.
 
@@ -230,7 +285,7 @@ O multiplicador de Área vale para o preço de todos os efeitos que afetam as Cr
 
 O multiplicador depende do peso de Área de cada efeito, que mede o quanto ele pesa no combate. Quanto mais leve o efeito, mais devagar o preço cresce com o tamanho da Área. Uma Habilidade com efeitos de pesos diferentes aplica a cada um o seu próprio multiplicador.
 
-- **Pleno**: dano, cura, restauração de Mana, Dano Contínuo, Dano Persistente em Área, Regeneração, PVs e PMs Temporários, Bloqueios, Bloqueios negativos, Imunidades e as Condições Agarrado, Atordoado, Encantado, Incapacitado, Petrificado, Exausto.
+- **Pleno**: dano, cura, restauração de Mana, Dano Contínuo, Dano Persistente em Área, Regeneração, PVs, PMs e Vigor Temporários, Bloqueios, Bloqueios negativos, Imunidades e as Condições Agarrado, Atordoado, Encantado, Incapacitado, Petrificado, Exausto.
 - **Reduzido**: as demais Condições, bônus e penalidades (Bônus de Teste, Evasão, Atributos, Perícias e Salvaguardas), Deslocamento, empurrar, puxar e teletransporte.
 - **Mínimo**: efeitos utilitários, como os efeitos utilitários menores da seção 2.1.
 

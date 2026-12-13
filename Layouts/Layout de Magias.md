@@ -7,7 +7,15 @@ Este documento define como toda Magia é escrita (Capítulo 6). Cada Magia tem u
 
 **Requisitos de Atributos**: X | **Outros Requisitos**: Y | **Custo de Mana**: Z | **Conjuração**: W | **Alcance**: V | **Alvo**: U | **Duração**: T | **Limite de Usos**: L | **Servo Invocado**: S | **Requisitos de Uso**: R
 
-A Magia faz X.
+A Magia faz X. Os alvos fazem uma Salvaguarda de Atributo.
+
+**Falha Crítica**: o que acontece.
+
+**Falha**: o que acontece.
+
+**Sucesso**: o que acontece.
+
+**Sucesso Crítico**: o que acontece.
 
 - **Nome da Metamagia Exclusiva 1** (Custo de Mana adicional: X): descrição da Metamagia.
 - **Nome da Metamagia Exclusiva 2** (Custo de Mana adicional: Y): descrição da Metamagia.
@@ -37,9 +45,33 @@ A descrição vem logo abaixo da linha de propriedades e traz tudo o que a Magia
 - O texto é escrito em segunda pessoa, e "você" é quem conjura a Magia.
 - Dano é escrito em múltiplos de X e com o tipo, como em "X de Dano Ígneo" ou "2X de Dano Gélido". Cura é escrita em múltiplos de Y, como em "Y de PVs". X é o Dano Base de Magias (5 x Nível da canalização), e Y é a cura base (12 x Nível da canalização). As Escalas e os demais bônus de dano não são mencionados, pois já estão incluídos pela regra do Capítulo 6.
 - Dano Contínuo e Regeneração são escritos como tal, com o valor, o tipo e a duração. Um bônus próprio de uma Magia de Cura, como o valor de Vínculo ou o Bônus de Proficiência, é escrito junto aos dados, como em "Y + Vínculo".
-- Salvaguardas são escritas como "Salvaguarda de Atributo", sem a CD, pois ela segue a fórmula padrão do Capítulo 1.5, e sem siglas, como em "Salvaguarda de Destreza". A descrição diz o que acontece em caso de falha e, quando for o caso, em caso de sucesso.
+- Salvaguardas são escritas como "Salvaguarda de Atributo", sem a CD, pois ela segue a fórmula padrão do Capítulo 1.5, e sem siglas, como em "Salvaguarda de Destreza". A descrição diz qual é a Salvaguarda, e os quatro graus de sucesso são descritos logo depois, como explicado em "Salvaguardas e graus de sucesso".
 - Condições, dados, tipos de dano e demais detalhes vão na descrição.
 - Tabelas nunca ficam dentro de uma lista, pois o Obsidian não as renderiza ali. Elas vêm logo após a descrição, e a descrição faz referência a elas.
+
+## Salvaguardas e graus de sucesso
+
+Toda Magia que causa uma Salvaguarda descreve o que acontece em cada um dos quatro graus de sucesso (confira o Capítulo 1.5 - Interações com o mundo). Os quatro são obrigatórios: uma Magia com Salvaguarda nunca omite nenhum deles.
+
+- Os graus vêm logo depois da descrição e antes das Metamagias Exclusivas, cada um em um parágrafo próprio, sempre na ordem Falha Crítica, Falha, Sucesso e Sucesso Crítico.
+- Cada parágrafo começa com o nome do grau em negrito, seguido de dois-pontos e da descrição do que acontece.
+- Dano e cura seguem as regras de escrita da descrição, em múltiplos de X e de Y.
+- Um grau sem consequência escreve "nada acontece". Um grau igual a outro pode ser escrito como "igual à Falha", por exemplo, mas nunca é omitido.
+- Quando a Magia causa mais de uma Salvaguarda, cada uma é descrita separadamente, com os seus quatro graus.
+
+Exemplo:
+
+```
+Você arremessa uma chama sobre o alvo, que faz uma Salvaguarda de Destreza.
+
+**Falha Crítica**: o alvo recebe 2X de Dano Ígneo.
+
+**Falha**: o alvo recebe X de Dano Ígneo.
+
+**Sucesso**: o alvo recebe 0,5X de Dano Ígneo.
+
+**Sucesso Crítico**: nada acontece.
+```
 
 ## Metamagias Exclusivas
 
