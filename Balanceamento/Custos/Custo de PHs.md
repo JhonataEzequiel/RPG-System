@@ -25,46 +25,45 @@ Por exemplo, uma Habilidade de 4 PH que requer 1 de Vigor (1/4) e só vale uma v
 
 **Custo de Vigor**
 
-|Efeito|Desconto|
-|---|---|
-|Requer uma Ação Livre|sem desconto|
-|Requer 1 de Vigor|reduz 1/4 do custo total|
+| Efeito                | Desconto                 |
+| --------------------- | ------------------------ |
+| Requer uma Ação Livre | sem desconto             |
+| Requer 1 de Vigor     | reduz 1/8 do custo total |
 
 **Custo de Mana e Limite de Usos**
 
-|Efeito|Desconto|
-|---|---|
-|Custo de Mana|reduz 1/20 do custo total por PM, até 1/2|
-|Duas vezes por Encontro|reduz 1/4 do custo total|
-|Uma vez por Encontro|reduz 2/5 do custo total|
-|Uma vez por Descanso Curto ou Longo|reduz 1/2 do custo total|
-|Uma vez por Descanso Longo|reduz 2/3 do custo total|
-|Uma vez por alvo|reduz 1/8 do custo total|
+| Efeito                              | Desconto                                  |
+| ----------------------------------- | ----------------------------------------- |
+| Custo de Mana                       | reduz 1/24 do custo total por PM, até 1/2 |
+| Uma vez por Encontro                | reduz 1/8 do custo total                  |
+| Uma vez por Descanso Curto ou Longo | reduz 1/6 do custo total                  |
+| Uma vez por Descanso Longo          | reduz 1/4 do custo total                  |
+| Uma vez por alvo                    | reduz 1/12 do custo total                 |
 
 **Salvaguardas**
 
-|Efeito|Desconto|
-|---|---|
-|Requer uma Salvaguarda: o Sucesso reduz o efeito à metade (ou o nega parcialmente), o Sucesso Crítico o nega, e a Falha e a Falha Crítica o aplicam por inteiro|reduz 1/8 do custo total|
-|Requer uma Salvaguarda: o Sucesso e o Sucesso Crítico negam o efeito, e a Falha e a Falha Crítica o aplicam por inteiro|reduz 1/4 do custo total|
-|Requer uma Salvaguarda como na primeira linha, mas a Falha Crítica dobra o efeito|acrescenta 1/10 do custo total|
+| Efeito                                                                                                                                                          | Desconto                       |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
+| Requer uma Salvaguarda: o Sucesso reduz o efeito à metade (ou o nega parcialmente), o Sucesso Crítico o nega, e a Falha e a Falha Crítica o aplicam por inteiro | reduz 1/8 do custo total       |
+| Requer uma Salvaguarda: o Sucesso e o Sucesso Crítico negam o efeito, e a Falha e a Falha Crítica o aplicam por inteiro                                         | reduz 1/4 do custo total       |
+| Requer uma Salvaguarda como na primeira linha, mas a Falha Crítica dobra o efeito                                                                               | acrescenta 1/12 do custo total |
 
 Para qualquer outra combinação de resultados, calcule o fator pela fórmula de Fator das Salvaguardas do documento Custos de Mana, usando preços em PH, e o preço é multiplicado por esse fator.
 
 **Restrições**
 
-|Efeito|Desconto|
-|---|---|
-|Só vale para um tipo de Ataque (Corpo a Corpo, à Distância / Físico, Mágico)|reduz 1/4 do custo total|
-|Só vale com Armas de um tipo de dano|reduz 1/3 do custo total|
-|Só vale com uma Arma específica|reduz 1/2 do custo total|
-|Só vale com um item equipado (Escudo, Armadura etc.)|reduz 1/8 do custo total|
-|Só vale contra um tipo de Criatura|reduz 2/5 do custo total|
-|Só vale fora de combate|reduz 1/4 do custo total|
-|Só vale uma vez por Turno ou Rodada|reduz 1/4 do custo total|
-|Só vale no primeiro Ataque do Turno|reduz 1/2 do custo total|
-|Só vale com Vantagem ou com a Condição Furtivo|reduz 1/2 do custo total|
-|Só vale com menos da metade dos seus PVs|reduz 1/2 do custo total|
+| Efeito                                                                       | Desconto                  |
+| ---------------------------------------------------------------------------- | ------------------------- |
+| Só vale para um tipo de Ataque (Corpo a Corpo, à Distância / Físico, Mágico) | reduz 1/6 do custo total  |
+| Só vale com Armas de um tipo de dano                                         | reduz 1/5 do custo total  |
+| Só vale com uma Arma específica                                              | reduz 1/4 do custo total  |
+| Só vale com um item equipado (Escudo, Armadura etc.)                         | reduz 1/8 do custo total  |
+| Só vale contra um tipo de Criatura                                           | reduz 2/5 do custo total  |
+| Só vale fora de combate                                                      | reduz 1/4 do custo total  |
+| Só vale uma vez por Turno ou Rodada                                          | reduz 1/12 do custo total |
+| Só vale no primeiro Ataque do Turno                                          | reduz 1/6 do custo total  |
+| Só vale com Vantagem ou com a Condição Furtivo                               | reduz 1/4 do custo total  |
+| Só vale com menos da metade dos seus PVs                                     | reduz 1/3 do custo total  |
 
 Sempre aplique os descontos percentuais acima antes dos descontos fixos que vêm a seguir.
 
