@@ -67,13 +67,13 @@ Toda Proficiência tem um grau, que mede o quanto você domina aquilo. Os graus,
 
 Uma Proficiência sempre é obtida no grau Treinado. O grau só aumenta por meio de regras e efeitos que digam que o aumentam, como as Habilidades (confira o Capítulo 5 - Habilidades), e sempre um grau por vez, na ordem acima, sem pular nenhum.
 
-|Grau|Bônus de Proficiência|
-|---|---|
-|Destreinado|0|
-|Treinado|Nível + 2|
-|Especialista|Nível + 4|
-|Mestre|Nível + 6|
-|Lendário|Nível + 8|
+| Grau         | Bônus de Proficiência |
+| ------------ | --------------------- |
+| Destreinado  | 0                     |
+| Treinado     | Nível + 2             |
+| Especialista | Nível + 3             |
+| Mestre       | Nível + 4             |
+| Lendário     | Nível + 5             |
 
 ### Bônus de Proficiência
 

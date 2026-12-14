@@ -83,15 +83,15 @@ Por exemplo, uma Habilidade que exige 5 de Destreza e 5 de Força desconta 1 PH.
 
 ### 1.2 Graus de Proficiência
 
-Cada grau acima de Treinado soma 2 ao Bônus de Proficiência. O preço de aumentar um grau é o de um bônus de +2 equivalente da seção 2.1. Os preços de Ataques já incluem o desconto de 1/4 por valerem para um só tipo de Ataque, e não recebem esse desconto de novo.
+Cada grau acima de Treinado soma 1 ao Bônus de Proficiência. O preço de aumentar um grau é o de um bônus de +1 equivalente da seção 2.1. Os preços de Ataques já incluem o desconto de 1/4 por valerem para um só tipo de Ataque, e não recebem esse desconto de novo.
 
-|Aumentar em 1 grau a Proficiência em|Preço|
-|---|---|
-|uma Perícia|0,24 PH|
-|um tipo de Ataque (Corpo a Corpo, à Distância, Mágico ou Desarmado)|1,2 PH|
-|Desviar|2 PH|
-|Salvaguardas de um Atributo|0,3 PH|
-|todas as Salvaguardas|2,1 PH|
+| Aumentar em 1 grau a Proficiência em                                | Preço   |
+| ------------------------------------------------------------------- | ------- |
+| uma Perícia                                                         | 0,12 PH |
+| um tipo de Ataque (Corpo a Corpo, à Distância, Mágico ou Desarmado) | 0,6 PH  |
+| Desviar                                                             | 1 PH    |
+| Salvaguardas de um Atributo                                         | 0,15 PH |
+| todas as Salvaguardas                                               | 1,05 PH |
 
 ## 2. Efeitos
 
