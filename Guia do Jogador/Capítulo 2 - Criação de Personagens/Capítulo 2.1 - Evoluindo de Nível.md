@@ -2,11 +2,13 @@ Existem duas maneiras de você aumentar o seu Nível. A primeira é através de 
 
 As recompensas por subir de Nível, descritas no restante deste capítulo, só têm efeito após qualquer Descanso. É nele que você aloca os seus Pontos de Atributo e de Habilidade e ganha os seus PVs e PMs adicionais.
 
-## Marcos de Campanha
+## Passo 1 - Alcançando um novo Nível
+
+### Marcos de Campanha
 
 O Mestre decide quando os PDJs sobem de Nível. Um Marco de Campanha diz respeito a um momento particularmente decisivo que foi concluído pelos PDJs. O Mestre decide o que seria um Marco de Campanha, quantos Níveis os PDJs recebem e quais PDJs recebem o aumento.
 
-## Experiência
+### Experiência
 
 Você recebe XP concedida pelo Mestre ao derrotar Criaturas e superar obstáculos. A quantidade de XP de que você necessita para subir de Nível depende do Modo de Evolução da Campanha que seu Mestre escolheu. Cada Modo possui um Fator Base:
 
@@ -46,11 +48,36 @@ Nela, NV é o seu Nível atual. A tabela a seguir mostra os valores já calculad
 
 Os valores da tabela indicam a XP necessária para subir cada Nível, e não um total acumulado. Uma vez atingida a quantidade requisitada, seu Nível aumenta, e você ganha as recompensas cabíveis por isso, descritas no restante deste capítulo. A XP sobressalente conta para o próximo Nível. Por exemplo, no Modo Padrão, ao receber 110 de XP no NV 1, você sobe para o NV 2 e já tem 10 de XP para o NV 3.
 
-### Aprendendo com os erros
+#### Aprendendo com os erros
 
 Uma vez por Encontro, ao ter uma Falha Crítica em um Teste em combate, como no Teste para Desviar, você recebe uma quantidade de XP igual a 5% da necessária para subir de Nível. Por exemplo, no Modo Padrão e no NV 3, são necessários 900 de XP para subir, então uma Falha Crítica concede 45 de XP.
 
-## Pontos de Atributo e de Habilidade
+|Nível atual|Rápido|Padrão|Lento|
+|---|---:|---:|---:|
+|1|2|5|7|
+|2|10|20|30|
+|3|22|45|67|
+|4|40|80|120|
+|5|62|125|187|
+|6|90|180|270|
+|7|122|245|367|
+|8|160|320|480|
+|9|202|405|607|
+|10|250|500|750|
+|11|302|605|907|
+|12|360|720|1.080|
+|13|422|845|1.267|
+|14|490|980|1.470|
+|15|562|1.125|1.687|
+|16|640|1.280|1.920|
+|17|722|1.445|2.167|
+|18|810|1.620|2.430|
+|19|902|1.805|2.707|
+|20|1.000|2.000|3.000|
+
+## Passo 2 - Recebendo Pontos
+
+### Pontos de Atributo e de Habilidade
 
 Você recebe Pontos de Atributo e Pontos de Habilidade para utilizar da maneira que quiser. A tabela a seguir indica quantos pontos de cada tipo você ganha:
 
@@ -61,11 +88,23 @@ Você recebe Pontos de Atributo e Pontos de Habilidade para utilizar da maneira 
 
 Você pode optar por não gastar seus Pontos de Atributo ou Pontos de Habilidade no Descanso em que os recebe, guardando-os para Níveis futuros. Você só pode gastar os pontos guardados no Descanso seguinte a uma nova evolução de Nível.
 
-## Vigor adicional
+### Ganho de Perícias adicionais
 
-Ao chegar a um Nível múltiplo de 5, o seu Vigor Máximo aumenta em 1, inclusive além do Nível 20.
+Além das Perícias adquiridas na criação do personagem (confira o Capítulo 2 - Criação de personagens), você pode trocar Pontos de Habilidade por novas Perícias ao evoluir de Nível, tornando-se Perito nelas. O custo de cada Perícia é 1 Ponto de Habilidade.
 
-## Pontos de Vida e de Mana adicionais
+## Passo 3 - Atualizando Atributos e Recursos
+
+### Pontos retroativos
+
+Ao aumentar seu valor de Constituição ou de Sabedoria, você adiciona 2 PVs Máximos ou 1 PM Máximo, respectivamente, para cada ponto aumentado no valor e para cada Nível abaixo do seu Nível atual. Por exemplo, caso você evolua sua Constituição de 9 para 10 no Nível 14, você adiciona 26 aos seus PVs Máximos. Se ela subisse de 8 para 10, seriam 52.
+
+Apenas os pontos acima de 0 são contabilizados, pois valores negativos não são adicionados. Por exemplo, caso a sua Constituição suba de -1 para 2, apenas os 2 pontos acima de 0 concedem PVs retroativos (4 por Nível anterior).
+
+Esses pontos também são recuperados, nos mesmos termos do ganho por Nível.
+
+Efeitos temporários que aumentem o valor de Constituição ou de Sabedoria não surtem efeito nos PVs Máximos nem nos PMs Máximos.
+
+### Pontos de Vida e de Mana adicionais
 
 Ao evoluir de Nível, você ganha mais Pontos de Vida e Pontos de Mana. As regras a seguir valem para ambos, utilizando o dado e o Atributo correspondentes para cada (Dado de Vida e Constituição para os PVs, e Dado de Mana e Sabedoria para os PMs). Você adiciona o resultado final aos PVs Máximos e PMs Máximos. No caso dos PVs, o resultado é multiplicado por 2 antes de ser adicionado.
 
@@ -76,25 +115,15 @@ Você pode optar por adicionar novos pontos de duas maneiras: rolando o dado ou 
 
 Caso o valor do Atributo seja negativo, ele não é somado. O ganho de PVs ou PMs só é feito ao terminar de alocar seus novos Pontos de Atributo, caso deseje alocá-los em Constituição ou Sabedoria. Ou seja, é o valor já atualizado do Atributo que se soma ao dado.
 
-Por exemplo, ao subir de Nível com Dado de Vida 1d8 e 3 de Constituição, usando a média, você soma 4,5 + 3 = 7,5, arredondado para 7, e adiciona 7 x 2 = 14 aos seus PVs Máximos.
+Por exemplo, ao subir de Nível com Dado de Vida 1d8 e 3 de Constituição, usando a média, você soma 4,5 + 3 = 7,5, arredondado para 7, e adiciona 7 x 2 = 14 aos seus PVs Máximos. Já para os PMs, o resultado não seria multiplicado por 2, e usaria o Dado de Mana e o valor de Sabedoria.
 
 Ao evoluir de Nível, você também ganha um Dado de Vida e um Dado de Mana. Como as demais recompensas, eles só passam a valer após um Descanso: no próximo que você fizer, já pode usufruir deles, e a sua reserva de dados aumenta (confira o Capítulo 1.11 - Descansos).
 
 Ao aumentar seus PVs e PMs Máximos ao subir de Nível, você também recupera PVs e PMs de acordo com os valores aumentados. Por exemplo, caso você tenha 150 PVs Máximos, esteja com 75 PVs Atuais ao descansar para subir de Nível, e seus PVs Máximos tenham aumentado em 25, você recupera 25 PVs Atuais gratuitamente. Essa recuperação conta como uma instância de cura (ou de restauração de Mana, no caso dos PMs).
 
-## Pontos retroativos
+### Vigor adicional
 
-Ao aumentar seu valor de Constituição ou de Sabedoria, você adiciona 2 PVs Máximos ou 1 PM Máximo, respectivamente, para cada ponto aumentado no valor e para cada Nível abaixo do seu Nível atual. Por exemplo, caso você evolua sua Constituição de 9 para 10 no Nível 14, você adiciona 26 aos seus PVs Máximos. Se ela subisse de 8 para 10, seriam 52.
-
-Apenas os pontos acima de 0 são contabilizados, pois valores negativos não são adicionados. Por exemplo, caso a sua Constituição suba de -1 para 2, apenas os 2 pontos acima de 0 concedem PVs retroativos (4 por Nível anterior).
-
-Esses pontos também são recuperados, nos mesmos termos do ganho por Nível.
-
-Efeitos temporários que aumentem o valor de Constituição ou de Sabedoria não surtem efeito nos PVs Máximos nem nos PMs Máximos.
-
-## Ganho de Perícias adicionais
-
-Além das Perícias adquiridas na criação do personagem (confira o Capítulo 2 - Criação de personagens), você pode trocar Pontos de Habilidade por novas Perícias ao evoluir de Nível, tornando-se Perito nelas. O custo de cada Perícia é 1 Ponto de Habilidade.
+Ao chegar a um Nível múltiplo de 5, o seu Vigor Máximo aumenta em 1, inclusive além do Nível 20.
 
 ## Além do Nível 20
 

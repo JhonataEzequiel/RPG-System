@@ -412,28 +412,28 @@ Em combate, realizar um Teste de Perícia custa 1 de Vigor. Se o Teste faz parte
 
 A tabela a seguir reúne as Ações básicas do sistema. Elas estão disponíveis para qualquer Criatura capaz de realizá-las, e as regras completas de cada uma estão na seção ou no capítulo indicado.
 
-| Ação                                       | Tipos                 | Custo de Vigor        | Regra detalhada          |
-| ------------------------------------------ | --------------------- | --------------------- | ------------------------ |
-| Andar                                      | Movimentação          | 1                     | Movimentação       |
-| Correr                                     | Movimentação          | 2                     | Movimentação       |
-| Desengajar                                 | Movimentação          | 3                     | Movimentação       |
-| Esgueirar                                  | Movimentação          | 1                     | Movimentação       |
-| Pular                                      | Movimentação          | 1                     | Movimentação       |
-| Levantar-se                                | Movimentação          | 1                     | Condições         |
-| Atacar com uma Arma                        | Ataque                | o da Arma             | 4.2 - Armas              |
-| Atacar Desarmado                           | Ataque                | o do Ataque Desarmado | 4.2 - Armas              |
-| Arremessar                                 | Ataque                | 2                     | Combate            |
-| Ataque de Oportunidade                     | Reação, Ataque        | o do Ataque usado     | Combate            |
-| Conjurar uma Magia                         | Conjuração            | o da Magia            | 6 - Magias               |
-| Empurrar                                   | Manobra               | 1                     | Combate            |
-| Trocar o item equipado                     | Interação             | 1                     | Combate            |
-| Apanhar um item do chão                    | Interação             | 1                     | Combate            |
-| Usar um Item Consumível                    | Interação             | o do item             | 4.5 - Itens Consumíveis  |
-| Soltar um item                             | Ação Livre, Interação | 0                     | Combate            |
-| Interagir de maneira simples com um Objeto | Ação Livre, Interação | 0                     | Combate            |
-| Realizar um Teste de Perícia               | Perícia               | 1                     | Perícias          |
-| Ficar Furtivo                              | Perícia               | 1                     | Perícias          |
-| Desviar                                    | Reação                | 2                     | Combate            |
-| Entrar em Guarda                           | Reação                | 1                     | Combate            |
-| Falar e gesticular                         | Ação Livre            | 0                     | Combate            |
-| Gastar um Ponto de Atuação                 | Ação Livre            | 0                     | Pontos de Atuação |
+| Ação                                       | Tipos                 | Custo de Vigor        | Regra detalhada         |
+| ------------------------------------------ | --------------------- | --------------------- | ----------------------- |
+| Andar                                      | Movimentação          | 1                     | Movimentação            |
+| Correr                                     | Movimentação          | 2                     | Movimentação            |
+| Desengajar                                 | Movimentação          | 3                     | Movimentação            |
+| Esgueirar                                  | Movimentação          | 1                     | Movimentação            |
+| Pular                                      | Movimentação          | 1                     | Movimentação            |
+| Levantar-se                                | Movimentação          | 1                     | Condições               |
+| Atacar com uma Arma                        | Ataque                | o da Arma             | 4.2 - Armas             |
+| Atacar Desarmado                           | Ataque                | o do Ataque Desarmado | 4.2 - Armas             |
+| Arremessar                                 | Ataque                | 2                     | Combate                 |
+| Ataque de Oportunidade                     | Reação, Ataque        | o do Ataque usado     | Combate                 |
+| Conjurar uma Magia                         | Conjuração            | o da Magia            | 6 - Magias              |
+| Empurrar                                   | Manobra               | 1                     | Combate                 |
+| Trocar o item equipado                     | Interação             | 1                     | Combate                 |
+| Apanhar um item do chão                    | Interação             | 1                     | Combate                 |
+| Usar um Item Consumível                    | Interação             | o do item             | 4.5 - Itens Consumíveis |
+| Soltar um item                             | Ação Livre, Interação | 0                     | Combate                 |
+| Interagir de maneira simples com um Objeto | Ação Livre, Interação | 0                     | Combate                 |
+| Realizar um Teste de Perícia               | Perícia               | 1                     | Perícias                |
+| Ficar Furtivo                              | Perícia               | 1                     | Perícias                |
+| Desviar                                    | Reação                | 2                     | Combate                 |
+| Entrar em Guarda                           | Reação                | 1                     | Combate                 |
+| Falar e gesticular                         | Ação Livre            | 0                     | Combate                 |
+| Gastar um Ponto de Atuação                 | Ação Livre            | 0                     | Pontos de Atuação       |
