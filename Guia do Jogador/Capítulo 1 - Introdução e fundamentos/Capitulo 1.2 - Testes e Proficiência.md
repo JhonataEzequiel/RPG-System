@@ -8,11 +8,11 @@ Na maioria das vezes que você quiser fazer algo, é necessário rolar dados. O 
 
 Um Teste é sempre uma rolagem de dois dados. Você soma os resultados dos dois e compara o total com um número que indica a dificuldade do Teste, chamado de Classe de Dificuldade (CD). Se o total for igual ou superior à CD, você é bem-sucedido. Se for inferior, você falha.
 
-Os Ataques não exigem Teste de quem ataca. Quem se defende de um Ataque faz o Teste para Desviar, e a CD dele é a Precisão do atacante (confira o Capítulo 1.6 - Combate).
+Os Ataques não exigem Teste de quem ataca. Quem se defende de um Ataque faz o Teste para Desviar, e a CD dele é a Precisão do atacante.
 
 ## Atributos nos Testes
 
-Todo Teste está atrelado a um ou dois Atributos, e os dados rolados são os Dados do Atributo deles (confira o Capítulo 1.4 - Atributos):
+Todo Teste está atrelado a um ou dois Atributos, e os dados rolados são os Dados do Atributo deles (confira o Capítulo 1.1 - Níveis e Atributos):
 
 - **Dois Atributos**: você rola o Dado do Atributo de cada um. Por exemplo, em um Teste de Força e Destreza, com Força 2 (d4) e Destreza 4 (d6), você rola 1d4 e 1d6.
 - **Um Atributo só**: você rola dois dados daquele Atributo. Por exemplo, em um Teste de Destreza, com Destreza 4 (d6), você rola 2d6.
@@ -49,7 +49,7 @@ Algumas regras preveem momentos em que você pode receber Bônus de Teste, Vanta
 
 Se o total do Teste superar a CD em 5 ou mais, você tem um Sucesso Crítico. Se ficar 5 ou mais abaixo da CD, você tem uma Falha Crítica. Cada regra define o efeito adicional que acompanha um crítico. Bônus de Teste, Vantagem e Desvantagem influenciam nas suas chances de ter um Sucesso Crítico ou Falha Crítica. Com Vantagem ou Desvantagem, o crítico é determinado pelo total final escolhido.
 
-Como os Ataques não têm Teste, eles não têm Sucesso Crítico nem Falha Crítica. O Ataque Crítico é causado pela Postura Esgotada do alvo, como explicado no Capítulo 1.6 - Combate.
+Como os Ataques não têm Teste, eles não têm Sucesso Crítico nem Falha Crítica. O Ataque Crítico decorre da Postura Esgotada do alvo, e não de um resultado de Teste.
 
 ### Resultados garantidos
 
@@ -59,7 +59,7 @@ Alguns efeitos garantem o resultado de um Teste. Um efeito que diga que você se
 
 A Proficiência é a capacidade técnica de realizar uma atividade, utilizar um item, resistir a um efeito e assim por diante. Quem a possui é chamado de Proficiente naquilo. Por exemplo, ser Proficiente em Armaduras permite utilizá-las com eficácia, e ser Proficiente em uma Perícia, o que faz de você um Perito nela, permite se destacar nessa competência. A Proficiência é uma capacidade, e não um número: o quanto ela ajuda você em um Teste depende do grau dela e do Bônus de Proficiência que esse grau concede.
 
-Todas as Salvaguardas são Proficientes por natureza, como explicado a seguir. Nos demais casos, você só é Proficiente quando uma regra diz que é, como a de Perícias no Capítulo 1.14 - Perícias.
+Todas as Salvaguardas são Proficientes por natureza, como explicado a seguir. Nos demais casos, você só é Proficiente quando uma regra diz que é, como a de Perícias na seção Perícias.
 
 ### Graus de Proficiência
 
