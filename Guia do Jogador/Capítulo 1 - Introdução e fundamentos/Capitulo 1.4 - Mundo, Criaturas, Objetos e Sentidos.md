@@ -71,7 +71,7 @@ Cabe ao Mestre decidir se um local é considerado Escuro ou em Penumbra, de acor
 
 ### Escuridão
 
-O cenário em si pode impactar o quanto você consegue enxergar em um determinado local. Uma cripta escura, por exemplo, debilita a sua Visão, sendo considerada um local Escuro. Em um local Escuro, cada Criatura incapaz de enxergar nele falha automaticamente em Testes relacionados à Visão e também recebe Desvantagem em Ataques.
+O cenário em si pode impactar o quanto você consegue enxergar em um determinado local. Uma cripta escura, por exemplo, debilita a sua Visão, sendo considerada um local Escuro. Em um local Escuro, cada Criatura incapaz de enxergar nele falha automaticamente em Testes relacionados à Visão e também recebe -5 de Precisão.
 
 ### Penumbra
 

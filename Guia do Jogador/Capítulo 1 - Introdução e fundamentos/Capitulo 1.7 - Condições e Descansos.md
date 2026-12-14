@@ -27,7 +27,7 @@ Você se sente tonto e com dificuldades de executar ações. Você subtrai o val
 
 ### Caído
 
-A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você tem Desvantagem em Ataques. Quaisquer Ataques direcionados a você têm Vantagem. Você pode se levantar ao custo de 1 de Vigor.
+A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você tem -4 de Precisão. Quaisquer Ataques direcionados a você causam 2d8 de dano adicional. Você pode se levantar ao custo de 1 de Vigor.
 
 ### Debilitado
 
@@ -69,9 +69,9 @@ O valor de exaustão vai de 1 a 6, e cada valor aplica um efeito diferente. Os e
 
 ### Furtivo
 
-Ao estar Furtivo, você está escondido das Criaturas das quais desejou se esconder, conforme as regras de Percepção Passiva da seção Perícias. Você tem Vantagem em Ataques contra elas.
+Ao estar Furtivo, você está escondido das Criaturas das quais desejou se esconder, conforme as regras de Percepção Passiva da seção Perícias. Seus Ataques contra elas causam 2d6 de dano adicional à Postura.
 
-Você deixa de estar Furtivo ao realizar uma Ação de Ataque, uma Ação de Conjuração, uma Ação com a Característica Hostil ou Ruidosa, fazer um barulho maior que um sussurro ou fazer qualquer outra coisa que revele a sua posição. Somente você pode se retirar dessa Condição, e é por causa dessas ações que as Criaturas passam a encontrar você. O Ataque que encerra a Condição ainda conta com a Vantagem concedida.
+Você deixa de estar Furtivo ao realizar uma Ação de Ataque, uma Ação de Conjuração, uma Ação com a Característica Hostil ou Ruidosa, fazer um barulho maior que um sussurro ou fazer qualquer outra coisa que revele a sua posição. Somente você pode se retirar dessa Condição, e é por causa dessas ações que as Criaturas passam a encontrar você. O Ataque que encerra a Condição ainda causa esse dano adicional.
 
 ### Incapacitado
 

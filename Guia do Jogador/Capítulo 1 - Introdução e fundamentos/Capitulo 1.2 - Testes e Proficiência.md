@@ -39,12 +39,6 @@ Vantagens não se acumulam: receber Vantagem de várias fontes equivale a ter ap
 
 A Vantagem e a Desvantagem valem para qualquer Teste que você faz, inclusive as Salvaguardas. Elas não valem para a CD das Salvaguardas que você causa, pois não há rolagem.
 
-### Vantagem e Desvantagem em Ataques
-
-Como o Ataque não tem Teste, a Vantagem e a Desvantagem em Ataques são aplicadas ao Teste para Desviar do alvo, de forma invertida. Quando você tem Vantagem em um Ataque, o alvo tem Desvantagem no Teste para Desviar dele. Quando você tem Desvantagem, o alvo tem Vantagem. As regras de acúmulo e de cancelamento são as mesmas dos demais Testes. Contra Ataques que não podem ser desviados, a Vantagem e a Desvantagem em Ataques não têm efeito.
-
-Algumas regras preveem momentos em que você pode receber Bônus de Teste, Vantagem ou Desvantagem. O Mestre, no entanto, pode conceder qualquer um deles quando achar que faz sentido.
-
 ## Críticos
 
 Se o total do Teste superar a CD em 5 ou mais, você tem um Sucesso Crítico. Se ficar 5 ou mais abaixo da CD, você tem uma Falha Crítica. Cada regra define o efeito adicional que acompanha um crítico. Bônus de Teste, Vantagem e Desvantagem influenciam nas suas chances de ter um Sucesso Crítico ou Falha Crítica. Com Vantagem ou Desvantagem, o crítico é determinado pelo total final escolhido.

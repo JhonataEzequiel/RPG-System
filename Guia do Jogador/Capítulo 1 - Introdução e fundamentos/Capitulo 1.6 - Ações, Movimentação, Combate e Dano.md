@@ -195,8 +195,6 @@ Toda instância de dano tem um Dano Base e pode ter um Bônus de Dano. Ambos sã
 
 **Dano = Dano Base + Bônus de Dano**
 
-Em um Ataque Crítico, esse valor é dobrado.
-
 ### Dano Físico
 
 Dano Físico vem de ferimentos causados por forças ou elementos físicos. Existem três tipos de Dano Físico:
@@ -264,6 +262,8 @@ Caso o efeito especifique o tipo, restrinja as opções ou diga a quem cabe a es
 
 Esta regra não se aplica aos bônus de Escalas, cujo tipo segue o Capítulo 4.6 - Aprimoramento e Infusões, nem a dano calculado como fração do dano principal, que mantém o tipo do dano de origem.
 
+Os efeitos que concedem dano adicional se acumulam entre si, e o mesmo vale para os que concedem dano adicional à Postura. Quando o dano adicional é rolado em dados, os dados de todos os efeitos são rolados e somados, e o tipo de cada efeito é escolhido separadamente. Por exemplo, ao Flanquear uma Criatura Caída, seu Ataque causa 2d8 de dano adicional pelo Flanquear e mais 2d8 pela Condição Caído, totalizando 4d8. Se você também usar um Ataque Carregado, o Ataque causa ainda 2d8 de dano adicional à Postura, que se somam ao dano à Postura do Ataque.
+
 ## Ataques
 
 Um Ataque é definido como uma tentativa de uma Criatura de atingir um alvo e causar dano. Quem ataca não faz Teste: o Ataque acerta, a não ser que o alvo consiga Desviar dele. Cada Ataque custa Vigor. O custo de Vigor de um Ataque Físico depende da Arma (confira o Capítulo 4.2 - Armas), e o de um Ataque Mágico depende da Magia. Os Atributos usados na Precisão dependem da fonte do Ataque em si.
@@ -314,7 +314,7 @@ Como o Ataque não tem Teste, a Vantagem e a Desvantagem de quem ataca são apli
 
 A Postura mede o quanto uma Criatura consegue manter o equilíbrio e a defesa durante um combate. Toda Criatura começa com 30 de Postura Máxima, valor que Armaduras e outros efeitos podem aumentar. A Postura Atual começa igual à Máxima e é reduzida por Ataques. O mínimo da Postura Atual é 0.
 
-**Dano à Postura**: todo Ataque que acerta o alvo causa, além do dano normal, uma quantidade de dano à Postura definida pela fonte do Ataque. Nas Armas e nos Ataques Desarmados, ela é definida no Capítulo 4.2 - Armas, e, nos Itens Arremessáveis, no Capítulo 4.5 - Itens Consumíveis. Itens de arremesso improvisado, ou seja, qualquer item arremessado que não tenha regras próprias, causam 3 de dano à Postura. As Magias não causam dano à Postura, a não ser que a descrição delas diga o contrário. O dano à Postura não é reduzido por Bloqueios e não diminui os PVs. Um Ataque que o alvo desviou não causa dano à Postura.
+**Dano à Postura**: todo Ataque que acerta o alvo causa, além do dano normal, uma quantidade de dano à Postura definida pela fonte do Ataque. Nas Armas e nos Ataques Desarmados, ela é definida no Capítulo 4.2 - Armas, e, nos Itens Arremessáveis, no Capítulo 4.5 - Itens Consumíveis. Itens de arremesso improvisado, ou seja, qualquer item arremessado que não tenha regras próprias, causam 3 de dano à Postura. As Magias não causam dano à Postura, a não ser que a descrição delas diga o contrário. O dano à Postura não é reduzido por Bloqueios e não diminui os PVs. Um Ataque que o alvo desviou não causa dano à Postura. Efeitos que concedem dano adicional à Postura se somam ao dano à Postura do Ataque e só valem se ele acertar.
 
 **Postura Esgotada**: quando a Postura Atual de uma Criatura chega a 0, ela fica com a Postura Esgotada e recebe a Condição Incapacitado (confira o Capítulo 1.7 - Condições e Descansos). Essa Condição ignora Imunidades e começa depois do Ataque que esgotou a Postura, que não é afetado por ela. O dano à Postura que sobrar é perdido.
 
@@ -327,6 +327,18 @@ Enquanto a Postura estiver Esgotada, o próximo Ataque que atingir essa Criatura
 ## Ataque Crítico
 
 Um Ataque Crítico ocorre quando o alvo está com a Postura Esgotada. Como a Postura Esgotada termina ao receber dano, apenas o primeiro Ataque que atingir o alvo é crítico. O alvo não pode Desviar. A instância de dano causa o dobro do dano: cada parte do dano, seja o Dano Base, as Escalas, o Bônus de Dano ou o dano adicional, é multiplicada por 2, mantendo o seu tipo. A multiplicação acontece antes dos Bloqueios, e os Bloqueios do alvo se aplicam normalmente ao resultado.
+
+## Modos de Ataque
+
+Ao realizar uma Ação de Ataque, você pode escolher um modo de Ataque, que troca Vigor por um efeito adicional. Você declara o modo antes do Teste para Desviar do alvo, e o Vigor adicional é gasto mesmo que o Ataque erre. Os dados do modo só são rolados se o Ataque acertar. Os modos valem apenas para Ações de Ataque, portanto não valem para Ataques Mágicos. Um mesmo Ataque pode usar os dois modos ao mesmo tempo, somando os custos de Vigor.
+
+### Ataque Forte
+
+O Ataque Forte custa 1 de Vigor adicional. Se o Ataque acertar, você rola 1d12. Com 7 ou mais, o Ataque causa dano adicional igual ao seu Bônus de Proficiência (Treinado).
+
+### Ataque Carregado
+
+O Ataque Carregado custa 2 de Vigor adicionais. Se o Ataque acertar, você rola 2d8, e o Ataque causa o resultado como dano adicional à Postura.
 
 ## Adjacência
 
@@ -374,7 +386,7 @@ Itens Arremessáveis não precisam estar equipados, mas você precisa ter ao men
 
 ## Flanquear
 
-Caso um aliado seu esteja Adjacente a uma Criatura, você tem Vantagem em Ataques contra ela se a atacar fora do campo de visão dela.
+Caso um aliado seu esteja Adjacente a uma Criatura, seus Ataques contra ela causam 2d8 de dano adicional se você a atacar fora do campo de visão dela. Você rola os dados a cada Ataque que acertar.
 
 ## Cobertura
 
@@ -423,6 +435,8 @@ A tabela a seguir reúne as Ações básicas do sistema. Elas estão disponívei
 | Levantar-se                                | Movimentação          | 1                     | Condições               |
 | Atacar com uma Arma                        | Ataque                | o da Arma             | 4.2 - Armas             |
 | Atacar Desarmado                           | Ataque                | o do Ataque Desarmado | 4.2 - Armas             |
+| Ataque Forte                               | Ataque                | o do Ataque + 1       | Combate                 |
+| Ataque Carregado                           | Ataque                | o do Ataque + 2       | Combate                 |
 | Arremessar                                 | Ataque                | 2                     | Combate                 |
 | Ataque de Oportunidade                     | Reação, Ataque        | o do Ataque usado     | Combate                 |
 | Conjurar uma Magia                         | Conjuração            | o da Magia            | 6 - Magias              |
