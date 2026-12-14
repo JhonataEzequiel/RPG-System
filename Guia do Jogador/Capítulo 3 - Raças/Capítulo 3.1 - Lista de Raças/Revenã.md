@@ -10,11 +10,11 @@ Como Revenã, você escolhe uma Procedência: Zumbi ou Esqueleto. Ambas comparti
 
 ### Corpo Decaído
 
-- **Corpo Decaído** (Passiva): toda vez que você sobe de Nível, o ganho de PVs Máximos é reduzido em 1 (antes de multiplicar por 5), podendo chegar a 0.
+- **Corpo Decaído** (Passiva): toda vez que você sobe de Nível, o ganho de PVs Máximos é reduzido em 1 (antes de multiplicar por 2), podendo chegar a 0.
 
 ### Natureza Sombria
 
-- **Natureza Sombria** (Passiva): você tem -30 de Bloqueio a Dano Luminoso. Você não pode ter Imunidade a Dano Luminoso.
+- **Natureza Sombria** (Passiva): você tem -5 de Bloqueio a Dano Luminoso. Você não pode ter Imunidade a Dano Luminoso.
 
 ### Pária
 
@@ -44,7 +44,7 @@ Os Revenãs Esqueletos são mortos reduzidos aos ossos, capazes de separar os pr
 
 #### Ossudo
 
-- **Ossudo** (Passiva): você é Imune a Dano Sanguíneo e a Dano Venenoso. Você possui Bloqueio a Dano Ígneo e a Dano Perfurante iguais ao dobro do valor de um Atributo, à sua escolha. Por último, você possui -10 de Bloqueio a Dano de Impacto.
+- **Ossudo** (Passiva): você é Imune a Dano Sanguíneo e a Dano Venenoso. Você possui Bloqueio a Dano Ígneo e a Dano Perfurante iguais ao valor de um Atributo, à sua escolha. Por último, você possui -5 de Bloqueio a Dano de Impacto.
 
 #### Desencaixar
 

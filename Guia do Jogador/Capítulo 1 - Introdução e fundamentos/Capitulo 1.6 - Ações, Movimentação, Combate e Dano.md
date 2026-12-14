@@ -2,9 +2,7 @@ Uma Ação é qualquer atividade que uma Criatura realiza de forma deliberada: a
 
 ## Tipos de Ação
 
-Toda Ação tem um ou mais tipos. O tipo não concede nem retira nada por si só: ele existe para que as regras possam se referir a várias Ações de uma vez. Por exemplo, um efeito que impeça Ações de Movimentação impede, de uma só vez, Andar, Correr, Desengajar, Esgueirar e Pular, além de qualquer Habilidade ou Magia que seja uma Ação de Movimentação.
-
-Os tipos são sete.
+Toda Ação tem um ou mais tipos. O tipo não concede nem retira nada por si só: ele existe para que as regras possam se referir a várias Ações de uma vez. Por exemplo, um efeito que impeça Ações de Movimentação impede, de uma só vez, Andar, Correr, Desengajar, Esgueirar e Pular, além de qualquer Habilidade ou Magia que seja uma Ação de Movimentação. Os tipos são sete.
 
 ### Movimentação
 
@@ -28,7 +26,7 @@ Manusear itens e Objetos de maneira que exija esforço. Interagir de maneira sim
 
 ### Perícia
 
-Realizar um Teste de Perícia, seja para uma atividade da lista da seção Perícias, seja para uma Habilidade que peça um Teste de Perícia. 
+Realizar um Teste de Perícia, seja para uma atividade da lista do Capítulo 1.5 - Perícias, seja para uma Habilidade que peça um Teste de Perícia.
 
 ### Genérica
 
@@ -54,11 +52,10 @@ Algumas Características são implícitas: o efeito as tem automaticamente, e el
 - **Sonora**: o efeito depende de ser ouvido. Ele só afeta Criaturas capazes de escutá-lo.
 - **Olfativa**: o efeito depende de ser cheirado. Ele só afeta Criaturas capazes de senti-lo pelo Olfato.
 - **Ruidosa**: a Ação produz barulho. Ela conta como um barulho maior que um sussurro para as regras de Furtivo. A Característica Sonora diz como o efeito afeta o alvo, enquanto a Ruidosa diz que a Ação denuncia quem a realiza. Um efeito pode ter uma, a outra ou as duas.
-- **Concentração**: o efeito dura enquanto você o mantiver, até o limite da duração dele. Você só pode manter um efeito com Concentração por vez, e começar outro encerra o anterior. O efeito também termina se você ficar Incapacitado, se você escolher encerrá-lo, o que é uma Ação Livre, ou se você falhar em uma Salvaguarda de Constituição ao sofrer dano. Essa Salvaguarda é feita a cada instância de dano sofrida, e a CD é 4 + metade do dano sofrido, arredondada para baixo, depois dos Bloqueios.
 
 ### Características e Sentidos
 
-Uma Criatura incapaz de usar um Sentido não é afetada pelos efeitos com a Característica correspondente: Visão para Visual, Audição para Sonora e Olfato para Olfativa. Isso acontece, por exemplo, quando ela está com a Condição Debilitado de valor 4 ou superior naquele Sentido. O Mestre decide quando a situação do cenário impede o uso de um Sentido.
+Uma Criatura incapaz de usar um Sentido não é afetada pelos efeitos com a Característica correspondente: Visão para Visual, Audição para Sonora e Olfato para Olfativa. Isso acontece, por exemplo, quando ela está com a Condição Debilitado de valor 4 ou superior naquele Sentido (explicada no Capítulo 1.7 - Condições e Descansos). O Mestre decide quando a situação do cenário impede o uso de um Sentido.
 
 ## Combate
 
@@ -317,15 +314,19 @@ Como o Ataque não tem Teste, a Vantagem e a Desvantagem de quem ataca são apli
 
 A Postura mede o quanto uma Criatura consegue manter o equilíbrio e a defesa durante um combate. Toda Criatura começa com 30 de Postura Máxima, valor que Armaduras e outros efeitos podem aumentar. A Postura Atual começa igual à Máxima e é reduzida por Ataques. O mínimo da Postura Atual é 0.
 
-**Dano à Postura**: todo Ataque que acerta o alvo causa, além do dano normal, uma quantidade de dano à Postura definida pela fonte do Ataque. Nas Armas e nos Ataques Desarmados, ela é definida no Capítulo 4.2 - Armas, e, nos Itens Arremessáveis, no Capítulo 4.5 - Itens Consumíveis. Itens de arremesso improvisado, ou seja, qualquer item arremessado que não tenha regras próprias, causam 3 de dano à Postura. As Magias não causam dano à Postura, a não ser que a descrição delas diga o contrário. O dano à Postura não é reduzido por Bloqueios e não diminui os PVs. Um Ataque que o alvo Desviou não causa dano à Postura.
+**Dano à Postura**: todo Ataque que acerta o alvo causa, além do dano normal, uma quantidade de dano à Postura definida pela fonte do Ataque. Nas Armas e nos Ataques Desarmados, ela é definida no Capítulo 4.2 - Armas, e, nos Itens Arremessáveis, no Capítulo 4.5 - Itens Consumíveis. Itens de arremesso improvisado, ou seja, qualquer item arremessado que não tenha regras próprias, causam 3 de dano à Postura. As Magias não causam dano à Postura, a não ser que a descrição delas diga o contrário. O dano à Postura não é reduzido por Bloqueios e não diminui os PVs. Um Ataque que o alvo desviou não causa dano à Postura.
 
-**Postura Esgotada**: quando a Postura Atual de uma Criatura chega a 0, ela fica com a Postura Esgotada. O próximo Ataque que atingir essa Criatura, de qualquer atacante, é um Ataque Crítico. O dano à Postura que sobrar é perdido.
+**Postura Esgotada**: quando a Postura Atual de uma Criatura chega a 0, ela fica com a Postura Esgotada e recebe a Condição Incapacitado (confira o Capítulo 1.7 - Condições e Descansos). Essa Condição ignora Imunidades e começa depois do Ataque que esgotou a Postura, que não é afetado por ela. O dano à Postura que sobrar é perdido.
 
-**Recuperação**: a Postura Atual recupera 5 no início de cada Rodada, até o máximo da Postura Máxima. Ela também volta à Postura Máxima assim que o Ataque Crítico é resolvido e ao fim do Encontro.
+A Postura Esgotada, e o Incapacitado causado por ela, termina quando a Criatura recebe uma instância de dano ou ao fim do próximo Turno dela, o que ocorrer primeiro. Se a Postura for esgotada durante o Turno da própria Criatura, o próximo Turno dela é o seguinte ao atual, ou seja, ela perde o resto do Turno atual e o Turno seguinte. Dano Contínuo não encerra a Postura Esgotada, mas Dano Persistente encerra.
+
+Enquanto a Postura estiver Esgotada, o próximo Ataque que atingir essa Criatura, de qualquer atacante, é um Ataque Crítico (confira a seção Ataque Crítico).
+
+**Recuperação**: a Postura Atual recupera 5 no início de cada Rodada, até o máximo da Postura Máxima, exceto enquanto estiver Esgotada. Ela também volta à Postura Máxima assim que a Postura Esgotada termina e ao fim do Encontro.
 
 ## Ataque Crítico
 
-Um Ataque Crítico ocorre quando o alvo está com a Postura Esgotada. O alvo não pode Desviar. A instância de dano causa o dobro do dano: cada parte do dano, seja o Dano Base, as Escalas, o Bônus de Dano ou o dano adicional, é multiplicada por 2, mantendo o seu tipo. A multiplicação acontece antes dos Bloqueios, e os Bloqueios do alvo se aplicam normalmente ao resultado.
+Um Ataque Crítico ocorre quando o alvo está com a Postura Esgotada. Como a Postura Esgotada termina ao receber dano, apenas o primeiro Ataque que atingir o alvo é crítico. O alvo não pode Desviar. A instância de dano causa o dobro do dano: cada parte do dano, seja o Dano Base, as Escalas, o Bônus de Dano ou o dano adicional, é multiplicada por 2, mantendo o seu tipo. A multiplicação acontece antes dos Bloqueios, e os Bloqueios do alvo se aplicam normalmente ao resultado.
 
 ## Adjacência
 
@@ -369,7 +370,7 @@ O alcance de um arremesso é de 1,5 metro para cada ponto no seu valor de Força
 
 **Alcance de arremesso = Força ou Destreza x 1,5 metro + 1,5 metro**
 
-Itens Arremessáveis não precisam estar equipados, mas você precisa ter ao menos uma mão desocupada para Arremessá-los. Para Arremessar outros tipos de item, como Armas ou Escudos, você precisa tê-los equipados, e o arremesso é feito com a mão que os segura. O item arremessado deixa de estar equipado e cai no local do impacto, a não ser que as regras do próprio item digam o contrário.
+Itens Arremessáveis não precisam estar equipados, mas você precisa ter ao menos uma mão desocupada para arremessá-los. Para Arremessar outros tipos de item, como Armas ou Escudos, você precisa tê-los equipados, e o arremesso é feito com a mão que os segura. O item arremessado deixa de estar equipado e cai no local do impacto, a não ser que as regras do próprio item digam o contrário.
 
 ## Flanquear
 

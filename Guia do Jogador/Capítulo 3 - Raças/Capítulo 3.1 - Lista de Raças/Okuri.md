@@ -8,7 +8,7 @@ Os Okuri são um povo de "homens-cão". Eles têm uma aparência diversa, assumi
 
 ### Seguidor
 
-- **Seguidor** (Reação | Gatilho: uma Criatura falhar em uma Salvaguarda | Custo de Vigor: o mesmo de um Ataque seu | Alcance: Deslocamento | Alvo: uma Criatura | Requisitos de Uso: a Criatura que falhou estar dentro do alcance): você fica sempre atento aos seus arredores. Você faz um Ataque de Oportunidade contra um alvo que esteja dentro do alcance. Se quem falhou foi um aliado, o alvo é a Criatura que causou a Salvaguarda. Se foi um inimigo, o alvo é o próprio inimigo. Você Anda até o alvo e o Ataca, terminando o Ataque de Oportunidade Adjacente a ele. Esse movimento não provoca Ataques de Oportunidade.
+- **Seguidor** (Ativa | Reação, Movimentação, Ataque | Gatilho: uma Criatura falhar em uma Salvaguarda | Custo de Vigor: o do Ataque usado | Alcance: Deslocamento | Alvo: uma Criatura | Requisitos de Uso: a Criatura que falhou estar dentro do alcance): você fica sempre atento aos seus arredores. Você faz um Ataque de Oportunidade contra um alvo que esteja dentro do alcance. Se quem falhou foi um aliado, o alvo é a Criatura que causou a Salvaguarda. Se foi um inimigo, o alvo é o próprio inimigo. Você anda até o alvo e o ataca, terminando o movimento Adjacente a ele. Esse movimento não provoca Ataques de Oportunidade.
 
 ### Forma Espectral
 

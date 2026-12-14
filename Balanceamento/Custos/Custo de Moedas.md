@@ -56,7 +56,7 @@ Alguns efeitos ruins conferem descontos aos itens:
 |Uma vez por Encontro|reduz 1/12 do custo total|
 |Uma vez por Alvo|reduz 1/12 do custo total|
 
-Caso um desconto da tabela apareça mais de uma vez, cada repetição é aplicada como um novo desconto, sobre o resultado do anterior, até que o conjunto das repetições reduza no máximo 1/2 do custo. Requisitos e Peso seguem outra regra, somando a fração a cada ponto (veja as seções 1.1.1 e 1.1.2).
+Caso um desconto da tabela apareça mais de uma vez, cada repetição é aplicada como um novo desconto, sobre o resultado do anterior, até que o conjunto das repetições reduza no máximo 1/2 do custo. O mesmo vale para o Vigor: requerer mais de 1 de Vigor aplica o desconto de 1 de Vigor N vezes, sendo N a quantidade de Vigor exigida. Requisitos e Peso seguem outra regra, somando a fração a cada ponto (veja as seções 1.1.1 e 1.1.2).
 
 Os descontos por fração, incluindo os das seções 1.1.1 e 1.1.2, são multiplicativos: depois de calculado todo o resto, aplique o primeiro desconto ao custo total, o segundo ao resultado do primeiro, e assim por diante. A ordem não altera o resultado. Juntos, eles podem reduzir o preço em no máximo 75%.
 

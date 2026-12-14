@@ -41,7 +41,7 @@ A Vantagem e a Desvantagem valem para qualquer Teste que você faz, inclusive as
 
 ### Vantagem e Desvantagem em Ataques
 
-Como o Ataque não tem Teste, a Vantagem e a Desvantagem em Ataques são aplicadas ao Teste para Desviar do alvo, de forma invertida. Quando você tem Vantagem em um Ataque, o alvo tem Desvantagem no Teste para Desviar dele. Quando você tem Desvantagem, o alvo tem Vantagem. As regras de acúmulo e de cancelamento são as mesmas dos demais Testes. Contra Ataques que não podem ser Desviados, a Vantagem e a Desvantagem em Ataques não têm efeito.
+Como o Ataque não tem Teste, a Vantagem e a Desvantagem em Ataques são aplicadas ao Teste para Desviar do alvo, de forma invertida. Quando você tem Vantagem em um Ataque, o alvo tem Desvantagem no Teste para Desviar dele. Quando você tem Desvantagem, o alvo tem Vantagem. As regras de acúmulo e de cancelamento são as mesmas dos demais Testes. Contra Ataques que não podem ser desviados, a Vantagem e a Desvantagem em Ataques não têm efeito.
 
 Algumas regras preveem momentos em que você pode receber Bônus de Teste, Vantagem ou Desvantagem. O Mestre, no entanto, pode conceder qualquer um deles quando achar que faz sentido.
 
@@ -65,15 +65,15 @@ Todas as Salvaguardas são Proficientes por natureza, como explicado a seguir. N
 
 Toda Proficiência tem um grau, que mede o quanto você domina aquilo. Os graus, do menor para o maior, são Destreinado, Treinado, Especialista, Mestre e Lendário. Quem não é Proficiente em algo é Destreinado naquilo, e ser Proficiente significa ter, no mínimo, o grau Treinado. Cada Proficiência tem o seu próprio grau, de modo que você pode, por exemplo, ser Treinado em Armas Corpo a Corpo e Especialista em Atletismo.
 
-Uma Proficiência sempre é obtida no grau Treinado. O grau só aumenta por meio de regras e efeitos que digam que o aumentam, como as Habilidades (confira o Capítulo 5 - Habilidades), e sempre um grau por vez, na ordem acima, sem pular nenhum.
+Uma Proficiência sempre é obtida no grau Treinado. O grau só aumenta por meio de regras e efeitos que digam que o aumentam, como as Habilidades (confira o Capítulo 5 - Habilidades), e sempre um grau por vez, na ordem acima, sem pular nenhum. Por último, há Testes que somente alguém que possui um certo grau de Proficiência pode realizar.
 
-| Grau         | Bônus de Proficiência |
-| ------------ | --------------------- |
-| Destreinado  | 0                     |
-| Treinado     | Nível + 2             |
-| Especialista | Nível + 3             |
-| Mestre       | Nível + 4             |
-| Lendário     | Nível + 5             |
+|Grau|Bônus de Proficiência|
+|---|---|
+|Destreinado|0|
+|Treinado|Nível + 2|
+|Especialista|Nível + 3|
+|Mestre|Nível + 4|
+|Lendário|Nível + 5|
 
 ### Bônus de Proficiência
 
@@ -108,4 +108,17 @@ Toda Salvaguarda tem quatro resultados possíveis, chamados de graus de sucesso,
 |Sucesso|igual ou superior à CD, mas menos de 5 acima dela|
 |Sucesso Crítico|5 ou mais acima da CD|
 
-Todo efeito que cause uma Salvaguarda descreve o que acontece em cada um dos quatro graus. Com Vantagem ou Desvantagem, o grau é determinado pelo total final escolhido. As regras de resultados garantidos valem para as Salvaguardas: se um efeito diz que você sempre falha ou sempre é bem-sucedido em uma Salvaguarda, o grau é Falha ou Sucesso, respectivamente.
+Todo efeito que cause uma Salvaguarda descreve o que acontece em cada um dos quatro graus, a não ser que use um tipo de Salvaguarda, explicado a seguir. Com Vantagem ou Desvantagem, o grau é determinado pelo total final escolhido. As regras de resultados garantidos valem para as Salvaguardas: se um efeito diz que você sempre falha ou sempre é bem-sucedido em uma Salvaguarda, o grau é Falha ou Sucesso, respectivamente.
+
+### Tipos de Salvaguarda
+
+Alguns efeitos usam um tipo de Salvaguarda, que já define o que acontece em cada grau de sucesso. O efeito só precisa dizer o tipo, escrito junto ao nome da Salvaguarda, como em "Salvaguarda Básica de Destreza". Se um efeito mudar algum dos graus de um tipo, ele diz qual muda, e os demais seguem o tipo.
+
+|Tipo|Falha Crítica|Falha|Sucesso|Sucesso Crítico|
+|---|---|---|---|---|
+|Salvaguarda Básica|o efeito é dobrado|o efeito é aplicado por inteiro|o efeito é reduzido à metade|o efeito é anulado|
+|Salvaguarda de Anulação|o efeito é aplicado por inteiro|o efeito é aplicado por inteiro|nada acontece|nada acontece|
+
+**Salvaguarda Básica**: usada em efeitos que podem ser dobrados e reduzidos à metade, como dano e cura. Dobrar e reduzir à metade acontece antes dos Bloqueios, como no Ataque Crítico (confira o Capítulo 1.6 - Ações, movimentação, combate e dano).
+
+**Salvaguarda de Anulação**: usada em efeitos de tudo ou nada, como a maioria das Condições. Quem tem Sucesso ou Sucesso Crítico não sofre o efeito.

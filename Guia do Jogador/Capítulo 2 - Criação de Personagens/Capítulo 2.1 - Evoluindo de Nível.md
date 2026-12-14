@@ -53,7 +53,7 @@ Os valores da tabela indicam a XP necessária para subir cada Nível, e não um 
 Uma vez por Encontro, ao ter uma Falha Crítica em um Teste em combate, como no Teste para Desviar, você recebe uma quantidade de XP igual a 5% da necessária para subir de Nível. Por exemplo, no Modo Padrão e no NV 3, são necessários 900 de XP para subir, então uma Falha Crítica concede 45 de XP.
 
 |Nível atual|Rápido|Padrão|Lento|
-|---|---:|---:|---:|
+|---|--:|--:|--:|
 |1|2|5|7|
 |2|10|20|30|
 |3|22|45|67|
@@ -86,13 +86,13 @@ Você recebe Pontos de Atributo e Pontos de Habilidade para utilizar da maneira 
 |5, 10, 15 ou 20|+2 Pontos de Atributo e +2 Pontos de Habilidade|
 |Demais Níveis|+1 Ponto de Atributo e +1 Ponto de Habilidade|
 
-Você pode optar por não gastar seus Pontos de Atributo ou Pontos de Habilidade no Descanso em que os recebe, guardando-os para Níveis futuros. Você só pode gastar os pontos guardados no Descanso seguinte a uma nova evolução de Nível.
+Você pode optar por não gastar seus Pontos de Atributo ou Pontos de Habilidade no Descanso em que os recebe, guardando-os para Níveis futuros. Você só pode gastar os pontos guardados no Descanso seguinte a uma nova evolução de Nível. Os Pontos de Atributo continuam respeitando o Limite de Atributo do Nível que você tiver ao gastá-los.
 
 ### Ganho de Perícias adicionais
 
 Além das Perícias adquiridas na criação do personagem (confira o Capítulo 2 - Criação de personagens), você pode trocar Pontos de Habilidade por novas Perícias ao evoluir de Nível, tornando-se Perito nelas. O custo de cada Perícia é 1 Ponto de Habilidade.
 
-## Passo 3 - Atualizando Atributos e Recursos
+## Passo 3 - Atualizando Atributos e recursos
 
 ### Pontos retroativos
 
@@ -117,7 +117,7 @@ Caso o valor do Atributo seja negativo, ele não é somado. O ganho de PVs ou PM
 
 Por exemplo, ao subir de Nível com Dado de Vida 1d8 e 3 de Constituição, usando a média, você soma 4,5 + 3 = 7,5, arredondado para 7, e adiciona 7 x 2 = 14 aos seus PVs Máximos. Já para os PMs, o resultado não seria multiplicado por 2, e usaria o Dado de Mana e o valor de Sabedoria.
 
-Ao evoluir de Nível, você também ganha um Dado de Vida e um Dado de Mana. Como as demais recompensas, eles só passam a valer após um Descanso: no próximo que você fizer, já pode usufruir deles, e a sua reserva de dados aumenta (confira o Capítulo 1.11 - Descansos).
+Ao evoluir de Nível, você também ganha um Dado de Vida e um Dado de Mana. Como as demais recompensas, eles só passam a valer após um Descanso: no próximo que você fizer, já pode usufruir deles, e a sua reserva de dados aumenta (confira o Capítulo 1.7 - Condições e Descansos).
 
 Ao aumentar seus PVs e PMs Máximos ao subir de Nível, você também recupera PVs e PMs de acordo com os valores aumentados. Por exemplo, caso você tenha 150 PVs Máximos, esteja com 75 PVs Atuais ao descansar para subir de Nível, e seus PVs Máximos tenham aumentado em 25, você recupera 25 PVs Atuais gratuitamente. Essa recuperação conta como uma instância de cura (ou de restauração de Mana, no caso dos PMs).
 

@@ -21,49 +21,55 @@ Uma Habilidade com vários efeitos soma o preço de cada um.
 
 Alguns efeitos ruins e restrições conferem descontos às Habilidades. Os descontos percentuais são multiplicativos: aplique o primeiro ao Preço Bruto, o segundo ao resultado do primeiro, e assim por diante. A ordem não altera o resultado. Um acréscimo percentual também multiplica (um acréscimo de 1/10 multiplica o valor por 1,1).
 
-Por exemplo, uma Habilidade de 4 PH que requer 1 de Vigor (1/4) e só vale uma vez por Turno (1/4) custa 4 x 3/4 x 3/4 = 2,25 PH, arredondados para 2 PH.
+Por exemplo, uma Habilidade de 4 PH que requer 1 de Vigor (1/8) e só vale uma vez por Turno (1/12) custa 4 x 7/8 x 11/12 = 3,21 PH, arredondados para 3 PH.
 
 **Custo de Vigor**
 
-| Efeito                | Desconto                 |
-| --------------------- | ------------------------ |
-| Requer uma Ação Livre | sem desconto             |
-| Requer 1 de Vigor     | reduz 1/8 do custo total |
+|Efeito|Desconto|
+|---|---|
+|Requer uma Ação Livre|sem desconto|
+|Requer 1 de Vigor|reduz 1/8 do custo total|
+
+Requerer mais de 1 de Vigor aplica o desconto de 1 de Vigor N vezes, sendo N a quantidade de Vigor exigida. Por exemplo, requerer 2 de Vigor reduz 1/8 duas vezes em sequência (x 7/8 x 7/8).
 
 **Custo de Mana e Limite de Usos**
 
-| Efeito                              | Desconto                                  |
-| ----------------------------------- | ----------------------------------------- |
-| Custo de Mana                       | reduz 1/24 do custo total por PM, até 1/2 |
-| Uma vez por Encontro                | reduz 1/8 do custo total                  |
-| Uma vez por Descanso Curto ou Longo | reduz 1/6 do custo total                  |
-| Uma vez por Descanso Longo          | reduz 1/4 do custo total                  |
-| Uma vez por alvo                    | reduz 1/12 do custo total                 |
+|Efeito|Desconto|
+|---|---|
+|Custo de Mana|reduz 1/24 do custo total por PM, até 1/2|
+|Uma vez por Encontro|reduz 1/8 do custo total|
+|Uma vez por Descanso Curto ou Longo|reduz 1/6 do custo total|
+|Uma vez por Descanso Longo|reduz 1/4 do custo total|
+|Uma vez por alvo|reduz 1/12 do custo total|
 
 **Salvaguardas**
 
-| Efeito                                                                                                                                                          | Desconto                       |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
-| Requer uma Salvaguarda: o Sucesso reduz o efeito à metade (ou o nega parcialmente), o Sucesso Crítico o nega, e a Falha e a Falha Crítica o aplicam por inteiro | reduz 1/8 do custo total       |
-| Requer uma Salvaguarda: o Sucesso e o Sucesso Crítico negam o efeito, e a Falha e a Falha Crítica o aplicam por inteiro                                         | reduz 1/4 do custo total       |
-| Requer uma Salvaguarda como na primeira linha, mas a Falha Crítica dobra o efeito                                                                               | acrescenta 1/12 do custo total |
+|Efeito|Desconto|
+|---|---|
+|Requer uma Salvaguarda como a Básica, mas a Falha Crítica não dobra o efeito: o Sucesso reduz o efeito à metade (ou o nega parcialmente), o Sucesso Crítico o nega, e a Falha e a Falha Crítica o aplicam por inteiro|reduz 1/8 do custo total|
+|Requer uma Salvaguarda de Anulação: o Sucesso e o Sucesso Crítico negam o efeito, e a Falha e a Falha Crítica o aplicam por inteiro|reduz 1/4 do custo total|
+|Requer uma Salvaguarda Básica: o Sucesso reduz o efeito à metade, o Sucesso Crítico o nega, a Falha o aplica por inteiro e a Falha Crítica o dobra|acrescenta 1/12 do custo total|
+|O alvo repete a Salvaguarda gastando 1 de Vigor|reduz 1/20 do custo total|
+|O alvo repete a Salvaguarda sem custo|reduz 1/5 do custo total|
 
 Para qualquer outra combinação de resultados, calcule o fator pela fórmula de Fator das Salvaguardas do documento Custos de Mana, usando preços em PH, e o preço é multiplicado por esse fator.
 
 **Restrições**
 
-| Efeito                                                                       | Desconto                  |
-| ---------------------------------------------------------------------------- | ------------------------- |
-| Só vale para um tipo de Ataque (Corpo a Corpo, à Distância / Físico, Mágico) | reduz 1/6 do custo total  |
-| Só vale com Armas de um tipo de dano                                         | reduz 1/5 do custo total  |
-| Só vale com uma Arma específica                                              | reduz 1/4 do custo total  |
-| Só vale com um item equipado (Escudo, Armadura etc.)                         | reduz 1/8 do custo total  |
-| Só vale contra um tipo de Criatura                                           | reduz 2/5 do custo total  |
-| Só vale fora de combate                                                      | reduz 1/4 do custo total  |
-| Só vale uma vez por Turno ou Rodada                                          | reduz 1/12 do custo total |
-| Só vale no primeiro Ataque do Turno                                          | reduz 1/6 do custo total  |
-| Só vale com Vantagem ou com a Condição Furtivo                               | reduz 1/4 do custo total  |
-| Só vale com menos da metade dos seus PVs                                     | reduz 1/3 do custo total  |
+|Efeito|Desconto|
+|---|---|
+|Só vale para um tipo de Ataque (Corpo a Corpo, à Distância / Físico, Mágico)|reduz 1/6 do custo total|
+|Só vale com Armas de um tipo de dano|reduz 1/5 do custo total|
+|Só vale com uma Arma específica|reduz 1/4 do custo total|
+|Só vale com um item equipado (Escudo, Armadura etc.)|reduz 1/8 do custo total|
+|Só vale contra um tipo de Criatura|reduz 2/5 do custo total|
+|Só vale fora de combate|reduz 1/4 do custo total|
+|Só vale uma vez por Turno ou Rodada|reduz 1/12 do custo total|
+|Só vale no primeiro Ataque do Turno|reduz 1/6 do custo total|
+|Só vale com Vantagem ou com a Condição Furtivo|reduz 1/4 do custo total|
+|Só vale com menos da metade dos seus PVs|reduz 1/3 do custo total|
+|Só vale em um ambiente específico (por exemplo, debaixo d'água)|reduz 1/4 do custo total|
+|Só vale com uma Ação específica (por exemplo, Pular)|reduz 1/6 do custo total|
 
 Sempre aplique os descontos percentuais acima antes dos descontos fixos que vêm a seguir.
 
@@ -84,13 +90,13 @@ Por exemplo, uma Habilidade que exige 5 de Destreza e 5 de Força desconta 1 PH.
 
 Cada grau acima de Treinado soma 1 ao Bônus de Proficiência. O preço de aumentar um grau é o de um bônus de +1 equivalente da seção 2.1. Os preços de Ataques já incluem o desconto de 1/4 por valerem para um só tipo de Ataque, e não recebem esse desconto de novo.
 
-| Aumentar em 1 grau a Proficiência em                                | Preço   |
-| ------------------------------------------------------------------- | ------- |
-| uma Perícia                                                         | 0,12 PH |
-| um tipo de Ataque (Corpo a Corpo, à Distância, Mágico ou Desarmado) | 0,6 PH  |
-| Desviar                                                             | 1 PH    |
-| Salvaguardas de um Atributo                                         | 0,15 PH |
-| todas as Salvaguardas                                               | 1,05 PH |
+|Aumentar em 1 grau a Proficiência em|Preço|
+|---|---|
+|uma Perícia|0,12 PH|
+|um tipo de Ataque (Corpo a Corpo, à Distância, Mágico ou Desarmado)|0,6 PH|
+|Desviar|1 PH|
+|Salvaguardas de um Atributo|0,15 PH|
+|todas as Salvaguardas|1,05 PH|
 
 ## 2. Efeitos
 
@@ -143,7 +149,7 @@ Efeitos utilitários menores são efeitos situacionais, sem impacto direto no co
 
 #### Resultados garantidos
 
-Alguns efeitos garantem o resultado de Testes. Um efeito que diga que o alvo sempre falha ou sempre é bem-sucedido garante uma Falha ou um Sucesso normais, e apenas um efeito que cite o crítico garante uma Falha Crítica ou um Sucesso Crítico (Capítulo 1.5). Os preços partem de pontos equivalentes do Bônus de Teste: Falha ou Sucesso garantidos valem 8 pontos, e um crítico garantido vale 12 pontos (1,5 vez). Cada ponto custa o preço do bônus equivalente da seção 2.1, e os resultados custam o mesmo quando beneficiam ou prejudicam. Os preços a seguir são permanentes, e efeitos temporários seguem a seção 2.5.
+Alguns efeitos garantem o resultado de Testes. Um efeito que diga que o alvo sempre falha ou sempre é bem-sucedido garante uma Falha ou um Sucesso normais, e apenas um efeito que cite o crítico garante uma Falha Crítica ou um Sucesso Crítico (Capítulo 1.2 - Testes e Proficiência). Os preços partem de pontos equivalentes do Bônus de Teste: Falha ou Sucesso garantidos valem 8 pontos, e um crítico garantido vale 12 pontos (1,5 vez). Cada ponto custa o preço do bônus equivalente da seção 2.1, e os resultados custam o mesmo quando beneficiam ou prejudicam. Os preços a seguir são permanentes, e efeitos temporários seguem a seção 2.5.
 
 |Efeito|Uma Perícia|Desviar|Salvaguardas de um Atributo|Uma Salvaguarda específica|
 |---|---|---|---|---|
@@ -241,6 +247,8 @@ As Condições aplicadas a outras Criaturas seguem a tabela a seguir. Cada preç
 |Petrificado|2,85 PH|5,7 PH|8,55 PH|11,4 PH|19,95 PH|
 |Furtivo|0,3 PH|0,6 PH|0,9 PH|1,2 PH|2,1 PH|
 |Invisível|0,3 PH|0,6 PH|0,9 PH|1,2 PH|2,1 PH|
+
+Condições sem duração definida, que terminam por outro meio (como o Agarrado, que dura até o alvo se soltar), são precificadas como 1 Encontro.
 
 As Condições com valores seguem a tabela a seguir. O preço de cada valor já inclui os efeitos dos valores anteriores, e os equivalentes permanentes, antes do fator de duração, são:
 

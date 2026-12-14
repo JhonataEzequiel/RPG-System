@@ -32,11 +32,11 @@ Restauração dos PVs causada por qualquer fonte. Instâncias de cura são o con
 
 ### Morte direta
 
-Caso você receba uma instância de dano maior ou igual a quatro vezes os seus PVs Máximos, você morre instantaneamente. Essa Condição está descrita em Morto, na seção Condições.
+Caso você receba uma instância de dano maior ou igual a quatro vezes os seus PVs Máximos, você morre instantaneamente. Essa Condição está descrita em Morto, no Capítulo 1.7 - Condições e Descansos.
 
 ## Mana
 
-Determina a resistência mental de um personagem de maneira quantificável. Não se trata apenas de um medidor mágico, mas sim de quanto a sua mente consegue suportar ao se esforçar.
+Determina a resistência mental de um personagem de maneira quantificável. Não se trata apenas de um medidor mágico, mas sim de quanto a sua mente consegue suportar ao se esforçar. Manipular a Mana é impor sua vontade na realidade, a afetando de forma direta e, muitas vezes, a moldando.
 
 A Mana funciona de maneira análoga aos PVs. Os Pontos de Mana (PMs) também se subdividem em três tipos: PMs Máximos, PMs Atuais e PMs Temporários. Se os PVs representam a condição física, os PMs representam a condição mental de alguém.
 

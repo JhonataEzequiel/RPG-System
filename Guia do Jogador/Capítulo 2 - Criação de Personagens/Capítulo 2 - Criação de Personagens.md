@@ -89,11 +89,11 @@ Depois de escolher sua Origem, distribuir seus Atributos e escolher suas Habilid
 
 ### PVs e PMs Máximos
 
-Seus PVs Máximos iniciais são 20 somados ao valor máximo do seu Dado de Vida e ao seu valor de Constituição. A Constituição só é somada se for positiva.
+Seus PVs Máximos iniciais são 20 somados ao valor máximo do seu Dado de Vida e ao dobro do seu valor de Constituição. A Constituição só é somada se for positiva.
 
 Seus PMs Máximos iniciais são o valor máximo do seu Dado de Mana, acrescido do seu valor de Sabedoria, também apenas se ele for positivo.
 
-Por exemplo, com Dado de Vida 1d8 e 1 de Constituição, seus PVs Máximos iniciais são 20 + 8 + 1 = 29.
+Por exemplo, com Dado de Vida 1d8 e 1 de Constituição, seus PVs Máximos iniciais são 20 + 8 + 2 x 1 = 30.
 
 ### Vigor inicial
 

@@ -195,9 +195,9 @@ O preço de um efeito pressupõe que ele ocorre sempre e por toda a duração. T
 |Dano em alvo único sem Ataque Mágico e sem Salvaguarda|1,05|
 |Dano em múltiplos alvos com Ataque Mágico|1,05|
 |Efeito não danoso que exige acertar um Ataque Mágico|0,90|
-|Salvaguarda: o Sucesso Crítico anula o efeito, o Sucesso o reduz à metade, e a Falha e a Falha Crítica o aplicam por inteiro|0,85|
-|Salvaguarda: o Sucesso e o Sucesso Crítico anulam o efeito, e a Falha e a Falha Crítica o aplicam por inteiro|0,75|
-|Salvaguarda como na primeira linha, mas a Falha Crítica dobra o efeito|1,10|
+|Salvaguarda como a Básica, mas a Falha Crítica não dobra o efeito: o Sucesso Crítico anula o efeito, o Sucesso o reduz à metade, e a Falha e a Falha Crítica o aplicam por inteiro|0,85|
+|Salvaguarda de Anulação: o Sucesso e o Sucesso Crítico anulam o efeito, e a Falha e a Falha Crítica o aplicam por inteiro|0,75|
+|Salvaguarda Básica: o Sucesso Crítico anula o efeito, o Sucesso o reduz à metade, a Falha o aplica por inteiro e a Falha Crítica o dobra|1,10|
 |Salvaguarda com outros resultados|fórmula de Fator das Salvaguardas|
 |O alvo repete a Salvaguarda sem custo|0,80|
 |O alvo repete a Salvaguarda gastando 1 de Vigor|0,95|
@@ -222,7 +222,7 @@ Como toda Salvaguarda tem quatro graus de sucesso, o fator dela depende do que a
 
 F(grau) é o preço do efeito naquele grau dividido pelo preço do efeito na Falha. Se nada acontece no grau, F é 0, e se o efeito dobra, F é 2. Os pesos refletem uma CD típica, em que cerca de 75% das Salvaguardas falham. Os fatores da tabela são casos particulares dessa fórmula, e ela só se aplica ao efeito que depende da Salvaguarda.
 
-Por exemplo, uma Magia de dano com 2X na Falha Crítica, X na Falha, 0,5X no Sucesso e nada no Sucesso Crítico tem fator 0,25 x 2 + 0,50 x 1 + 0,20 x 0,5 + 0 = 1,10. Já uma Magia que causa Amedrontado 3 na Falha Crítica, Amedrontado 2 na Falha, Amedrontado 1 no Sucesso e nada no Sucesso Crítico, por 1 Rodada, tem preços de 8, 4,5 e 2 PMs nos três primeiros graus (seção 6.3), ou seja, F de aproximadamente 1,78, 1 e 0,44, e fator de aproximadamente 1,03.
+Por exemplo, uma Magia de dano com 2X na Falha Crítica, X na Falha, 0,5X no Sucesso e nada no Sucesso Crítico (a Salvaguarda Básica) tem fator 0,25 x 2 + 0,50 x 1 + 0,20 x 0,5 + 0 = 1,10. Já uma Magia que causa Amedrontado 3 na Falha Crítica, Amedrontado 2 na Falha, Amedrontado 1 no Sucesso e nada no Sucesso Crítico, por 1 Rodada, tem preços de 8, 4,5 e 2 PMs nos três primeiros graus (seção 6.3), ou seja, F de aproximadamente 1,78, 1 e 0,44, e fator de aproximadamente 1,03.
 
 #### Restrições de alvo
 
@@ -393,7 +393,7 @@ Para efeitos de bônus e penalidades, Condições, PVs, PMs e Vigor Temporários
 
 #### Resultados garantidos
 
-Alguns efeitos garantem o resultado de Testes. Um efeito que diga que o alvo sempre falha ou sempre é bem-sucedido garante uma Falha ou um Sucesso normais, e apenas um efeito que cite o crítico garante uma Falha Crítica ou um Sucesso Crítico (Capítulo 1.5). Os preços partem de pontos equivalentes do Bônus de Teste: Falha ou Sucesso garantidos valem 12 pontos, e um crítico garantido vale 18 pontos (1,5 vez). Cada ponto custa o preço do bônus equivalente da seção 6.2, e os resultados são cobrados pelo mesmo preço quando beneficiam ou prejudicam.
+Alguns efeitos garantem o resultado de Testes. Um efeito que diga que o alvo sempre falha ou sempre é bem-sucedido garante uma Falha ou um Sucesso normais, e apenas um efeito que cite o crítico garante uma Falha Crítica ou um Sucesso Crítico (Capítulo 1.2 - Testes e Proficiência). Os preços partem de pontos equivalentes do Bônus de Teste: Falha ou Sucesso garantidos valem 12 pontos, e um crítico garantido vale 18 pontos (1,5 vez). Cada ponto custa o preço do bônus equivalente da seção 6.2, e os resultados são cobrados pelo mesmo preço quando beneficiam ou prejudicam.
 
 |Efeito|Uma Perícia|Desviar|Salvaguardas de um Atributo|Uma Salvaguarda específica|
 |---|---|---|---|---|

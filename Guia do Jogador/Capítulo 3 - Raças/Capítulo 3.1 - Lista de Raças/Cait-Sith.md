@@ -10,7 +10,7 @@ Tudo é feito de energia, em um grau maior ou menor. Quando um corpo qualquer so
 
 ### Roubo de Vida
 
-- **Roubo de Vida** (Passiva | Limite de Usos: uma vez por Turno): ao causar a um inimigo uma instância de dano maior que 0 após os Bloqueios, com exceção de Dano Contínuo e de Dano Persistente, você recupera PVs iguais ao dobro do seu Nível, mais 5. Essa recuperação conta como uma instância de cura.
+- **Roubo de Vida** (Passiva | Limite de Usos: uma vez por Turno): ao causar a um inimigo uma instância de dano maior que 0 após os Bloqueios, com exceção de Dano Contínuo e de Dano Persistente, você recupera PVs iguais ao seu Nível, mais 5. Essa recuperação conta como uma instância de cura.
 
 ### Garras Felinas
 

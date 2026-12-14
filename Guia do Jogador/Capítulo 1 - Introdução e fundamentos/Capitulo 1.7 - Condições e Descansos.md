@@ -4,7 +4,7 @@ Uma Condição é um estado que afeta uma Criatura, concedendo efeitos positivos
 
 A grande maioria das Condições possui valores. Cada valor da Condição é representado pelo seu nome, seguido do valor em que está. Por exemplo: Amedrontado 1 significa Condição Amedrontado de valor 1.
 
-A duração de uma Condição e a forma de se livrar dela dependem do que a causou. Condições diferentes se acumulam, e seus efeitos se somam normalmente, mas receber a mesma Condição mais de uma vez apenas aumenta o seu valor. Caso uma Condição não possua valores e você a receba novamente, nada adicional acontece. Caso duas Condições diferentes tenham efeitos que se intersectam e sejam idênticos, permanecem os efeitos que tiverem a maior duração, e os outros efeitos se somam.
+A duração de uma Condição e a forma de se livrar dela dependem do que a causou. Condições diferentes se acumulam, e seus efeitos se somam normalmente, mas receber a mesma Condição mais de uma vez soma o valor recebido ao valor atual, até o máximo da Condição. Por exemplo, receber Debilitado (Tato) 2 quando você já está com Debilitado (Tato) 1 resulta em Debilitado (Tato) 3. A Condição passa a durar o maior tempo entre a duração que ela já tinha e a da nova instância, já com o novo valor. Caso uma Condição não possua valores e você a receba novamente, a única mudança possível é a duração, que também passa a ser a maior entre as duas. Caso duas Condições diferentes tenham efeitos que se intersectam e sejam idênticos, permanecem os efeitos que tiverem a maior duração, e os outros efeitos se somam.
 
 ### Agarrado
 
@@ -112,7 +112,7 @@ Você é Imune a Doenças, mas Venenos e Doenças que já estão em seu corpo s�
 
 Você sofre 5 de Dano Sanguíneo Contínuo. Essa Condição possui valores. Ao aumentar o seu valor de Sangramento, o Dano Contínuo aumenta em 5, e esse aumento tem efeito a partir do seu próximo Turno. Receber 1 instância de cura reduz o valor de Sangramento em 1.
 
-Caso você receba a Condição Sangramento quando já a tiver, o valor é aumentado em 1. Se não houver duração especificada, a Condição Sangramento dura por 2 Rodadas, mas a duração é restaurada ao ter o valor de Sangramento aumentado.
+Como exceção à regra geral, caso você receba a Condição Sangramento quando já a tiver, o valor é aumentado em 1, independentemente do valor recebido. Se não houver duração especificada, a Condição Sangramento dura por 2 Rodadas, mas a duração é restaurada ao ter o valor de Sangramento aumentado.
 
 ## Descansos
 
