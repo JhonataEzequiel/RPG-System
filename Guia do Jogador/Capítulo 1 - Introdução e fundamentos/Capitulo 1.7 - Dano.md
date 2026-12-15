@@ -1,25 +1,20 @@
-Toda instância de dano possui um tipo, que indica a natureza da agressão sofrida pelo alvo. Existem doze tipos de dano, divididos entre Dano Físico, Dano Ácido e Venenoso, e Dano Mágico.
+Toda instância de dano possui um tipo, que indica a natureza da agressão sofrida pelo alvo. Existem doze tipos de dano, divididos entre Dano Físico e Dano Mágico.
 
 ## Fórmula de dano
 
-Toda instância de dano tem um Dano Base e pode ter um Bônus de Dano. Ambos são valores fixos, definidos pela fonte do dano, e não há rolagem, exceto no dano adicional rolado em dados (confira a seção Dano adicional). O dano mínimo capaz de ser causado é 0.
+Toda instância de dano tem um componente aleatório e pode ter um componente fixo. Ambos são valores definidos pela fonte do dano. O dano mínimo capaz de ser causado é 0. O componente aleatório é o resultado de uma rolagem de uma combinação de dados, enquanto o componente fixo é um número inteiro que é adicionado ao dano, comumente chamado de bônus de dano.
 
-**Dano = Dano Base + Bônus de Dano**
+**Dano = componente aleatório + componente fixo**
 
 ## Tipos de dano
 
 ### Dano Físico
 
-Dano Físico vem de ferimentos causados por forças ou elementos físicos. Existem três tipos de Dano Físico:
+Dano Físico vem de ferimentos causados por forças ou elementos físicos e químicos. Existem cinco tipos de Dano Físico:
 
 - **Dano Cortante**: causado por lâminas e outras bordas afiadas.
 - **Dano Perfurante**: causado por elementos capazes de perfurar, como pontas e espinhos.
 - **Dano de Impacto**: causado por uma força direta e contundente, que exerce pressão no local atingido.
-
-### Dano Ácido e Dano Venenoso
-
-Esses dois tipos de dano são separados do Dano Físico e do Dano Mágico e podem ter suas instâncias originadas tanto de fontes físicas quanto mágicas.
-
 - **Dano Ácido**: vem de itens, Magias e outros efeitos que utilizem algum agente corrosivo para causar dano.
 - **Dano Venenoso**: focado em causar dano interno através de peçonhas e químicos.
 

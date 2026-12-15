@@ -62,20 +62,36 @@ Você está sofrendo Dano Venenoso Contínuo.
 
 O valor de exaustão vai de 1 a 6, e cada valor aplica um efeito diferente. Os efeitos são cumulativos: cada valor inclui os efeitos dos anteriores, e os acréscimos de Bônus de Teste se somam (no valor 3, por exemplo, você tem Bônus de Teste -7 em todos os Testes). A cada 24 horas sem fazer um Descanso Longo, o valor de exaustão aumenta em 1. A cada Descanso Longo feito, ele diminui em 1. Descansos Curtos ainda podem recuperar PVs e PMs, mas não reduzem o valor de exaustão (confira o Capítulo 1.18 - Descansos).
 
-|Valor de exaustão|Efeito|
-|---|---|
-|1|Bônus de Teste -2 em todos os Testes|
-|2|Deslocamento reduzido pela metade|
-|3|Bônus de Teste -5 adicional em todos os Testes|
-|4|PVs Máximos reduzidos pela metade|
-|5|Deslocamento reduzido para 0|
-|6|Você morre|
+| Valor de exaustão | Efeito                                         |
+| ----------------- | ---------------------------------------------- |
+| 1                 | Bônus de Teste -2 em todos os Testes           |
+| 2                 | Deslocamento reduzido pela metade              |
+| 3                 | Bônus de Teste -5 adicional em todos os Testes |
+| 4                 | PVs Máximos reduzidos pela metade              |
+| 5                 | Deslocamento reduzido para 0                   |
+| 6                 | Você morre                                     |
 
 ### Furtivo
 
 Ao estar Furtivo, você está escondido das Criaturas das quais desejou se esconder, conforme as regras de Percepção Passiva do Capítulo 1.3 - Perícias. Seus Ataques contra elas causam 2d6 de dano adicional à Postura.
 
 Você deixa de estar Furtivo ao realizar uma Ação de Ataque, uma Ação de Conjuração, uma Ação com a Característica Hostil ou Ruidosa, fazer um barulho maior que um sussurro ou fazer qualquer outra coisa que revele a sua posição. Somente você pode se retirar dessa Condição, e é por causa dessas ações que as Criaturas passam a encontrar você. O Ataque que encerra a Condição ainda causa esse dano adicional.
+
+## CD de Percepção
+
+Toda Criatura possui uma CD de Percepção, que mede o quão difícil é para outra Criatura passar despercebida por outra.
+
+**Percepção Passiva = 10 + seu bônus de Percepção**
+
+### Ficando Furtivo
+
+Ficar Furtivo é um uso da Perícia Furtividade. Você compara o total do Teste de Furtividade com a Percepção Passiva de cada Criatura da qual deseja se esconder. Você fica Furtivo em relação às Criaturas cuja Percepção Passiva seja igual ou inferior ao total, e as demais continuam percebendo você. O Mestre decide se a situação permite se esconder, e pode conceder Bônus de Teste positivos ou negativos de acordo com as condições do local, como a iluminação (confira o Capítulo 1.5 - Sentidos e Iluminação). O que a Condição Furtivo concede e como ela termina está no Capítulo 1.17 - Condições.
+
+### Objetos e Criaturas escondidos
+
+Certos Objetos e Criaturas já estão escondidos ou Furtivos por natureza, como armadilhas e portas secretas. Eles possuem uma CD para ser percebido própria, definida na descrição de cada um. Se a sua Percepção Passiva for superior a essa CD, você os percebe. Caso contrário, eles passam despercebidos por você.
+
+Por exemplo, uma armadilha com CD para ser percebida 9 só é notada por quem tem Percepção Passiva 10 ou mais.
 
 ### Incapacitado
 
@@ -103,6 +119,10 @@ As curas restauram seus PVs normalmente, e todo dano sofrido continua diminuindo
 ### Morto
 
 Quando uma Criatura morre, ela se torna um Objeto. Quem morreu ainda pode ser ressuscitado.
+
+#### Morte direta
+
+Caso você receba uma instância de dano maior ou igual a quatro vezes os seus PVs Máximos, você morre instantaneamente.
 
 ### Petrificado
 

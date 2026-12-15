@@ -7,7 +7,7 @@ Um Encontro é equivalente a 10 minutos no mundo do jogo. Então, caso um efeito
 ## Aliados e inimigos
 
 Por definição, é impossível estar a sós em um Encontro, pois é necessário que pelo menos um inimigo esteja presente. Você sempre está enfrentando um inimigo e, na maioria das vezes, está acompanhado de um aliado. Um aliado é toda Criatura que está lutando ao seu lado em um combate, enquanto um inimigo é seu opositor direto.
-a
+
 ## Ordem do combate
 
 No início do Encontro, o Mestre rola 1d4. Com 1 ou 2, os inimigos abrem o combate. Com 3 ou 4, você e seus aliados abrem o combate.
