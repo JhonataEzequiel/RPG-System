@@ -1,5 +1,3 @@
-Durante a Campanha criada pelo Mestre, você pode interagir de diversas maneiras com o mundo, desde diálogos até lutas grandiosas, alterando até os planos iniciais que o Mestre tinha para uma Sessão ou para a Campanha inteira. Neste capítulo, você conhece as regras gerais dessas interações: os dados, os Testes, os Bônus de Teste, os Críticos, a Proficiência e o Bônus de Proficiência.
-
 ## Funcionamento dos dados
 
 Na maioria das vezes que você quiser fazer algo, é necessário rolar dados. O resultado de uma rolagem de dados determina o quão bem-sucedida foi a sua tentativa. Os dados são sempre escritos como 1d8 ou 2d6, em que o primeiro número é a quantidade de dados e o segundo é a quantidade de lados de cada um.
@@ -31,7 +29,7 @@ Por exemplo, um efeito que diga "você recebe Bônus de Teste +2 em Testes de Fo
 
 ## Críticos
 
-Se o total do Teste superar a CD em 5 ou mais, você tem um Sucesso Crítico. Se ficar 5 ou mais abaixo da CD, você tem uma Falha Crítica. Cada regra define o efeito adicional que acompanha um crítico. Os Bônus de Teste influenciam nas suas chances de ter um Sucesso Crítico ou uma Falha Crítica.
+Se o total do Teste superar a CD em 5 ou mais, você tem um Sucesso Crítico. Se ficar 5 ou mais abaixo da CD, você tem uma Falha Crítica. Cada regra define o efeito adicional que acompanha um crítico.
 
 ### Resultados garantidos
 
@@ -63,6 +61,6 @@ O Bônus de Proficiência representa o quanto a sua experiência o torna mais ef
 
 **Bônus de Proficiência = Nível + 2 + 2 x quantidade de graus acima de Treinado**
 
-Ao ser Proficiente em um Teste, você soma o seu Bônus de Proficiência ao total dele, usando o grau que você tem naquela Proficiência. Por ser um Bônus de Teste, ele altera apenas o total do Teste, e não os dados rolados. Nos seus Testes de ataque, o grau usado é o que você tem no tipo do Ataque.
+Ao ser Proficiente em um Teste, você soma o seu Bônus de Proficiência ao total dele, usando o grau que você tem naquela Proficiência. Nos seus Testes de ataque, o grau usado é o que você tem no tipo do Ataque.
 
 Quando uma regra cita o Bônus de Proficiência sem dizer a qual Proficiência ele se refere, usa-se o Bônus de Proficiência do grau Treinado, a não ser que a regra diga o contrário. A Evasão e as Salvaguardas causadas por Magias são exemplos de regras com tratamento próprio, explicadas nos Capítulos 1.13 e 1.8.

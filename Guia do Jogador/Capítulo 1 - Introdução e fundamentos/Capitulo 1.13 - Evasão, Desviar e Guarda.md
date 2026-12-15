@@ -1,5 +1,3 @@
-Defender-se de um Ataque pode significar não ser atingido ou suportar o golpe. Neste capítulo, você conhece a Evasão, passiva, o Desviar e a Guarda, que são Reações.
-
 ## Evasão
 
 A Evasão é um valor passivo que mede o quão difícil é acertar uma Criatura pelo simples fato de ela ser esguia e ágil. Toda Criatura possui Evasão, sem precisar ser Proficiente em nada, e ela é a CD do Teste de ataque contra a Criatura. Ela não exige rolagem e é calculada pela seguinte fórmula:

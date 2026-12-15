@@ -50,7 +50,7 @@ Uma Criatura é considerada Adjacente à outra caso esteja em até 1,5 metro de 
 
 O alcance de um Ataque varia de acordo com o tipo. Sendo Corpo a Corpo, o padrão é de 1,5 metro, ou seja, Adjacente. Algumas Armas e efeitos podem aumentar esse alcance.
 
-Para um Ataque à Distância, isso depende da fonte do Ataque. Certas Armas e Magias possuem um alcance maior ou menor do que outras.
+Para um Ataque à Distância, isso depende da fonte do Ataque.
 
 ## Ataques de Oportunidade
 

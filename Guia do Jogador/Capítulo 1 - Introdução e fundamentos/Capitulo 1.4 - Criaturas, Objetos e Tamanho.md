@@ -1,5 +1,3 @@
-O cenário de uma aventura é composto por muito mais do que Criaturas. Neste capítulo, você vê como os Objetos e as Criaturas são definidos e como o Tamanho e o Peso os caracterizam.
-
 ## Objetos e Criaturas
 
 ### Objetos

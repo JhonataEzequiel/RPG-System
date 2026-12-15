@@ -1,17 +1,13 @@
-Batalhas acontecem o tempo todo e podem se desenrolar de várias maneiras diferentes. Quando se está em um confronto, o foco é encerrar o conflito antes de fazer outras coisas, seja com lábia, fugindo ou derrotando os inimigos. Neste capítulo, você conhece como um combate é organizado no tempo e os efeitos de dano e cura que acontecem ao longo dele.
-
 ## Encontros
 
 Um Encontro é definido por qualquer envolvimento dos PDJs de maneira conflituosa com PDMs ou com eles mesmos, em que se inicia um combate.
-
-Um Encontro é finalizado quando a situação conflituosa com combate se encerra.
 
 Um Encontro é equivalente a 10 minutos no mundo do jogo. Então, caso um efeito tenha como duração um Encontro e seja iniciado fora de combate, ele dura 10 minutos.
 
 ## Aliados e inimigos
 
 Por definição, é impossível estar a sós em um Encontro, pois é necessário que pelo menos um inimigo esteja presente. Você sempre está enfrentando um inimigo e, na maioria das vezes, está acompanhado de um aliado. Um aliado é toda Criatura que está lutando ao seu lado em um combate, enquanto um inimigo é seu opositor direto.
-
+a
 ## Ordem do combate
 
 No início do Encontro, o Mestre rola 1d4. Com 1 ou 2, os inimigos abrem o combate. Com 3 ou 4, você e seus aliados abrem o combate.
@@ -24,7 +20,7 @@ Sempre que uma regra citar o "seu Turno", ela se refere ao Turno do grupo ao qua
 
 Dentro do Turno de um grupo, cada integrante age quando quiser, desde que tenha Vigor (confira o Capítulo 1.10 - Vigor e Ações), e os integrantes podem intercalar suas atividades entre si. Os aliados decidem entre si a ordem em que agem. No Turno dos inimigos, o Mestre decide essa ordem. O Turno termina quando todos os integrantes do grupo declaram que terminaram.
 
-Um Turno dura em média 10 segundos no mundo do jogo, e uma Rodada, 20 segundos. Um minuto, portanto, equivale a 3 Rodadas. Você pode levar o tempo que quiser para escolher como vai agir.
+Um Turno dura em média 10 segundos no mundo do jogo, e uma Rodada, 20 segundos. Um minuto, portanto, equivale a 3 Rodadas.
 
 Se em algum lugar é dito que a duração de um efeito é de uma Rodada, isso significa que o efeito está em vigor até que a Rodada atual acabe. Isso dá uma vantagem para o grupo que abre o combate, visto que o efeito pode ficar ativo por mais tempo, inclusive durante o Turno do grupo adversário. Caso a duração desse efeito seja de múltiplas Rodadas, por exemplo, três Rodadas, então ele dura até que três Rodadas se encerrem, contando com a atual.
 

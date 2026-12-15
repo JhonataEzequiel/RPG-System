@@ -1,5 +1,3 @@
-Neste capítulo, você conhece a Manobra de Empurrar, as regras de posicionamento que alteram o dano e a chance de acerto e as Áreas de Efeito.
-
 ## Empurrar
 
 Você pode Empurrar uma Criatura-alvo que esteja Adjacente a você. Ela passa por uma Salvaguarda de Fortitude. Em caso de falha, é empurrada 1,5 metro de distância por ponto no seu valor de Força. Empurrar é uma Ação de Manobra com a Característica Movimento Forçado e custa 1 de Vigor. A CD da Salvaguarda é 4 + seu valor de Força + Bônus de Proficiência.

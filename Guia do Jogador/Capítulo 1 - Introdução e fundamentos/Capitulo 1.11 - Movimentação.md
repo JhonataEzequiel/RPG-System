@@ -1,5 +1,3 @@
-Mover-se pelo mundo é parte essencial de qualquer aventura, seja para alcançar um objetivo, chegar até um inimigo ou fugir de um perigo. Neste capítulo, você conhece o Deslocamento e as Ações de Movimentação.
-
 ## Deslocamento
 
 O Deslocamento é a medida, em metros, de quanto você consegue Andar. Você só pode se mover no seu Turno, a não ser que seja especificado o contrário. Há cinco tipos de Deslocamento: Terrestre, Aéreo, Aquático, Vertical e Subterrâneo. O mínimo que um Deslocamento qualquer pode atingir é 0 metro.

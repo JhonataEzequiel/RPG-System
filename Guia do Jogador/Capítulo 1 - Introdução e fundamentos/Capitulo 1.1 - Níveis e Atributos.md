@@ -8,7 +8,7 @@ Os Atributos são estatísticas que representam suas capacidades básicas de ag�
 
 ### Valor do Atributo
 
-Cada Atributo possui um valor. O valor de um Atributo não tem máximo absoluto, e o mínimo é 0. Atributos com valor baixo deixam o personagem particularmente debilitado em certas áreas, enquanto valores altos representam os pontos fortes do personagem.
+Cada Atributo possui um valor. O valor de um Atributo não tem máximo absoluto, e o mínimo é -10. Atributos com valor baixo deixam o personagem particularmente debilitado em certas áreas, enquanto valores altos representam os pontos fortes do personagem.
 
 Você usa Pontos de Atributo para decidir os valores dos seus Atributos ao criar o seu personagem e ao subir de Nível. Esses aspectos são explicados em capítulos futuros.
 
@@ -42,8 +42,6 @@ Cada Atributo tem um Dado do Atributo, que depende do seu valor. Quanto maior o 
 |5 a 6|-5 a -6|d8|
 |7 a 8|-7 a -8|d10|
 |9 ou mais|-9 a -10|d12|
-
-Um Atributo de valor 0 ou positivo tem um dado positivo, que influencia positivamente o personagem. Um Atributo de valor negativo tem um dado negativo, que o influencia negativamente. O dado de um Atributo negativo tem o mesmo tamanho do dado de um Atributo positivo de mesmo módulo. Por exemplo, um Atributo com valor -4 tem um d6 negativo, assim como um Atributo com valor 4 tem um d6. Como esses dados são usados é explicado no Capítulo 1.2 - Testes e Proficiência.
 
 A partir do valor 9, o Dado do Atributo é sempre um d12. Evoluir o valor de um Atributo além disso não altera mais o dado, mas o valor continua influenciando outros aspectos do personagem. Efeitos temporários que modifiquem o valor de um Atributo também modificam o seu Dado do Atributo.
 

@@ -102,7 +102,7 @@ As curas restauram seus PVs normalmente, e todo dano sofrido continua diminuindo
 
 ### Morto
 
-Quando uma Criatura morre, ela se torna um Objeto. Ela não pode mais interagir com o mundo e perde sua agência própria. Para todos os efeitos, ela deixa de participar ativamente do jogo. Quem morreu ainda pode ser ressuscitado.
+Quando uma Criatura morre, ela se torna um Objeto. Quem morreu ainda pode ser ressuscitado.
 
 ### Petrificado
 

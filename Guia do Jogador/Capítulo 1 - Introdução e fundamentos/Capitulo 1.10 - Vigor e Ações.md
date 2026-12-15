@@ -1,4 +1,4 @@
-Uma Ação é qualquer atividade que uma Criatura realiza de forma deliberada: andar, atacar, conjurar uma Magia, empurrar um inimigo, trocar de Arma ou tentar convencer um guarda. Neste capítulo, você conhece o Vigor, que paga as Ações em combate, os tipos de Ação, os modos de realizá-las e as Características que descrevem a natureza dos efeitos.
+Uma Ação é qualquer atividade que uma Criatura realiza de forma deliberada: andar, atacar, conjurar uma Magia, empurrar um inimigo, trocar de Arma ou tentar convencer um guarda.
 
 ## Vigor
 
@@ -60,7 +60,7 @@ Uma Reação pode ser realizada a qualquer momento, inclusive durante o Turno do
 
 ### Ação Livre
 
-Uma Ação Livre pode ser realizada a qualquer momento, inclusive fora do seu Turno, e não custa Vigor. Atividades que exigem pouquíssimo esforço são Ações Livres. Alguns exemplos são falar, gesticular e interagir com um Objeto de maneira simples, como abrir uma porta ou puxar uma alavanca. Todas as atividades que não custarem Vigor em combate são Ações Livres.
+Uma Ação Livre pode ser realizada a qualquer momento, inclusive fora do seu Turno, e não custa Vigor. Atividades que exigem pouquíssimo esforço são Ações Livres. Alguns exemplos são falar, gesticular e interagir com um Objeto de maneira simples, como abrir uma porta ou puxar uma alavanca.
 
 ### Ações com mais de um tipo
 

@@ -1,4 +1,4 @@
-A Postura mede o quanto uma Criatura consegue manter o equilíbrio e a defesa durante um combate. Neste capítulo, você conhece como ela é reduzida, o que acontece quando ela é quebrada e o Golpe de Quebra.
+A Postura mede o quanto uma Criatura consegue manter o equilíbrio e a defesa durante um combate.
 
 ## Postura
 

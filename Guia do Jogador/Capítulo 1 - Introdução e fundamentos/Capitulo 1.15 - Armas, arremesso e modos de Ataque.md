@@ -1,5 +1,3 @@
-Neste capítulo, você conhece como os itens são segurados e trocados em combate, os modos de Ataque que trocam Vigor por um efeito adicional e as regras para arremessar itens.
-
 ## Armas e itens equipados
 
 Alguns itens necessitam que você os segure em uma das mãos para que possam ser usados. Você pode segurar uma quantidade de itens igual à sua quantidade de mãos. Por padrão, uma Criatura possui duas mãos, e todas as Raças que você pode escolher para jogar também possuem duas mãos. É comum que apenas alguns PDMs possuam mais de duas.
@@ -8,7 +6,7 @@ Você pode soltar um item segurado com uma Ação Livre e gastar 1 de Vigor para
 
 ### Desarme
 
-Caso uma Criatura seja desarmada, ela perde o acesso à sua Arma. A depender do destino da Arma, ela pode ser recuperada.
+Caso uma Criatura seja desarmada, ela perde o acesso à sua Arma.
 
 ## Modos de Ataque
 

@@ -1,4 +1,4 @@
-Os seus Sentidos são a maneira empírica que você tem de entender o mundo, e a iluminação do ambiente influencia diretamente o quanto você consegue enxergar. Neste capítulo, você conhece os Sentidos, os Testes relacionados a eles e as regras de Escuridão, Penumbra e Visão no Escuro.
+Os seus Sentidos são a maneira empírica que você tem de entender o mundo, e a iluminação do ambiente influencia diretamente o quanto você consegue enxergar.
 
 ## Sentidos
 
@@ -6,14 +6,14 @@ São seis: Visão, Audição, Olfato, Paladar, Tato e Voz. Para fins de simplifi
 
 Um Teste relacionado a um Sentido é todo Teste em que você precisa usar aquele Sentido para realizá-lo. O Mestre decide quais Testes se relacionam a cada Sentido, e um mesmo Teste pode se relacionar a mais de um. Esses são os Testes afetados quando o Sentido está prejudicado, como ocorre com a Condição Debilitado (confira o Capítulo 1.17 - Condições). Os exemplos da tabela servem de referência.
 
-|Sentido|Capacidade|Testes relacionados|Exemplo|
-|---|---|---|---|
-|Visão|Enxergar.|Testes em que você precisa ver para realizá-los.|Resolver um enigma com um Teste de Erudição ou caçar um animal na floresta com um Teste de Sobrevivência. A iluminação do local também influencia a Visão.|
-|Audição|Escutar sons.|Testes em que você precisa ouvir algum som para realizá-los.|Identificar o barulho de um animal com um Teste de Natureza.|
-|Olfato|Sentir cheiros e fragrâncias.|Testes em que você precisa ser capaz de sentir o cheiro para realizá-los.|Identificar se algo é venenoso pelo cheiro com um Teste de Sobrevivência.|
-|Paladar|Sentir gostos.|Testes em que você precisa ser capaz de sentir o sabor para realizá-los.|Identificar um elemento químico pelo gosto com um Teste de Sobrevivência.|
-|Tato|Sentir o toque das coisas.|Testes em que você precisa ser capaz de sentir que algo está tocando você para realizá-los.|Perceber, com um Teste de Percepção, se algo foi roubado dos seus bolsos.|
-|Voz|Falar e emitir sons vocais.|Nenhum por padrão.|Com a Voz Debilitada, você não pode falar nem emitir sons vocais.|
+| Sentido | Capacidade                    | Testes relacionados                                                                         | Exemplo                                                                                                                                                    |
+| ------- | ----------------------------- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Visão   | Enxergar.                     | Testes em que você precisa ver para realizá-los.                                            | Resolver um enigma com um Teste de Erudição ou caçar um animal na floresta com um Teste de Sobrevivência. A iluminação do local também influencia a Visão. |
+| Audição | Escutar sons.                 | Testes em que você precisa ouvir algum som para realizá-los.                                | Identificar o barulho de um animal com um Teste de Natureza.                                                                                               |
+| Olfato  | Sentir cheiros e fragrâncias. | Testes em que você precisa ser capaz de sentir o cheiro para realizá-los.                   | Identificar se algo é venenoso pelo cheiro com um Teste de Sobrevivência.                                                                                  |
+| Paladar | Sentir gostos.                | Testes em que você precisa ser capaz de sentir o sabor para realizá-los.                    | Identificar um elemento químico pelo gosto com um Teste de Sobrevivência.                                                                                  |
+| Tato    | Sentir o toque das coisas.    | Testes em que você precisa ser capaz de sentir que algo está tocando você para realizá-los. | Perceber, com um Teste de Percepção, se algo foi roubado dos seus bolsos.                                                                                  |
+| Voz     | Falar e emitir sons vocais.   | Nenhum por padrão.                                                                          | Com a Voz Debilitada, você não pode falar nem emitir sons vocais.                                                                                          |
 
 ## Iluminação e Visão
 
@@ -21,7 +21,7 @@ Cabe ao Mestre decidir se um local é considerado Escuro ou em Penumbra, de acor
 
 ### Escuridão
 
-O cenário em si pode impactar o quanto você consegue enxergar em um determinado local. Uma cripta escura, por exemplo, debilita a sua Visão, sendo considerada um local Escuro. Em um local Escuro, cada Criatura incapaz de enxergar nele falha automaticamente em Testes relacionados à Visão, exceto Testes de ataque, e também recebe Bônus de Teste -5 em Testes de ataque.
+Uma cripta escura, por exemplo, debilita a sua Visão, sendo considerada um local Escuro. Em um local Escuro, cada Criatura incapaz de enxergar nele falha automaticamente em Testes relacionados à Visão, exceto Testes de ataque, e também recebe Bônus de Teste -5 em Testes de ataque.
 
 ### Penumbra
 

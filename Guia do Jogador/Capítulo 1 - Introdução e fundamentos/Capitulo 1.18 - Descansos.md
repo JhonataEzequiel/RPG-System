@@ -1,5 +1,3 @@
-É necessário parar para recarregar as energias de vez em quando. Você e seu grupo fazem Descansos ao longo da jornada.
-
 Um Descanso é um período de pelo menos 1 hora, fora de combate, dedicado a atividades leves, como dormir, comer, conversar ou ler. Combate ou qualquer esforço intenso o interrompe. Horas incompletas são descartadas, ou seja, um Descanso de 1 hora e meia conta como 1 hora. Existem dois tipos de Descanso: Descanso Curto e Descanso Longo.
 
 Efeitos que dizem "uma vez por Descanso" são recarregados tanto em um Descanso Curto quanto em um Descanso Longo. Efeitos que citam especificamente o Descanso Longo só são recarregados nele.
@@ -28,7 +26,7 @@ Você não pode ultrapassar o seu total máximo de Dados de Vida e de Dados de M
 
 Se você for Iniciado em Magia, também pode trocar algumas das Magias que conhece ao terminar um Descanso Longo (confira o Capítulo 2 - Criação de personagens).
 
-Durante um Descanso Longo, você não pode gastar Dados de Vida nem Dados de Mana. Eles são gastos nos Descansos Curtos.
+Durante um Descanso Longo, você não pode gastar Dados de Vida nem Dados de Mana.
 
 Um Descanso Longo inteiro conta como uma única instância de cura e uma única instância de restauração de Mana. Ele também reduz o seu valor de exaustão e remove 1 Ferimento Profundo. Você só se beneficia de um Descanso Longo a cada 24 horas.
 
