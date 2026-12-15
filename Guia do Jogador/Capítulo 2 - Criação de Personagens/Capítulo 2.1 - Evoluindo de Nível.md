@@ -50,7 +50,7 @@ Os valores da tabela indicam a XP necessária para subir cada Nível, e não um 
 
 #### Aprendendo com os erros
 
-Uma vez por Encontro, ao ter uma Falha Crítica em um Teste em combate, como no Teste para Desviar, você recebe uma quantidade de XP igual a 5% da necessária para subir de Nível. Por exemplo, no Modo Padrão e no NV 3, são necessários 900 de XP para subir, então uma Falha Crítica concede 45 de XP.
+Uma vez por Encontro, ao ter uma Falha Crítica em um Teste em combate, como em um Teste de ataque ou em uma Salvaguarda, você recebe uma quantidade de XP igual a 5% da necessária para subir de Nível. Por exemplo, no Modo Padrão e no NV 3, são necessários 900 de XP para subir, então uma Falha Crítica concede 45 de XP.
 
 |Nível atual|Rápido|Padrão|Lento|
 |---|--:|--:|--:|
@@ -92,16 +92,16 @@ Você pode optar por não gastar seus Pontos de Atributo ou Pontos de Habilidade
 
 #### Perícias gratuitas
 
-Além das Perícias adquiridas na criação do personagem, você ganhará novas Perícias e novos graus de Proficiência nas Perícias que você já possui conforme sobe de Nível. A tabela a seguir mostra os ganhos de Perícias ao longo dos Níveis. 
+Além das Perícias adquiridas na criação do personagem, você ganhará novas Perícias e novos graus de Proficiência nas Perícias que você já possui conforme sobe de Nível. A tabela a seguir mostra os ganhos de Perícias ao longo dos Níveis.
 
 Quando estiver dito "+1 Perícia", significa que você agora tem Proficiência em uma Perícia adicional que ainda não era Perito, se tornando Perito com o grau Treinado. Quando estiver dito "+1 grau de Perícia", você escolhe uma das Perícias que já é Perito para aumentá-la para um grau superior. A Perícia escolhida para aumentar o grau pode ser a que você acabou de se tornar Perito naquele Nível.
 
-| Nível | Ganhos de Perícia               |
-| ----- | ------------------------------- |
-| 5     | +1 Perícia, +1 grau de Perícia  |
-| 10    | +1 Perícia, +2 graus de Perícia |
-| 15    | +1 Perícia, +3 graus de Perícia |
-| 20    | +1 Perícia, +3 graus de Perícia |
+|Nível|Ganhos de Perícia|
+|---|---|
+|5|+1 Perícia, +1 grau de Perícia|
+|10|+1 Perícia, +2 graus de Perícia|
+|15|+1 Perícia, +3 graus de Perícia|
+|20|+1 Perícia, +3 graus de Perícia|
 
 #### Perícias pagas
 
@@ -142,7 +142,7 @@ Ao chegar a um Nível múltiplo de 5, o seu Vigor Máximo aumenta em 1, inclusiv
 
 ## Além do Nível 20
 
-Caso o Mestre permita, é possível ir além do Nível 20. Nesse caso, os Pontos de Atributo e de Habilidade continuam sendo concedidos conforme a tabela deste capítulo, e a XP necessária para subir continua seguindo a fórmula do Modo de Evolução da Campanha, com NV sendo o seu Nível atual. Por exemplo, no Modo Padrão, subir do NV 20 para o NV 21 exige 100 x 20² = 40.000 de XP. 
+Caso o Mestre permita, é possível ir além do Nível 20. Nesse caso, os Pontos de Atributo e de Habilidade continuam sendo concedidos conforme a tabela deste capítulo, e a XP necessária para subir continua seguindo a fórmula do Modo de Evolução da Campanha, com NV sendo o seu Nível atual. Por exemplo, no Modo Padrão, subir do NV 20 para o NV 21 exige 100 x 20² = 40.000 de XP.
 
 Você continua adicionando PVs e PMs como normalmente fazia, e seu Bônus de Proficiência sobe naturalmente conforme seu Nível avança. A partir do Nível 21, o Limite de Atributo passa a ser 20, ou seja, você pode aumentar um Atributo para além do valor 10.
 

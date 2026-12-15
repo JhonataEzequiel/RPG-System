@@ -63,7 +63,7 @@ Dita o quão apto fisicamente um personagem é para conseguir realizar tarefas q
 
 #### Destreza
 
-Determina a agilidade e os reflexos de um personagem, assim como a sua capacidade de Desviar de Ataques.
+Determina a agilidade e os reflexos de um personagem. Também define a sua Evasão e a eficácia do seu Desviar.
 
 #### Arcano
 

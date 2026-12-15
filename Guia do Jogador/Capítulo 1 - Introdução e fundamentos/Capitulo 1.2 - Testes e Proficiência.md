@@ -1,4 +1,4 @@
-Durante a Campanha criada pelo Mestre, você pode interagir de diversas maneiras com o mundo, desde diálogos até lutas grandiosas, alterando até os planos iniciais que o Mestre tinha para uma Sessão ou para a Campanha inteira. Neste capítulo, você conhece as regras gerais dessas interações: os dados, os Testes, os Bônus de Teste, a Vantagem, a Desvantagem, a Proficiência e o Bônus de Proficiência.
+Durante a Campanha criada pelo Mestre, você pode interagir de diversas maneiras com o mundo, desde diálogos até lutas grandiosas, alterando até os planos iniciais que o Mestre tinha para uma Sessão ou para a Campanha inteira. Neste capítulo, você conhece as regras gerais dessas interações: os dados, os Testes, os Bônus de Teste, os Críticos, a Proficiência e o Bônus de Proficiência.
 
 ## Funcionamento dos dados
 
@@ -8,7 +8,7 @@ Na maioria das vezes que você quiser fazer algo, é necessário rolar dados. O 
 
 Um Teste é sempre uma rolagem de dois dados. Você soma os resultados dos dois e compara o total com um número que indica a dificuldade do Teste, chamado de Classe de Dificuldade (CD). Se o total for igual ou superior à CD, você é bem-sucedido. Se for inferior, você falha.
 
-Os Ataques não exigem Teste de quem ataca. Quem se defende de um Ataque faz o Teste para Desviar, e a CD dele é a Precisão do atacante.
+Os Ataques também são Testes: quem ataca faz um Teste de ataque (confira o Capítulo 1.6 - Ações, movimentação, combate e dano), e a CD dele é a Evasão do alvo.
 
 ## Atributos nos Testes
 
@@ -29,25 +29,15 @@ Um Bônus de Teste é qualquer valor fixo somado ao total de um Teste. Ele pode 
 
 Por exemplo, um efeito que diga "você recebe Bônus de Teste +2 em Testes de Força" soma 2 ao total de todos os seus Testes de Força, enquanto um que diga "Bônus de Teste -4 em Testes para Desviar" subtrai 4 do total de todos os seus Testes para Desviar.
 
-## Vantagem e Desvantagem
-
-Ao estar sob uma situação particularmente favorável, você recebe Vantagem em um determinado Teste. Analogamente, caso a situação esteja desfavorável, você recebe Desvantagem.
-
-Com Vantagem, você rola o Teste inteiro duas vezes e fica com o maior total. Com Desvantagem, você rola o Teste inteiro duas vezes e fica com o menor total. Os Bônus de Teste valem igualmente nas duas rolagens.
-
-Vantagens não se acumulam: receber Vantagem de várias fontes equivale a ter apenas uma. O mesmo vale para as Desvantagens. Caso você tenha Vantagem e Desvantagem ao mesmo tempo, independentemente da quantidade de fontes de cada uma, elas se anulam e você rola o Teste normalmente.
-
-A Vantagem e a Desvantagem valem para qualquer Teste que você faz, inclusive as Salvaguardas. Elas não valem para a CD das Salvaguardas que você causa, pois não há rolagem.
-
 ## Críticos
 
-Se o total do Teste superar a CD em 5 ou mais, você tem um Sucesso Crítico. Se ficar 5 ou mais abaixo da CD, você tem uma Falha Crítica. Cada regra define o efeito adicional que acompanha um crítico. Bônus de Teste, Vantagem e Desvantagem influenciam nas suas chances de ter um Sucesso Crítico ou Falha Crítica. Com Vantagem ou Desvantagem, o crítico é determinado pelo total final escolhido.
+Se o total do Teste superar a CD em 5 ou mais, você tem um Sucesso Crítico. Se ficar 5 ou mais abaixo da CD, você tem uma Falha Crítica. Cada regra define o efeito adicional que acompanha um crítico. Os Bônus de Teste influenciam nas suas chances de ter um Sucesso Crítico ou uma Falha Crítica.
 
-Como os Ataques não têm Teste, eles não têm Sucesso Crítico nem Falha Crítica. O Ataque Crítico decorre da Postura Esgotada do alvo, e não de um resultado de Teste.
+Nos Testes de ataque, o Sucesso Crítico é chamado de Ataque Crítico, e tanto ele quanto a Falha Crítica têm efeitos sobre a Postura, descritos no Capítulo 1.6. O Ataque Crítico não deve ser confundido com o Golpe de Quebra, que decorre da Quebra de Postura do alvo, e não de um resultado de Teste.
 
 ### Resultados garantidos
 
-Alguns efeitos garantem o resultado de um Teste. Um efeito que diga que você sempre falha em determinados Testes causa uma Falha, e não uma Falha Crítica, e um efeito que diga que você sempre é bem-sucedido causa um Sucesso, e não um Sucesso Crítico. Apenas um efeito que cite o crítico de forma explícita, como "você sempre tem um Sucesso Crítico" ou "você sempre tem uma Falha Crítica", garante um crítico. Um resultado garantido vale independentemente do total do Teste.
+Alguns efeitos garantem o resultado de um Teste. Um efeito que diga que você sempre falha em determinados Testes causa uma Falha, e não uma Falha Crítica, e um efeito que diga que você sempre é bem-sucedido causa um Sucesso, e não um Sucesso Crítico. Apenas um efeito que cite o crítico de forma explícita, como "você sempre tem um Sucesso Crítico" ou "você sempre tem uma Falha Crítica", garante um crítico. Um resultado garantido vale independentemente do total do Teste. Isso vale também para os Testes de ataque: um efeito que diga que um Ataque sempre acerta faz o Ataque acertar sem Teste, e por isso ele não é um Ataque Crítico.
 
 ## Proficiência
 
@@ -75,7 +65,7 @@ O Bônus de Proficiência representa o quanto a sua experiência o torna mais ef
 
 **Bônus de Proficiência = Nível + 2 + 2 x quantidade de graus acima de Treinado**
 
-Ao ser Proficiente em um Teste, você soma o seu Bônus de Proficiência ao total dele, usando o grau que você tem naquela Proficiência. Por ser um Bônus de Teste, ele altera apenas o total do Teste, e não os dados rolados. Na Precisão dos seus Ataques, o Bônus de Proficiência também é somado ao valor dela, usando o grau que você tem no tipo do Ataque.
+Ao ser Proficiente em um Teste, você soma o seu Bônus de Proficiência ao total dele, usando o grau que você tem naquela Proficiência. Por ser um Bônus de Teste, ele altera apenas o total do Teste, e não os dados rolados. Nos seus Testes de ataque, o grau usado é o que você tem no tipo do Ataque. Já a sua Evasão sempre soma o Bônus de Proficiência do grau Treinado, sem exigir que você seja Proficiente em nada.
 
 Quando uma regra cita o Bônus de Proficiência sem dizer a qual Proficiência ele se refere, usa-se o Bônus de Proficiência do grau Treinado, a não ser que a regra diga o contrário. A exceção são as Salvaguardas causadas por Magias, explicada a seguir.
 
@@ -102,7 +92,7 @@ Toda Salvaguarda tem quatro resultados possíveis, chamados de graus de sucesso,
 |Sucesso|igual ou superior à CD, mas menos de 5 acima dela|
 |Sucesso Crítico|5 ou mais acima da CD|
 
-Todo efeito que cause uma Salvaguarda descreve o que acontece em cada um dos quatro graus, a não ser que use um tipo de Salvaguarda, explicado a seguir. Com Vantagem ou Desvantagem, o grau é determinado pelo total final escolhido. As regras de resultados garantidos valem para as Salvaguardas: se um efeito diz que você sempre falha ou sempre é bem-sucedido em uma Salvaguarda, o grau é Falha ou Sucesso, respectivamente.
+Todo efeito que cause uma Salvaguarda descreve o que acontece em cada um dos quatro graus, a não ser que use um tipo de Salvaguarda, explicado a seguir. As regras de resultados garantidos valem para as Salvaguardas: se um efeito diz que você sempre falha ou sempre é bem-sucedido em uma Salvaguarda, o grau é Falha ou Sucesso, respectivamente.
 
 ### Tipos de Salvaguarda
 

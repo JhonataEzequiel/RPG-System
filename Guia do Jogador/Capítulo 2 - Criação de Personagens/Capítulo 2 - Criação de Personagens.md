@@ -56,10 +56,9 @@ Cada nova Proficiência custa 1 Ponto de Origem e concede o grau Treinado nela. 
 - Armas à Distância;
 - Ataques Desarmados;
 - Ataques Mágicos;
-- Desviar;
 - uma Perícia, tornando-se Perito nela. Você pode escolher essa opção múltiplas vezes, selecionando uma Perícia diferente a cada vez.
 
-As Proficiências em Armas, Ataques Desarmados e Ataques Mágicos somam o Bônus de Proficiência à Precisão dos seus Ataques, e a Proficiência em Desviar o soma ao Teste para Desviar.
+As Proficiências em Armas, Ataques Desarmados e Ataques Mágicos somam o Bônus de Proficiência ao total dos seus Testes de ataque. Todo personagem soma o Bônus de Proficiência (Treinado) à Evasão, sem precisar ser Proficiente em nada.
 
 ### Trocar por Pontos de Habilidade ou de Atributo
 
@@ -102,6 +101,10 @@ Você começa com 6 de Vigor Máximo.
 ### Postura inicial
 
 Você começa com 30 de Postura Máxima. Armaduras e outros efeitos podem aumentá-la.
+
+### Evasão inicial
+
+Sua Evasão é 4 + o seu valor de Destreza + o Bônus de Proficiência (Treinado), ou seja, 4 + Destreza + 3 no Nível 1. Confira a seção Evasão no Capítulo 1.6 - Ações, movimentação, combate e dano.
 
 ## Passo 7 - Equipamento inicial
 

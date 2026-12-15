@@ -16,10 +16,10 @@ Ao estar Amedrontado, suas tentativas de ofensiva pioram em relação a quem ou 
 
 |Valor de Amedrontado|Efeito|
 |---|---|
-|1|-2 de Precisão, -1,5 metro de Deslocamento|
-|2|-4 de Precisão, -4,5 metros de Deslocamento|
-|3|-6 de Precisão, -9 metros de Deslocamento|
-|4|-8 de Precisão, Deslocamento reduzido a 0|
+|1|Bônus de Teste -2 em Testes de ataque, -1,5 metro de Deslocamento|
+|2|Bônus de Teste -4 em Testes de ataque, -4,5 metros de Deslocamento|
+|3|Bônus de Teste -6 em Testes de ataque, -9 metros de Deslocamento|
+|4|Bônus de Teste -8 em Testes de ataque, Deslocamento reduzido a 0|
 
 ### Atordoado
 
@@ -27,7 +27,7 @@ Você se sente tonto e com dificuldades de executar ações. Você subtrai o val
 
 ### Caído
 
-A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você tem -4 de Precisão. Quaisquer Ataques direcionados a você causam 2d8 de dano adicional. Você pode se levantar ao custo de 1 de Vigor.
+A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você tem Bônus de Teste -4 em Testes de ataque. Quaisquer Ataques direcionados a você causam 2d8 de dano adicional. Você pode se levantar ao custo de 1 de Vigor.
 
 ### Debilitado
 
@@ -43,7 +43,7 @@ Você tem um ou mais dos seus Sentidos afetados negativamente. Essa Condição s
 
 ### Encantado
 
-Essa Condição tem a Característica Mental. Você tem certas ações restritas contra quem o encantou. Quanto maior o valor do encantamento, mais restritivo você estará. Quaisquer ações não descritas podem ser realizadas. Todos os valores de encantamento fazem com que você tenha Desvantagem em Salvaguardas impostas a você por quem o encantou.
+Essa Condição tem a Característica Mental. Você tem certas ações restritas contra quem o encantou. Quanto maior o valor do encantamento, mais restritivo você estará. Quaisquer ações não descritas podem ser realizadas. Todos os valores de encantamento fazem com que você tenha Bônus de Teste -2 em Salvaguardas impostas a você por quem o encantou.
 
 |Valor do encantamento|Ações proibidas|
 |---|---|
@@ -56,13 +56,13 @@ Você está sofrendo Dano Venenoso Contínuo.
 
 ### Exausto
 
-O valor de exaustão vai de 1 a 6, e cada valor aplica um efeito diferente. Os efeitos são cumulativos: cada valor inclui os efeitos dos anteriores, e os acréscimos de Bônus de Teste se somam (no valor 3, por exemplo, você tem Desvantagem e Bônus de Teste -5 em todos os Testes). A cada 24 horas sem fazer um Descanso Longo, o valor de exaustão aumenta em 1. A cada Descanso Longo feito, ele diminui em 1. Descansos Curtos ainda podem recuperar PVs e PMs, mas não reduzem o valor de exaustão.
+O valor de exaustão vai de 1 a 6, e cada valor aplica um efeito diferente. Os efeitos são cumulativos: cada valor inclui os efeitos dos anteriores, e os acréscimos de Bônus de Teste se somam (no valor 3, por exemplo, você tem Bônus de Teste -7 em todos os Testes). A cada 24 horas sem fazer um Descanso Longo, o valor de exaustão aumenta em 1. A cada Descanso Longo feito, ele diminui em 1. Descansos Curtos ainda podem recuperar PVs e PMs, mas não reduzem o valor de exaustão.
 
 |Valor de exaustão|Efeito|
 |---|---|
-|1|Desvantagem em todos os Testes|
+|1|Bônus de Teste -2 em todos os Testes|
 |2|Deslocamento reduzido pela metade|
-|3|Bônus de Teste -5 em todos os Testes|
+|3|Bônus de Teste -5 adicional em todos os Testes|
 |4|PVs Máximos reduzidos pela metade|
 |5|Deslocamento reduzido para 0|
 |6|Você morre|
@@ -75,7 +75,7 @@ Você deixa de estar Furtivo ao realizar uma Ação de Ataque, uma Ação de Con
 
 ### Incapacitado
 
-Seu Vigor, incluindo o Temporário, é 0 e não é recuperado enquanto você estiver Incapacitado, e você não pode realizar Ações Livres, com exceção de gastar Pontos de Atuação. Você falha automaticamente em Salvaguardas de Força e Destreza e não pode Desviar.
+Seu Vigor, incluindo o Temporário, é 0 e não é recuperado enquanto você estiver Incapacitado, e você não pode realizar Ações Livres, com exceção de gastar Pontos de Atuação. Você falha automaticamente em Salvaguardas de Força e Destreza, não pode Desviar, e os Ataques contra você sempre acertam.
 
 ### Invisível
 

@@ -1,4 +1,4 @@
-## Bem-vindos ao Guia do Jogador do Shattered Veil!
+## Bem-vindos ao Guia do Jogador do Beastwhisper!
 
 No capítulo inicial deste livro são explicados conceitos básicos para jogadores iniciantes em jogos de interpretação de papéis (RPG), assim como toda a motivação por trás da criação deste sistema em específico.
 
@@ -20,7 +20,7 @@ RPG, do inglês, _Role Playing Game_, significa "jogo de interpretação de pap�
 
 **Recursos do Mestre**: o Mestre pode fazer uso de alguns outros recursos que podem auxiliar na narração. Dentre eles, o Escudo do Mestre, as Miniaturas e o Grid de batalha se destacam. O Escudo é uma proteção que fica à frente do Mestre na Mesa e impede que os jogadores vejam o que o Mestre está planejando. As miniaturas são bonecos que representam os personagens dos jogadores e os PDMs. O Grid pode ser qualquer coisa marcada com pequenos quadrados de 2,5 centímetros de lado. Cada quadradinho normalmente equivale a 1,5 metros no mundo do jogo.
 
-### Qual a Motivação Para o Shattered Veil Existir?
+### Qual a Motivação Para o Beastwhisper Existir?
 
 Esse sistema visa trazer a modularidade na hora de criar personagens para outro patamar. A ideia é poder alterar qualquer coisa desde que isso não atrapalhe o andamento do jogo. Aqui não existem restrições como classes ou atributos que não podem ser controlados totalmente pelo jogador na hora de criar os PDJs. Tudo neste sistema é feito para permitir a expressão máxima da criatividade.
 

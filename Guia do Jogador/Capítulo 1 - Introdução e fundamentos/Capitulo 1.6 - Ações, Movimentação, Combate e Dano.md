@@ -2,7 +2,7 @@ Uma Ação é qualquer atividade que uma Criatura realiza de forma deliberada: a
 
 ## Tipos de Ação
 
-Toda Ação tem um ou mais tipos. O tipo não concede nem retira nada por si só: ele existe para que as regras possam se referir a várias Ações de uma vez. Por exemplo, um efeito que impeça Ações de Movimentação impede, de uma só vez, Andar, Correr, Desengajar, Esgueirar e Pular, além de qualquer Habilidade ou Magia que seja uma Ação de Movimentação. Os tipos são sete.
+Toda Ação tem um ou mais tipos. O tipo não concede nem retira nada por si só: ele existe para que as regras possam se referir a várias Ações de uma vez. Por exemplo, um efeito que impeça Ações de Movimentação impede, de uma só vez, Andar, Correr, Desengajar, Esgueirar e Pular, além de qualquer Habilidade ou Magia que seja uma Ação de Movimentação. Os tipos são oito.
 
 ### Movimentação
 
@@ -10,7 +10,7 @@ Qualquer deslocamento do próprio corpo, como Andar, Correr, Desengajar, Esgueir
 
 ### Ataque
 
-Uma tentativa de atingir um alvo e causar dano, com Precisão e com a possibilidade de o alvo Desviar. Os Ataques Físicos são Ações de Ataque. Os Ataques Mágicos são causados por Magias, que são Ações de Conjuração, como explicado adiante em "Ataques Mágicos".
+Uma tentativa de atingir um alvo e causar dano, com um Teste de ataque contra a Evasão do alvo e com a possibilidade de ele Desviar. Os Ataques Físicos são Ações de Ataque. Os Ataques Mágicos são causados por Magias, que são Ações de Conjuração, como explicado adiante em "Ataques Mágicos".
 
 ### Conjuração
 
@@ -18,7 +18,7 @@ Usar uma Magia. Toda Magia é uma Ação de Conjuração. Uma Magia é um desdob
 
 ### Manobra
 
-Uma Ação de combate que não é um Ataque nem uma Magia e que, em geral, altera a posição ou o estado de outra Criatura. Manobras não usam Precisão, e o alvo não pode Desviar delas. Em geral, elas causam uma Salvaguarda.
+Uma Ação de combate que não é um Ataque nem uma Magia e que, em geral, altera a posição ou o estado de outra Criatura. Manobras não usam Teste de ataque, e o alvo não pode Desviar delas. Em geral, elas causam uma Salvaguarda.
 
 ### Interação
 
@@ -31,6 +31,10 @@ Realizar um Teste de Perícia, seja para uma atividade da lista do Capítulo 1.5
 ### Genérica
 
 Toda Ação que não seja uma Reação nem uma Ação Livre e que não se encaixe em nenhum dos outros tipos. Um exemplo é ativar ou desativar o efeito de uma Habilidade. Uma Ação Genérica não é afetada por efeitos que se referem aos outros tipos de Ação.
+
+### Golpe de Quebra
+
+O Ataque realizado contra uma Criatura que teve a Postura quebrada, explicado na seção Golpe de Quebra. É um tipo próprio: não conta como Ação de Ataque, Reação, Ação Livre nem Ação de Conjuração.
 
 ## Características
 
@@ -125,7 +129,7 @@ Habilidades e Magias podem combinar tipos em uma mesma Ação, como andar e atac
 
 Todo PDJ começa com 0 Pontos de Atuação. Caso o Mestre perceba que um jogador está realmente interessado e interpretando bem o seu personagem, ele pode conceder-lhe Pontos de Atuação, no momento e na quantidade que desejar.
 
-Você pode gastar um Ponto de Atuação para receber Vantagem em um Teste que esteja prestes a realizar ou que tenha acabado de realizar. No segundo caso, você escolhe gastá-lo já após saber o resultado do Teste, e então rola o Teste de novo e fica com o maior total. Gastar um Ponto de Atuação é considerado uma Ação Livre, e você pode gastar apenas um por Teste.
+Você pode gastar um Ponto de Atuação para receber Bônus de Teste +3 em um Teste que esteja prestes a realizar ou que tenha acabado de realizar. No segundo caso, você escolhe gastá-lo já após saber o resultado do Teste. Gastar um Ponto de Atuação é considerado uma Ação Livre, e você pode gastar apenas um por Teste.
 
 Pontos de Atuação não expiram, não têm limite de acúmulo e não podem ser dados a outros jogadores. Somente você decide quando gastar os seus.
 
@@ -266,7 +270,7 @@ Os efeitos que concedem dano adicional se acumulam entre si, e o mesmo vale para
 
 ## Ataques
 
-Um Ataque é definido como uma tentativa de uma Criatura de atingir um alvo e causar dano. Quem ataca não faz Teste: o Ataque acerta, a não ser que o alvo consiga Desviar dele. Cada Ataque custa Vigor. O custo de Vigor de um Ataque Físico depende da Arma (confira o Capítulo 4.2 - Armas), e o de um Ataque Mágico depende da Magia. Os Atributos usados na Precisão dependem da fonte do Ataque em si.
+Um Ataque é definido como uma tentativa de uma Criatura de atingir um alvo e causar dano. Quem ataca faz um Teste de ataque contra a Evasão do alvo, que pode Desviar para dificultar o acerto. Cada Ataque custa Vigor. O custo de Vigor de um Ataque Físico depende da Arma (confira o Capítulo 4.2 - Armas), e o de um Ataque Mágico depende da Magia. Os Atributos do Teste de ataque dependem da fonte do Ataque em si.
 
 ## Tipos de Ataque
 
@@ -275,62 +279,98 @@ Existem dois tipos de Ataque: os Ataques Mágicos e os Ataques Físicos. Ambos s
 - **Ataque Corpo a Corpo**: o atacante faz contato direto com o oponente, ou seja, o atacante vai até o oponente e tenta aplicar o dano.
 - **Ataque à Distância**: o atacante dispara um projétil e não faz contato direto com o oponente.
 
-**Magias em Área**: Magias que afetem mais de um alvo têm uma única Precisão. Cada alvo na área pode Desviar por conta própria, e quem não Desviar ou falhar é atingido pelo Ataque Mágico. Caso você tenha Vantagem ou Desvantagem nesse Ataque, ela vale para todos os alvos.
+**Magias em Área**: Magias que afetem mais de um alvo exigem uma única rolagem de Teste de ataque, cujo total é comparado com a Evasão de cada alvo. Cada alvo na área pode Desviar por conta própria, e o resultado de cada um é determinado separadamente. Os modificadores do Teste seguem a regra de Modificadores do Teste de ataque, explicada adiante.
 
 ## Ataques Mágicos
 
-Uma Magia que cause um Ataque Mágico é uma Ação de Conjuração, e não uma Ação de Ataque. Mesmo assim, o Ataque Mágico que ela causa segue todas as regras de Ataque, como a Precisão, o Desviar, o dano à Postura e o Ataque Crítico.
+Uma Magia que cause um Ataque Mágico é uma Ação de Conjuração, e não uma Ação de Ataque. Mesmo assim, o Ataque Mágico que ela causa segue todas as regras de Ataque, como o Teste de ataque, a Evasão, o Desviar, os críticos do Teste, o dano à Postura e o Golpe de Quebra.
 
 Por isso, um efeito que cite "Ataques" vale para os Ataques Físicos e para os Ataques Mágicos. Já um efeito que cite "Ações de Ataque" vale apenas para os Ataques Físicos, e um que cite "Ações de Conjuração" vale para qualquer Magia, cause ela um Ataque ou não.
 
-## Precisão
+## Teste de ataque
 
-A Precisão é um valor passivo que define a CD do Teste que o alvo precisa fazer para Desviar do seu Ataque. Ela não exige rolagem e é calculada pela seguinte fórmula:
+O Teste de ataque é o Teste que quem ataca faz para atingir o alvo. Você rola os Dados dos Atributos do Teste e soma ao total os Bônus de Teste e o Bônus de Proficiência. O resultado é comparado com a Evasão do alvo, somada ao Desviar, caso ele seja usado. Se o total for igual ou superior a ela, o Ataque acerta. Se for inferior, o Ataque erra.
 
-**Precisão = 4 + valor de um Atributo de Escala do Ataque + Bônus de Proficiência + Outros**
+Os Atributos do Teste são os Atributos das Escalas da fonte do Ataque, seguindo a regra de Escolha de Atributo (confira o Capítulo 1.1 - Níveis e Atributos): se a fonte pede "Força e Destreza", você rola o Dado do Atributo de cada um, e, se pede "Força ou Destreza", você escolhe um deles e rola 2 dados dele. As Escalas das Armas estão no Capítulo 4.2 - Armas, e as das Magias, no Capítulo 6 - Magias. Caso a fonte do Ataque não tenha Escalas, como os Ataques Desarmados, o Teste é de Força ou Destreza, à sua escolha.
 
-O Atributo é um dos Atributos associados às Escalas da fonte do Ataque, à sua escolha. As Escalas das Armas estão no Capítulo 4.2 - Armas, e as das Magias, no Capítulo 6 - Magias. Caso a fonte do Ataque não tenha Escalas, como os Ataques Desarmados, você escolhe entre Força e Destreza.
+O Bônus de Proficiência é o do grau que você tem no tipo do Ataque: Armas Corpo a Corpo, Armas à Distância, Ataques Desarmados ou Ataques Mágicos (confira a seção Testes). Quem é Destreinado no tipo do Ataque soma 0.
 
-O Bônus de Proficiência é o do grau que você tem no tipo do Ataque: Armas Corpo a Corpo, Armas à Distância, Ataques Desarmados ou Ataques Mágicos (confira a seção Testes). Quem é Destreinado no tipo do Ataque soma 0. O valor de Outros reúne os efeitos temporários, os equipamentos e as demais fontes.
+Por exemplo, no Nível 1, com Força 3 e Treinado em Armas Corpo a Corpo (Bônus de Proficiência 3), um Ataque com uma Arma que tenha Escala em Força rola 2d6 e soma 3. Contra um alvo com Evasão 10, o Ataque acerta com um total de 10 ou mais.
 
-A Precisão mínima é 0, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes. Por exemplo, no Nível 1, com Força 3 e Treinado em Armas Corpo a Corpo (Bônus de Proficiência 3), a Precisão de um Ataque com uma Arma que tenha Escala em Força é 4 + 3 + 3 = 10.
+### Críticos do Teste de ataque
 
-Bônus de Teste não alteram a Precisão. Os efeitos que concedem "+1 de Precisão" ou "-1 de Precisão" alteram diretamente o valor dela.
+Os críticos seguem a regra do Capítulo 1.2 - Testes e Proficiência, comparando o total com a Evasão final do alvo:
+
+- **Ataque Crítico** (Sucesso Crítico): o Ataque acerta, e o alvo sofre 5 de dano à Postura adicional.
+- **Falha Crítica**: o Ataque erra, e o atacante sofre 5 de dano à Postura.
+
+Em um Ataque com mais de um alvo, o resultado de cada alvo é determinado separadamente, mas o atacante sofre o dano à Postura da Falha Crítica uma única vez por Ataque. O Ataque Crítico não é o Golpe de Quebra, que é explicado na seção Golpe de Quebra.
+
+### Ataques que sempre acertam
+
+Alguns efeitos, como a Condição Incapacitado, fazem os Ataques sempre acertarem. Nesse caso, não há Teste de ataque: o Ataque acerta, e não existe Ataque Crítico nem Falha Crítica. Desviar não altera esse resultado.
+
+### Modificadores do Teste de ataque
+
+Os efeitos que alteram a chance de acertar são Bônus de Teste, positivos ou negativos, no Teste de ataque, como a Cobertura, o Terreno Alto, a Escuridão, a Penumbra e as Condições Amedrontado e Caído. Quando o modificador depende de um alvo específico, como a Cobertura e o Terreno Alto, ele vale apenas na comparação com a Evasão daquele alvo. Os demais valem para o Teste inteiro, contra todos os alvos.
+
+## Evasão
+
+A Evasão é um valor passivo que mede o quão difícil é acertar uma Criatura pelo simples fato de ela ser esguia e ágil. Toda Criatura possui Evasão, sem precisar ser Proficiente em nada, e ela é a CD do Teste de ataque contra a Criatura. Ela não exige rolagem e é calculada pela seguinte fórmula:
+
+**Evasão = 4 + valor de Destreza + Bônus de Proficiência + Outros**
+
+O Bônus de Proficiência é sempre o do grau Treinado (Nível + 2). O valor de Outros reúne os efeitos temporários, os equipamentos e as demais fontes.
+
+A Evasão mínima é 0, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes. Bônus de Teste não alteram a Evasão. Os efeitos que concedem "+1 de Evasão" ou "-1 de Evasão" alteram diretamente o valor dela. Por exemplo, no Nível 1, com Destreza 3, a Evasão é 4 + 3 + 3 = 10.
 
 ## Desviar
 
-Desviar é uma Reação que custa 2 de Vigor. O gatilho é ser alvo de um Ataque, e ela é usada antes de saber se o Ataque acerta. Você faz um Teste de Destreza, ou seja, rola dois dados do Dado do Atributo de Destreza, e compara o total com a Precisão do atacante. Caso você seja Proficiente em Desviar, soma o seu Bônus de Proficiência ao total, e o Teste ainda recebe os demais Bônus de Teste que se aplicarem.
+Desviar é uma Reação que custa 2 de Vigor. O gatilho é ser alvo de um Ataque, e ela é usada antes de o atacante rolar o Teste de ataque. Você rola 1 dado do Dado do Atributo de Destreza, divide o resultado por 2 (arredondando para baixo, com mínimo de 1) e soma o valor final à sua Evasão contra aquele Ataque.
 
-- **Falha Crítica**: o Ataque acerta normalmente, e você sofre 5 de dano à Postura adicional.
-- **Falha**: o Ataque acerta normalmente.
-- **Sucesso**: o Ataque erra. Você não sofre dano nem dano à Postura.
-- **Sucesso Crítico**: o Ataque erra, e o atacante sofre 5 de dano à Postura.
+Por exemplo, com Destreza 4 (d6), você rola 1d6: resultados de 1 a 3 somam 1, 4 e 5 somam 2, e 6 soma 3.
 
-Você pode escolher não Desviar, e o Ataque acerta. Só é possível Desviar uma vez por Ataque. Você não pode Desviar de um Ataque Crítico, nem enquanto estiver Incapacitado. Desviar também não se aplica a efeitos que causam Salvaguardas.
+Desviar não é um Teste: ele não recebe Bônus de Teste nem Bônus de Proficiência, pois este já está na Evasão. Caso a sua Destreza seja negativa, você não rola dado: Desviar soma apenas +1 à sua Evasão. O valor somado vale apenas para aquele Ataque.
 
-Como o Ataque não tem Teste, a Vantagem e a Desvantagem de quem ataca são aplicadas ao Teste para Desviar do alvo, como explicado na seção Testes: Vantagem no Ataque dá Desvantagem ao alvo para Desviar, e Desvantagem no Ataque dá Vantagem a ele.
+Você pode escolher não Desviar. Só é possível Desviar uma vez por Ataque. Você não pode Desviar do Golpe de Quebra, de Ataques que sempre acertam, nem enquanto estiver Incapacitado. Desviar também não se aplica a efeitos que causam Salvaguardas. Em Ataques com mais de um alvo, cada alvo decide por conta própria se vai Desviar e rola o seu dado.
 
 ## Postura
 
 A Postura mede o quanto uma Criatura consegue manter o equilíbrio e a defesa durante um combate. Toda Criatura começa com 30 de Postura Máxima, valor que Armaduras e outros efeitos podem aumentar. A Postura Atual começa igual à Máxima e é reduzida por Ataques. O mínimo da Postura Atual é 0.
 
-**Dano à Postura**: todo Ataque que acerta o alvo causa, além do dano normal, uma quantidade de dano à Postura definida pela fonte do Ataque. Nas Armas e nos Ataques Desarmados, ela é definida no Capítulo 4.2 - Armas, e, nos Itens Arremessáveis, no Capítulo 4.5 - Itens Consumíveis. Itens de arremesso improvisado, ou seja, qualquer item arremessado que não tenha regras próprias, causam 3 de dano à Postura. As Magias não causam dano à Postura, a não ser que a descrição delas diga o contrário. O dano à Postura não é reduzido por Bloqueios e não diminui os PVs. Um Ataque que o alvo desviou não causa dano à Postura. Efeitos que concedem dano adicional à Postura se somam ao dano à Postura do Ataque e só valem se ele acertar.
+**Dano à Postura**: todo Ataque que acerta o alvo causa, além do dano normal, uma quantidade de dano à Postura definida pela fonte do Ataque. Nas Armas e nos Ataques Desarmados, ela é definida no Capítulo 4.2 - Armas, e, nos Itens Arremessáveis, no Capítulo 4.5 - Itens Consumíveis. Itens de arremesso improvisado, ou seja, qualquer item arremessado que não tenha regras próprias, causam 3 de dano à Postura. As Magias não causam dano à Postura, a não ser que a descrição delas diga o contrário. O dano à Postura não é reduzido por Bloqueios e não diminui os PVs. Um Ataque que errou não causa dano à Postura. Efeitos que concedem dano adicional à Postura se somam ao dano à Postura do Ataque e só valem se ele acertar.
 
-**Postura Esgotada**: quando a Postura Atual de uma Criatura chega a 0, ela fica com a Postura Esgotada e recebe a Condição Incapacitado (confira o Capítulo 1.7 - Condições e Descansos). Essa Condição ignora Imunidades e começa depois do Ataque que esgotou a Postura, que não é afetado por ela. O dano à Postura que sobrar é perdido.
+**Quebra de Postura**: quando a Postura Atual de uma Criatura chega a 0, a Postura dela é quebrada, como explicado na seção Quebra de Postura.
 
-A Postura Esgotada, e o Incapacitado causado por ela, termina quando a Criatura recebe uma instância de dano ou ao fim do próximo Turno dela, o que ocorrer primeiro. Se a Postura for esgotada durante o Turno da própria Criatura, o próximo Turno dela é o seguinte ao atual, ou seja, ela perde o resto do Turno atual e o Turno seguinte. Dano Contínuo não encerra a Postura Esgotada, mas Dano Persistente encerra.
+**Recuperação**: a Postura Atual recupera 5 no início de cada Rodada, até o máximo da Postura Máxima. Ela também volta à Postura Máxima quando a Quebra de Postura é resolvida e ao fim do Encontro.
 
-Enquanto a Postura estiver Esgotada, o próximo Ataque que atingir essa Criatura, de qualquer atacante, é um Ataque Crítico (confira a seção Ataque Crítico).
+## Quebra de Postura
 
-**Recuperação**: a Postura Atual recupera 5 no início de cada Rodada, até o máximo da Postura Máxima, exceto enquanto estiver Esgotada. Ela também volta à Postura Máxima assim que a Postura Esgotada termina e ao fim do Encontro.
+Quando a Postura Atual de uma Criatura chega a 0, a Postura dela é quebrada, e o dano à Postura que sobrar é perdido. Ao quebrar a Postura de um inimigo, ele fica vulnerável a um Golpe de Quebra. Você ou um de seus aliados devem decidir entre executar o Golpe de Quebra ou deixá-lo recuperar a Postura. A decisão deve ser feita imediatamente, antes de qualquer outra Ação e antes de seguir com o combate. Se houver discordância, quem quebrou a Postura decide. Quando a Postura de um PDJ ou de um aliado dele é quebrada, o Mestre decide pelos inimigos.
 
-## Ataque Crítico
+Em ambas as opções, a Postura Atual da Criatura volta à Postura Máxima: assim que se decide deixá-la recuperar, ou assim que o Golpe de Quebra é resolvido.
 
-Um Ataque Crítico ocorre quando o alvo está com a Postura Esgotada. Como a Postura Esgotada termina ao receber dano, apenas o primeiro Ataque que atingir o alvo é crítico. O alvo não pode Desviar. A instância de dano causa o dobro do dano: cada parte do dano, seja o Dano Base, as Escalas, o Bônus de Dano ou o dano adicional, é multiplicada por 2, mantendo o seu tipo. A multiplicação acontece antes dos Bloqueios, e os Bloqueios do alvo se aplicam normalmente ao resultado.
+- **Deixar recuperar a Postura**: no próximo Turno dela, a Criatura tem -3 de Vigor Máximo e não pode realizar Ações de Movimentação, Ações de Interação que custem Vigor nem Ataques de Oportunidade. As Ações Livres, como soltar um item ou interagir de maneira simples com um Objeto, continuam permitidas. Esses efeitos valem apenas para o que a própria Criatura faz: Movimento Forçado e teletransportes causados por outras Criaturas continuam funcionando normalmente. A redução de Vigor Máximo não acumula: se a Postura for quebrada mais de uma vez antes desse Turno, ela continua sendo de -3. Se a Postura for quebrada durante o Turno da própria Criatura, o próximo Turno dela é o seguinte ao atual.
+- **Executar o Golpe de Quebra**: veja a seção Golpe de Quebra. Se ninguém puder realizar o Ataque, só resta a opção de deixá-la recuperar a Postura.
+
+## Golpe de Quebra
+
+O Golpe de Quebra é o Ataque realizado contra uma Criatura que teve a Postura quebrada, escolhido na seção Quebra de Postura. Ele não deve ser confundido com o Ataque Crítico, que é o Sucesso Crítico em um Teste de ataque. O Golpe de Quebra segue as regras de Ataque, com as seguintes particularidades:
+
+- **Tipo**: é uma Ação de tipo próprio, o Golpe de Quebra, e também é um Ataque. Não é uma Reação, uma Ação Livre nem uma Ação de Ataque, então efeitos que citam esses tipos não o afetam, e ele não é um Ataque de Oportunidade. Efeitos que citam "Ataques" o afetam normalmente.
+- **Acerto**: o Golpe de Quebra acerta automaticamente, sem Teste de ataque e sem considerar a Evasão do alvo. Por isso, ele não gera Ataque Crítico nem Falha Crítica.
+- **Dano**: por padrão, o atacante causa o dobro do Dano Base e das Escalas do Ataque, mantendo o tipo de cada parte. O Bônus de Dano e qualquer dano adicional, como o de Flanquear e o da Condição Caído, não são multiplicados e se somam normalmente ao resultado. Nos Ataques com Armas Corpo a Corpo, o multiplicador pode ser diferente de 2, e quem o define é o Traço de Classe da Arma (confira o Capítulo 4.2 - Armas para mais informações). A multiplicação acontece antes dos Bloqueios, e os Bloqueios do alvo se aplicam normalmente ao total.
+- **Desviar**: o alvo não pode Desviar do Golpe de Quebra.
+- **Custo**: o Ataque não custa Vigor e pode ser realizado mesmo fora do Turno do atacante. Se o Ataque for feito por uma Magia, ela gasta PMs normalmente.
+- **Alcance e preparação**: o atacante precisa estar no alcance do Ataque. Se estiver fora do alcance e tiver Vigor suficiente, ele pode realizar Ações de Movimentação para chegar até o alvo, gastando Vigor normalmente, e só então atacar. Antes de atacar, ele também pode gastar Vigor em Ações de Interação, como trocar o item equipado. Isso é uma exceção à regra de que você só pode se mover no seu Turno. Ao se mover até o alvo, o atacante provoca Ataques de Oportunidade normalmente.
+- **Sem modos de Ataque**: o Golpe de Quebra não pode usar modos de Ataque, como o Ataque Forte e o Ataque Carregado.
+- **Dano à Postura**: como a Postura do alvo volta à Postura Máxima quando o Golpe de Quebra é resolvido, o dano à Postura dele é perdido.
+- **Magias em Área**: o dobro de dano e o acerto automático valem apenas para a Criatura que teve a Postura quebrada. Os demais alvos são tratados como em qualquer Magia em Área, com um Teste de ataque do conjurador contra a Evasão de cada um, e recebem o dano normal.
+- **Quebra durante o Turno do grupo adversário**: se a quebra ocorrer durante o Turno do grupo adversário ao do atacante, por exemplo, ao fazer um Ataque de Oportunidade, todas as regras acima ainda se aplicam. No entanto, outros inimigos em campo podem tentar interceptar as Ações de Movimentação que o atacante precisar fazer, seja por Ataques de Oportunidade ou por algum outro meio.
 
 ## Modos de Ataque
 
-Ao realizar uma Ação de Ataque, você pode escolher um modo de Ataque, que troca Vigor por um efeito adicional. Você declara o modo antes do Teste para Desviar do alvo, e o Vigor adicional é gasto mesmo que o Ataque erre. Os dados do modo só são rolados se o Ataque acertar. Os modos valem apenas para Ações de Ataque, portanto não valem para Ataques Mágicos. Um mesmo Ataque pode usar os dois modos ao mesmo tempo, somando os custos de Vigor.
+Ao realizar uma Ação de Ataque, você pode escolher um modo de Ataque, que troca Vigor por um efeito adicional. Você declara o modo ao declarar o Ataque, antes de o alvo Desviar e de você rolar o Teste de ataque, e o Vigor adicional é gasto mesmo que o Ataque erre. Os dados do modo só são rolados se o Ataque acertar. Os modos valem apenas para Ações de Ataque, portanto não valem para Ataques Mágicos. Um mesmo Ataque pode usar os dois modos ao mesmo tempo, somando os custos de Vigor.
 
 ### Ataque Forte
 
@@ -358,7 +398,7 @@ Um Ataque de Oportunidade custa o mesmo Vigor que um Ataque normal e causa a mes
 
 ## Armas e itens equipados
 
-Alguns itens necessitam que você os segure em uma das mãos para que possam ser usados. Você pode segurar uma quantidade de itens igual à sua quantidade de mãos. Você pode soltar um item segurado com uma Ação Livre e gastar 1 de Vigor para apanhá-lo do chão. Para trocar um item equipado por outro que você possua, você gasta 1 de Vigor. Por padrão, uma Criatura possui duas mãos, e todas as Raças que você pode escolher para jogar também possuem duas mãos. É comum que apenas alguns PDMs possuam mais de duas.
+Alguns itens necessitam que você os segure em uma das mãos para que possam ser usados. Você pode segurar uma quantidade de itens igual à sua quantidade de mãos. Você pode soltar um item segurado com uma Ação Livre e gastar 1 de Vigor para apanhá-lo do chão. Trocar um item equipado por outro que você possua é uma Ação de Interação e custa 1 de Vigor. Por padrão, uma Criatura possui duas mãos, e todas as Raças que você pode escolher para jogar também possuem duas mãos. É comum que apenas alguns PDMs possuam mais de duas.
 
 ## Desarme
 
@@ -366,7 +406,7 @@ Caso uma Criatura seja desarmada, ela perde o acesso à sua Arma. A depender do 
 
 ## Guarda
 
-Ao ser atingido por um Ataque, mas antes de saber o resultado do dano, você pode entrar em Guarda. Isso inclui os Ataques que você tentou Desviar e falhou. Entrar em Guarda custa 1 de Vigor e é considerado uma Reação. Você adiciona o seu valor de Força, com mínimo de 0, ao Bloqueio Físico, ao Bloqueio Mágico, ao Bloqueio a Dano Ácido e ao Bloqueio a Dano Venenoso, que já foram definidos na seção Dano. A duração é Instantânea, valendo somente para aquele Ataque, e você só pode entrar em Guarda uma vez por Ataque recebido.
+Ao ser atingido por um Ataque, mas antes de saber o resultado do dano, você pode entrar em Guarda. Isso inclui os Ataques em que você usou Desviar e que ainda assim acertaram. Entrar em Guarda custa 1 de Vigor e é considerado uma Reação. Você adiciona o seu valor de Força, com mínimo de 0, ao Bloqueio Físico, ao Bloqueio Mágico, ao Bloqueio a Dano Ácido e ao Bloqueio a Dano Venenoso, que já foram definidos na seção Dano. A duração é Instantânea, valendo somente para aquele Ataque, e você só pode entrar em Guarda uma vez por Ataque recebido.
 
 ## Empurrar
 
@@ -374,7 +414,7 @@ Você pode Empurrar uma Criatura-alvo que esteja Adjacente a você. Ela passa po
 
 ## Arremessar
 
-Qualquer item pode ser arremessado. Arremessar um item com o intuito de ferir uma Criatura é um Ataque Físico à Distância. O alvo pode Desviar como em qualquer outro Ataque, e a Precisão usa o seu valor de Força ou de Destreza (à sua escolha). O Bônus de Proficiência é o da Arma arremessada, e itens que não são Armas não somam Bônus de Proficiência. Arremessar custa 2 de Vigor.
+Qualquer item pode ser arremessado. Arremessar um item com o intuito de ferir uma Criatura é um Ataque Físico à Distância. O alvo pode Desviar como em qualquer outro Ataque, e o Teste de ataque é de Força ou de Destreza (à sua escolha). O Bônus de Proficiência é o da Arma arremessada, e itens que não são Armas não somam Bônus de Proficiência. Arremessar custa 2 de Vigor.
 
 O Dano Base e o Bônus de Dano de um Ataque com um item arremessado são definidos pelo próprio item. Por padrão, o Dano Base é 4, o Bônus de Dano é 0, e o dano à Postura é 3 (arremesso improvisado). Os Itens Arremessáveis possuem regras próprias de dano e de efeitos, descritas em cada item (confira o Capítulo 4.5 - Itens Consumíveis para mais informações sobre os Itens Arremessáveis).
 
@@ -392,12 +432,12 @@ Caso um aliado seu esteja Adjacente a uma Criatura, seus Ataques contra ela caus
 
 Você pode se proteger atrás de elementos do cenário, ganhando alguns efeitos. Há dois tipos de Cobertura, a Parcial e a Total:
 
-- **Cobertura Parcial**: você está atrás de alguma estrutura que, por padrão, não cobre totalmente o seu corpo, sendo necessário que você se esgueire para que ela o cubra por completo, tornando-se uma Cobertura Total. Inimigos do outro lado da Cobertura Parcial recebem -4 de Precisão em seus Ataques contra você.
+- **Cobertura Parcial**: você está atrás de alguma estrutura que, por padrão, não cobre totalmente o seu corpo, sendo necessário que você se esgueire para que ela o cubra por completo, tornando-se uma Cobertura Total. Inimigos do outro lado da Cobertura Parcial recebem Bônus de Teste -4 em seus Testes de ataque contra você.
 - **Cobertura Total**: você está totalmente coberto atrás de uma estrutura e não pode ser detectado pela Visão. Qualquer um que queira atacar você precisa destruir a Cobertura primeiro, ou as tentativas de Ataque falham.
 
 ## Terreno Alto
 
-Caso você esteja posicionado a pelo menos 3 metros acima de uma Criatura, você recebe +1 de Precisão em seus Ataques à Distância contra ela, e ela recebe -1 de Precisão em quaisquer Ataques contra você, incluindo Corpo a Corpo, caso ela tenha alcance suficiente. Você continua recebendo +1 adicional para cada 3 metros além dos iniciais, até um máximo de 18 metros, e a Criatura continua recebendo -1 adicional, também até um máximo de 18 metros. O máximo, portanto, é de +6 de Precisão para você e -6 para ela.
+Caso você esteja posicionado a pelo menos 3 metros acima de uma Criatura, você recebe Bônus de Teste +1 em seus Testes de ataque à Distância contra ela, e ela recebe Bônus de Teste -1 em quaisquer Testes de ataque contra você, incluindo Corpo a Corpo, caso ela tenha alcance suficiente. Você continua recebendo +1 adicional para cada 3 metros além dos iniciais, até um máximo de 18 metros, e a Criatura continua recebendo -1 adicional, também até um máximo de 18 metros. O máximo, portanto, é de Bônus de Teste +6 para você e -6 para ela.
 
 ## Áreas de Efeito
 
@@ -415,7 +455,7 @@ Uma Área de Efeito se propaga em linha reta a partir do ponto de origem. Se alg
 
 Algumas atividades já possuem regras próprias, como Empurrar e Pular, descritos acima. Quando existe uma regra específica para o que você quer fazer, ela tem precedência, e o Mestre não pede um Teste de Perícia no lugar dela. Os Testes de Perícia cobrem o que a regra específica não cobre. Por exemplo, Empurrar serve para afastar uma Criatura, enquanto empurrar uma carga pesada ou arrombar uma porta são usos de Atletismo. Da mesma forma, Pular define a distância que você alcança normalmente, mas tentar pular além desse alcance, ou realizar um pulo sob uma situação de estresse, também pode exigir um Teste de Atletismo.
 
-Salvaguardas não são Testes de Perícia. Elas não pertencem a nenhuma Perícia, mesmo quando usam os mesmos Atributos, e por isso não são afetadas por efeitos que se referem a Perícias. Sobreviver a uma queda de pedras, por exemplo, é uma Salvaguarda, e não um Teste de Atletismo. O mesmo vale para o Teste para Desviar.
+Salvaguardas não são Testes de Perícia. Elas não pertencem a nenhuma Perícia, mesmo quando usam os mesmos Atributos, e por isso não são afetadas por efeitos que se referem a Perícias. Sobreviver a uma queda de pedras, por exemplo, é uma Salvaguarda, e não um Teste de Atletismo. O mesmo vale para os Testes de ataque e para o Desviar.
 
 ## Perícias em combate
 
@@ -425,30 +465,31 @@ Em combate, realizar um Teste de Perícia custa 1 de Vigor. Se o Teste faz parte
 
 A tabela a seguir reúne as Ações básicas do sistema. Elas estão disponíveis para qualquer Criatura capaz de realizá-las, e as regras completas de cada uma estão na seção ou no capítulo indicado.
 
-| Ação                                       | Tipos                 | Custo de Vigor        | Regra detalhada         |
-| ------------------------------------------ | --------------------- | --------------------- | ----------------------- |
-| Andar                                      | Movimentação          | 1                     | Movimentação            |
-| Correr                                     | Movimentação          | 2                     | Movimentação            |
-| Desengajar                                 | Movimentação          | 3                     | Movimentação            |
-| Esgueirar                                  | Movimentação          | 1                     | Movimentação            |
-| Pular                                      | Movimentação          | 1                     | Movimentação            |
-| Levantar-se                                | Movimentação          | 1                     | Condições               |
-| Atacar com uma Arma                        | Ataque                | o da Arma             | 4.2 - Armas             |
-| Atacar Desarmado                           | Ataque                | o do Ataque Desarmado | 4.2 - Armas             |
-| Ataque Forte                               | Ataque                | o do Ataque + 1       | Combate                 |
-| Ataque Carregado                           | Ataque                | o do Ataque + 2       | Combate                 |
-| Arremessar                                 | Ataque                | 2                     | Combate                 |
-| Ataque de Oportunidade                     | Reação, Ataque        | o do Ataque usado     | Combate                 |
-| Conjurar uma Magia                         | Conjuração            | o da Magia            | 6 - Magias              |
-| Empurrar                                   | Manobra               | 1                     | Combate                 |
-| Trocar o item equipado                     | Interação             | 1                     | Combate                 |
-| Apanhar um item do chão                    | Interação             | 1                     | Combate                 |
-| Usar um Item Consumível                    | Interação             | o do item             | 4.5 - Itens Consumíveis |
-| Soltar um item                             | Ação Livre, Interação | 0                     | Combate                 |
-| Interagir de maneira simples com um Objeto | Ação Livre, Interação | 0                     | Combate                 |
-| Realizar um Teste de Perícia               | Perícia               | 1                     | Perícias                |
-| Ficar Furtivo                              | Perícia               | 1                     | Perícias                |
-| Desviar                                    | Reação                | 2                     | Combate                 |
-| Entrar em Guarda                           | Reação                | 1                     | Combate                 |
-| Falar e gesticular                         | Ação Livre            | 0                     | Combate                 |
-| Gastar um Ponto de Atuação                 | Ação Livre            | 0                     | Pontos de Atuação       |
+|Ação|Tipos|Custo de Vigor|Regra detalhada|
+|---|---|---|---|
+|Andar|Movimentação|1|Movimentação|
+|Correr|Movimentação|2|Movimentação|
+|Desengajar|Movimentação|3|Movimentação|
+|Esgueirar|Movimentação|1|Movimentação|
+|Pular|Movimentação|1|Movimentação|
+|Levantar-se|Movimentação|1|Condições|
+|Atacar com uma Arma|Ataque|o da Arma|4.2 - Armas|
+|Atacar Desarmado|Ataque|o do Ataque Desarmado|4.2 - Armas|
+|Ataque Forte|Ataque|o do Ataque + 1|Combate|
+|Ataque Carregado|Ataque|o do Ataque + 2|Combate|
+|Arremessar|Ataque|2|Combate|
+|Ataque de Oportunidade|Reação, Ataque|o do Ataque usado|Combate|
+|Golpe de Quebra|Golpe de Quebra|0|Combate|
+|Conjurar uma Magia|Conjuração|o da Magia|6 - Magias|
+|Empurrar|Manobra|1|Combate|
+|Trocar o item equipado|Interação|1|Combate|
+|Apanhar um item do chão|Interação|1|Combate|
+|Usar um Item Consumível|Interação|o do item|4.5 - Itens Consumíveis|
+|Soltar um item|Ação Livre, Interação|0|Combate|
+|Interagir de maneira simples com um Objeto|Ação Livre, Interação|0|Combate|
+|Realizar um Teste de Perícia|Perícia|1|Perícias|
+|Ficar Furtivo|Perícia|1|Perícias|
+|Desviar|Reação|2|Combate|
+|Entrar em Guarda|Reação|1|Combate|
+|Falar e gesticular|Ação Livre|0|Combate|
+|Gastar um Ponto de Atuação|Ação Livre|0|Pontos de Atuação|

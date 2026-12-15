@@ -51,11 +51,11 @@ Toda Criatura possui uma Percepção Passiva, que mede o quanto ela nota do que 
 
 **Percepção Passiva = 4 + Percepção**
 
-Como o nome de uma Perícia representa todo e qualquer bônus nela, a Percepção inclui o Bônus de Proficiência do seu grau, caso você seja Perito em Percepção, e quaisquer outros Bônus de Teste que você tenha nessa Perícia. Por não haver rolagem, a Percepção Passiva não inclui Vantagem nem Desvantagem. Assim como a Precisão, a Percepção Passiva mínima é 0, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes.
+Como o nome de uma Perícia representa todo e qualquer bônus nela, a Percepção inclui o Bônus de Proficiência do seu grau, caso você seja Perito em Percepção, e quaisquer outros Bônus de Teste que você tenha nessa Perícia. Assim como a Evasão, a Percepção Passiva mínima é 0, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes.
 
 ### Ficando Furtivo
 
-Ficar Furtivo é um uso da Perícia Furtividade. Você compara o total do Teste de Furtividade com a Percepção Passiva de cada Criatura da qual deseja se esconder. Você fica Furtivo em relação às Criaturas cuja Percepção Passiva seja igual ou inferior ao total, e as demais continuam percebendo você. O Mestre decide se a situação permite se esconder, e pode conceder Bônus de Teste, Vantagem ou Desvantagem de acordo com as condições do local, como Escuridão ou Penumbra.
+Ficar Furtivo é um uso da Perícia Furtividade. Você compara o total do Teste de Furtividade com a Percepção Passiva de cada Criatura da qual deseja se esconder. Você fica Furtivo em relação às Criaturas cuja Percepção Passiva seja igual ou inferior ao total, e as demais continuam percebendo você. O Mestre decide se a situação permite se esconder, e pode conceder Bônus de Teste positivos ou negativos de acordo com as condições do local, como Escuridão ou Penumbra.
 
 ### Objetos e Criaturas escondidos
 
