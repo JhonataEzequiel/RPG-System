@@ -43,7 +43,7 @@ Cada Atributo tem um Dado do Atributo, que depende do seu valor. Quanto maior o 
 |7 a 8|-7 a -8|d10|
 |9 ou mais|-9 a -10|d12|
 
-Um Atributo de valor 0 ou positivo tem um dado positivo, que influencia positivamente o personagem. Um Atributo de valor negativo tem um dado negativo, que o influencia negativamente. O dado de um Atributo negativo tem o mesmo tamanho do dado de um Atributo positivo de mesmo módulo. Por exemplo, um Atributo com valor -4 tem um d6 negativo, assim como um Atributo com valor 4 tem um d6. Como esses dados são usados é explicado mais à frente, na seção Testes e Proficiência.
+Um Atributo de valor 0 ou positivo tem um dado positivo, que influencia positivamente o personagem. Um Atributo de valor negativo tem um dado negativo, que o influencia negativamente. O dado de um Atributo negativo tem o mesmo tamanho do dado de um Atributo positivo de mesmo módulo. Por exemplo, um Atributo com valor -4 tem um d6 negativo, assim como um Atributo com valor 4 tem um d6. Como esses dados são usados é explicado no Capítulo 1.2 - Testes e Proficiência.
 
 A partir do valor 9, o Dado do Atributo é sempre um d12. Evoluir o valor de um Atributo além disso não altera mais o dado, mas o valor continua influenciando outros aspectos do personagem. Efeitos temporários que modifiquem o valor de um Atributo também modificam o seu Dado do Atributo.
 
@@ -79,4 +79,4 @@ Dita o quão bem alguém é em inteligência interpessoal e o quão bem é visto
 
 ### Escolha de Atributo
 
-Dependendo de como você monta seu personagem, algumas regras oferecem mais de um Atributo. Às vezes você deve usar todos, denotado por "Atributo 1 e Atributo 2". Quando precisar escolher entre eles, a expressão é "Atributo 1 ou Atributo 2". Por exemplo, "Força e Destreza" e "Força ou Destreza".
+Dependendo de como você monta seu personagem, algumas regras oferecem mais de um Atributo. Às vezes você deve usar todos, denotado por "Atributo 1 e Atributo 2". Quando precisar escolher entre eles, a expressão é "Atributo 1 ou Atributo 2".

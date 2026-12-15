@@ -1,10 +1,14 @@
-## Condições
-
 Uma Condição é um estado que afeta uma Criatura, concedendo efeitos positivos ou impondo efeitos negativos. Algumas Condições são neutras ou benéficas, enquanto outras são negativas. Uma Condição Negativa é toda Condição que aplique um malefício para quem estiver com ela.
 
 A grande maioria das Condições possui valores. Cada valor da Condição é representado pelo seu nome, seguido do valor em que está. Por exemplo: Amedrontado 1 significa Condição Amedrontado de valor 1.
 
 A duração de uma Condição e a forma de se livrar dela dependem do que a causou. Condições diferentes se acumulam, e seus efeitos se somam normalmente, mas receber a mesma Condição mais de uma vez soma o valor recebido ao valor atual, até o máximo da Condição. Por exemplo, receber Debilitado (Tato) 2 quando você já está com Debilitado (Tato) 1 resulta em Debilitado (Tato) 3. A Condição passa a durar o maior tempo entre a duração que ela já tinha e a da nova instância, já com o novo valor. Caso uma Condição não possua valores e você a receba novamente, a única mudança possível é a duração, que também passa a ser a maior entre as duas. Caso duas Condições diferentes tenham efeitos que se intersectam e sejam idênticos, permanecem os efeitos que tiverem a maior duração, e os outros efeitos se somam.
+
+## Doenças
+
+Uma Doença é uma patologia debilitante que age sobre o seu personagem. Algumas Criaturas podem causar Doenças a você, e os efeitos delas variam drasticamente. O que uma Doença causa, o nome dela e como se livrar dela dependem exclusivamente da fonte do efeito.
+
+## Lista de Condições
 
 ### Agarrado
 
@@ -56,7 +60,7 @@ Você está sofrendo Dano Venenoso Contínuo.
 
 ### Exausto
 
-O valor de exaustão vai de 1 a 6, e cada valor aplica um efeito diferente. Os efeitos são cumulativos: cada valor inclui os efeitos dos anteriores, e os acréscimos de Bônus de Teste se somam (no valor 3, por exemplo, você tem Bônus de Teste -7 em todos os Testes). A cada 24 horas sem fazer um Descanso Longo, o valor de exaustão aumenta em 1. A cada Descanso Longo feito, ele diminui em 1. Descansos Curtos ainda podem recuperar PVs e PMs, mas não reduzem o valor de exaustão.
+O valor de exaustão vai de 1 a 6, e cada valor aplica um efeito diferente. Os efeitos são cumulativos: cada valor inclui os efeitos dos anteriores, e os acréscimos de Bônus de Teste se somam (no valor 3, por exemplo, você tem Bônus de Teste -7 em todos os Testes). A cada 24 horas sem fazer um Descanso Longo, o valor de exaustão aumenta em 1. A cada Descanso Longo feito, ele diminui em 1. Descansos Curtos ainda podem recuperar PVs e PMs, mas não reduzem o valor de exaustão (confira o Capítulo 1.18 - Descansos).
 
 |Valor de exaustão|Efeito|
 |---|---|
@@ -69,13 +73,13 @@ O valor de exaustão vai de 1 a 6, e cada valor aplica um efeito diferente. Os e
 
 ### Furtivo
 
-Ao estar Furtivo, você está escondido das Criaturas das quais desejou se esconder, conforme as regras de Percepção Passiva da seção Perícias. Seus Ataques contra elas causam 2d6 de dano adicional à Postura.
+Ao estar Furtivo, você está escondido das Criaturas das quais desejou se esconder, conforme as regras de Percepção Passiva do Capítulo 1.3 - Perícias. Seus Ataques contra elas causam 2d6 de dano adicional à Postura.
 
 Você deixa de estar Furtivo ao realizar uma Ação de Ataque, uma Ação de Conjuração, uma Ação com a Característica Hostil ou Ruidosa, fazer um barulho maior que um sussurro ou fazer qualquer outra coisa que revele a sua posição. Somente você pode se retirar dessa Condição, e é por causa dessas ações que as Criaturas passam a encontrar você. O Ataque que encerra a Condição ainda causa esse dano adicional.
 
 ### Incapacitado
 
-Seu Vigor, incluindo o Temporário, é 0 e não é recuperado enquanto você estiver Incapacitado, e você não pode realizar Ações Livres, com exceção de gastar Pontos de Atuação. Você falha automaticamente em Salvaguardas de Força e Destreza, não pode Desviar, e os Ataques contra você sempre acertam.
+Seu Vigor, incluindo o Temporário, é 0 e não é recuperado enquanto você estiver Incapacitado, e você não pode realizar Ações Livres, com exceção de gastar Pontos de Atuação. Você falha automaticamente em Salvaguardas de Reflexos, não pode Desviar, e os Ataques contra você sempre acertam.
 
 ### Invisível
 
@@ -113,45 +117,3 @@ Você é Imune a Doenças, mas Venenos e Doenças que já estão em seu corpo s�
 Você sofre 5 de Dano Sanguíneo Contínuo. Essa Condição possui valores. Ao aumentar o seu valor de Sangramento, o Dano Contínuo aumenta em 5, e esse aumento tem efeito a partir do seu próximo Turno. Receber 1 instância de cura reduz o valor de Sangramento em 1.
 
 Como exceção à regra geral, caso você receba a Condição Sangramento quando já a tiver, o valor é aumentado em 1, independentemente do valor recebido. Se não houver duração especificada, a Condição Sangramento dura por 2 Rodadas, mas a duração é restaurada ao ter o valor de Sangramento aumentado.
-
-## Descansos
-
-Em um mundo cheio de perigos, é necessário parar para recarregar as energias de vez em quando. Você e seu grupo fazem Descansos ao longo da jornada.
-
-Um Descanso é um período de pelo menos 1 hora, fora de combate, dedicado a atividades leves, como dormir, comer, conversar ou ler. Combate ou qualquer esforço intenso o interrompe. Horas incompletas são descartadas, ou seja, um Descanso de 1 hora e meia conta como 1 hora. Existem dois tipos de Descanso: Descanso Curto e Descanso Longo.
-
-Efeitos que dizem "uma vez por Descanso" são recarregados tanto em um Descanso Curto quanto em um Descanso Longo. Efeitos que citam especificamente o Descanso Longo só são recarregados nele.
-
-### Descanso Curto
-
-Um Descanso Curto dura de 1 a 7 horas. A cada hora completa dele, você pode gastar até 5 Dados de Vida e até 5 Dados de Mana para se recuperar (confira o Capítulo 2 - Criação de personagens para mais informações). Cada Dado de Vida gasto recupera PVs iguais a 2 vezes o valor do dado, e cada Dado de Mana gasto recupera PMs iguais ao valor do dado. O total recuperado é a soma dos resultados.
-
-Você pode escolher entre duas formas de recuperar:
-
-- **Rolando os dados**: você rola cada dado gasto e soma os resultados. No caso dos Dados de Vida, multiplique a soma por 2.
-- **Pela média**: você soma a média de cada dado gasto (confira a tabela de médias no Capítulo 2 - Criação de personagens), arredondando o total para baixo. No caso dos Dados de Vida, multiplique o total arredondado por 2.
-
-Os dados gastos só voltam a ficar disponíveis em um Descanso Longo. Você não pode gastar mais dados do que possui.
-
-Cada hora completa de um Descanso Curto conta como uma instância de cura e como uma instância de restauração de Mana, e os dados gastos naquela hora compõem a recuperação dela. Isso vale mesmo que você não gaste nenhum dado.
-
-### Descanso Longo
-
-Um Descanso Longo dura pelo menos 8 horas. Horas além das 8 não concedem nenhum efeito adicional. Ao terminar um Descanso Longo, você recupera:
-
-- metade dos seus PVs Máximos e metade dos seus PMs Máximos;
-- metade do seu total máximo de Dados de Vida e de Dados de Mana, mais 1 de cada.
-
-Você não pode ultrapassar o seu total máximo de Dados de Vida e de Dados de Mana.
-
-Se você for Iniciado em Magia, também pode trocar algumas das Magias que conhece ao terminar um Descanso Longo (confira o Capítulo 2 - Criação de personagens).
-
-Durante um Descanso Longo, você não pode gastar Dados de Vida nem Dados de Mana. Eles são gastos nos Descansos Curtos.
-
-Um Descanso Longo inteiro conta como uma única instância de cura e uma única instância de restauração de Mana. Ele também reduz o seu valor de exaustão e remove 1 Ferimento Profundo. Você só se beneficia de um Descanso Longo a cada 24 horas.
-
-Caso um Descanso Longo seja interrompido, as horas completas já descansadas contam como um Descanso Curto.
-
-### Temporários e controle do Mestre
-
-Ao completar a primeira hora de um Descanso, Curto ou Longo, seus PVs e PMs Temporários sem duração especificada acabam. Não há limite de Descansos Curtos, mas o Mestre controla quanto tempo os PDJs podem descansar.

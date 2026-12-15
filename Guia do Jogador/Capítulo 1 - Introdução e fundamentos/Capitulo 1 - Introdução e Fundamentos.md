@@ -32,7 +32,7 @@ Existem muitas regras neste sistema, assim como qualquer outro, que visam ditar 
 
 O livro é subdividido em capítulos. Cada capítulo trata de algum aspecto relevante para o sistema e, em ordem, lhe explica todas as regras e como interagir com o sistema. Cada capítulo também tem subcapítulos, responsáveis por destrinchar o sistema tópico a tópico.
 
-- **Capítulo 1 - Introdução e fundamentos**: aqui estão listadas as regras mais básicas e a explicação de termos comuns utilizados por todo o sistema.
+- **Capítulo 1 - Introdução e fundamentos**: aqui estão listadas as regras mais básicas e a explicação de termos comuns utilizados por todo o sistema. Os subcapítulos seguem a ordem em que as regras se constroem umas sobre as outras: Atributos, Testes, Perícias, o mundo e os Sentidos, Vida, Dano e Salvaguardas, o combate, as Condições e os Descansos.
 - **Capítulo 2 - Criação de personagens**: aqui estão listadas todas as regras relacionadas com a criação de personagens. Você encontra também algumas dicas de como montar o seu personagem.
 - **Capítulo 3 - Raças**: o sistema possui várias ideias de Raças, cada uma com Habilidades únicas. As Habilidades são pensadas para que não atrapalhem seu personagem, independentemente das escolhas que você fizer na construção do mesmo.
 - **Capítulo 4 - Equipamentos**: aqui estão listadas as regras de Equipamentos, assim como uma lista básica contendo diversas opções de itens.
@@ -46,7 +46,7 @@ O livro é subdividido em capítulos. Cada capítulo trata de algum aspecto rele
 
 O sistema faz uso de certos termos-chave. Tais termos são, por vezes, acompanhados de suas siglas ou forma resumida entre parênteses na primeira vez que forem mencionados nas regras. Isso evita que um mesmo termo seja repetido por extenso diversas vezes, tornando a leitura mais fluida. Esses termos sempre são capitalizados, mas verbos e palavras associados a eles, não. Por exemplo, "Amedrontado" é capitalizado, enquanto "Amedrontou" não é.
 
-Você já viu um exemplo antes, quando os PDMs (Personagens do Mestre) e os PDJs (Personagens dos Jogadores) foram mencionados na seção "O Que É Necessário Para Jogar Este Jogo?". Um termo em sigla está no plural quando for acompanhado de um "s" minúsculo no final. Por exemplo, PDM é Personagem do Mestre, enquanto PDMs são Personagens do Mestre.
+Um termo em sigla está no plural quando for acompanhado de um "s" minúsculo no final. Por exemplo, PDM é Personagem do Mestre, enquanto PDMs são Personagens do Mestre.
 
 ### Regras e Conceitos
 

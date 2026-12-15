@@ -4,7 +4,7 @@ O Mestre só pede um Teste quando há risco ou incerteza real quanto ao resultad
 
 ## Como as Perícias funcionam
 
-Toda Perícia está atrelada a dois Atributos, que podem ser o mesmo. Um Teste de Perícia é um Teste que usa esses dois Atributos, conforme o Capítulo 1.2 - Testes e Proficiência: se os Atributos forem diferentes, você rola o Dado do Atributo de cada um, e, se forem o mesmo, rola 2 dados daquele Atributo. Por exemplo, Furtividade usa Destreza e Destreza, então, com Destreza 4 (d6), você rola 2d6. Já Persuasão usa Carisma e Sabedoria, então, com Carisma 3 (d6) e Sabedoria 1 (d4), você rola 1d6 e 1d4.
+Toda Perícia está atrelada a dois Atributos, que podem ser o mesmo. Um Teste de Perícia é um Teste que usa esses dois Atributos: se os Atributos forem diferentes, você rola o Dado do Atributo de cada um, e, se forem o mesmo, rola 2 dados daquele Atributo. Por exemplo, Furtividade usa Destreza e Destreza, então, com Destreza 4 (d6), você rola 2d6. Já Persuasão usa Carisma e Sabedoria, então, com Carisma 3 (d6) e Sabedoria 1 (d4), você rola 1d6 e 1d4.
 
 O Mestre decide quando uma atividade exige um Teste de Perícia e qual Perícia ela envolve. Ele também pode trocar os Atributos de um Teste quando a situação pedir, inclusive usando apenas um. O Teste continua sendo da mesma Perícia, então as regras dela se aplicam normalmente.
 
@@ -14,7 +14,7 @@ O nome de uma Perícia representa, ao mesmo tempo, a competência e todo e qualq
 
 ## Proficiência em Perícias
 
-Você pode ser Proficiente em Perícias (confira a Proficiência, os graus de Proficiência e o Bônus de Proficiência na seção Testes e Proficiência). Quem é Proficiente em uma Perícia é chamado de Perito nela. Ser Perito não indica um grau específico: um Perito pode ter o grau Treinado, Especialista, Mestre ou Lendário na Perícia, e quem é Destreinado nela não é Perito. Em um Teste de uma Perícia na qual você é Perito, soma o Bônus de Proficiência do seu grau nela ao total. Esse bônus não depende dos Atributos usados: se o Mestre trocar os Atributos do Teste, o Bônus de Proficiência continua valendo, pois o Teste ainda é da mesma Perícia. A quantidade de Perícias em que você é Perito, todas obtidas no grau Treinado, e a forma de adquirir mais estão no Capítulo 2 - Criação de personagens.
+Quem é Proficiente em uma Perícia é chamado de Perito nela. Ser Perito não indica um grau específico: um Perito pode ter o grau Treinado, Especialista, Mestre ou Lendário na Perícia, e quem é Destreinado nela não é Perito. Em um Teste de uma Perícia na qual você é Perito, soma o Bônus de Proficiência do seu grau nela ao total. Esse bônus não depende dos Atributos usados: se o Mestre trocar os Atributos do Teste, o Bônus de Proficiência continua valendo, pois o Teste ainda é da mesma Perícia. A quantidade de Perícias em que você é Perito, todas obtidas no grau Treinado, e a forma de adquirir mais estão no Capítulo 2 - Criação de personagens.
 
 **Exemplo**: você é Perito em Intimidação, com o grau Treinado, que usa Carisma e Força. No Nível 5, com Bônus de Proficiência 7, Carisma 4 (d6) e Força 2 (d4), você rola 1d6 e 1d4 e soma 7 ao total. Se o Mestre pedir apenas Força para o Teste, você rola 2d4 e soma os mesmos 7. Se você fosse Especialista em Intimidação, o Bônus de Proficiência seria 8.
 
@@ -45,17 +45,23 @@ A tabela a seguir mostra os Atributos de cada Perícia e exemplos do que ela abr
 
 Quando nenhuma Perícia se aplica à atividade, o Mestre pede um Teste dos Atributos que achar mais adequados, inclusive usando apenas um. Esse Teste não recebe Bônus de Proficiência.
 
+### Perícias e regras específicas
+
+Algumas atividades já possuem regras próprias, como Pular e Empurrar (confira os Capítulos 1.11 - Movimentação e 1.16 - Manobras e Posicionamento). Quando existe uma regra específica para o que você quer fazer, ela tem precedência, e o Mestre não pede um Teste de Perícia no lugar dela. Os Testes de Perícia cobrem o que a regra específica não cobre. Por exemplo, Empurrar serve para afastar uma Criatura, enquanto empurrar uma carga pesada ou arrombar uma porta são usos de Atletismo. Da mesma forma, Pular define a distância que você alcança normalmente, mas tentar pular além desse alcance, ou realizar um pulo sob uma situação de estresse, também pode exigir um Teste de Atletismo.
+
+O custo de Vigor dos Testes de Perícia em combate está no Capítulo 1.10 - Vigor e Ações.
+
 ## Percepção Passiva
 
 Toda Criatura possui uma Percepção Passiva, que mede o quanto ela nota do que acontece ao seu redor sem precisar se esforçar para isso. Ela funciona como a CD para quem tenta passar despercebido. A fórmula é a seguinte:
 
 **Percepção Passiva = 4 + Percepção**
 
-Como o nome de uma Perícia representa todo e qualquer bônus nela, a Percepção inclui o Bônus de Proficiência do seu grau, caso você seja Perito em Percepção, e quaisquer outros Bônus de Teste que você tenha nessa Perícia. Assim como a Evasão, a Percepção Passiva mínima é 0, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes.
+Como o nome de uma Perícia representa todo e qualquer bônus nela, a Percepção inclui o Bônus de Proficiência do seu grau, caso você seja Perito em Percepção, e quaisquer outros Bônus de Teste que você tenha nessa Perícia. A Percepção Passiva mínima é 0, e o mínimo é aplicado somente ao valor final, depois de somadas todas as fontes.
 
 ### Ficando Furtivo
 
-Ficar Furtivo é um uso da Perícia Furtividade. Você compara o total do Teste de Furtividade com a Percepção Passiva de cada Criatura da qual deseja se esconder. Você fica Furtivo em relação às Criaturas cuja Percepção Passiva seja igual ou inferior ao total, e as demais continuam percebendo você. O Mestre decide se a situação permite se esconder, e pode conceder Bônus de Teste positivos ou negativos de acordo com as condições do local, como Escuridão ou Penumbra.
+Ficar Furtivo é um uso da Perícia Furtividade. Você compara o total do Teste de Furtividade com a Percepção Passiva de cada Criatura da qual deseja se esconder. Você fica Furtivo em relação às Criaturas cuja Percepção Passiva seja igual ou inferior ao total, e as demais continuam percebendo você. O Mestre decide se a situação permite se esconder, e pode conceder Bônus de Teste positivos ou negativos de acordo com as condições do local, como a iluminação (confira o Capítulo 1.5 - Sentidos e Iluminação). O que a Condição Furtivo concede e como ela termina está no Capítulo 1.17 - Condições.
 
 ### Objetos e Criaturas escondidos
 
