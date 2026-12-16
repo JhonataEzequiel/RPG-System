@@ -23,7 +23,7 @@ A tabela a seguir mostra o Atributo de cada Perícia e exemplos do que ela abran
 | Percepção     | Sabedoria | perceber uma Criatura escondida, notar um ruído distante, identificar um cheiro e pressentir uma emboscada                                                           |
 | Natureza      | Sabedoria | identificar plantas e fungos, orientar-se em terreno selvagem e conhecer características naturais                                                                    |
 | Sobrevivência | Sabedoria | sobreviver em uma floresta, montar um acampamento, rastrear e caçar um animal                                                                                        |
-| Intuição      | Vínculo   | descobrir as intenções de alguém e perceber se uma pessoa quer o bem ou o mal em uma ação                                                                            |
+| Intuição      | Sabedoria | descobrir as intenções de alguém e perceber se uma pessoa quer o bem ou o mal em uma ação                                                                            |
 | Atletismo     | Força     | empurrar ou arrastar uma carga pesada, arrombar uma porta, escalar uma parede difícil, nadar contra uma correnteza e prender a respiração                            |
 | Acrobacia     | Destreza  | manter o equilíbrio, saltar entre vãos perigosos e realizar uma acrobacia particularmente perigosa                                                                   |
 | Furtividade   | Destreza  | esconder-se                                                                                                                                                          |
@@ -32,6 +32,7 @@ A tabela a seguir mostra o Atributo de cada Perícia e exemplos do que ela abran
 | Investigação  | Arcano    | investigar uma cena de crime, procurar pistas e tirar conclusões a partir dos indícios                                                                               |
 | Linguística   | Arcano    | decifrar escritas e Idiomas desconhecidos e reconhecer a origem de uma língua ou de um sotaque                                                                       |
 | Ocultismo     | Vínculo   | realizar um ritual, compreender símbolos sagrados, comunicar-se com entidades sobrenaturais, sentir uma presença sobrenatural e identificar efeitos de origem oculta |
+| Medicina      | Vínculo   | tratar feridas, identificar patologias e venenos.                                                                                                                    |
 | Persuasão     | Carisma   | convencer, barganhar, subornar e negociar com diplomacia                                                                                                             |
 | Enganação     | Carisma   | mentir, blefar e enganar com sucesso                                                                                                                                 |
 | Intimidação   | Carisma   | coagir por meio de ameaças, de uma presença imponente ou de demonstrações de força                                                                                   |

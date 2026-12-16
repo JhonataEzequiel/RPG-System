@@ -39,3 +39,7 @@ O Tamanho também define o espaço que uma Criatura ocupa em combate, ou seja, a
 ### Peso
 
 O Peso é a unidade de medida da massa de uma Criatura ou de um Objeto. Por exemplo, um Objeto com 3 de Peso é mais pesado do que um com 2. Cada 10 Objetos com Peso 0 equivalem a 1 Objeto com Peso 1. O mínimo de Peso que um Objeto pode ter é 0.
+
+## Traços
+
+Os Traços denotam as características principais de uma Criatura ou item. Ter uma Traço significa estar sujeito a efeitos que afetem especificamente a ele.
