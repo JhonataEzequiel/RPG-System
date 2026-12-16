@@ -35,25 +35,29 @@ Caso prefira uma fórmula, o Limite de Atributo é dado pelo seu Nível dividido
 
 Efeitos temporários que modifiquem o valor de um Atributo podem ultrapassar quaisquer limites, tanto positivos quanto negativos, incluindo o Limite de Atributo e o valor mínimo de -10.
 
-### Modificadores
+### Dado de Atributo
 
-O Modificador de um Atributo é o valor do Atributo dividido por 2. A divisão é simples e também é válida para números negativos. A tabela abaixo apresenta os Modificadores para os valores de -10 a 10.
+O seu Atributo possui um dado associado a ele. Esse dado pode ser 1d4, 1d6, 1d8, 1d10 ou 1d12. Conforme seu Atributo aumenta, o seu dado aumenta.
 
-|Valor|Modificador|
-|---|---|
-|-10 e -9|-5|
-|-8 e -7|-4|
-|-6 e -5|-3|
-|-4 e -3|-2|
-|-2 e -1|-1|
-|0 e 1|0|
-|2 e 3|+1|
-|4 e 5|+2|
-|6 e 7|+3|
-|8 e 9|+4|
-|10|+5|
+| Valor do Atributo | Dado |
+| ----------------- | ---- |
+| 0 a 2             | 1d4  |
+| 3 a 4             | 1d6  |
+| 5 a 6             | 1d8  |
+| 7 a 8             | 1d10 |
+| 9 a 10            | 1d12 |
 
-O papel dos Modificadores no sistema é diverso. Eles servem para determinar as taxas de sucesso de certas atividades; para contabilizar o uso de certos efeitos que só podem ser empregados um número de vezes igual ao seu Modificador; e para outros usos mais complexos e únicos.
+### Atributos com valor negativo
+
+Quando o Atributo for negativo, o dado associado ao Atributo também será negativo. Um dado positivo contribui positivamente para rolagens nas vezes que você precisar rolar um dado, enquanto o negativo subtrai os resultados, piorando as rolagens. Os dados negativos associados com os Atributos com valor negativo são:
+
+| Valor do Atributo | Dado negativo |
+| ----------------- | ------------- |
+| -1 a -2           | 1d4           |
+| -3 a -4           | 1d6           |
+| -5 a -6           | 1d8           |
+| -7 a -8           | 1d10          |
+| -9 a -10          | 1d12          |
 
 ### Descrição básica dos Atributos
 

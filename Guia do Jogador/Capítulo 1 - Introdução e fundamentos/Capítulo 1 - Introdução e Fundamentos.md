@@ -26,10 +26,6 @@ Este sistema visa a levar a modularidade na hora de criar personagens a outro pa
 
 No Beastwhisper, você caçará monstros poderosos que carregam tesouros incríveis consigo. A identidade do sistema é baseada inteiramente nessa caçada. Como aventureiro, você terá o propósito de desvendar o desconhecido em busca de novos desafios e recompensas. Este é um sistema focado na procura de itens poderosos e raros, na batalha contra Criaturas lendárias e na exploração do mundo.
 
-### Principais inspirações do Beastwhisper
-
-Este livro é construído sobre um castelo de inspirações em que cada tijolo contribuiu para uma mecânica ou outra. Muitos outros jogos e franquias tiveram um papel importante para a construção deste sistema, em especial Pathfinder 2E, Fabula Ultima, Dark Souls e Monster Hunter.
-
 ### Regra de ouro
 
 Existem muitas regras neste sistema, assim como em qualquer outro, que visam a ditar o andamento do jogo, tornando-o mais consistente e fazendo com que seja possível ter um jogo justo e divertido. No entanto, existe uma regra de ouro: uma regra só é boa se ela não atrapalhar o andamento da Mesa. Portanto, o Mestre é aconselhado a mudar ou remover regras de acordo com a necessidade dele e dos jogadores.
@@ -63,3 +59,7 @@ Você é apresentado a conceitos básicos do sistema antes de ser apresentado à
 ### Efeitos
 
 Qualquer resultado mecânico produzido por uma regra do jogo pode ser chamado de efeito. Efeitos possuem duração, que é o tempo em que cada um fica ativo, variando de Instantânea a séculos, dependendo do efeito.
+
+### Funcionamento dos dados
+
+Na maioria das vezes em que você quiser fazer algo, é necessário rolar dados. O resultado de uma rolagem de dados determina o quão bem-sucedida foi a sua tentativa. Os dados são sempre escritos como 1d8 ou 2d6, em que o primeiro número é a quantidade de dados e o segundo é a quantidade de lados de cada um.

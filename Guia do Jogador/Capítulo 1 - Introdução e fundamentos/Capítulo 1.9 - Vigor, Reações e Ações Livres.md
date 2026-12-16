@@ -19,3 +19,11 @@ Uma Reação pode ser realizada a qualquer momento, inclusive durante o Turno do
 ## Ação Livre
 
 Uma Ação Livre pode ser realizada a qualquer momento, inclusive fora do seu Turno, e não custa Vigor. Atividades que exigem pouquíssimo esforço são Ações Livres. Alguns exemplos são falar, gesticular e interagir com um Objeto de maneira simples, como abrir uma porta ou puxar uma alavanca.
+
+## Pontos de Atuação
+
+Você começa com 0 Pontos de Atuação. Caso o Mestre perceba que você está realmente interessado e interpretando bem o seu personagem, ele pode conceder-lhe Pontos de Atuação, no momento e na quantidade que desejar.
+
+Você pode gastar um Ponto de Atuação para receber 1 Bênção em um Teste que esteja prestes a realizar ou que tenha acabado de realizar. No segundo caso, você escolhe gastá-lo já após saber o resultado do Teste. Gastar um Ponto de Atuação é considerado uma Ação Livre, e você pode gastar apenas um por Teste.
+
+Pontos de Atuação não expiram, não têm limite de acúmulo e não podem ser dados a outros jogadores. Somente você decide quando gastar os seus.

@@ -71,3 +71,47 @@ Resultado:
 | Dano por Ataque (× u)    | 3    | 5     | 7      |
 | Postura por Ataque (× w) | 2    | 5     | 10     |
 | Multiplicador do Golpe   | 5    | 3     | 2      |
+
+
+# Vetores finais
+
+## Vigor
+
+- Vigor inicial: 6
+- +1 de vigor a cada nível múltiplo de 5
+- O vigor regenera por completo a cada rodada e não se acumula
+
+## Armas
+
+|                          | leve | média | pesada |
+| ------------------------ | ---- | ----- | ------ |
+| Custo de vigor           | 2    | 3     | 4      |
+| Dano                     | 2    | 3     | 5      |
+| Dano à postura           | 1    | 2     | 3      |
+| Multiplicador de crítico | ×6   | ×3    | ×2     |
+| Dano do crítico          | 12   | 9     | 10     |
+
+**Vetores:**
+
+- Custo: (2, 3, 4)
+- Dano: (2, 3, 5)
+- Postura: (1, 2, 3)
+- Crítico: (6, 3, 2)
+
+## Dados de postura
+
+Gastar vigor para adicionar um dado ao dano contra a postura:
+
+|Custo|Dado|
+|---|---|
+|1 de vigor|1d4|
+|2 de vigor|1d8|
+
+- Limite de **1 dado por turno**.
+- O dado causa dano apenas à postura.
+
+## Crítico
+
+- Quando a postura do inimigo é esgotada, os jogadores podem causar um ataque crítico.
+- O crítico **não gasta vigor**.
+- Dano do crítico = dano da arma × multiplicador de crítico.
