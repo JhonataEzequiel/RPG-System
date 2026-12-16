@@ -17,3 +17,14 @@ Estas regras saíram do 1.x e precisam entrar quando chegarmos a eles:
 
 - **Equipamentos:** a fórmula com Escalas e Vigor, e que Atributos temporários não afetam as Escalas.
 - **Magias:** metade do dano em Área, Ação Livre contando como 1 de Vigor e o Amplificar.
+
+### Habilidades que citam Atividades
+
+Quando uma Habilidade cita uma Atividade, valem as seguintes regras:
+
+- A Habilidade se aplica a qualquer Teste cujo resultado determine se você realiza aquela Atividade, independentemente dos Atributos usados. Se a Habilidade citar também um Atributo, ela se aplica apenas a Testes que o usem.
+- Um Teste pertence a uma única Atividade: a que melhor descreve o que você quer conseguir. Isso impede que Bênçãos de Atividades diferentes se acumulem no mesmo Teste.
+- Um Teste não precisa pertencer a nenhuma Atividade. Nesse caso, Habilidades que citam Atividades não se aplicam.
+- Na dúvida, o Mestre decide antes da rolagem, e a decisão vale pelo resto da Sessão.
+
+Por exemplo, uma Habilidade que dá uma Bênção em Testes para Rastrear se aplica tanto ao Teste de Sabedoria para ler pegadas quanto ao Teste de Vínculo para seguir o cheiro da presa. Ela não se aplica a um Teste de Destreza para alcançar a presa em uma perseguição, pois isso é perseguir, e não rastrear.

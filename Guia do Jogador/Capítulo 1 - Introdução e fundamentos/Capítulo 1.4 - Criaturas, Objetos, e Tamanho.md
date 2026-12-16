@@ -23,18 +23,18 @@ Uma Criatura é toda entidade que não se enquadra na definição de Objeto. Iss
 
 ### Tamanho
 
-Criaturas e Objetos variam em Tamanho. As dimensões aproximadas se referem tanto à altura quanto à largura, mas podem ser diferentes entre si, como uma parede que é maior verticalmente do que horizontalmente. Nesse caso, o maior valor entre largura e altura é considerado para sua classificação.
+Criaturas e Objetos variam em Tamanho. As dimensões aproximadas se referem tanto à altura quanto à largura, mas podem ser diferentes entre si, como uma parede que é maior verticalmente do que horizontalmente. Nesse caso, o maior valor entre largura e altura é considerado para a sua classificação.
 
-O Tamanho também define o espaço que uma Criatura ocupa em combate, ou seja, a área que ela controla efetivamente, e não necessariamente as suas dimensões físicas. Ao se usar um Grid, a tabela abaixo indica quantos quadradinhos cada Tamanho ocupa. 4 Criaturas Minúsculas podem dividir um mesmo quadradinho.
+O Tamanho também define o espaço que uma Criatura ocupa em combate, ou seja, a área que ela controla efetivamente, e não necessariamente as suas dimensões físicas. Ao se usar um Grid, a tabela abaixo indica quantos quadrados cada Tamanho ocupa. Até 4 Criaturas Minúsculas podem dividir um mesmo quadrado.
 
 |Tamanho|Dimensões aproximadas|Espaço no Grid|
 |---|---|---|
-|Minúsculo|menor ou igual a 0,3 m|1/4 de quadrado (0,75 m x 0,75 m)|
-|Pequeno|maior que 0,3 m, menor que 1,5 m|1 quadrado (1 x 1)|
-|Médio|maior ou igual a 1,5 m, menor que 3 m|1 quadrado (1 x 1)|
-|Grande|maior ou igual a 3 m, menor que 4,5 m|4 quadrados (2 x 2)|
-|Enorme|maior ou igual a 4,5 m, menor que 6 m|9 quadrados (3 x 3)|
-|Colossal|maior ou igual a 6 m|16 quadrados (4 x 4) ou mais|
+|Minúsculo|menor ou igual a 0,3 m|1/4 de quadrado (0,75 m × 0,75 m)|
+|Pequeno|maior que 0,3 m, menor que 1,5 m|1 quadrado (1 × 1)|
+|Médio|maior ou igual a 1,5 m, menor que 3 m|1 quadrado (1 × 1)|
+|Grande|maior ou igual a 3 m, menor que 4,5 m|4 quadrados (2 × 2)|
+|Enorme|maior ou igual a 4,5 m, menor que 6 m|9 quadrados (3 × 3)|
+|Colossal|maior ou igual a 6 m|16 quadrados (4 × 4) ou mais|
 
 ### Peso
 
@@ -42,4 +42,4 @@ O Peso é a unidade de medida da massa de uma Criatura ou de um Objeto. Por exem
 
 ## Traços
 
-Os Traços denotam as características principais de uma Criatura ou item. Ter uma Traço significa estar sujeito a efeitos que afetem especificamente a ele.
+Os Traços denotam as características principais de uma Criatura ou item. Ter um Traço significa estar sujeito a efeitos que afetem especificamente quem o possui.

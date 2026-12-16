@@ -115,3 +115,6 @@ Gastar vigor para adicionar um dado ao dano contra a postura:
 - Quando a postura do inimigo é esgotada, os jogadores podem causar um ataque crítico.
 - O crítico **não gasta vigor**.
 - Dano do crítico = dano da arma × multiplicador de crítico.
+
+
+Personagens mágicos são melhores para caçar criaturas mágicas e obter runas, enquanto os físicos são melhores para caçar criaturas físicas e obter tesouros físicos, como dinheiro e pedras de aprimoramento.

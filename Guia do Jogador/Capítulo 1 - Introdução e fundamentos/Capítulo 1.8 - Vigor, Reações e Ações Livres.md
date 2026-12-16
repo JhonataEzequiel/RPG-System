@@ -4,13 +4,17 @@ Uma Ação é qualquer atividade que uma Criatura realiza de forma deliberada: a
 
 O Vigor mede o esforço que uma Criatura consegue empregar em combate durante uma Rodada.
 
-Em combate, a maior parte do que você faz custa Vigor. O custo está descrito na regra de cada atividade. Sem Vigor suficiente, você não pode realizar uma atividade que custe Vigor. Fora de combate, o Mestre decide quanto tempo e esforço cada atividade exige.
+Em combate, a maior parte do que você faz custa Vigor. O custo está descrito na regra de cada Ação. Sem Vigor suficiente, você não pode realizar algo que custe Vigor. Fora de combate, o Vigor não é contabilizado.
 
 Cada Criatura tem o seu próprio Vigor, e o limite dele é chamado de Vigor Máximo. O Vigor é totalmente recuperado no início de cada Rodada, voltando ao Vigor Máximo, e o que sobrou da Rodada anterior é perdido.
 
 ### Vigor Temporário
 
 Assim como os PVs e os PMs, o Vigor também pode ser Temporário. O Vigor Temporário é uma quantidade extra de Vigor concedida por algum efeito, que se soma ao seu Vigor e pode ultrapassar o Vigor Máximo. Ao pagar um custo de Vigor, você gasta primeiro o Vigor Temporário e só depois o Vigor normal. Diferentemente do Vigor normal, o Vigor Temporário não é perdido no início de cada Rodada. Por padrão, ele acaba quando o Encontro termina, mas pode acabar mais cedo ou mais tarde, dependendo da fonte do efeito.
+
+## Testes de Atividade e Ações
+
+Realizar um Teste de Atividade em combate custa 1 de Vigor e é considerado uma Ação. Salvo as exceções descritas a seguir (Reação e Ação Livre), você só pode realizar Ações no seu Turno.
 
 ## Reação
 

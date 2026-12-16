@@ -4,27 +4,27 @@ No capítulo inicial deste livro, são explicados conceitos básicos para jogado
 
 ### O que é um RPG?
 
-RPG, do inglês _Role-Playing Game_, significa "jogo de interpretação de papéis". Trata-se de um jogo de mesa em que os jogadores se reúnem para se imaginar e agir como se estivessem em outros mundos ou cenários, como em fantasias medievais, mundos de ficção científica, entre outros. Eles passam a existir nesses mundos e vivenciam a experiência de um personagem naquele contexto. Normalmente, uma história contínua em um mundo de RPG é chamada de Campanha. Outrossim, o nome comumente utilizado para se referir a um grupo de jogadores que estão jogando RPG é Mesa de RPG. O momento em que se está jogando RPG é chamado de Sessão de RPG.
+RPG, do inglês _Role-Playing Game_, significa "jogo de interpretação de papéis". Trata-se de um jogo de mesa em que os jogadores se reúnem para se imaginar e agir como se estivessem em outros mundos ou cenários, como fantasias medievais e mundos de ficção científica, entre outros. Eles passam a existir nesses mundos e vivenciam a experiência de um personagem naquele contexto. Normalmente, uma história contínua em um mundo de RPG é chamada de Campanha. Outrossim, o nome comumente utilizado para se referir a um grupo de jogadores que estão jogando RPG é Mesa de RPG. O momento em que se está jogando RPG é chamado de Sessão de RPG.
 
 ### O que é necessário para jogar este jogo?
 
-**Mestre**: o Mestre é a pessoa que narra a aventura. Ele é responsável por conectar a trama e dizer o resultado das decisões dos jogadores. Sempre que uma determinada ação tomada por um personagem do jogador acontecer, o Mestre a descreve, assim como suas consequências. Ele também é responsável pela história de fundo e por outros personagens não controlados pelos jogadores, os Personagens do Mestre (PDMs).
+**Mestre**: o Mestre é a pessoa que narra a aventura. Ele é responsável por conectar a trama e informar o resultado das decisões dos jogadores. Sempre que uma ação for tomada por um personagem de um jogador, o Mestre a descreve, assim como suas consequências. Ele também é responsável pela história de fundo e por outros personagens não controlados pelos jogadores, os Personagens do Mestre (PDMs).
 
-**Jogadores**: os jogadores são os responsáveis por controlar os protagonistas da história. Eles criam personagens neste novo mundo e interagem com todo o cenário criado e interpretado pelo Mestre. Esses personagens são chamados de Personagens dos Jogadores (PDJs). As ações dos PDJs impactam diretamente o andar da carruagem, podendo afetar planos futuros do Mestre ou mudar completamente a ideia inicial da Campanha, ou os jogadores podem apenas se divertir no mundo que o Mestre trouxe à tona.
+**Jogadores**: os jogadores são os responsáveis por controlar os protagonistas da história. Eles criam personagens neste novo mundo e interagem com todo o cenário criado e interpretado pelo Mestre. Esses personagens são chamados de Personagens dos Jogadores (PDJs). As ações dos PDJs impactam diretamente a história, podendo afetar planos futuros do Mestre ou mudar completamente a ideia inicial da Campanha. Os jogadores também podem apenas se divertir no mundo que o Mestre apresentou.
 
-**Dados**: um conjunto de dados típicos utilizados para jogar RPG é composto por um dado de 4 lados (1d4), um dado comum de 6 lados (1d6), um de 8 lados (1d8), um de 10 lados (1d10), um de 12 lados (1d12), um de 20 lados (1d20) e, às vezes, um de 100 lados (1d100). Você precisa ter um conjunto desses em mãos ou pelo menos ter acesso a algum meio digital para rolar esses dados, como um aplicativo ou um site específico.
+**Dados**: um conjunto de dados típicos utilizados para jogar RPG é composto por um dado de 4 lados (1d4), um dado comum de 6 lados (1d6), um de 8 lados (1d8), um de 10 lados (1d10), um de 12 lados (1d12), um de 20 lados (1d20) e, às vezes, um de 100 lados (1d100). Você precisa ter um conjunto desses em mãos ou, pelo menos, ter acesso a algum meio digital para rolá-los, como um aplicativo ou um site específico.
 
-**Livros extras**: além deste livro, que contém o básico para jogar, existem alguns outros, como o Guia dos Monstros ou o Guia do Mestre, pensados como complementos para acrescentar mais opções à sua aventura. Eles não são estritamente necessários, mas podem acrescentar horas de diversão à Mesa.
+**Livros extras**: além deste livro, que contém o básico para jogar, existem outros, como o Guia dos Monstros ou o Guia do Mestre, pensados como complementos para acrescentar mais opções à sua aventura. Eles não são estritamente necessários, mas podem proporcionar horas de diversão à Mesa.
 
-**Ficha de personagem**: é aconselhável que você anote as características básicas do seu personagem. Um modelo de ficha é disponibilizado neste livro, mas você pode utilizar outro ou montar o seu próprio se assim desejar.
+**Ficha de personagem**: é aconselhável que você anote as características básicas do seu personagem. Um modelo de ficha é disponibilizado neste livro, mas você pode utilizar outro ou montar o seu próprio, se assim desejar.
 
-**Recursos do Mestre**: o Mestre pode fazer uso de alguns outros recursos que podem auxiliar na narração. Entre eles, o Escudo do Mestre, as miniaturas e o Grid de batalha se destacam. O Escudo é uma proteção que fica à frente do Mestre na Mesa e impede que os jogadores vejam o que o Mestre está planejando. As miniaturas são bonecos que representam os PDJs e os PDMs. O Grid pode ser qualquer coisa marcada com pequenos quadrados de 2,5 centímetros de lado. Cada quadrado normalmente equivale a 1,5 metro no mundo do jogo.
+**Recursos do Mestre**: o Mestre pode fazer uso de outros recursos que auxiliam na narração. Entre eles, o Escudo do Mestre, as miniaturas e o Grid de batalha se destacam. O Escudo é uma proteção que fica à frente do Mestre na Mesa e impede que os jogadores vejam o que o Mestre está planejando. As miniaturas são bonecos que representam os PDJs e os PDMs. O Grid pode ser qualquer superfície marcada com pequenos quadrados de 2,5 centímetros de lado. Cada quadrado normalmente equivale a 1,5 metro no mundo do jogo.
 
 ### Qual é a motivação para o Beastwhisper existir?
 
-Este sistema visa a levar a modularidade na hora de criar personagens a outro patamar. A ideia é poder alterar qualquer coisa desde que isso não atrapalhe o andamento do jogo. Aqui não existem restrições, como classes ou atributos que não podem ser controlados totalmente pelo jogador na hora de criar os PDJs. Tudo neste sistema é feito para permitir a expressão máxima da criatividade.
+Este sistema visa a levar a modularidade na criação de personagens a outro patamar. A ideia é poder alterar qualquer coisa, desde que isso não atrapalhe o andamento do jogo. Aqui não existem restrições, como classes ou Atributos que não podem ser controlados totalmente pelo jogador na criação dos PDJs. Tudo neste sistema é feito para permitir a expressão máxima da criatividade.
 
-No Beastwhisper, você caçará monstros poderosos que carregam tesouros incríveis consigo. A identidade do sistema é baseada inteiramente nessa caçada. Como aventureiro, você terá o propósito de desvendar o desconhecido em busca de novos desafios e recompensas. Este é um sistema focado na procura de itens poderosos e raros, na batalha contra Criaturas lendárias e na exploração do mundo.
+No Beastwhisper, você caçará Criaturas poderosas que carregam tesouros incríveis consigo. A identidade do sistema é baseada inteiramente nessa caçada. Como aventureiro, você terá o propósito de desvendar o desconhecido em busca de novos desafios e recompensas. Este é um sistema focado na procura de itens poderosos e raros, na batalha contra Criaturas lendárias e na exploração do mundo.
 
 ### Regra de ouro
 
@@ -41,7 +41,7 @@ O livro é subdividido em capítulos. Cada capítulo trata de algum aspecto rele
 - **Capítulo 5 – Habilidades**: o coração do sistema. Você encontra a principal parte da construção do seu personagem aqui. As Habilidades são escolhidas por você, que pode mesclar quaisquer Habilidades que quiser, montando um personagem único.
 - **Capítulo 6 – Magias**: aqui você encontra as regras para conjuração de Magias e também uma lista contendo todas elas, separadas por custo de Mana e pelo Atributo necessário para conjurá-las, além de suas descrições e requisitos.
 - **Capítulo 7 – Exploração e cenário**: mecânicas e regras que ditam como a exploração do cenário deve ser feita.
-- **Capítulo 8 – Transformações**: algumas mecânicas opcionais caso queira jogar como uma Criatura de natureza diferente.
+- **Capítulo 8 – Transformações**: algumas mecânicas opcionais, caso queira jogar como uma Criatura de natureza diferente.
 - **Capítulo 9 – Glossário**: os termos-chave originais das siglas e das formas resumidas, além de uma breve explicação de cada um. Também contém explicações gerais úteis para uma pesquisa rápida.
 
 ### Nomenclatura básica

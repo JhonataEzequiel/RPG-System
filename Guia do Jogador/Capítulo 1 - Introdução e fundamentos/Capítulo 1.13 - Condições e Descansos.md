@@ -1,8 +1,8 @@
-Uma Condição é um estado que afeta uma Criatura, concedendo efeitos positivos ou impondo efeitos negativos. Algumas Condições são neutras ou benéficas, enquanto outras são negativas. Uma Condição Negativa é toda Condição que aplique um malefício para quem estiver com ela.
+Uma Condição é um estado que afeta uma Criatura, concedendo efeitos positivos ou impondo efeitos negativos. Algumas Condições são neutras ou benéficas, enquanto outras são negativas. Uma Condição negativa é toda Condição que aplique um malefício para quem estiver com ela.
 
 A grande maioria das Condições possui valores. Cada valor da Condição é representado pelo seu nome, seguido do valor em que está. Por exemplo: Amedrontado 1 significa Condição Amedrontado de valor 1.
 
-A duração de uma Condição e a forma de se livrar dela dependem do que a causou. Condições diferentes se acumulam, e seus efeitos se somam normalmente, mas receber a mesma Condição mais de uma vez soma o valor recebido ao valor atual, até o máximo da Condição. Por exemplo, receber Debilitado (Tato) 2 quando você já está com Debilitado (Tato) 1 resulta em Debilitado (Tato) 3. A Condição passa a durar o maior tempo entre a duração que ela já tinha e a da nova instância, já com o novo valor. Caso uma Condição não possua valores e você a receba novamente, a única mudança possível é a duração, que também passa a ser a maior entre as duas. Caso duas Condições diferentes tenham efeitos que se intersectam e sejam idênticos, permanecem os efeitos que tiverem a maior duração, e os outros efeitos se somam.
+A duração de uma Condição e a forma de se livrar dela dependem do que a causou. Condições diferentes se acumulam, e seus efeitos se somam normalmente, mas receber a mesma Condição mais de uma vez soma o valor recebido ao valor atual, até o máximo da Condição. A Condição passa a durar o maior tempo entre a duração que ela já tinha e a da nova instância, já com o novo valor. Caso uma Condição não possua valores e você a receba novamente, a única mudança possível é a duração, que também passa a ser a maior entre as duas. Caso duas Condições diferentes tenham efeitos que se intersectam e sejam idênticos, permanecem os efeitos que tiverem a maior duração, e os outros efeitos se somam.
 
 ## Doenças
 
@@ -12,47 +12,39 @@ Uma Doença é uma patologia debilitante que age sobre o seu personagem. Algumas
 
 ### Agarrado
 
-Seu Deslocamento é reduzido para 0, e o seu Vigor Máximo é reduzido em 1.
+Você não pode utilizar Ações de Movimento, e o seu Vigor Máximo é reduzido em 1.
 
 ### Amedrontado
 
-Ao estar Amedrontado, suas tentativas de ofensiva pioram em relação a quem ou ao que o amedrontou. Caso o amedrontamento não tenha sido causado por algo ou alguém, os efeitos são válidos para tudo, enquanto a Condição durar. Essa Condição tem a Característica Mental.
+Ao estar Amedrontado, suas tentativas de ofensiva pioram em relação a quem ou ao que o amedrontou. Caso o amedrontamento não tenha sido causado por algo ou alguém, os efeitos são válidos para tudo, enquanto a Condição durar.
 
-|Valor de Amedrontado|Efeito|
-|---|---|
-|1|Bônus de Teste -2 em Testes de ataque, -1,5 metro de Deslocamento|
-|2|Bônus de Teste -4 em Testes de ataque, -4,5 metros de Deslocamento|
-|3|Bônus de Teste -6 em Testes de ataque, -9 metros de Deslocamento|
-|4|Bônus de Teste -8 em Testes de ataque, Deslocamento reduzido a 0|
+| Valor de Amedrontado | Efeito                                            |
+| -------------------- | ------------------------------------------------- |
+| 1                    | -1 em Precisão, -1,5 metro de Deslocamento        |
+| 2                    | -2 em Precisão, -3 metros de Deslocamento         |
+| 3                    | -3 em Precisão, -6 metros de Deslocamento         |
+| 4                    | -4 em Precisão, não pode usar Ações de Movimento. |
 
 ### Atordoado
 
-Você se sente tonto e com dificuldades de executar ações. Você subtrai o valor de Atordoado que tiver de todos os Testes que realizar. O valor máximo que Atordoado pode assumir é 5.
+Você se sente tonto e com dificuldades de executar Ações. Você subtrai o valor de Atordoado que tiver de todos os Testes que realizar. O valor máximo que Atordoado pode assumir é 5.
 
 ### Caído
 
-A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você tem Bônus de Teste -4 em Testes de ataque. Quaisquer Ataques direcionados a você causam 2d8 de dano adicional. Você pode se levantar ao custo de 1 de Vigor.
+A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você tem -3 de Precisão em Ataques. Quaisquer Ataques direcionados a você tem +3 de Precisão. Você pode se levantar ao custo de 2 de Vigor.
 
-### Debilitado
+### Cegueira
 
-Você tem um ou mais dos seus Sentidos afetados negativamente. Essa Condição se aplica isoladamente a cada um dos seus Sentidos. Ela possui valores para todos eles, menos a Voz. A Condição é escrita com o Sentido afetado entre parênteses, seguido do valor, como em Debilitado (Tato) 1. Como a Voz não possui valores, ela é escrita apenas como Debilitado (Voz): se você estiver com a Voz Debilitada, você não poderá falar nem emitir sons vocais. Um Sentido com Debilitado de valor 4 ou superior deixa você incapaz de usá-lo, e você não é afetado por efeitos com a Característica correspondente a ele.
-
-|Valor de Debilitado|Efeito|
-|---|---|
-|1|Bônus de Teste -3 em Testes relacionados ao Sentido Debilitado|
-|2|Bônus de Teste -5 em Testes relacionados ao Sentido Debilitado|
-|3|Bônus de Teste -7 em Testes relacionados ao Sentido Debilitado|
-|4|Falha automática em Testes relacionados ao Sentido Debilitado|
-|5|Falha Crítica automática em Testes relacionados ao Sentido Debilitado|
+Conforme o seu valor de Cegueira aumenta, qualquer Teste de Atividade que você precise utilizar os olhos recebe uma penalidade. Você subtrai o seu valor de Cegueira desses Testes e também da sua Precisão. Caso tenha o valor 4, você tem falha automática neles, e todos os seus Ataques não atingem seu alvo, não acumulando além desse valor, pois você não mais consegue enxergar. O Mestre decide se um Teste de uma Atividade recebe a penalidade ou não.
 
 ### Encantado
 
-Essa Condição tem a Característica Mental. Você tem certas ações restritas contra quem o encantou. Quanto maior o valor do encantamento, mais restritivo você estará. Quaisquer ações não descritas podem ser realizadas. Todos os valores de encantamento fazem com que você tenha Bônus de Teste -2 em Salvaguardas impostas a você por quem o encantou.
+Você tem certas Ações restritas contra quem o encantou. Quanto maior o valor do encantamento, mais restringido você estará. Quaisquer Ações não descritas podem ser realizadas. Todos os valores de encantamento fazem com que você tenha -1 em Salvaguardas impostas a você por quem o encantou, e esse valor não se acumula.
 
-|Valor do encantamento|Ações proibidas|
-|---|---|
-|1|Realizar efeitos com a Característica Hostil, o que inclui Atacar e causar qualquer instância de dano de outra maneira. Dano Contínuo ou Persistente não contam, assim como qualquer efeito Hostil que já tenha sido preparado para ser causado depois, como uma Armadilha que você armou.|
-|2|Fazer quem o encantou passar por uma Salvaguarda de alguma forma, ou seja, efeitos que causam uma Salvaguarda não podem mais ser causados por você.|
+| Valor do encantamento | Ações proibidas                                                                                                                                                                                                                 |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1                     | Atacar e causar qualquer instância de dano de outra maneira. Dano Contínuo ou Persistente não contam, assim como qualquer efeito hostil que já tenha sido preparado para ser causado depois, como uma Armadilha que você armou. |
+| 2                     | Fazer quem o encantou passar por uma Salvaguarda de alguma forma, ou seja, efeitos que causam uma Salvaguarda não podem mais ser causados por você.                                                                             |
 
 ### Envenenado
 
@@ -60,7 +52,7 @@ Você está sofrendo Dano Venenoso Contínuo.
 
 ### Exausto
 
-O valor de exaustão vai de 1 a 6, e cada valor aplica um efeito diferente. Os efeitos são cumulativos: cada valor inclui os efeitos dos anteriores, e os acréscimos de Bônus de Teste se somam (no valor 3, por exemplo, você tem Bônus de Teste -7 em todos os Testes). A cada 24 horas sem fazer um Descanso Longo, o valor de exaustão aumenta em 1. A cada Descanso Longo feito, ele diminui em 1. Descansos Curtos ainda podem recuperar PVs e PMs, mas não reduzem o valor de exaustão (confira o Capítulo 1.18 - Descansos).
+O valor de exaustão vai de 1 a 6, e cada valor aplica um efeito diferente. Os efeitos são cumulativos: cada valor inclui os efeitos dos anteriores, e as penalidades numéricas se somam. A cada 24 horas sem fazer um Descanso Longo, o valor de exaustão aumenta em 1. A cada Descanso Longo feito, ele diminui em 1. Descansos Curtos ainda podem recuperar PVs e PMs, mas não reduzem o valor de exaustão (confira o Capítulo 1.18 - Descansos).
 
 | Valor de exaustão | Efeito                                         |
 | ----------------- | ---------------------------------------------- |
