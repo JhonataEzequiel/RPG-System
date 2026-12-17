@@ -1,79 +1,72 @@
-A criação de um personagem é o primeiro passo de qualquer Campanha. Neste capítulo, você verá as escolhas necessárias para definir seu PDJ no Nível 1.
+A criação de um personagem é o primeiro passo de qualquer Campanha. Neste capítulo, você verá as escolhas necessárias para definir o seu PDJ no Nível 1.
 
 ## Passo 1 - Conceito
 
-Antes de escolher qualquer número, pense em uma frase que diga o que o seu personagem faz, como "guerreiro de escudo", "arqueiro furtivo" ou "curandeiro do grupo". Ela não tem efeito mecânico, mas guia todas as escolhas seguintes.
+Antes de escolher qualquer número, pense em uma frase que diga o que o seu personagem faz, como "guerreiro de escudo" ou "curandeiro do grupo". Ela não tem efeito mecânico, mas guia todas as escolhas seguintes.
 
-Essas escolhas dependem umas das outras. Armas, Armaduras, Escudos e Habilidades exigem valores mínimos em certos Atributos, e Armas ainda exigem que você seja Proficiente nelas para serem eficazes, o que você pode adquirir na Origem. Antes de seguir, dê uma olhada rápida nos demais capítulos e anote tudo o que chamar a sua atenção, junto com os requisitos. Então, foque em montar um personagem que cumpra todos os requisitos desejados.
+Essas escolhas dependem umas das outras. Armas, Armaduras, Escudos e Habilidades exigem valores mínimos em certos Atributos, e Armas ainda exigem que você seja Proficiente nelas para serem eficazes, o que você pode adquirir na Origem. Por isso, defina primeiro o que o seu personagem quer usar e monte-o de modo a cumprir todos esses requisitos.
 
 ## Passo 2 - Escolha de Raça
 
-Você deve escolher uma das Raças disponíveis. Cada Raça tem características únicas e é viável nas mais diversas situações. Confira o Capítulo 3 - Raças para mais informações.
+Escolha uma Raça. Cada Raça tem características únicas e é viável nas mais diversas situações.
 
-## Passo 3 - Origem
+## Passo 3 - Pontos de Evolução
 
-A Origem representa o que o seu personagem já sabia fazer antes de começar a aventura: o treino que recebeu, o que aprendeu com a vida e o potencial que carrega consigo. Mecanicamente, ela funciona como uma reserva de escolhas para o seu personagem.
+Os Pontos de Evolução são a moeda que você usa para fortalecer o seu personagem. Com eles, você compra PVs Máximos, PMs Máximos, Pontos de Atributo e Pontos de Habilidade. Cada compra tem o seu próprio custo, e algumas delas possuem um teto por Nível.
 
-Você tem 7 Pontos de Origem. Cada escolha que você fizer relacionada à sua Origem terá um custo específico. Você precisa gastar todos os Pontos de Origem na criação do personagem, não sendo possível guardá-los para depois.
+### Ganhando Pontos de Evolução
 
-| Opção                    | Custo                                 | O que você recebe                 |
-| ------------------------ | ------------------------------------- | --------------------------------- |
-| Escolher o Fator de Vida | Varia de acordo com o fator escolhido | Mais PVs Máximos                  |
-| Escolher o Fator de Mana | Varia de acordo com o fator escolhido | Mais PMs Máximos                  |
-| Pontos de Habilidade     | 1 ponto por Ponto de Habilidade       | Você recebe 1 Ponto de Habilidade |
-| Pontos de Atributo       | 1 ponto por Ponto de Atributo         | Você recebe 1 Ponto de Atributo   |
+No Nível 1, você recebe 50 Pontos de Evolução. Os que você não gastar ficam guardados para os Níveis seguintes.
 
-### Fator de Vida e Fator de Mana
+### Atributos iniciais
 
-Você tem acesso a um Fator de Vida e a um Fator de Mana. Eles ditam como seus PVs Máximos e PMs Máximos são determinados. Ambos variam entre 0 e 10. Você os escolhe aqui, na Origem.
+Todo personagem começa com 7 Pontos de Atributo, que são gratuitos. Eles não consomem Pontos de Evolução e não contam para o teto de Pontos de Atributo por Nível.
 
-Escolha seu Fator de Vida e seu Fator de Mana dentre as opções:
+Os 7 Pontos de Atributo iniciais respeitam o Limite de Atributo do Nível 1, que é 3.
 
-| Fator | Custo em Pontos de Origem |
-| ----- | ------------------------- |
-| 0     | 0                         |
-| 3     | 1                         |
-| 5     | 2                         |
-| 7     | 3                         |
-| 10    | 4                         |
-
-Cada escolha é feita individualmente, ou seja, uma escolha para o seu Fator de Vida e outra para o Fator de Mana.
-
-### Trocar por Pontos de Habilidade ou de Atributo
-
-Você pode trocar Pontos de Origem por Pontos de Habilidade ou por Pontos de Atributo, na proporção de 1 para 1. Os Pontos de Habilidade se somam aos da seção "Habilidades", e os Pontos de Atributo se somam aos da seção "Atributos", ainda respeitando o Limite de Atributo.
-
-Os Pontos de Habilidade e os Pontos de Atributo que você não gastar na criação podem ser guardados para Níveis futuros.
-
-## Passo 4 - Escolha de Atributos
-
-Você inicia no Nível 1, podendo chegar até o Nível 20. No Nível 1, você tem 7 Pontos de Atributo para distribuir entre os 7 Atributos, que começam em 0. Lembre-se de respeitar o Limite de Atributo, que no Nível 1 é 3. Os Pontos de Atributo que você recebeu na Origem também são alocados aqui. Quaisquer Pontos de Atributo que você receba enquanto cria seu personagem podem ser guardados para serem utilizados em Níveis futuros, se assim desejar. Você não é obrigado a gastá-los agora.
-
-### Limitação inicial
+#### Limitação inicial
 
 Você pode optar por tirar pontos de um ou mais Atributos, deixando-os abaixo de 0. Cada ponto retirado vira um Ponto de Atributo extra, adicional aos 7 iniciais. Você pode alocar esses Pontos de Atributo extras em qualquer Atributo, respeitando o Limite de Atributo. O máximo de pontos retirados no total é 10.
 
 Em troca desses Pontos de Atributo extras, o seu personagem fica particularmente debilitado nos Atributos de onde os pontos saíram. Por exemplo, ao deixar o Carisma em -2, você ganha 2 Pontos de Atributo extras, totalizando 9 Pontos de Atributo para distribuir.
 
-## Passo 5 - Habilidades
+## Base de PVs e PMs
 
-Você tem 2 Pontos de Habilidade para escolher qualquer Habilidade do Capítulo 5 - Habilidades, desde que atenda aos requisitos dela.
+Independentemente de como você gasta os seus Pontos de Evolução, você começa com 35 PVs Máximos e 5 PMs Máximos, de maneira gratuita. As compras de PVs e PMs aumentam esses valores.
 
-## Passo 6 - Recursos iniciais
+## Custos
 
-Depois de escolher sua Origem, distribuir seus Atributos e escolher suas Habilidades, determine seus recursos iniciais.
+A tabela a seguir mostra o custo de cada compra.
 
-### PVs e PMs Máximos
+|Compra|Custo em Pontos de Evolução|
+|---|---|
+|1 PV Máximo|1|
+|1 PM Máximo|2|
+|1 Ponto de Habilidade|8|
+|1 Ponto de Atributo|20|
 
-Seus PVs Máximos iniciais seguem a
+## Tetos por Nível
 
-**PVs Máximos Iniciais = Máximo do Dado de Vida + (Constituição x 2)**
+Algumas compras possuem um teto, que limita a quantidade que você pode comprar durante um mesmo Nível.
 
-Seus PMs Máximos iniciais são o valor máximo do seu Dado de Mana, acrescido do seu valor de Sabedoria, também apenas se ele for positivo. Se for zero ou negativo, adicione +2 no lugar.
+|Compra|Teto por Nível|
+|---|---|
+|PVs Máximos|30|
+|PMs Máximos|10|
+|Pontos de Atributo|2|
+|Pontos de Habilidade|sem teto|
 
-**PMs Máximos Iniciais = Máximo do Dado de Mana + Sabedoria**
+## Comprando Pontos de Atributo
 
-Por exemplo, com Dado de Vida 1d8 e 1 de Constituição, seus PVs Máximos iniciais são 8 + 2 = 10.
+Os Pontos de Atributo comprados com Pontos de Evolução seguem as regras normais de Atributos. Você pode comprar um Ponto de Atributo mesmo que o seu Limite de Atributo não permita que você o aloque.
+
+## Passo 4 - Habilidades
+
+Gaste os Pontos de Habilidade que você adquiriu com Pontos de Evolução escolhendo qualquer Habilidade, desde que você atenda aos Requisitos dela.
+
+## Passo 5 - Recursos iniciais
+
+Depois de gastar seus Pontos de Evolução, distribuir seus Atributos e escolher suas Habilidades, anote seus recursos iniciais.
 
 ### Vigor inicial
 
@@ -83,27 +76,23 @@ Você começa com 6 de Vigor Máximo.
 
 Você começa com 30 de Postura Máxima. Armaduras e outros efeitos podem aumentá-la.
 
-### Evasão inicial
+## Passo 6 - Equipamento inicial
 
-Sua Evasão é 4 + o seu valor de Destreza + o Bônus de Proficiência (Treinado), ou seja, 4 + Destreza + 3 no Nível 1. Confira a seção Evasão no Capítulo 1.6 - Ações, movimentação, combate e dano.
+Você começa com 150 Peças de Ouro (PO) que pode gastar da maneira que quiser com qualquer item. As siglas das moedas não variam no plural, como em 150 PO.
 
-## Passo 7 - Equipamento inicial
+Na hora de comprar, confira se você atende aos requisitos do item. Não atender aos requisitos impõe efeitos negativos.
 
-Você começa com 150 Peças de Ouro (PO) que pode gastar da maneira que quiser com qualquer item listado no Capítulo 4 - Equipamentos, onde também estão as regras das moedas do jogo. As siglas das moedas não variam no plural, como em 150 PO.
-
-Na hora de comprar, confira se você atende aos requisitos do item. Não atender aos requisitos impõe efeitos negativos, detalhados nos capítulos de cada tipo de equipamento.
-
-## Passo 8 - Iniciação em Magia
+## Passo 7 - Iniciação em Magia
 
 Como Iniciado em Magia, você pode conjurar Magias. Isso exige algum conhecimento prévio: conjurar é dobrar a realidade ao seu querer, e quanto mais conhecedor um conjurador é, mais ele consegue alterar o mundo ao seu redor. Muitos também optam por parar na metade do caminho, aprendendo algumas poucas Magias e não se aprofundando tanto.
 
 ### Requisito de iniciação
 
-Seu valor de Sabedoria não pode ser negativo para que você seja Iniciado em Magia. Você também precisa atender aos requisitos de Atributo de pelo menos uma Magia do Capítulo 6 - Magias.
+Seu valor de Sabedoria não pode ser negativo para que você seja Iniciado em Magia. Você também precisa atender aos requisitos de Atributo de pelo menos uma Magia.
 
 **Justificativa narrativa (regra opcional)**: o Mestre pode exigir uma justificativa narrativa para a iniciação, como anos de estudo com um professor de Magia ou experimentos autodidatas conduzidos por você mesmo ao longo da vida. Caso a regra esteja em uso e a justificativa não seja aprovada, o personagem não é Iniciado, ainda que cumpra os demais requisitos.
 
-Uma vez Iniciado, sempre Iniciado. Você pode se tornar Iniciado em qualquer momento da Campanha, no instante em que cumprir os requisitos acima, seja na criação ou ao evoluir de Nível. A escolha é sua, mas optar por não se tornar Iniciado não concede nada em troca. O requisito é verificado apenas no momento em que você o cumpre, e a justificativa narrativa continua opcional, sendo uma decisão do Mestre. Efeitos temporários que aumentem seus Atributos não o tornam Iniciado.
+Você pode se tornar Iniciado na criação do personagem, desde que cumpra os requisitos acima. Uma vez Iniciado, sempre Iniciado. A escolha é sua, mas optar por não se tornar Iniciado não concede nada em troca. Efeitos temporários que aumentem seus Atributos não o tornam Iniciado.
 
 ### O que a iniciação concede
 
@@ -114,4 +103,4 @@ Você conhece uma quantidade de Magias que depende do seu valor de Sabedoria:
 - com Sabedoria 0, você conhece apenas 1 Magia;
 - com Sabedoria 1 ou superior, você conhece o dobro do seu valor de Sabedoria. Por exemplo, com 3 de Sabedoria, você conhece 6 Magias. Aumentar sua Sabedoria temporariamente não influencia a quantidade de Magias que você conhece.
 
-Você escolhe suas Magias iniciais ao se tornar Iniciado e escolhe novas Magias sempre que a quantidade de Magias que você conhece aumentar. Ao fazer um Descanso Longo, você também pode trocar uma quantidade de Magias igual à metade do seu valor de Sabedoria, com um mínimo de 1, se assim desejar.
+Você escolhe suas Magias iniciais ao se tornar Iniciado.
