@@ -2,6 +2,29 @@
 
 Você assumirá o papel de um personagem fictício que agirá no mundo narrado pelo Mestre. Este livro utilizará o pronome "você" para se referir ao seu personagem.
 
+### Funcionamento dos dados
+
+Na maioria das vezes em que você quiser fazer algo, é necessário rolar dados. O resultado de uma rolagem de dados determina o quão bem-sucedida foi a sua tentativa. Os dados são sempre escritos como 1d8 ou 2d6, em que o primeiro número é a quantidade de dados e o segundo é a quantidade de lados de cada um.
+
+#### Rolando muitos dados
+
+Ao precisar rolar muitos dados, você pode, se preferir, optar por uma das regras a seguir:
+
+- **Multiplicar a média**: você multiplica a média do dado pela quantidade de dados que precisa rolar. Isso deve ser feito para cada tipo de dado diferente, com as respectivas quantidades, somando os resultados. Se você tiver uma calculadora, arredonde apenas o total para cima. Se não tiver, arredonde para cima a média de cada dado antes de multiplicar.
+- **Rolar uma parte**: você rola uma quantidade específica de dados e multiplica a quantidade restante pela média. Você escolhe a quantidade.
+- **Rolar uma vez**: você rola apenas um dado de cada tipo e multiplica o resultado pela quantidade de dados daquele tipo. Esse método é o mais caótico, pois todas as possibilidades possuem a mesma probabilidade, incluindo as extremas.
+- **Qualquer outra regra**: você e seu grupo podem criar uma regra própria para a rolagem de muitos dados, caso ela funcione melhor para vocês.
+
+Converse com o Mestre para saber em quais momentos você pode ou não optar por uma dessas regras ao rolar os dados. As médias dos dados principais são as seguintes:
+
+|Dado|Média|
+|---|---|
+|1d4|2,5|
+|1d6|3,5|
+|1d8|4,5|
+|1d10|5,5|
+|1d12|6,5|
+
 ## Níveis
 
 O Nível (NV) de um PDJ representa o acúmulo total de Pontos de Experiência (XP) em sua vida. XP é uma forma de quantificar a vivência de alguém como aventureiro. Por padrão, o NV de um PDJ vai de 1 a 20. PDMs também possuem Níveis.
@@ -14,7 +37,7 @@ Os Atributos são estatísticas que representam suas capacidades básicas de ag�
 
 Cada Atributo possui um valor. O valor de um Atributo não tem máximo absoluto, e o mínimo é -10. Atributos com valor baixo deixam o personagem particularmente debilitado em certas áreas, enquanto valores altos representam os pontos fortes do personagem.
 
-Você usa Pontos de Atributo para decidir os valores dos seus Atributos ao criar o seu personagem e ao subir de Nível. Esses aspectos são explicados em capítulos futuros.
+Você usa Pontos de Atributo para decidir os valores dos seus Atributos ao criar o seu personagem e ao subir de Nível. Esses aspectos são explicados em capítulos futuros. Muitas regras e efeitos pedem que você some o valor do seu Atributo a elas. Nesse caso, Atributos de valor negativo subtraem, em vez de somar.
 
 ### Limite de Atributo
 
@@ -41,7 +64,7 @@ Cada Atributo possui um dado associado a ele. Esse dado pode ser 1d4, 1d6, 1d8, 
 
 |Valor do Atributo|Dado|
 |---|---|
-|0 a 2|1d4|
+|2 ou inferior (mesmo negativo)|1d4|
 |3 a 4|1d6|
 |5 a 6|1d8|
 |7 a 8|1d10|
@@ -49,24 +72,16 @@ Cada Atributo possui um dado associado a ele. Esse dado pode ser 1d4, 1d6, 1d8, 
 
 ### Atributos com valor negativo
 
-Quando o Atributo for negativo, o dado associado a ele também será negativo. Um dado positivo soma o resultado à rolagem, enquanto um dado negativo o subtrai, piorando a rolagem. Os dados negativos associados aos Atributos com valor negativo são:
-
-|Valor do Atributo|Dado negativo|
-|---|---|
-|-1 a -2|1d4|
-|-3 a -4|1d6|
-|-5 a -6|1d8|
-|-7 a -8|1d10|
-|-9 a -10|1d12|
+Quando o valor de um Atributo é negativo, ele se torna prejudicial para você. Além de subtrair nas regras e efeitos que somam o valor do Atributo. Demais efeitos serão explicados no próximo subcapítulo.
 
 ### Descrição básica dos Atributos
 
-|Atributo|Descrição|
-|---|---|
-|Constituição|Determina a tenacidade física. É o Atributo que melhora sua resistência a efeitos diversos.|
-|Sabedoria|Determina o conhecimento empírico e espiritual adquirido ao longo da vida e a resistência mental.|
-|Força|Dita o quão apto fisicamente um personagem é para realizar tarefas que exijam muita força física.|
-|Destreza|Determina a agilidade e os reflexos de um personagem.|
-|Arcano|Representa a capacidade de raciocínio lógico, memória, aprendizado teórico e conexão com a Magia arcana.|
-|Vínculo|Determina o grau de conexão com o divino e o oculto.|
-|Carisma|Dita o quão bom alguém é em inteligência interpessoal e na capacidade de socializar.|
+| Atributo     | Descrição                                                                                                |
+| ------------ | -------------------------------------------------------------------------------------------------------- |
+| Constituição | Determina a tenacidade física. É o Atributo que melhora sua resistência a efeitos diversos.              |
+| Sabedoria    | Determina o conhecimento empírico e espiritual adquirido ao longo da vida e a resistência mental.        |
+| Força        | Dita o quão apto fisicamente um personagem é para realizar tarefas que exijam muita força física.        |
+| Destreza     | Determina a agilidade e os reflexos de um personagem.                                                    |
+| Arcano       | Representa a capacidade de raciocínio lógico, memória, aprendizado teórico e conexão com a Magia arcana. |
+| Vínculo      | Determina o grau de conexão com o divino e o oculto.                                                     |
+| Carisma      | Dita o quão bom alguém é em inteligência interpessoal e na capacidade de socializar.                     |

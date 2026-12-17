@@ -59,7 +59,3 @@ Você é apresentado a conceitos básicos do sistema antes de ser apresentado à
 ### Efeitos
 
 Qualquer resultado mecânico produzido por uma regra do jogo pode ser chamado de efeito. Efeitos possuem duração, que é o tempo em que cada um fica ativo, variando de Instantânea a séculos, dependendo do efeito.
-
-### Funcionamento dos dados
-
-Na maioria das vezes em que você quiser fazer algo, é necessário rolar dados. O resultado de uma rolagem de dados determina o quão bem-sucedida foi a sua tentativa. Os dados são sempre escritos como 1d8 ou 2d6, em que o primeiro número é a quantidade de dados e o segundo é a quantidade de lados de cada um.

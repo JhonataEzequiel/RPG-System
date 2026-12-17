@@ -1,6 +1,6 @@
 ## Testes
 
-Um Teste é uma rolagem de dados que utiliza seus dados de Atributo para identificar a taxa de sucesso que você possui em uma determinada atividade. Um Teste pode usar um ou dois Atributos, a depender do contexto e das regras daquele Teste. Quando um Teste usar apenas um Atributo, você rolará o dado relacionado àquele Atributo duas vezes e somará os resultados. Quando o Teste exigir dois Atributos, você rolará o dado de cada um separadamente e somará os resultados.
+Um Teste é uma rolagem de dados que utiliza seus dados de Atributo para identificar a taxa de sucesso que você possui em uma determinada Atividade. Um Teste pode usar um ou dois Atributos, a depender do contexto e das regras daquele Teste. Quando um Teste usar apenas um Atributo, você rolará o dado relacionado àquele Atributo duas vezes e somará os resultados. Quando o Teste exigir dois Atributos, você rolará o dado de cada um separadamente e somará os resultados.
 
 ## Classe de Dificuldade (CD)
 
@@ -14,23 +14,23 @@ Alguns efeitos garantem o resultado de um Teste. Um efeito que diga que você se
 
 Caso efeitos que garantam um Sucesso e efeitos que garantam uma Falha estejam ativos em um mesmo Teste, eles se anulam, não importa quantos efeitos de cada lado estejam ativos, e você rola o Teste normalmente.
 
-Caso você tenha que passar por um Teste em que ambos os dados de Atributo forem negativos, você tem uma Falha automática. Ela conta como um resultado garantido, mas é um caso especial: efeitos que garantam um Sucesso não a anulam, e ela tem prioridade sobre eles. Você obtém uma Falha, ainda que outros efeitos de Falha garantida estejam ativos ou tenham sido anulados.
-
 ### O valor e o tipo da CD
 
 Toda CD possui duas informações, que são independentes entre si: o valor e o tipo. O valor é o número que você precisa alcançar na rolagem. O tipo diz para qual categoria de poder aquela tarefa foi pensada. Há cinco tipos de CD: Trivial, Desafiadora, Severa, Extrema e Lendária, sendo cada um mais difícil que o anterior. O tipo não muda o número que você precisa tirar. Ele identifica a categoria da tarefa, e é isso que determina se ela exige uma rolagem de quem a realiza.
 
 ### Os tipos de CD
 
-Cada tipo é o padrão de uma faixa de Níveis. Dentro de cada tipo, o Mestre escolhe um valor entre os da faixa indicada: valores mais baixos para tarefas mais simples e valores mais altos para tarefas mais complicadas dentro daquele tipo. Ele pode escolher valores de fora das faixas adequadas, se julgar necessário para um tarefa particularmente fácil, ou particularmente difícil.
+Cada tipo é o padrão de uma faixa de Níveis. Dentro de cada tipo, o Mestre escolhe um valor entre os da faixa indicada: valores mais baixos para tarefas mais simples e valores mais altos para tarefas mais complicadas dentro daquele tipo. Ele pode escolher valores de fora das faixas adequadas, se julgar necessário para uma tarefa particularmente fácil ou particularmente difícil.
 
-| CD          | Nível padrão | Faixa de valores |
-| ----------- | ------------ | ---------------- |
-| Trivial     | 1 a 4        | 5 a 10           |
-| Desafiadora | 5 a 9        | 7 a 12           |
-| Severa      | 10 a 14      | 9 a 14           |
-| Extrema     | 15 a 19      | 11 a 16          |
-| Lendária    | 20           | 13 a 16          |
+|CD|Nível padrão|Faixa de valores|
+|---|---|---|
+|Trivial|1 a 4|5 a 10|
+|Desafiadora|5 a 9|7 a 12|
+|Severa|10 a 14|9 a 14|
+|Extrema|15 a 19|11 a 16|
+|Lendária|20|13 a 16|
+
+Alguns Testes não possuem um tipo de CD. Nesses casos, o Teste deve ser feito independentemente do seu Nível. Caso o Teste não tenha o tipo especificado de maneira explícita, ele é considerado um Teste com CD sem tipo determinado.
 
 ### Sucesso automático por Nível
 
@@ -46,8 +46,6 @@ Conforme você avança de Nível, as tarefas que exigem esforço de você passam
 
 O que decide se você precisa rolar é o tipo da CD, nunca o valor. Uma CD Trivial de valor 10 é um Sucesso automático para um personagem de Nível 5, mesmo que um personagem de Nível 4 possa ter dificuldade em passar por ela.
 
-A Falha automática de um Teste em que ambos os dados de Atributo forem negativos só acontece em Testes que exigem rolagem para o seu Nível. Se o Teste for um Sucesso automático para você, você tem um Sucesso.
-
 ## Bênçãos e Maldições
 
 Dependendo das circunstâncias de um Teste, o Mestre pode conceder-lhe uma Bênção ou uma Maldição. Alguns outros efeitos também podem conceder Bênçãos e Maldições, como os advindos de certas Magias ou Habilidades.
@@ -60,9 +58,23 @@ Exemplo: caso você receba 3 Bênçãos e 2 Maldições em um mesmo Teste, você
 
 Ao tentar passar por um Teste de dificuldade mais alta do que a adequada para o seu Nível, você recebe Maldições. Para cada tipo de CD acima do padrão do seu Nível, você adiciona 1 Maldição ao Teste.
 
-## Atributos abaixo de -10
+## Impacto dos Atributos com valor negativo
 
-Quando um Atributo usado no Teste tiver valor inferior a -10, você adiciona 1 Maldição ao Teste para cada ponto abaixo de -10. O dado do Atributo continua sendo o 1d12 negativo. Por exemplo, um Atributo com valor -13 causa 3 Maldições.
+Um Atributo com valor negativo concede Maldições em Testes que usem aquele Atributo. Para cada valor negativo ímpar no seu Atributo, você recebe 1 Maldição. Isso significa que o primeiro ponto negativo já concede 1 Maldição, e cada 2 pontos negativos seguintes concedem mais 1. Por exemplo, se o valor do seu Atributo for -3, você recebe 2 Maldições: uma para o -1 e outra para o -3.
+
+Em outras palavras, a quantidade de Maldições é metade do valor do Atributo, sem o sinal de menos, arredondada para cima. A tabela a seguir resume essa relação:
+
+|Valor do Atributo|Maldições|
+|---|---|
+|-1 ou -2|1|
+|-3 ou -4|2|
+|-5 ou -6|3|
+|-7 ou -8|4|
+|-9 ou -10|5|
+
+Efeitos temporários podem levar um Atributo abaixo de -10. Nesse caso, a mesma proporção continua valendo: 1 Maldição a cada 2 pontos negativos.
+
+Quando um Teste usar dois Atributos e ambos forem negativos, as Maldições de cada um se acumulam, assim como as Maldições de outras fontes.
 
 ## Salvaguardas
 

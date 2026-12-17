@@ -118,3 +118,57 @@ Gastar vigor para adicionar um dado ao dano contra a postura:
 
 
 Personagens mágicos são melhores para caçar criaturas mágicas e obter runas, enquanto os físicos são melhores para caçar criaturas físicas e obter tesouros físicos, como dinheiro e pedras de aprimoramento.
+
+
+Em questão de dados, ficaria assim:
+
+| NV  | Leve | Média | Pesada | Dano médio (L / M / P) |
+| --- | ---- | ----- | ------ | ---------------------- |
+| 1   | 2d4  | 3d4   | 5d4    | 5 / 7,5 / 12,5         |
+| 2   | 2d6  | 3d6   | 5d6    | 7 / 10,5 / 17,5        |
+| 3   | 2d8  | 3d8   | 5d8    | 9 / 13,5 / 22,5        |
+| 4   | 2d10 | 3d10  | 5d10   | 11 / 16,5 / 27,5       |
+| 5   | 2d12 | 3d12  | 5d12   | 13 / 19,5 / 32,5       |
+| 6   | 4d6  | 6d6   | 10d6   | 14 / 21 / 35           |
+| 7   | 4d8  | 6d8   | 10d8   | 18 / 27 / 45           |
+| 8   | 4d10 | 6d10  | 10d10  | 22 / 33 / 55           |
+| 9   | 4d12 | 6d12  | 10d12  | 26 / 39 / 65           |
+| 10  | 6d8  | 9d8   | 15d8   | 27 / 40,5 / 67,5       |
+
+### Opção 1: dano fixo (sem rolar)
+
+Use a média de cada nível, arredondando para cima quando sair ,5, já que você não quer perder dano.
+
+| NV  | Leve | Média | Pesada |
+| --- | ---- | ----- | ------ |
+| 1   | 5    | 8     | 13     |
+| 2   | 7    | 11    | 18     |
+| 3   | 9    | 14    | 23     |
+| 4   | 11   | 17    | 28     |
+| 5   | 13   | 20    | 33     |
+| 6   | 14   | 21    | 35     |
+| 7   | 18   | 27    | 45     |
+| 8   | 22   | 33    | 55     |
+| 9   | 26   | 39    | 65     |
+| 10  | 27   | 41    | 68     |
+### Opção 2: híbrida (rola o núcleo, soma o resto)
+
+Nos níveis 1 a 5 não muda nada (2 / 3 / 5 dados já são poucos). A partir do NV 6 você rola só 2 / 3 / 5 dados do tipo do nível e soma um bônus fixo no lugar dos dados extras.
+
+| NV  | Leve      | Média     | Pesada    |
+| --- | --------- | --------- | --------- |
+| 6   | 2d6 + 7   | 3d6 + 11  | 5d6 + 18  |
+| 7   | 2d8 + 9   | 3d8 + 14  | 5d8 + 23  |
+| 8   | 2d10 + 11 | 3d10 + 17 | 5d10 + 28 |
+| 9   | 2d12 + 13 | 3d12 + 20 | 5d12 + 33 |
+| 10  | 2d8 + 18  | 3d8 + 27  | 5d8 + 45  |
+Considerando 40 de dano médio por ataque (NV 10 da arma média) + 60 de escalas = 100 de dano por ataque. Mitigando 40%, num duelo contra outro jogador que dure 4 rodadas. Os PVs do defensor devem ser entre 360 e 480. 
+
+### Opção A: dado máximo + CON × 2
+
+**HP por nível = 8 + (2 × CON)**  
+HP no NV 20: 14 (NV 1) + 152 (NV 2 ao 20) + 314 = **480**
+
+Fórmula: máximo do dado de vida + 2xcon.
+
+PM por nível = máximo do dado de mana + sab. Com d8, o resultado no NV 20 é 320.

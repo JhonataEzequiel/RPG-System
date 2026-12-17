@@ -1,9 +1,3 @@
-Uma Condição é um estado que afeta uma Criatura, concedendo efeitos positivos ou impondo efeitos negativos. Algumas Condições são neutras ou benéficas, enquanto outras são negativas. Uma Condição negativa é toda Condição que aplique um malefício para quem estiver com ela.
-
-A grande maioria das Condições possui valores. Cada valor da Condição é representado pelo seu nome, seguido do valor em que está. Por exemplo: Amedrontado 1 significa Condição Amedrontado de valor 1.
-
-A duração de uma Condição e a forma de se livrar dela dependem do que a causou. Condições diferentes se acumulam, e seus efeitos se somam normalmente, mas receber a mesma Condição mais de uma vez soma o valor recebido ao valor atual, até o máximo da Condição. A Condição passa a durar o maior tempo entre a duração que ela já tinha e a da nova instância, já com o novo valor. Caso uma Condição não possua valores e você a receba novamente, a única mudança possível é a duração, que também passa a ser a maior entre as duas. Caso duas Condições diferentes tenham efeitos que se intersectam e sejam idênticos, permanecem os efeitos que tiverem a maior duração, e os outros efeitos se somam.
-
 ## Doenças
 
 Uma Doença é uma patologia debilitante que age sobre o seu personagem. Algumas Criaturas podem causar Doenças a você, e os efeitos delas variam drasticamente. O que uma Doença causa, o nome dela e como se livrar dela dependem exclusivamente da fonte do efeito.

@@ -46,8 +46,8 @@ Representam a sua condição mental atual. Gastar Mana diminui seus PMs Atuais, 
 
 ### PMs Temporários
 
-Representam uma melhoria temporária na sua condição mental. As fontes que concedem PMs Temporários são raras. Assim como os PVs Temporários, os PMs Temporários têm precedência em relação aos PMs Atuais e seguem regras análogas quanto à restauração de Mana.
+Representam uma melhoria temporária na sua condição mental. As fontes que concedem PMs Temporários são raras. Assim como os PVs Temporários, os PMs Temporários têm precedência em relação aos PMs Atuais e seguem regras análogas quanto à recuperação de Mana.
 
-### Restauração de Mana
+### Recuperação de Mana
 
-Uma instância de restauração de Mana é análoga a uma instância de cura, só que para os PMs.
+Uma instância de recuperação de Mana é análoga a uma instância de cura, só que para os PMs.
