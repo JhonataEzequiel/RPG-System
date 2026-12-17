@@ -60,10 +60,12 @@ Cada Atividade tem uma definição, uma indicação do que ela não inclui e os 
 
 **Intimidação**: forçar alguém a agir por medo ou por ameaça. Não inclui causar dano. Atributos comuns: Carisma, Força.
 
-**Decifração**: compreender escritas, códigos, símbolos ou mecanismos. Não inclui conjurar ou dissipar Magias. Atributo comum: Arcano.
+**Decifração**: compreender escritas, códigos, símbolos ou mecanismos. Atributo comum: Arcano.
 
 **Sobrevivência**: obter o necessário para se manter vivo em ambientes selvagens, como abrigo, água, alimento e fogo. Inclui encontrar o caminho, ler mapas e manter o rumo em terrenos desconhecidos. Atributos comuns: Sabedoria, Constituição.
 
 **Arrombamento**: abrir fechaduras, travas e mecanismos sem a chave. Não inclui quebrar a tranca à força. Atributos comuns: Destreza, Arcano.
 
 **Medicina**: tratar ferimentos, venenos e doenças por meios não mágicos. Não inclui Magias de cura nem outras formas de cura, como Poções. Atributos comuns: Sabedoria, Destreza.
+
+**Ocultismo**: mexer com o sagrado e o profano, e entender sobre religiões. Atributos comuns: Vínculo.

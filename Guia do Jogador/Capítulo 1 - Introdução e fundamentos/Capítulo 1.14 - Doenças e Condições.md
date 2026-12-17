@@ -1,8 +1,18 @@
 ## Doenças
 
-Uma Doença é uma patologia debilitante que age sobre o seu personagem. Algumas Criaturas podem causar Doenças a você, e os efeitos delas variam drasticamente. O que uma Doença causa, o nome dela e como se livrar dela dependem exclusivamente da fonte do efeito.
+Uma Doença é uma patologia debilitante que age sobre você. Algumas Criaturas podem causar Doenças a você, e os efeitos delas variam drasticamente. O que uma Doença causa, o nome dela e como se livrar dela dependem exclusivamente da fonte do efeito.
 
-## Lista de Condições
+## Condições
+
+Uma Condição é um estado que afeta uma Criatura, concedendo efeitos positivos ou impondo efeitos negativos. Algumas Condições são neutras ou benéficas, enquanto outras são negativas. Uma Condição negativa é toda Condição que aplique um malefício a quem estiver com ela.
+
+A grande maioria das Condições possui valores. O valor de uma Condição é indicado após o nome dela. Por exemplo, Amedrontado 1 significa a Condição Amedrontado de valor 1.
+
+A duração de uma Condição e a forma de se livrar dela dependem do que a causou. Condições diferentes se acumulam, e seus efeitos se somam normalmente, mas receber a mesma Condição mais de uma vez soma o valor recebido ao valor atual, até o máximo da Condição. A Condição passa a durar o maior tempo entre a duração que ela já tinha e a da nova instância, já com o novo valor.
+
+Caso uma Condição não possua valores e você a receba novamente, a única mudança possível é a duração, que também passa a ser a maior entre as duas. Caso duas Condições diferentes tenham efeitos que se intersectam e sejam idênticos, permanecem os efeitos que tiverem a maior duração, e os outros efeitos se somam.
+
+A seguir, está a lista de Condições.
 
 ### Agarrado
 
@@ -10,97 +20,68 @@ Você não pode utilizar Ações de Movimento, e o seu Vigor Máximo é reduzido
 
 ### Amedrontado
 
-Ao estar Amedrontado, suas tentativas de ofensiva pioram em relação a quem ou ao que o amedrontou. Caso o amedrontamento não tenha sido causado por algo ou alguém, os efeitos são válidos para tudo, enquanto a Condição durar.
-
-| Valor de Amedrontado | Efeito                                            |
-| -------------------- | ------------------------------------------------- |
-| 1                    | -1 em Precisão, -1,5 metro de Deslocamento        |
-| 2                    | -2 em Precisão, -3 metros de Deslocamento         |
-| 3                    | -3 em Precisão, -6 metros de Deslocamento         |
-| 4                    | -4 em Precisão, não pode usar Ações de Movimento. |
+Você subtrai o valor de Amedrontado que tiver de todos os Testes que realizar e também da sua Precisão. O valor máximo que Amedrontado pode assumir é 4. No final de cada Rodada, o valor de Amedrontado diminui em 1.
 
 ### Atordoado
 
-Você se sente tonto e com dificuldades de executar Ações. Você subtrai o valor de Atordoado que tiver de todos os Testes que realizar. O valor máximo que Atordoado pode assumir é 5.
+Você se sente tonto e com dificuldade para executar Ações. Você subtrai o valor de Atordoado que tiver de todos os Testes que realizar. O valor máximo que Atordoado pode assumir é 5.
 
 ### Caído
 
-A única forma de locomoção possível é Esgueirar, mesmo em espaços amplos, como se estivesse rastejando. Você tem -3 de Precisão em Ataques. Quaisquer Ataques direcionados a você tem +3 de Precisão. Você pode se levantar ao custo de 2 de Vigor.
+A única forma de locomoção possível é Esgueirar-se, mesmo em espaços amplos, como se estivesse rastejando. Você tem -3 de Precisão em Ataques. Quaisquer Ataques direcionados a você têm +3 de Precisão. Você pode se levantar ao custo de 2 de Vigor.
 
-### Cegueira
+### Cego
 
-Conforme o seu valor de Cegueira aumenta, qualquer Teste de Atividade que você precise utilizar os olhos recebe uma penalidade. Você subtrai o seu valor de Cegueira desses Testes e também da sua Precisão. Caso tenha o valor 4, você tem falha automática neles, e todos os seus Ataques não atingem seu alvo, não acumulando além desse valor, pois você não mais consegue enxergar. O Mestre decide se um Teste de uma Atividade recebe a penalidade ou não.
+Conforme o seu valor de Cego aumenta, qualquer Teste de Atividade em que você precise utilizar os olhos recebe uma penalidade. Você subtrai o seu valor de Cego desses Testes e também da sua Precisão. O valor máximo que Cego pode assumir é 4. Ao chegar a esse valor, você tem Falha automática nesses Testes, e todos os seus Ataques não atingem o alvo, pois você não consegue mais enxergar. O Mestre decide se um Teste de uma Atividade recebe a penalidade ou não.
 
 ### Encantado
 
-Você tem certas Ações restritas contra quem o encantou. Quanto maior o valor do encantamento, mais restringido você estará. Quaisquer Ações não descritas podem ser realizadas. Todos os valores de encantamento fazem com que você tenha -1 em Salvaguardas impostas a você por quem o encantou, e esse valor não se acumula.
+Você tem certas Ações restritas contra quem o encantou. Quanto maior o valor de Encantado, mais restrito você estará, pois os valores são cumulativos: cada valor inclui as Ações proibidas dos valores anteriores. Quaisquer Ações não descritas podem ser realizadas. Todos os valores de Encantado fazem com que você tenha -1 em Salvaguardas impostas a você por quem o encantou, e essa penalidade não se acumula.
 
-| Valor do encantamento | Ações proibidas                                                                                                                                                                                                                 |
-| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1                     | Atacar e causar qualquer instância de dano de outra maneira. Dano Contínuo ou Persistente não contam, assim como qualquer efeito hostil que já tenha sido preparado para ser causado depois, como uma Armadilha que você armou. |
-| 2                     | Fazer quem o encantou passar por uma Salvaguarda de alguma forma, ou seja, efeitos que causam uma Salvaguarda não podem mais ser causados por você.                                                                             |
+|Valor de Encantado|Ações proibidas|
+|---|---|
+|1|Atacar e causar qualquer instância de dano de outra maneira. Dano Contínuo ou Dano Persistente não contam, assim como qualquer efeito hostil que já tenha sido preparado para ser causado depois, como uma armadilha que você armou.|
+|2|Fazer quem o encantou passar por uma Salvaguarda de alguma forma, ou seja, efeitos que exigem uma Salvaguarda não podem mais ser causados por você.|
 
 ### Envenenado
 
-Você está sofrendo Dano Venenoso Contínuo.
+Você está sofrendo Dano Venenoso Contínuo ou está sob outro efeito de um Veneno.
+
+#### Venenos
+
+Venenos são itens que podem ter diversos usos além de apenas causar Dano Venenoso. Eles podem aplicar outras Condições e ter efeitos diversos.
 
 ### Exausto
 
-O valor de exaustão vai de 1 a 6, e cada valor aplica um efeito diferente. Os efeitos são cumulativos: cada valor inclui os efeitos dos anteriores, e as penalidades numéricas se somam. A cada 24 horas sem fazer um Descanso Longo, o valor de exaustão aumenta em 1. A cada Descanso Longo feito, ele diminui em 1. Descansos Curtos ainda podem recuperar PVs e PMs, mas não reduzem o valor de exaustão (confira o Capítulo 1.18 - Descansos).
+O valor de Exausto vai de 1 a 6, e cada valor aplica um efeito diferente. Os efeitos são cumulativos: cada valor inclui os efeitos dos anteriores, e as penalidades numéricas se somam. A cada 48 horas sem fazer um Descanso, o valor de Exausto aumenta em 1. A cada Descanso feito, ele diminui em 1.
 
-| Valor de exaustão | Efeito                                         |
-| ----------------- | ---------------------------------------------- |
-| 1                 | Bônus de Teste -2 em todos os Testes           |
-| 2                 | Deslocamento reduzido pela metade              |
-| 3                 | Bônus de Teste -5 adicional em todos os Testes |
-| 4                 | PVs Máximos reduzidos pela metade              |
-| 5                 | Deslocamento reduzido para 0                   |
-| 6                 | Você morre                                     |
-
-### Furtivo
-
-Ao estar Furtivo, você está escondido das Criaturas das quais desejou se esconder, conforme as regras de Percepção Passiva do Capítulo 1.3 - Perícias. Seus Ataques contra elas causam 2d6 de dano adicional à Postura.
-
-Você deixa de estar Furtivo ao realizar uma Ação de Ataque, uma Ação de Conjuração, uma Ação com a Característica Hostil ou Ruidosa, fazer um barulho maior que um sussurro ou fazer qualquer outra coisa que revele a sua posição. Somente você pode se retirar dessa Condição, e é por causa dessas ações que as Criaturas passam a encontrar você. O Ataque que encerra a Condição ainda causa esse dano adicional.
-
-## CD de Percepção
-
-Toda Criatura possui uma CD de Percepção, que mede o quão difícil é para outra Criatura passar despercebida por outra.
-
-**Percepção Passiva = 10 + seu bônus de Percepção**
-
-### Ficando Furtivo
-
-Ficar Furtivo é um uso da Perícia Furtividade. Você compara o total do Teste de Furtividade com a Percepção Passiva de cada Criatura da qual deseja se esconder. Você fica Furtivo em relação às Criaturas cuja Percepção Passiva seja igual ou inferior ao total, e as demais continuam percebendo você. O Mestre decide se a situação permite se esconder, e pode conceder Bônus de Teste positivos ou negativos de acordo com as condições do local, como a iluminação (confira o Capítulo 1.5 - Sentidos e Iluminação). O que a Condição Furtivo concede e como ela termina está no Capítulo 1.17 - Condições.
-
-### Objetos e Criaturas escondidos
-
-Certos Objetos e Criaturas já estão escondidos ou Furtivos por natureza, como armadilhas e portas secretas. Eles possuem uma CD para ser percebido própria, definida na descrição de cada um. Se a sua Percepção Passiva for superior a essa CD, você os percebe. Caso contrário, eles passam despercebidos por você.
-
-Por exemplo, uma armadilha com CD para ser percebida 9 só é notada por quem tem Percepção Passiva 10 ou mais.
-
-### Incapacitado
-
-Seu Vigor, incluindo o Temporário, é 0 e não é recuperado enquanto você estiver Incapacitado, e você não pode realizar Ações Livres, com exceção de gastar Pontos de Atuação. Você falha automaticamente em Salvaguardas de Reflexos, não pode Desviar, e os Ataques contra você sempre acertam.
+|Valor de Exausto|Efeito|
+|---|---|
+|1|-1 em todos os Testes|
+|2|Deslocamento reduzido pela metade|
+|3|-3 adicional em todos os Testes, totalizando -4|
+|4|PVs Máximos reduzidos pela metade|
+|5|Deslocamento reduzido para 0|
+|6|Você morre|
 
 ### Invisível
 
-Você não pode ser identificado pela Visão. Você deixa de estar Invisível ao realizar uma Ação que custe Vigor. A exceção são as Ações de Movimentação.
+Você não pode ser identificado pela visão. Você deixa de estar Invisível ao realizar uma Ação que custe Vigor, exceto Ações de Movimento e Testes de Atividade.
 
 ### Morrendo
 
-Você está Incapacitado e só pode sair desta Condição caso seja estabilizado de alguma forma. A única forma de ficar Morrendo é seus PVs chegarem a 0.
+Sempre que você chega a 0 PVs, você adquire essa Condição. O valor de Morrendo funciona como um contador: ele começa em 1, é mantido mesmo depois que a Condição é encerrada e só volta a 0 quando você faz um Descanso. Sempre que você adquire a Condição novamente antes disso, o valor dela aumenta em 1.
 
-Para se estabilizar, você precisa acumular 3 instâncias de cura. Enquanto estiver Morrendo, você acumula instâncias de cura e instâncias de dano. Uma instância de cura anula uma instância de dano acumulada, e uma instância de dano anula uma instância de cura acumulada, de modo que você nunca acumula os dois tipos ao mesmo tempo. Os efeitos dependem do que você tem acumulado:
+Seu Vigor, incluindo o Vigor Temporário, é 0 e não é recuperado enquanto você estiver Morrendo. Você não pode realizar Ações Livres, com exceção de gastar Pontos de Atuação. Você falha automaticamente em Salvaguardas de Reflexos. Você fica desmaiado no chão até que sua situação seja estabilizada.
 
-- 1 instância de cura: você volta a si e pode voltar a fazer Ações Livres. Como exceção à Condição Incapacitado, o seu Vigor volta a ser recuperado no início de cada Rodada, mas o seu Vigor Máximo passa a ser 1;
-- 2 instâncias de cura: o seu Vigor Máximo passa a ser 3;
-- 3 instâncias de cura: você está estabilizado, e o restante da Condição Incapacitado é removido;
-- 3 instâncias de dano: você morre.
+Um aliado pode realizar um Teste de Medicina (CD 8) para estabilizar você:
 
-As curas restauram seus PVs normalmente, e todo dano sofrido continua diminuindo os PVs que você tiver recuperado. As demais restrições desta Condição continuam até que você se estabilize.
+- **Sucesso**: você volta à consciência com uma quantidade de PVs igual ao máximo do seu Dado de Vida mais o seu valor de Constituição, e tem -4 de Vigor Máximo até o início do seu próximo Turno. A Condição é encerrada.
+- **Falha**: nada acontece.
 
-**Ferimentos Profundos**: caso você seja estabilizado, você recebe 1 Ferimento Profundo. Ao acumular 3 Ferimentos Profundos, você morre sem ficar Morrendo. Cada Descanso Longo remove 1 dos seus Ferimentos Profundos.
+Instâncias de cura também funcionam. Você recupera a quantidade de PVs especificada e sofre a penalidade de -4 de Vigor Máximo até o início do seu próximo Turno. A Condição é encerrada.
+
+Para cada instância de dano que você receber enquanto estiver Morrendo, o valor da Condição aumenta em 1. Se a instância de dano ultrapassar os seus PVs Máximos, o valor aumenta em 2. Ao chegar ao valor 4, você morre.
 
 ### Morto
 
@@ -108,18 +89,14 @@ Quando uma Criatura morre, ela se torna um Objeto. Quem morreu ainda pode ser re
 
 #### Morte direta
 
-Caso você receba uma instância de dano maior ou igual a quatro vezes os seus PVs Máximos, você morre instantaneamente.
+Caso você receba uma instância de dano maior ou igual a 4 vezes os seus PVs Máximos, você morre instantaneamente.
 
-### Petrificado
+### Sangrando
 
-Você é transformado, juntamente com qualquer item que esteja vestindo ou carregando, em uma substância sólida e inanimada (geralmente pedra). Seu Peso é multiplicado por 10, e você para de envelhecer.
+Você sofre 1d8 de Dano Sanguíneo Contínuo. Essa Condição possui valores. Ao aumentar o valor de Sangrando, o Dano Contínuo aumenta em 1d8, e esse aumento tem efeito a partir do seu próximo Turno, e não do atual. Receber 1 instância de cura reduz o valor de Sangrando em 2.
 
-Você está Incapacitado. Seu Bloqueio a todos os tipos de dano, exceto Dano de Impacto, aumenta em 20, e seu Bloqueio a Dano de Impacto diminui em 5. Você é Imune a Dano Sanguíneo e Dano Venenoso.
+Como exceção à regra geral, caso você receba a Condição Sangrando quando já a tiver, o valor é aumentado em 1, independentemente do valor recebido. Se não houver duração especificada, a Condição Sangrando dura 2 Rodadas, mas a duração é restaurada sempre que o valor de Sangrando aumenta.
 
-Você é Imune a Doenças, mas Venenos e Doenças que já estão em seu corpo são apenas suspensos, não neutralizados. Confira mais detalhes sobre Venenos no Capítulo 4.5 - Itens Consumíveis.
+### Surdo
 
-### Sangramento
-
-Você sofre 5 de Dano Sanguíneo Contínuo. Essa Condição possui valores. Ao aumentar o seu valor de Sangramento, o Dano Contínuo aumenta em 5, e esse aumento tem efeito a partir do seu próximo Turno. Receber 1 instância de cura reduz o valor de Sangramento em 1.
-
-Como exceção à regra geral, caso você receba a Condição Sangramento quando já a tiver, o valor é aumentado em 1, independentemente do valor recebido. Se não houver duração especificada, a Condição Sangramento dura por 2 Rodadas, mas a duração é restaurada ao ter o valor de Sangramento aumentado.
+Conforme o seu valor de Surdo aumenta, qualquer Teste de Atividade em que você precise utilizar os ouvidos recebe uma penalidade. Você subtrai o seu valor de Surdo desses Testes. O valor máximo que Surdo pode assumir é 4. Ao chegar a esse valor, você tem Falha automática nesses Testes. O Mestre decide se um Teste de uma Atividade recebe a penalidade ou não.

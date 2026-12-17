@@ -26,6 +26,8 @@ Se em algum lugar é dito que a duração de um efeito é de uma Rodada, isso si
 
 ## Dano e cura ao longo do tempo
 
+Os tipos de cura e dano a seguir perduram por um certo período de tempo. O componente aleatório atrelado a uma cura ou dano, ou seja, os dados rolados, são rolados apenas uma vez, e o valor apenas é repetido a cada Turno, seguindo as regras de cada um.
+
 ### Dano Contínuo
 
 Alguns efeitos causam dano que persiste por um tempo especificado. Esse dano é chamado de "Dano Contínuo". Ao ser vítima de algum efeito que cause Dano Contínuo, você recebe uma instância do dano de imediato e outra no início de cada um dos seus Turnos até a duração acabar. O componente aleatório do dano é rolado apenas uma vez, e o resultado é repetido em todas as instâncias do Dano Contínuo.
