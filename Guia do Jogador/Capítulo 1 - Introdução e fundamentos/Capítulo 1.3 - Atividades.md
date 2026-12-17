@@ -46,13 +46,13 @@ Cada Atividade tem uma definição, uma indicação do que ela não inclui e os 
 
 **Rastreamento**: encontrar, seguir ou interpretar vestígios deixados por uma Criatura. Não inclui descobrir o paradeiro dela por meio de conversa ou interrogatório. Atributos comuns: Sabedoria, Vínculo.
 
-**Furtividade**: mover-se ou agir sem ser percebido. Não inclui se esconder de efeitos mágicos de detecção. Atributos comuns: Destreza, Sabedoria.
+**Furtividade**: mover-se ou agir sem ser percebido. Não inclui se esconder de efeitos mágicos de detecção nem tirar itens de uma Criatura. Atributos comuns: Destreza, Sabedoria.
 
 **Atletismo**: superar obstáculos físicos com esforço do corpo, como escalar uma superfície difícil e nadar contra uma correnteza. Atributos comuns: Constituição, Força.
 
 **Percepção**: notar algo no ambiente, como sons, movimentos, armadilhas ou emboscadas. Não inclui procurar ativamente por pistas em um local. Atributos comuns: Sabedoria, Vínculo.
 
-**Investigação**: examinar com cuidado um local, objeto ou situação para descobrir informações. Não inclui reconhecer algo apenas por conhecimento prévio. Atributos comuns: Arcano, Sabedoria.
+**Investigação**: examinar com cuidado um local, objeto ou situação para descobrir informações, o que inclui compreender escritas, códigos, símbolos ou mecanismos. Não inclui reconhecer algo apenas por conhecimento prévio. Atributos comuns: Arcano, Sabedoria.
 
 **Persuasão**: convencer alguém de forma honesta, por argumentos ou apelo. Não inclui mentir nem ameaçar. Atributos comuns: Carisma, Sabedoria.
 
@@ -60,12 +60,10 @@ Cada Atividade tem uma definição, uma indicação do que ela não inclui e os 
 
 **Intimidação**: forçar alguém a agir por medo ou por ameaça. Não inclui causar dano. Atributos comuns: Carisma, Força.
 
-**Decifração**: compreender escritas, códigos, símbolos ou mecanismos. Atributo comum: Arcano.
-
 **Sobrevivência**: obter o necessário para se manter vivo em ambientes selvagens, como abrigo, água, alimento e fogo. Inclui encontrar o caminho, ler mapas e manter o rumo em terrenos desconhecidos. Atributos comuns: Sabedoria, Constituição.
 
-**Arrombamento**: abrir fechaduras, travas e mecanismos sem a chave. Não inclui quebrar a tranca à força. Atributos comuns: Destreza, Arcano.
+**Ladroagem**: manipular com destreza o que não é seu, como abrir fechaduras, travas e portas sem a chave, desarmar armadilhas e furtar itens sem ser notado. Não inclui quebrar a tranca à força nem descobrir que a armadilha existe. Atributos comuns: Destreza, Arcano.
 
-**Medicina**: tratar ferimentos, venenos e doenças por meios não mágicos. Não inclui Magias de cura nem outras formas de cura, como Poções. Atributos comuns: Sabedoria, Destreza.
+**Medicina**: tratar ferimentos, venenos e doenças por meios não mágicos. Não inclui Magias de cura nem outras formas de cura, como Poções. Atributos comuns: Sabedoria, Vínculo.
 
 **Ocultismo**: mexer com o sagrado e o profano, e entender sobre religiões. Atributos comuns: Vínculo.

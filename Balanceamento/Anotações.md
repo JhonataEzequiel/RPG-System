@@ -4,21 +4,22 @@ Os Traços de Classe são: Leve, Média, e Pesada. Cada uma delas gasta, respect
 
 Considerando 10 de Vigor Máximo:
 
-Leves -> 5 Ataques, sobra 0 de Vigor;
-Médias -> 3 Ataques, sobra 1 de Vigor;
-Pesadas -> 2 Ataques, sobra 2 de Vigor.
+Leves -> 5 Ataques, sobra 0 de Vigor; Médias -> 3 Ataques, sobra 1 de Vigor; Pesadas -> 2 Ataques, sobra 2 de Vigor.
 
 A identidade que quero para cada uma é a seguinte:
 
 Leves:
+
 - **Prós**: são capazes de distribuir críticos avassaladores, e são versáteis por conta do seu baixo custo de Vigor.
 - **Contras**: baixo alcance, baixo dano, baixo dano à Postura.
 
 Médias:
+
 - **Prós**: meio termo entre os dois tipos de Arma. Alcance médio, dano médio, versatilidade média, e dano à Postura médio.
 - **Contras**: não é excelente em nenhum ponto.
 
 Pesadas:
+
 - **Prós**: maior dano e alcance, maior dano à Postura.
 - **Contra**: maior custo de Vigor, o que as torna pouco versáteis.
 
@@ -27,35 +28,37 @@ Para isso ser possível, cada Traço de Classe precisa ter seu próprio sistema 
 Os seguintes valores são pensados:
 
 Leves:
+
 - Tem o menor dano por Vigor, e dano à Postura por Vigor. Tem o maior multiplicador de crítico, sendo Ux.
-  
+
 Médias:
+
 - O dano por Vigor e o dano à Postura por Vigor são medianos. Tem um multiplicador de crítico de Vx.
 
 Pesadas:
+
 - O dano por Vigor e o dano à Postura é o maior de todos. Tem um multiplicador de crítico de Wx.
 
 Chamemos:
+
 - **CL**: Custo de Vigor da Arma Leve;
 - **CM**: Custo de Vigor da Arma Média;
 - **CP**: Custo de Vigor da Arma Pesada;
-
 - **V**: Vigor Máximo;
-
 - **DL**: dano aos PVs da Arma Leve;
 - **DM**: dano aos PVs da Arma Média;
 - **DP**: dano aos PVs da Arma Pesada;
-
 - **DPL**: dano à Postura da Arma Leve;
 - **DPM**: dano à Postura da Arma Média;
 - **DPP**: dano à Postura da Arma Pesada;
-
 - **FC**: Fator Crítico, varia conforme o tipo de Arma (U, V, W);
 
 Problema: suponha que todas as Armas causem algum dano à Postura e aos PVs. Suponha uma Postura Máxima P. A quantidade de Ataques necessária para que a Postura saia de P e vá para zero (QAP) deve seguir a regra:
+
 - QAP Leve > QAP Média > QAP Pesada
 
 Suponha PVs Máximos PVM. A quantidade de Ataques necessária para que PVM chegue a zero (QAPVM) deve seguir a regra:
+
 - QAPVM Leve > QAPVM Média > QAPVM Pesada
 
 Calcular DL, DM, DP, DPL, DPM, DPP, tal que: DL < DM < DP e DPL < DPM < DPP. O resultado devem ser os inteiros A, B, C, D, E, F, tal que: AxDL, BxDM, CxDP, DxDPL, ExDPM, e FxDPP satisfaçam todas as condições.
@@ -66,109 +69,239 @@ Objetivo: as Armas ficam balanceadas entre si, mas com papéis diferentes. Eu n�
 
 Resultado:
 
-| Vetor                    | leve | média | pesada |
-| ------------------------ | ---- | ----- | ------ |
-| Dano por Ataque (× u)    | 3    | 5     | 7      |
-| Postura por Ataque (× w) | 2    | 5     | 10     |
-| Multiplicador do Golpe   | 5    | 3     | 2      |
+||Leve|Média|Pesada|
+|:--|:-:|:-:|:-:|
+|**Custo de Vigor**|2|3|4|
+|**Dano**|2|4|7|
+|**Dano à Postura**|1|2|3|
+|**Multiplicador de crítico**|×9|×4|×2|
+|**Dano por Vigor**|1,00|1,33|1,75|
+|**Postura por Vigor**|0,50|0,67|0,75|
+|**Dano do Ataque Crítico**|18|16|14|
 
+### Tabelas de Bônus de Melhoria
 
-# Vetores finais
+O Bônus de Melhoria acumulado é o vetor de Dano × uma unidade de dados por Nível da Arma. Usei esta unidade:
 
-## Vigor
+|Nível da Arma|2|3|4|5|6|7|8|9|10|
+|---|---|---|---|---|---|---|---|---|---|
+|Unidade|1d4|1d6|1d8|1d10|1d12|2d6|2d8|2d10|2d12|
 
-- Vigor inicial: 6
-- +1 de vigor a cada nível múltiplo de 5
-- O vigor regenera por completo a cada rodada e não se acumula
+Como a proporção 2 : 4 : 7 vale em toda linha, o vetor é preservado, a quantidade de dados nunca diminui e a média sobe a cada Nível. O NV 1 não tem Bônus (só o dano base da Arma).
 
-## Armas
+Na coluna "Dados + média", o jogador rola até 3 dados e o restante vira valor fixo, arredondado para cima. Quando o Bônus já tem 3 dados ou menos, essa coluna repete a rolagem. A coluna "Só média" arredonda o total para cima.
 
-|                          | leve | média | pesada |
-| ------------------------ | ---- | ----- | ------ |
-| Custo de vigor           | 2    | 3     | 4      |
-| Dano                     | 2    | 3     | 5      |
-| Dano à postura           | 1    | 2     | 3      |
-| Multiplicador de crítico | ×6   | ×3    | ×2     |
-| Dano do crítico          | 12   | 9     | 10     |
+**Armas Leves**
 
-**Vetores:**
+|Nível|Só dados|Dados + média|Só média|
+|---|---|---|---|
+|2|2d4|2d4|5|
+|3|2d6|2d6|7|
+|4|2d8|2d8|9|
+|5|2d10|2d10|11|
+|6|2d12|2d12|13|
+|7|4d6|3d6 + 4|14|
+|8|4d8|3d8 + 5|18|
+|9|4d10|3d10 + 6|22|
+|10|4d12|3d12 + 7|26|
 
-- Custo: (2, 3, 4)
-- Dano: (2, 3, 5)
-- Postura: (1, 2, 3)
-- Crítico: (6, 3, 2)
+**Armas Médias**
 
-## Dados de postura
+|Nível|Só dados|Dados + média|Só média|
+|---|---|---|---|
+|2|4d4|3d4 + 3|10|
+|3|4d6|3d6 + 4|14|
+|4|4d8|3d8 + 5|18|
+|5|4d10|3d10 + 6|22|
+|6|4d12|3d12 + 7|26|
+|7|8d6|3d6 + 18|28|
+|8|8d8|3d8 + 23|36|
+|9|8d10|3d10 + 28|44|
+|10|8d12|3d12 + 33|52|
 
-Gastar vigor para adicionar um dado ao dano contra a postura:
+**Armas Pesadas**
 
-|Custo|Dado|
+|Nível|Só dados|Dados + média|Só média|
+|---|---|---|---|
+|2|7d4|3d4 + 10|18|
+|3|7d6|3d6 + 14|25|
+|4|7d8|3d8 + 18|32|
+|5|7d10|3d10 + 22|39|
+|6|7d12|3d12 + 26|46|
+|7|14d6|3d6 + 39|49|
+|8|14d8|3d8 + 50|63|
+|9|14d10|3d10 + 61|77|
+|10|14d12|3d12 + 72|91|
+
+## Dano Base
+
+No NV 1, as Armas vão causar entre 1 e 5 vezes o vetor:
+
+- Leve: entre 2 e 10 de dano.
+- Média: entre 4 e 20 de dano.
+- Pesada: entre 7 e 35 de dano.
+
+Escolhendo uma faixa melhor, ficaria:
+
+- Leve: entre 5 e 10 de dano.
+- Média: entre 10 e 20 de dano.
+- Pesada: entre 17 e 35 de dano.
+
+## Escalas
+
+No NV 10 de Arma, uma Escala S em dois Atributos com valor 10 concede +80 de dano em uma Arma Média (+40 na Leve e +140 na Pesada).
+
+Isso faz com que uma Espada Longa (média) SS NV 10 fique com:
+
+**Dano = 10 até 20 + 52 + 80 = 142~152**
+
+Considerando 147 de dano por ataque. Para 40% de mitigação com defesas, temos 88,2 de dano efetivo por ataque. Para aguentar 4 rodadas, com 3 ataques por rodada, o HP tem que ser próximo de 1.060. 1.060/20 = 53 de HP por nível.
+
+A progressão esperada por Nível do personagem é:
+
+|Nível do personagem|Nível esperado da Arma|
 |---|---|
-|1 de vigor|1d4|
-|2 de vigor|1d8|
+|1–2|1|
+|3–4|2|
+|5–6|3|
+|7–8|4|
+|9–10|5|
+|11–12|6|
+|13–14|7|
+|15–16|8|
+|17–18|9|
+|19–20|10|
 
-- Limite de **1 dado por turno**.
-- O dado causa dano apenas à postura.
+Ao subir o Nível da Arma, sobe a qualidade das Escalas possíveis nela:
 
-## Crítico
+|NV da Arma|Escala máxima permitida|
+|---|---|
+|1|E|
+|2|E|
+|3|D|
+|4|D|
+|5|C|
+|6|C|
+|7|B|
+|8|B|
+|9|A|
+|10|S|
 
-- Quando a postura do inimigo é esgotada, os jogadores podem causar um ataque crítico.
-- O crítico **não gasta vigor**.
-- Dano do crítico = dano da arma × multiplicador de crítico.
+### Bônus de Escala
+
+Cada Escala de uma Arma é composta por um grau (E a S) ligado a um Atributo. O bônus de cada Atributo da Escala é calculado separadamente, e os resultados são somados. Todos os bônus são inteiros, fixos e não cumulativos: use apenas o valor correspondente ao Atributo e ao grau atuais da Escala.
+
+- Valores ímpares do Atributo usam o par imediatamente inferior (por exemplo, Atributo 7 usa a coluna 6; Atributo 19 usa a coluna 18).
+- Atributos com valor menor que 2 não concedem bônus. Valores negativos não subtraem dano.
+- A progressão não tem limite máximo de Atributo. As tabelas abaixo vão até 20 apenas para facilitar a consulta; acima disso, continue usando a fórmula.
+- O bônus de cada classe de Arma segue exatamente o vetor de dano **2 : 4 : 7**.
+- Cada avanço de dois pontos no Atributo aumenta o bônus em +2 na Leve, +4 na Média e +7 na Pesada, em qualquer grau de Escala.
+- Cada avanço de uma letra na Escala aumenta o bônus em +2 na Leve, +4 na Média e +7 na Pesada, para qualquer Atributo igual ou superior a 2.
+
+**Fórmula:**
+
+Para Atributo menor que 2:
+
+$$
+U = 0
+$$
+
+Para Atributo igual ou superior a 2:
+
+$$
+U = \left\lfloor\frac{A}{2}\right\rfloor + G - 1
+$$
+
+O bônus é calculado por classe de Arma:
+
+- **Leve:** bônus = $2U$
+- **Média:** bônus = $4U$
+- **Pesada:** bônus = $7U$
+
+Sendo:
+
+- **A**: valor atual do Atributo;
+- **G**: grau numérico da Escala (E = 1, D = 2, C = 3, B = 4, A = 5, S = 6);
+- **U**: unidades de Escala.
+
+O valor de $\left\lfloor A/2 \right\rfloor$ faz com que Atributos ímpares usem o par imediatamente inferior. O cálculo é feito para cada Atributo da arma separadamente; depois, os bônus são somados. Por exemplo, uma arma Média SS com dois Atributos 10 recebe +40 de cada Escala, totalizando +80.
+
+**Armas Leves**
+
+|Escala|Atr. 2|Atr. 4|Atr. 6|Atr. 8|Atr. 10|Atr. 12|Atr. 14|Atr. 16|Atr. 18|Atr. 20|
+|---|---|---|---|---|---|---|---|---|---|---|
+|E|2|4|6|8|10|12|14|16|18|20|
+|D|4|6|8|10|12|14|16|18|20|22|
+|C|6|8|10|12|14|16|18|20|22|24|
+|B|8|10|12|14|16|18|20|22|24|26|
+|A|10|12|14|16|18|20|22|24|26|28|
+|S|12|14|16|18|20|22|24|26|28|30|
+
+**Armas Médias**
+
+|Escala|Atr. 2|Atr. 4|Atr. 6|Atr. 8|Atr. 10|Atr. 12|Atr. 14|Atr. 16|Atr. 18|Atr. 20|
+|---|---|---|---|---|---|---|---|---|---|---|
+|E|4|8|12|16|20|24|28|32|36|40|
+|D|8|12|16|20|24|28|32|36|40|44|
+|C|12|16|20|24|28|32|36|40|44|48|
+|B|16|20|24|28|32|36|40|44|48|52|
+|A|20|24|28|32|36|40|44|48|52|56|
+|S|24|28|32|36|40|44|48|52|56|60|
+
+**Armas Pesadas**
+
+|Escala|Atr. 2|Atr. 4|Atr. 6|Atr. 8|Atr. 10|Atr. 12|Atr. 14|Atr. 16|Atr. 18|Atr. 20|
+|---|---|---|---|---|---|---|---|---|---|---|
+|E|7|14|21|28|35|42|49|56|63|70|
+|D|14|21|28|35|42|49|56|63|70|77|
+|C|21|28|35|42|49|56|63|70|77|84|
+|B|28|35|42|49|56|63|70|77|84|91|
+|A|35|42|49|56|63|70|77|84|91|98|
+|S|42|49|56|63|70|77|84|91|98|105|
+
+## Pontos de Vida
+
+**PVs Máximos = 30 + Nível × (15 + 3 × (DV médio + Con*))**
+
+- **DV médio**: a média do seu Dado de Vida.
+- **Con***: o seu valor de Constituição, limitado ao Limite de Atributo do seu Nível, com mínimo 0. Valores negativos não entram na conta, e bônus temporários acima do limite também não.
+- Arredonde o resultado para baixo.
+
+|Dado de Vida|1d4|1d6|1d8|1d10|1d12|
+|---|---|---|---|---|---|
+|DV médio|2,5|3,5|4,5|5,5|6,5|
+
+Se o Dado de Vida for rolado a cada Nível em vez de usar a média, o ×3 mantém a variação pequena.
 
 
-Personagens mágicos são melhores para caçar criaturas mágicas e obter runas, enquanto os físicos são melhores para caçar criaturas físicas e obter tesouros físicos, como dinheiro e pedras de aprimoramento.
+Ação de Restauração
 
+R=Xd8+Z
 
-Em questão de dados, ficaria assim:
+Progressão:
 
-| NV  | Leve | Média | Pesada | Dano médio (L / M / P) |
-| --- | ---- | ----- | ------ | ---------------------- |
-| 1   | 2d4  | 3d4   | 5d4    | 5 / 7,5 / 12,5         |
-| 2   | 2d6  | 3d6   | 5d6    | 7 / 10,5 / 17,5        |
-| 3   | 2d8  | 3d8   | 5d8    | 9 / 13,5 / 22,5        |
-| 4   | 2d10 | 3d10  | 5d10   | 11 / 16,5 / 27,5       |
-| 5   | 2d12 | 3d12  | 5d12   | 13 / 19,5 / 32,5       |
-| 6   | 4d6  | 6d6   | 10d6   | 14 / 21 / 35           |
-| 7   | 4d8  | 6d8   | 10d8   | 18 / 27 / 45           |
-| 8   | 4d10 | 6d10  | 10d10  | 22 / 33 / 55           |
-| 9   | 4d12 | 6d12  | 10d12  | 26 / 39 / 65           |
-| 10  | 6d8  | 9d8   | 15d8   | 27 / 40,5 / 67,5       |
+| Nível do personagem | Recuperação |
+| ------------------- | ----------- |
+| 1–4                 | 1d8 + 32    |
+| 5–9                 | 2d8 + 98    |
+| 10–14               | 3d8 + 180   |
+| 15–19               | 4d8 + 272   |
+| 20                  | 5d8 + 320   |
 
-### Opção 1: dano fixo (sem rolar)
+a fórmula para calcular a mana máxima de um personagem de RPG de mesa é:
 
-Use a média de cada nível, arredondando para cima quando sair ,5, já que você não quer perder dano.
+nv 1: máximo do dado de mana + sabedoria
 
-| NV  | Leve | Média | Pesada |
-| --- | ---- | ----- | ------ |
-| 1   | 5    | 8     | 13     |
-| 2   | 7    | 11    | 18     |
-| 3   | 9    | 14    | 23     |
-| 4   | 11   | 17    | 28     |
-| 5   | 13   | 20    | 33     |
-| 6   | 14   | 21    | 35     |
-| 7   | 18   | 27    | 45     |
-| 8   | 22   | 33    | 55     |
-| 9   | 26   | 39    | 65     |
-| 10  | 27   | 41    | 68     |
-### Opção 2: híbrida (rola o núcleo, soma o resto)
+nv2 em diante: rola o dado de mana + sabedoria.
 
-Nos níveis 1 a 5 não muda nada (2 / 3 / 5 dados já são poucos). A partir do NV 6 você rola só 2 / 3 / 5 dados do tipo do nível e soma um bônus fixo no lugar dos dados extras.
+Sabedoria tem limite por nível: (Nível/2) + 3 = Limite de Atributo. Arredonde para baixo. O máximo é 10, ou seja, NV 14.
 
-| NV  | Leve      | Média     | Pesada    |
-| --- | --------- | --------- | --------- |
-| 6   | 2d6 + 7   | 3d6 + 11  | 5d6 + 18  |
-| 7   | 2d8 + 9   | 3d8 + 14  | 5d8 + 23  |
-| 8   | 2d10 + 11 | 3d10 + 17 | 5d10 + 28 |
-| 9   | 2d12 + 13 | 3d12 + 20 | 5d12 + 33 |
-| 10  | 2d8 + 18  | 3d8 + 27  | 5d8 + 45  |
-Considerando 40 de dano médio por ataque (NV 10 da arma média) + 60 de escalas = 100 de dano por ataque. Mitigando 40%, num duelo contra outro jogador que dure 4 rodadas. Os PVs do defensor devem ser entre 360 e 480. 
+a de restauração de mana seria:
 
-### Opção A: dado máximo + CON × 2
-
-**HP por nível = 8 + (2 × CON)**  
-HP no NV 20: 14 (NV 1) + 152 (NV 2 ao 20) + 314 = **480**
-
-Fórmula: máximo do dado de vida + 2xcon.
-
-PM por nível = máximo do dado de mana + sab. Com d8, o resultado no NV 20 é 320.
+| Nível do personagem | Recuperação de PM |
+| ------------------- | ----------------- |
+| 1–4                 | 2d4 + 2           |
+| 5–9                 | 4d6 + 6           |
+| 10–14               | 6d8 + 7           |
+| 15–19               | 8d8 + 12          |
+| 20                  | 10d8 + 12         |

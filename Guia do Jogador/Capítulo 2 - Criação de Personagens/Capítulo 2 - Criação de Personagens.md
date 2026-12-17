@@ -1,6 +1,4 @@
-A criação de um personagem é o primeiro passo de qualquer Campanha. Neste capítulo, você verá as escolhas necessárias para definir seu PDJ no Nível 1. A ordem foi organizada para que você faça primeiro as escolhas que fornecem opções e pontos, depois distribua esses pontos e, por fim, determine os valores derivados e escolha seus equipamentos.
-
-Siga os passos abaixo na ordem apresentada. A iniciação em Magia é opcional.
+A criação de um personagem é o primeiro passo de qualquer Campanha. Neste capítulo, você verá as escolhas necessárias para definir seu PDJ no Nível 1.
 
 ## Passo 1 - Conceito
 
@@ -18,57 +16,38 @@ A Origem representa o que o seu personagem já sabia fazer antes de começar a a
 
 Você tem 7 Pontos de Origem. Cada escolha que você fizer relacionada à sua Origem terá um custo específico. Você precisa gastar todos os Pontos de Origem na criação do personagem, não sendo possível guardá-los para depois.
 
-|Opção|Custo|O que você recebe|
-|---|---|---|
-|Escolher o Dado de Vida|Varia de acordo com o dado escolhido|Seu Dado de Vida|
-|Escolher o Dado de Mana|Varia de acordo com o dado escolhido|Seu Dado de Mana|
-|Nova Proficiência|1 ponto por Proficiência|Você se torna Proficiente (Treinado) em algo à sua escolha|
-|Pontos de Habilidade|1 ponto por Ponto de Habilidade|Você recebe 1 Ponto de Habilidade|
-|Pontos de Atributo|1 ponto por Ponto de Atributo|Você recebe 1 Ponto de Atributo|
+| Opção                    | Custo                                 | O que você recebe                 |
+| ------------------------ | ------------------------------------- | --------------------------------- |
+| Escolher o Fator de Vida | Varia de acordo com o fator escolhido | Mais PVs Máximos                  |
+| Escolher o Fator de Mana | Varia de acordo com o fator escolhido | Mais PMs Máximos                  |
+| Pontos de Habilidade     | 1 ponto por Ponto de Habilidade       | Você recebe 1 Ponto de Habilidade |
+| Pontos de Atributo       | 1 ponto por Ponto de Atributo         | Você recebe 1 Ponto de Atributo   |
 
-### Dados de Vida e de Mana
+### Fator de Vida e Fator de Mana
 
-Você tem acesso a um Dado de Vida e a um Dado de Mana. Eles ditam como seus PVs Máximos e PMs Máximos são determinados, além dos PVs e PMs recuperados em Descansos Curtos. Ambos variam entre 1d4 e 1d12. Você os escolhe aqui, na Origem.
+Você tem acesso a um Fator de Vida e a um Fator de Mana. Eles ditam como seus PVs Máximos e PMs Máximos são determinados. Ambos variam entre 0 e 10. Você os escolhe aqui, na Origem.
 
-Escolha seu Dado de Vida e seu Dado de Mana dentre as opções:
+Escolha seu Fator de Vida e seu Fator de Mana dentre as opções:
 
-|Dado|Custo em Pontos de Origem|Média|
-|---|---|---|
-|1d4|0|2,5|
-|1d6|1|3,5|
-|1d8|2|4,5|
-|1d10|3|5,5|
-|1d12|4|6,5|
+| Fator | Custo em Pontos de Origem |
+| ----- | ------------------------- |
+| 0     | 0                         |
+| 3     | 1                         |
+| 5     | 2                         |
+| 7     | 3                         |
+| 10    | 4                         |
 
-Cada escolha é feita individualmente, ou seja, uma escolha para o seu Dado de Vida e outra para o Dado de Mana. Quanto maior o valor dos dados, mais PVs ou PMs você ganha ao subir de Nível e mais você recupera em Descansos Curtos. Eles também definem os PVs e PMs Máximos iniciais.
-
-Os Dados de Vida e de Mana se acumulam. Você ganha 1 de cada a cada Nível, ou seja, ao chegar ao Nível 20, você tem 20 Dados de Vida e 20 Dados de Mana. No Nível 1, você começa com apenas 1 de cada.
-
-### Perícias gratuitas
-
-Você é Perito em 4 Perícias, à sua escolha, com o grau Treinado, de maneira gratuita, sem precisar gastar Pontos de Origem para isso.
-
-### Proficiências
-
-Cada nova Proficiência custa 1 Ponto de Origem e concede o grau Treinado nela. Os Pontos de Origem não concedem graus mais altos (confira os graus de Proficiência no Capítulo 1.2 - Testes e Proficiência). Você pode se tornar Proficiente em:
-
-- Armas Corpo a Corpo;
-- Armas à Distância;
-- Ataques Desarmados;
-- Ataques Mágicos;
-- uma Perícia, tornando-se Perito nela. Você pode escolher essa opção múltiplas vezes, selecionando uma Perícia diferente a cada vez.
-
-As Proficiências em Armas, Ataques Desarmados e Ataques Mágicos somam o Bônus de Proficiência ao total dos seus Testes de ataque. Todo personagem soma o Bônus de Proficiência (Treinado) à Evasão, sem precisar ser Proficiente em nada.
+Cada escolha é feita individualmente, ou seja, uma escolha para o seu Fator de Vida e outra para o Fator de Mana.
 
 ### Trocar por Pontos de Habilidade ou de Atributo
 
-Você pode trocar Pontos de Origem por Pontos de Habilidade ou por Pontos de Atributo, na proporção de 1 para 1. Os Pontos de Habilidade se somam aos da seção "Habilidades e Perícias adicionais", e os Pontos de Atributo se somam aos da seção "Atributos", ainda respeitando o Limite de Atributo.
+Você pode trocar Pontos de Origem por Pontos de Habilidade ou por Pontos de Atributo, na proporção de 1 para 1. Os Pontos de Habilidade se somam aos da seção "Habilidades", e os Pontos de Atributo se somam aos da seção "Atributos", ainda respeitando o Limite de Atributo.
 
 Os Pontos de Habilidade e os Pontos de Atributo que você não gastar na criação podem ser guardados para Níveis futuros.
 
 ## Passo 4 - Escolha de Atributos
 
-Você inicia no Nível 1, podendo chegar até o Nível 20. No Nível 1, você tem 7 Pontos de Atributo para distribuir entre os 7 Atributos, que começam em 0. Lembre-se de respeitar o Limite de Atributo, que no Nível 1 é 3. Os Pontos de Atributo que você recebeu na Origem também são alocados aqui.
+Você inicia no Nível 1, podendo chegar até o Nível 20. No Nível 1, você tem 7 Pontos de Atributo para distribuir entre os 7 Atributos, que começam em 0. Lembre-se de respeitar o Limite de Atributo, que no Nível 1 é 3. Os Pontos de Atributo que você recebeu na Origem também são alocados aqui. Quaisquer Pontos de Atributo que você receba enquanto cria seu personagem podem ser guardados para serem utilizados em Níveis futuros, se assim desejar. Você não é obrigado a gastá-los agora.
 
 ### Limitação inicial
 
@@ -76,11 +55,9 @@ Você pode optar por tirar pontos de um ou mais Atributos, deixando-os abaixo de
 
 Em troca desses Pontos de Atributo extras, o seu personagem fica particularmente debilitado nos Atributos de onde os pontos saíram. Por exemplo, ao deixar o Carisma em -2, você ganha 2 Pontos de Atributo extras, totalizando 9 Pontos de Atributo para distribuir.
 
-## Passo 5 - Habilidades e Perícias adicionais
+## Passo 5 - Habilidades
 
-Você tem 2 Pontos de Habilidade para escolher qualquer Habilidade do Capítulo 5 - Habilidades, desde que atenda aos requisitos dela. Os Atributos que você alocou antes são os que contam para atender a esses requisitos.
-
-Os Pontos de Habilidade também podem ser gastos para se tornar Perito em Perícias adicionais, ao custo de 1 Ponto de Habilidade cada, tanto na criação quanto ao evoluir de Nível (confira o Capítulo 2.1 - Evoluindo de Nível). Você pode misturar Habilidades e Perícias como preferir.
+Você tem 2 Pontos de Habilidade para escolher qualquer Habilidade do Capítulo 5 - Habilidades, desde que atenda aos requisitos dela.
 
 ## Passo 6 - Recursos iniciais
 
@@ -88,11 +65,15 @@ Depois de escolher sua Origem, distribuir seus Atributos e escolher suas Habilid
 
 ### PVs e PMs Máximos
 
-Seus PVs Máximos iniciais são 20 somados ao valor máximo do seu Dado de Vida e ao dobro do seu valor de Constituição. A Constituição só é somada se for positiva.
+Seus PVs Máximos iniciais seguem a
 
-Seus PMs Máximos iniciais são o valor máximo do seu Dado de Mana, acrescido do seu valor de Sabedoria, também apenas se ele for positivo.
+**PVs Máximos Iniciais = Máximo do Dado de Vida + (Constituição x 2)**
 
-Por exemplo, com Dado de Vida 1d8 e 1 de Constituição, seus PVs Máximos iniciais são 20 + 8 + 2 x 1 = 30.
+Seus PMs Máximos iniciais são o valor máximo do seu Dado de Mana, acrescido do seu valor de Sabedoria, também apenas se ele for positivo. Se for zero ou negativo, adicione +2 no lugar.
+
+**PMs Máximos Iniciais = Máximo do Dado de Mana + Sabedoria**
+
+Por exemplo, com Dado de Vida 1d8 e 1 de Constituição, seus PVs Máximos iniciais são 8 + 2 = 10.
 
 ### Vigor inicial
 
