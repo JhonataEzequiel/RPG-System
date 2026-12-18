@@ -10,15 +10,15 @@ Como Revenã, você escolhe uma Procedência: Zumbi ou Esqueleto. Ambas comparti
 
 ### Corpo Decaído
 
-- **Corpo Decaído** (Passiva): sempre que você sobe de Nível, o ganho de PVs Máximos é reduzido em 1 (antes de multiplicar por 2), podendo chegar a 0.
+- **Corpo Decaído** (Passiva): sempre que você sobe de Nível, o ganho de PVs Máximos é reduzido em 5.
 
 ### Natureza Sombria
 
-- **Natureza Sombria** (Passiva): você tem -5 de Bloqueio a Dano Luminoso. Você não pode ter Imunidade a Dano Luminoso.
+- **Natureza Sombria** (Passiva): você tem -5 de Defesa a Dano Luminoso. Você não pode ter Imunidade a Dano Luminoso.
 
 ### Pária
 
-- **Pária** (Passiva): você tem Desvantagem em Testes de Persuasão e Enganação caso não esteja disfarçado, e Bônus de Teste +3 em Testes de Intimidação. Para se disfarçar, faça um Teste de Atuação com CD 15 ao finalizar um Descanso. Com uma Falha ou uma Falha Crítica, você não se disfarça. Com um Sucesso, você se disfarça, e as penalidades e os benefícios dessa Habilidade são anulados. Com um Sucesso Crítico, você anula as penalidades, mas mantém os benefícios. A CD pode variar, a depender das circunstâncias, e você também pode realizar esse Teste em outros momentos, caso o Mestre permita.
+- **Pária** (Passiva): você tem Desvantagem em Testes de Persuasão e Enganação caso não esteja disfarçado, e +3 em Testes de Intimidação. Para se disfarçar, faça um Teste de Ladroagem ou Enganação (à sua escolha) com CD 11 ao finalizar um Descanso. Com uma Falha, você não se disfarça. Com um Sucesso, você se disfarça, e as penalidades e os benefícios dessa Habilidade são anulados. A CD pode variar, a depender das circunstâncias, e você também pode realizar esse Teste em outros momentos, caso o Mestre permita.
 
 ## Revenã Zumbi
 
@@ -28,15 +28,15 @@ Os Revenãs Zumbis são cadáveres reanimados que mantêm a carne, ainda que apo
 
 #### Incansável
 
-- **Incansável** (Passiva): você é Imune a qualquer valor de exaustão, podendo escolher por quais é afetado, se desejar. A exceção é a exaustão ocasionada por estar sobrecarregado (exceder a Capacidade de Carga). Para mais detalhes, confira o Capítulo 4 - Equipamentos. Além disso, caso esteja Morrendo, seu Vigor não é diminuído, mesmo sem uma instância de cura. Os demais efeitos das Condições Morrendo e Incapacitado continuam valendo, como as falhas automáticas em Salvaguardas de Força e Destreza e as regras de instâncias de dano e de cura.
+- **Incansável** (Passiva): você é Imune a qualquer valor de exaustão, podendo escolher por quais é afetado, se desejar. A exceção é a exaustão ocasionada por estar sobrecarregado (exceder a Capacidade de Carga). Para mais detalhes, confira o Capítulo 4 - Equipamentos. Além disso, caso esteja Morrendo, seu Vigor não é diminuído e é recuperado normalmente. Os demais efeitos das Condições Morrendo continuam valendo, como as falhas automáticas em Salvaguardas de Reflexos e as regras de instâncias de dano recebidas.
 
 #### Regeneração dos Mortos
 
-- **Regeneração dos Mortos** (Passiva | Requisitos de Uso: não estar Morrendo): você recupera PVs iguais ao seu Bônus de Proficiência (Lendário) ao final de cada Encontro. Essa recuperação conta como uma instância de cura.
+- **Regeneração dos Mortos** (Passiva | Requisitos de Uso: não estar Morrendo): você recupera PVs iguais ao dobro do seu Nível ao final de cada Encontro. Essa recuperação conta como uma instância de cura.
 
 #### Praga
 
-- **Praga** (Passiva): seus Ataques transmitem energia sombria. Você recebe Bônus de Dano igual ao valor de um Atributo, à sua escolha, em qualquer Ataque. O Bônus de Dano é de Dano Sombrio. Você pode escolher não utilizar essa Habilidade sempre que quiser.
+- **Praga** (Passiva): seus Ataques transmitem energia sombria. Você causa dano adicional igual ao valor de um Atributo, à sua escolha, em qualquer Ataque. O adicional é de Dano Sombrio. Você pode escolher não utilizar essa Habilidade sempre que quiser.
 
 ## Revenã Esqueleto
 
@@ -46,7 +46,7 @@ Os Revenãs Esqueletos são mortos reduzidos aos ossos, capazes de separar os pr
 
 #### Ossudo
 
-- **Ossudo** (Passiva): você é Imune a Dano Sanguíneo e a Dano Venenoso. Você possui Bloqueio a Dano Ígneo e a Dano Perfurante iguais ao valor de um Atributo, à sua escolha. Por último, você possui -5 de Bloqueio a Dano de Impacto.
+- **Ossudo** (Passiva): você é Imune a Dano Sanguíneo e a Dano Venenoso. Você possui Defesas adicionais a Dano Ígneo e a Dano Perfurante iguais ao valor de um Atributo, à sua escolha. Por último, você possui -5 de Defesa a Dano de Impacto.
 
 #### Desencaixar
 
@@ -61,8 +61,8 @@ Caso uma parte desencaixada receba dano, você não o recebe, mas perde o contro
 
 #### Cálcio
 
-- **Cálcio** (Passiva): ao receber uma instância de cura, você recupera quaisquer membros perdidos. Além disso, você pode escolher recuperar um membro que você desencaixou. Nesse caso, você perde o controle do membro desencaixado e recebe um novo. Sempre que receber uma instância de cura que não venha de uma Poção, você recupera PVs adicionais iguais ao valor de um Atributo, à sua escolha. Esse aumento não se aplica à cura de Descansos. Ao tomar uma Poção de Cura, você a derrama em seus ossos, que a absorvem, curando sempre o máximo possível dela. Para mais detalhes, confira o Capítulo 4.5 - Itens Consumíveis.
+- **Cálcio** (Passiva): ao receber uma instância de cura, você recupera quaisquer membros perdidos. Além disso, você pode escolher recuperar um membro que você desencaixou. Nesse caso, você perde o controle do membro desencaixado e recebe um novo. Sempre que receber uma instância de cura que não venha de uma Poção, você recupera PVs adicionais iguais ao valor de um Atributo, à sua escolha. Ao tomar uma Poção de Cura, você a derrama em seus ossos, que a absorvem, curando sempre o máximo possível dela. Para mais detalhes, confira o Capítulo 4.5 - Itens Consumíveis.
 
 #### Se Juntar
 
-- **Se Juntar** (Passiva | Limite de Usos: uma vez por Descanso Longo): ao chegar a 0 PVs, seus ossos se separam, caem no chão e se juntam novamente, fazendo você retornar com PVs iguais ao seu Bônus de Proficiência (Treinado), e isso conta como uma instância de cura.
+- **Se Juntar** (Passiva | Limite de Usos: uma vez por Descanso): ao chegar a 0 PVs, seus ossos se separam, caem no chão e se juntam novamente, fazendo você retornar com PVs iguais ao dobro do seu Nível, e isso conta como uma instância de cura.

@@ -8,11 +8,11 @@ Os Altos Elfos têm facilidade em aprender sobre temas diversos. São uma Raça 
 
 Você aprende com seus erros.
 
-- **Adaptação Élfica** (Passiva): ao falhar em um Teste, você recebe Bônus de Teste +1 no seu próximo Teste. Esse bônus se acumula a cada falha consecutiva e é perdido ao ser bem-sucedido em um Teste. O único Teste que não é beneficiado por esta Habilidade é o Teste para Desviar. Ele ainda conta para aumentar o bônus caso você falhe nele, mas o bônus não pode ser utilizado nele.
+- **Adaptação Élfica** (Passiva): ao falhar em um Teste, você recebe 1 Bênção no seu próximo Teste. Você acumula Bênçãos a cada falha consecutiva e perde todas ao ser bem-sucedido em um Teste. O único Teste que não é beneficiado por esta Habilidade é o Teste para Desviar. Ele ainda conta para aumentar o bônus caso você falhe nele, mas o bônus não pode ser utilizado nele.
 
 #### Descanso Élfico
 
-- **Descanso Élfico** (Passiva | Limite de Usos: uma vez por Descanso): a primeira instância de cura e a primeira instância de restauração de Mana de cada Descanso recuperam, gratuitamente, PVs e PMs adicionais iguais ao seu Bônus de Proficiência (Treinado). Esses valores fazem parte dessas instâncias, e não contam como instâncias adicionais. A quantidade de horas descansadas não influi nesta Habilidade.
+- **Descanso Élfico** (Passiva | Limite de Usos: uma vez por Descanso): ao ter um Descanso, você tem uma Bênção no primeiro Teste que realizar em combate.
 
 ## Elfo da Floresta
 

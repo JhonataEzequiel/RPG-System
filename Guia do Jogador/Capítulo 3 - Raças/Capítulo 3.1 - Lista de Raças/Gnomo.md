@@ -10,7 +10,7 @@ Os Gnomos Feéricos são encontrados em florestas encantadas, em terras de fadas
 
 Você possui uma barreira mágica que o protege, a qual o acompanha o tempo todo e é desfeita ao receber dano.
 
-- **Proteção das Fadas** (Passiva | Duração: até receber dano | Limite de Usos: uma vez por Encontro): você tem +7 de Bloqueio Físico, Bloqueio Mágico, Bloqueio a Dano Ácido e Bloqueio a Dano Venenoso até receber a primeira instância de dano em um Encontro. Esse bônus vale para essa instância, mesmo que os Bloqueios a reduzam a 0, e a proteção é desfeita logo em seguida. Dano Contínuo não desfaz a proteção, mas Dano Persistente desfaz.
+- **Proteção das Fadas** (Passiva | Duração: até receber dano | Limite de Usos: uma vez por Encontro): você tem metade do seu Nível +1 como adicional em todas as suas Defesas até receber a primeira instância de dano em um Encontro. Esse bônus vale para essa instância, mesmo que as Defesas a reduzam a 0, e a proteção é desfeita logo em seguida. Dano Contínuo não desfaz a proteção, mas Dano Persistente desfaz.
 
 ## Gnomo da Natureza
 
@@ -22,7 +22,7 @@ O Gnomo da Natureza pode se comunicar com os espíritos ao seu redor, sendo capa
 
 - **Alternar Forma** (Ativa | Custo de Vigor: 1): você ativa uma forma à sua escolha ou passa para a outra, caso já esteja em uma.
 - **Desativar Formas** (Ativa | Ação Livre): você desativa ambas as formas, voltando a um estado neutro em que nenhuma das duas está ativa.
-- **Primeira Forma** (Passiva | Requisitos de Uso: estar com a Primeira Forma ativa): cascas de árvore crescem em seu corpo, deixando-o mais resistente e parrudo. Você recebe +3 de Precisão.
-- **Segunda Forma** (Passiva | Requisitos de Uso: estar com a Segunda Forma ativa): você absorve energia da natureza ao seu redor, fazendo seu corpo ficar mais esguio e leve e emanar uma pequena aura pálida. Seu Deslocamento aumenta em 4,5 metros.
+- **Primeira Forma** (Passiva | Requisitos de Uso: estar com a Primeira Forma ativa): cascas de árvore crescem em seu corpo, deixando-o mais resistente e parrudo. Você recebe 1 Bênção em Salvaguardas de Fortitude enquanto estiver nessa forma, e tem +1 de Precisão.
+- **Segunda Forma** (Passiva | Requisitos de Uso: estar com a Segunda Forma ativa): você absorve energia da natureza ao seu redor, fazendo seu corpo ficar mais esguio e leve e emanar uma pequena aura pálida. Seu Deslocamento aumenta em 4,5 metros, e sua primeira Ação de Movimentação em combate não custa Vigor.
 
 Você não pode estar com as duas formas ativas ao mesmo tempo.

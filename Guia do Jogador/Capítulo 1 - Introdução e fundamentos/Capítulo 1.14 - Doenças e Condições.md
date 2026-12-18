@@ -76,7 +76,7 @@ Seu Vigor, incluindo o Vigor Temporário, é 0 e não é recuperado enquanto voc
 
 Um aliado pode realizar um Teste de Medicina (CD 8) para estabilizar você:
 
-- **Sucesso**: você volta à consciência com uma quantidade de PVs igual ao máximo do seu Dado de Vida mais o seu valor de Constituição, e tem -4 de Vigor Máximo até o início do seu próximo Turno. A Condição é encerrada.
+- **Sucesso**: você volta à consciência com uma quantidade de PVs igual a 35 + o seu valor de Constituição, e tem -4 de Vigor Máximo até o início do seu próximo Turno. A Condição é encerrada.
 - **Falha**: nada acontece.
 
 Instâncias de cura também funcionam. Você recupera a quantidade de PVs especificada e sofre a penalidade de -4 de Vigor Máximo até o início do seu próximo Turno. A Condição é encerrada.
