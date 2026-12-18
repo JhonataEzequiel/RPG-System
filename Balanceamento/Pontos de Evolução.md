@@ -42,12 +42,12 @@ A tabela a seguir mostra o custo de cada compra.
 
 Algumas compras possuem um teto, que limita a quantidade que você pode comprar durante um mesmo Nível.
 
-|Compra|Teto por Nível|
-|---|---|
-|PVs Máximos|30|
-|PMs Máximos|10|
-|Pontos de Atributo|2|
-|Pontos de Habilidade|sem teto|
+| Compra               | Teto por Nível |
+| -------------------- | -------------- |
+| PVs Máximos          | 30             |
+| PMs Máximos          | 10             |
+| Pontos de Atributo   | 3              |
+| Pontos de Habilidade | sem teto       |
 
 O teto vale para o Nível em que você faz a compra, e não para o Nível em que você recebeu os PEs. Guardar PEs, portanto, permite que você gaste mais de uma vez, mas nunca o faz ultrapassar os tetos de um Nível. Um Nível em que você não compra algo não aumenta o teto dos Níveis seguintes.
 

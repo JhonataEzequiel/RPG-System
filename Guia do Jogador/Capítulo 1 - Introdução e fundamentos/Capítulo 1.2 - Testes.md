@@ -76,6 +76,20 @@ Efeitos temporários podem levar um Atributo abaixo de -10. Nesse caso, a mesma 
 
 Quando um Teste usar dois Atributos e ambos forem negativos, as Maldições de cada um se acumulam, assim como as Maldições de outras fontes.
 
+## Impacto dos Atributos com valor acima de 10
+
+Caso um Atributo seu ultrapasse o valor 10, você recebe 1 Bênção para cada valor ímpar acima de 10, espelhando a regra dos valores negativos.
+
+|Valor do Atributo|Bênçãos|
+|---|---|
+|11 ou 12|1|
+|13 ou 14|2|
+|15 ou 16|3|
+|17 ou 18|4|
+|19 ou 20|5|
+
+Quando um Teste usar dois Atributos e ambos ultrapassarem o valor 10, as Bênçãos de cada um também se acumulam, assim como as Bênçãos de outras fontes.
+
 ## Salvaguardas
 
 Salvaguardas são Testes feitos com o intuito de resistir ou evitar um efeito, seja total ou parcialmente. Há três tipos de Salvaguarda: Reflexos, Fortitude e Vontade. Cada tipo usa Atributos diferentes: Reflexos usa apenas um, enquanto Fortitude e Vontade usam dois, indicados a seguir:

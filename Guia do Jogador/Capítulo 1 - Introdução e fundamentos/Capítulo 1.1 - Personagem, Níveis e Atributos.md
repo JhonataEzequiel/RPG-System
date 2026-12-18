@@ -54,7 +54,7 @@ Por padrão, o valor máximo que um Atributo de um PDJ pode assumir depende do s
 |12 e 13|9|
 |14 ou mais|10|
 
-Caso prefira uma fórmula, o Limite de Atributo é dado pelo seu Nível dividido por 2 (arredondado para baixo), acrescido de 3, com máximo de 10.
+Caso prefira uma fórmula, o Limite de Atributo é dado pelo seu Nível dividido por 2 (arredondado para baixo), acrescido de 3. Por padrão, o limite máximo é 10.
 
 Efeitos temporários que modifiquem o valor de um Atributo podem ultrapassar quaisquer limites, tanto positivos quanto negativos, incluindo o Limite de Atributo e o valor mínimo de -10.
 
@@ -68,11 +68,13 @@ Cada Atributo possui um dado associado a ele. Esse dado pode ser 1d4, 1d6, 1d8, 
 |3 a 4|1d6|
 |5 a 6|1d8|
 |7 a 8|1d10|
-|9 a 10|1d12|
+|9 ou superior|1d12|
 
-### Atributos com valor negativo
+### Atributos com valor negativo ou maior que 10
 
-Quando o valor de um Atributo é negativo, ele se torna prejudicial para você. Além de subtrair nas regras e efeitos que somam o valor do Atributo. Demais efeitos serão explicados no próximo subcapítulo.
+Quando o valor de um Atributo é negativo, ele se torna prejudicial para você. Além de subtrair nas regras e efeitos que somam o valor do Atributo, ele causa outros efeitos, explicados no próximo subcapítulo.
+
+Caso um Atributo ultrapasse o valor 10, seja por uma regra à parte ou por um bônus temporário, ele também recebe alguns efeitos adicionais, descritos no próximo subcapítulo.
 
 ### Descrição básica dos Atributos
 
