@@ -10,16 +10,16 @@ Algumas predefinições possuem duas linhas. Nesse caso, use a primeira linha no
 
 Você pode trocar de predefinição a qualquer Nível, e nada impede que você ajuste uma compra por conta própria, desde que você respeite os custos e os tetos. Os Pontos de Atributo da tabela são os comprados com Pontos de Evolução, ou seja, não incluem os 7 iniciais.
 
-|Predefinição|Pontos de Atributo|Pontos de Habilidade|PVs|PMs|Pontos de Evolução gastos|
-|---|---|---|---|---|---|
-|Equilibrado (Nível ímpar)|1|1|14|4|50|
-|Equilibrado (Nível par)|1|2|10|2|50|
-|Tanque (Nível ímpar)|1|0|30|0|50|
-|Tanque (Nível par)|0|3|26|0|50|
-|Conjurador|1|1|2|10|50|
-|Especialista (Nível ímpar)|2|1|2|0|50|
-|Especialista (Nível par)|1|3|6|0|50|
-|Versátil|1|2|14|0|50|
+| Predefinição               | Pontos de Atributo | Pontos de Habilidade | PVs | PMs | Pontos de Evolução gastos |
+| -------------------------- | ------------------ | -------------------- | --- | --- | ------------------------- |
+| Equilibrado (Nível ímpar)  | 1                  | 1                    | 14  | 4   | 50                        |
+| Equilibrado (Nível par)    | 1                  | 2                    | 10  | 2   | 50                        |
+| Tanque (Nível ímpar)       | 1                  | 0                    | 30  | 0   | 50                        |
+| Tanque (Nível par)         | 0                  | 3                    | 26  | 0   | 50                        |
+| Conjurador                 | 1                  | 1                    | 2   | 10  | 50                        |
+| Especialista (Nível ímpar) | 2                  | 1                    | 2   | 0   | 50                        |
+| Especialista (Nível par)   | 1                  | 3                    | 6   | 0   | 50                        |
+| Versátil                   | 1                  | 2                    | 14  | 0   | 50                        |
 
 ### Equilibrado
 

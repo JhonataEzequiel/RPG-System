@@ -1,4 +1,4 @@
-Este capítulo é dedicado a destrinchar as principais regras de equipamentos. As regras e as listas de Armaduras, Armas e Escudos estão nos seus próprios capítulos: Capítulo 4.1 - Armaduras, Capítulo 4.2 - Armas e Capítulo 4.3 - Escudos.
+Este capítulo é dedicado a destrinchar as principais regras de equipamentos. As regras e as listas de Armaduras, Armas e Escudos estão nos seus próprios capítulos: Capítulo 4.2 - Armaduras, Capítulo 4.3 - Armas e Capítulo 4.4 - Escudos.
 
 ## Capacidade de Carga
 
@@ -6,55 +6,21 @@ O valor que mede o quanto você pode carregar é chamado de Capacidade de Carga.
 
 A Capacidade de Carga é dada por:
 
-**Capacidade de Carga = 20 + Força x NV**
+**Capacidade de Carga = 20 + Força**
 
-Nela, Força é o seu valor de Força e NV é o seu Nível atual. Um valor de Força negativo é contado como 0. O cálculo sempre usa o valor e o Nível que você possui no momento. O Mestre decide se os efeitos temporários sobre o seu valor de Força influenciam a Capacidade de Carga.
+Nela, Força é o seu valor de Força. Um valor de Força negativo é contado como 0. O cálculo sempre usa o valor que você possui no momento. O Mestre decide se os efeitos temporários sobre o seu valor de Força influenciam a Capacidade de Carga.
+
+### Metade da Carga
+
+Caso você passe da metade da sua Capacidade de Carga, você recebe 1 Maldição para Desviar.
 
 ### Sobrecarga
 
 Você está sobrecarregado caso o Peso total que você carrega exceda a sua Capacidade de Carga. Enquanto estiver sobrecarregado, o seu Deslocamento é reduzido pela metade. Caso qualquer outro efeito que diminua o seu Deslocamento esteja ativo, o seu Deslocamento passa a ser 0.
 
-Caso o Peso total exceda o dobro da Capacidade de Carga, o seu valor de exaustão aumenta em 1. Além disso, ele aumenta em mais 1 para cada 10 unidades de Peso acima do dobro da Capacidade de Carga.
+Caso o Peso total exceda o dobro da Capacidade de Carga, o seu valor de exaustão aumenta em 1. Além disso, ele aumenta em mais 1 para cada 5 unidades de Peso acima do dobro da Capacidade de Carga.
 
 Ao reduzir o Peso, os efeitos da sobrecarga deixam de valer na mesma medida. O Deslocamento volta ao normal quando o Peso total se torna igual ou inferior à Capacidade de Carga, e o valor de exaustão causado pela sobrecarga diminui conforme o Peso total cai abaixo dos limites que o causaram.
-
-## Escalas
-
-Armaduras e Armas, cujas regras estão no Capítulo 4.1 - Armaduras e no Capítulo 4.2 - Armas, possuem Escalas. Uma Escala é uma ligação entre um item e um dos seus Atributos: quanto mais alto for o seu valor nesse Atributo, mais bônus o item concede a você. Assim, uma Espada Longa com Escala em Força fica mais forte conforme você aumenta a sua Força.
-
-### Como é uma Escala
-
-Toda Escala tem duas informações:
-
-- **Atributo**: o Atributo ao qual ela está ligada. Pode ser qualquer um deles, a depender do item.
-- **Letra**: E, D, C, B, A ou S, em ordem crescente. Uma Escala S é superior a uma Escala A, que é superior a uma B, e assim por diante. Quanto maior a letra, maior o bônus que a Escala concede.
-
-Um mesmo item pode ter até duas Escalas, mas não pode ter duas Escalas em um mesmo Atributo. Os bônus de cada Escala só valem enquanto você estiver com o item equipado e atender aos requisitos dele.
-
-### Degraus de Escala
-
-Cada vez que o valor do Atributo de uma Escala chega a um valor par (por exemplo, 2, 4, 6, 8 e 10), você ganha 1 Degrau de Escala. Cada Degrau de Escala concede o bônus da letra da Escala, e os Degraus são cumulativos: o bônus de cada um se soma ao dos anteriores. Valores ímpares não concedem nada novo. Com 5 de Atributo, por exemplo, você tem os mesmos Degraus que teria com 4.
-
-Para saber quantos Degraus de Escala você tem, divida o valor do Atributo por 2.
-
-|Valor do Atributo|Degraus de Escala|
-|---|---|
-|Abaixo de 2|0|
-|2 a 3|1|
-|4 a 5|2|
-|6 a 7|3|
-|8 a 9|4|
-|10|5|
-
-O bônus total de uma Escala é a quantidade de Degraus de Escala multiplicada pelo bônus de cada Degrau. Esse bônus depende da letra da Escala e de o item ser uma Armadura ou uma Arma, e está detalhado no Capítulo 4.1 - Armaduras e no Capítulo 4.2 - Armas, respectivamente.
-
-### Melhorando uma Escala
-
-Quando a letra de uma Escala sobe, por exemplo de C para B, todos os seus Degraus de Escala passam a conceder o bônus da nova letra, inclusive os que você já tinha. As regras para isso estão no Capítulo 4.6 - Aprimoramento e Infusões.
-
-### Escalas acima de 10
-
-As Escalas não têm um valor máximo de Atributo. Caso o seu valor no Atributo da Escala passe de 10, você continua ganhando 1 Degrau de Escala a cada valor par (12, 14, 16 e assim por diante). Isso é possível por meio de certas Habilidades, ao empunhar uma Arma em duas mãos, o que dobra a sua Força, ou pela regra opcional de evoluir além do Nível 20, disponível no Capítulo 2.1 - Evoluindo de Nível.
 
 ## Moedas
 
@@ -69,28 +35,36 @@ Moedas ditam a economia do jogo e servem como tesouro básico. Os preços variam
 
 Como regra geral, 100 moedas de qualquer tipo pesam 1 unidade de Peso. O Mestre pode optar por não contabilizar as moedas no cálculo da Capacidade de Carga ou por limitar a quantidade que um aventureiro pode carregar ao mesmo tempo, como 1.000 moedas no total.
 
+## Armas
+
+As Armas possuem três Traços de Classe, que são a maneira de classificá-las. Eles são: Leve, Média e Pesada. A principal diferença é que um Ataque com uma Arma Leve custa 2 de Vigor; com a Média, 3; e com a Pesada, 4. Confira mais detalhes sobre as Armas no Capítulo 4.3 - Armas.
+
+## Armaduras
+
+As Armaduras aumentam suas Defesas e também sua Postura. Elas não possuem Traços de Classe como as Armas, sendo sua eficiência ditada apenas pelo seu Peso. Confira mais detalhes sobre as Armas no Capítulo 4.4 - Armaduras.
+
 ## Grimórios
 
-Um Grimório aumenta a quantidade de Magias que você pode conhecer. Você passa uma Magia conhecida para um Grimório, que a guarda, liberando espaço na sua mente para aprender uma nova. Confira o Capítulo 4.4 - Grimórios.
+Um Grimório aumenta a quantidade de Magias que você pode conhecer. Você passa uma Magia conhecida para um Grimório, que a guarda, liberando espaço na sua mente para aprender uma nova. Confira o Capítulo 4.5 - Grimórios.
 
 ## Itens Consumíveis
 
-Alguns itens são consumíveis e podem ser utilizados apenas uma vez cada. Poções, Venenos, Resinas, Itens Arremessáveis, dentre outros, são considerados Itens Consumíveis. As regras de Itens Consumíveis estão no Capítulo 4.5 - Itens Consumíveis.
+Alguns itens são consumíveis e podem ser utilizados apenas uma vez cada. Poções, Venenos, Resinas, Itens Arremessáveis, dentre outros, são considerados Itens Consumíveis. As regras de Itens Consumíveis estão no Capítulo 4.6 - Itens Consumíveis.
 
 ### Itens Arremessáveis
 
 Alguns Itens Consumíveis são feitos para serem arremessados (confira a seção Arremessar no Capítulo 1.6 - Ações, movimentação, combate e dano). Arremessar um Item Arremessável que cause dano a um alvo único é um Ataque Físico à Distância, e não um Ataque com uma Arma à Distância. No entanto, para critérios de Proficiência, ele conta como uma Arma à Distância: caso você seja Proficiente em Armas à Distância, soma o seu Bônus de Proficiência à Precisão.
 
-Cada Item Arremessável possui regras próprias, como dano, alcance e efeitos, descritas no Capítulo 4.5 - Itens Consumíveis.
+Cada Item Arremessável possui regras próprias, como dano, alcance e efeitos, descritas no Capítulo 4.6 - Itens Consumíveis.
 
 ## Aprimoramento de Equipamentos
 
-É possível evoluir e modificar Armas, Armaduras e Escudos. Esses itens são refinados por um ferreiro ou encontrados já refinados como Tesouro durante as suas aventuras (confira o Capítulo 7.5 - Materiais e Tesouros para mais detalhes). Algumas modificações são feitas nas Escalas, alterando-as, assim como os Atributos referentes a elas. Outras são feitas melhorando aspectos básicos dos itens, como o dano das Armas. Para mais detalhes, consulte o Capítulo 4.6 - Aprimoramento e Infusões.
+É possível evoluir e modificar Armas, Armaduras e Escudos. Esses itens são refinados por um ferreiro ou encontrados já refinados como Tesouro durante as suas aventuras (confira o Capítulo 7.5 - Materiais e Tesouros para mais detalhes). Para mais detalhes, consulte o Capítulo 4.7 - Aprimoramento e Infusões.
 
 ## Itens Mágicos
 
-Por último, existem os Itens Mágicos. Um item se torna um Item Mágico caso possua Runas encravadas nele. Essas Runas concedem efeitos especiais diversos. Confira o Capítulo 4.7 - Itens Mágicos para mais detalhes.
+Por último, existem os Itens Mágicos. Um item se torna um Item Mágico caso possua Runas encravadas nele. Essas Runas concedem efeitos especiais diversos. Confira o Capítulo 4.8 - Itens Mágicos para mais detalhes.
 
 ## Outros Itens
 
-Os demais itens que possam ter alguma utilidade, mas que são considerados menos importantes, estão no Capítulo 4.8 - Outros Itens.
+Os demais itens que possam ter alguma utilidade, mas que são considerados menos importantes, estão no Capítulo 4.9 - Outros Itens.
