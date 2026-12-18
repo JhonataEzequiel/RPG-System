@@ -76,7 +76,7 @@ Você começa com 6 de Vigor Máximo.
 
 ### Postura inicial
 
-Você começa com 30 de Postura Máxima. Armaduras e outros efeitos podem aumentá-la.
+Você começa com 40 de Postura Máxima. Armaduras e outros efeitos podem aumentá-la.
 
 ## Passo 6 – Equipamento inicial
 

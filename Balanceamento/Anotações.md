@@ -69,11 +69,11 @@ Objetivo: as Armas ficam balanceadas entre si, mas com papéis diferentes. Eu n�
 
 Resultado:
 
-||Leve|Média|Pesada|
+|**Atributo**|**Leve**|**Média**|**Pesada**|
 |:--|:-:|:-:|:-:|
 |**Custo de Vigor**|2|3|4|
-|**Dano**|2|4|7|
-|**Dano à Postura**|1|2|3|
+|**Dano** (vetor)|2|4|7|
+|**Dano à Postura** (vetor)|1|2|3|
 |**Multiplicador de crítico**|×9|×4|×2|
 |**Dano por Vigor**|1,00|1,33|1,75|
 |**Postura por Vigor**|0,50|0,67|0,75|
@@ -132,6 +132,26 @@ Na coluna "Dados + média", o jogador rola até 3 dados e o restante vira valor 
 |8|14d8|3d8 + 50|63|
 |9|14d10|3d10 + 61|77|
 |10|14d12|3d12 + 72|91|
+
+## Dano à Postura
+
+Evoluir o Nível de uma Arma também aumenta o dano à Postura que ela causa. Utilizando 4 no vetor 1:2:3, temos:
+
+|NV da Arma|Leve|Média|Pesada|Média por Rodada (3 Ataques)|
+|---|---|---|---|---|
+|1–2|4|8|12|24|
+|3–4|6|12|18|36|
+|5–6|8|16|24|48|
+|7–9|10|20|30|60|
+|10|12|24|36|72|
+
+A fórmula seria:
+
+**Dano novo à Postura = Dano anterior à Postura + Dano base à Postura/2**
+
+Com o dano base à Postura = 4, temos:
+
+**Dano novo = Dano anterior + 2**
 
 ## Dano Base
 
@@ -202,14 +222,14 @@ Cada Escala de uma Arma é composta por um grau (E a S) ligado a um Atributo. O 
 
 Para Atributo menor que 2:
 
-$$
-U = 0
+$$  
+U = 0  
 $$
 
 Para Atributo igual ou superior a 2:
 
-$$
-U = \left\lfloor\frac{A}{2}\right\rfloor + G - 1
+$$  
+U = \left\lfloor\frac{A}{2}\right\rfloor + G - 1  
 $$
 
 O bônus é calculado por classe de Arma:
@@ -259,3 +279,43 @@ O valor de $\left\lfloor A/2 \right\rfloor$ faz com que Atributos ímpares usem 
 |A|35|42|49|56|63|70|77|84|91|98|
 |S|42|49|56|63|70|77|84|91|98|105|
 
+## Escalas de Armaduras
+
+### Postura nas Escalas da Armadura
+
+A fórmula de unidades é a mesma das Armas (U = ⌊A/2⌋ + G − 1). Cada unidade de Escala concede **5 de Postura**, e Atributo menor que 2 não concede nada.
+
+|Escala|Atr. 2|Atr. 4|Atr. 6|Atr. 8|Atr. 10|Atr. 12|Atr. 14|Atr. 16|Atr. 18|Atr. 20|
+|---|---|---|---|---|---|---|---|---|---|---|
+|E|5|10|15|20|25|30|35|40|45|50|
+|D|10|15|20|25|30|35|40|45|50|55|
+|C|15|20|25|30|35|40|45|50|55|60|
+|B|20|25|30|35|40|45|50|55|60|65|
+|A|25|30|35|40|45|50|55|60|65|70|
+|S|30|35|40|45|50|55|60|65|70|75|
+
+Para o jogador em progressão esperada, com duas Escalas e Atributo no teto do par de Níveis, a Postura Total (40 + bônus) fica assim:
+
+|NV da Armadura|Escala máx.|U por Escala|Postura Total|Postura ÷ dano por Rodada da Média|
+|---|---|---|---|---|
+|1|E|2|60|2,5|
+|2|E|2|60|2,5|
+|3|D|4|80|2,2|
+|4|D|4|80|2,2|
+|5|C|6|100|2,1|
+|6|C|6|100|2,1|
+|7|B|8|120|2,0|
+|8|B|8|120|2,0|
+|9|A|9|130|2,2|
+|10|S|10|140|1,9|
+
+## Defesa por Nível de Armadura
+
+A Defesa foi calibrada em 40% do dano médio de uma Arma Média no mesmo Nível, com dano base médio 15 (faixa 10–20), o Bônus de Melhoria da coluna "Só média" e duas Escalas no teto. O NV 10 bate com o seu exemplo (147 × 0,4 ≈ 59).
+
+|NV da Armadura|1|2|3|4|5|6|7|8|9|10|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Dano médio da Arma Média|31|41|61|65|85|89|107|115|131|147|
+|Defesa (Física e Mágica)|12|16|24|26|34|36|43|46|52|59|
+
+No NV 1, a defesa das Armaduras aumentará conforme o peso delas. O valor do Nível 1 será sempre par para facilitar as contas. Os valores serão: 4, 6, 8, 10, 12, 14, 16.

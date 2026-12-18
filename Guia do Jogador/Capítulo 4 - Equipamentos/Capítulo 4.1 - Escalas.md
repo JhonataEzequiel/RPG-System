@@ -1,135 +1,114 @@
-Armas e Armaduras possuem Escalas. Uma Escala é uma ligação entre um item e um dos seus Atributos: quanto maior for o valor desse Atributo, maior será o bônus que o item concede a você. Assim, uma Espada Longa com Escala em Força fica mais forte conforme você aumenta sua Força.
+Armas e Armaduras possuem Escalas. Uma Escala transforma um dos seus Atributos em bônus: quanto maior o Atributo e melhor a letra da Escala, maior o bônus que o item concede a você. Assim, uma Espada Longa com Escala em Força fica mais forte conforme você aumenta a sua Força.
 
-A Escala não concede um bônus diretamente. Primeiro, ela determina quantos Degraus de Escala você possui. Depois, esses Degraus são convertidos em um bônus, cujo valor depende do tipo de item.
+Nas Armas, o bônus é adicionado ao dano dos seus Ataques. Nas Armaduras, ele é adicionado à sua Postura Máxima. Os bônus são sempre inteiros, fixos e não cumulativos: vale apenas o bônus correspondente ao Atributo e à letra atuais da Escala, e, quando um dos dois mudar, o bônus anterior é substituído pelo novo, sem somar os dois.
 
-Para facilitar a compreensão, pense nas Escalas em três etapas:
+Você não precisa aprender como o cálculo funciona para utilizar as Escalas. Basta consultar as tabelas no fim deste subcapítulo: encontre a linha da letra da Escala e a coluna do valor do seu Atributo (ou a coluna do par imediatamente inferior, caso o valor seja ímpar) e adicione ao item o bônus que estiver na interseção. O restante do subcapítulo explica de onde vêm esses números, para quem quiser compreender a matemática por trás deles.
 
-1. **Seu Atributo** determina quantos Degraus você recebe.
-2. **A letra da Escala** acrescenta Degraus a esse total.
-3. **O tipo de item** determina quanto cada Degrau vale.
+O cálculo é o mesmo para Armas e Armaduras e tem dois passos:
+
+1. você converte o seu Atributo e a letra da Escala em Degraus de Escala; e
+2. você multiplica os Degraus por um valor que depende do item.
 
 ## Como é uma Escala
 
 Toda Escala tem duas informações:
 
 - **Atributo**: o Atributo ao qual ela está ligada. Pode ser qualquer um dos sete Atributos, a depender do item.
-- **Letra**: E, D, C, B, A ou S, em ordem crescente. Uma Escala S é superior a uma Escala A, que é superior a uma B, e assim por diante. Quanto maior a letra, mais Degraus adicionais a Escala concede.
+- **Letra**: E, D, C, B, A ou S, em ordem crescente. Uma Escala S é superior a uma Escala A, que é superior a uma B, e assim por diante.
 
-Um mesmo item pode ter até duas Escalas, mas não pode ter duas Escalas ligadas ao mesmo Atributo. Os bônus de cada Escala só valem enquanto você estiver com o item equipado e atender aos Requisitos dele.
+Um mesmo item pode ter até duas Escalas, mas não pode ter duas Escalas ligadas ao mesmo Atributo. Os bônus só valem enquanto você estiver com o item equipado e atender aos Requisitos dele.
 
-## Calculando os Degraus de Escala
+## Passo 1 – Calculando os Degraus de Escala
 
-Para calcular o bônus de uma Escala, siga estas etapas na ordem apresentada.
+Os Degraus de Escala são a soma de duas partes:
 
-### 1. Confira o valor do Atributo
+- **Degraus do Atributo**: metade do valor do Atributo, arredondada para baixo.
+- **Degraus da letra**: E = 0, D = 1, C = 2, B = 3, A = 4 e S = 5.
 
-Primeiro, veja quantos Degraus o valor do Atributo concede. Você recebe 1 Degrau a cada 2 pontos no Atributo. Valores ímpares contam como o par imediatamente inferior.
+**Degraus de Escala = (Atributo ÷ 2) + Degraus da letra**
 
-|Valor do Atributo|Degraus do Atributo|
-|---|---:|
-|Abaixo de 2|0|
-|2 ou 3|1|
-|4 ou 5|2|
-|6 ou 7|3|
-|8 ou 9|4|
-|10|5|
+Com um Atributo inferior a 2 (mesmo negativo), você possui 0 Degraus, independentemente da letra. Isso significa que uma Escala S não oferece bônus algum se o Atributo ligado a ela estiver abaixo de 2.
 
-Isso significa que Atributos 4 e 5 concedem a mesma quantidade de Degraus. Da mesma forma, Atributos 6 e 7 também concedem a mesma quantidade.
+Exemplo: você possui 7 de Força e utiliza um item com Escala C em Força.
 
-Importante: se o seu Atributo for inferior a 2, você não recebe Degraus. Nesse caso, a letra da Escala também não concede Degraus adicionais. Isso significa que uma Escala S não oferece bônus algum se o Atributo ligado a ela estiver abaixo de 2.
-
-### 2. Confira a letra da Escala
-
-Depois de calcular os Degraus do Atributo, veja quantos Degraus adicionais a letra da Escala concede.
-
-|Letra da Escala|Degraus adicionais|
-|---|---:|
-|E|0|
-|D|1|
-|C|2|
-|B|3|
-|A|4|
-|S|5|
-
-A letra E é o ponto inicial da escala e não concede Degraus adicionais. As letras seguintes concedem 1 Degrau a mais a cada avanço. Esses Degraus adicionais só são concedidos se o valor do Atributo for 2 ou superior.
-
-### 3. Some os Degraus
-
-Por fim, some os Degraus do Atributo aos Degraus adicionais da letra da Escala. O resultado é a quantidade total de Degraus de Escala.
-
-**Degraus de Escala = Degraus do Atributo + Degraus da letra**
-
-Exemplo: você possui 7 de Força e utiliza uma Arma com Escala C em Força.
-
-- Força 7 concede 3 Degraus.
-- Escala C concede 2 Degraus adicionais.
+- Força 7 concede 3 Degraus (7 ÷ 2 = 3,5, arredondado para 3).
+- Escala C concede 2 Degraus.
 - Você possui 5 Degraus de Escala no total.
 
-Outro exemplo: você possui 1 de Força e utiliza uma Arma com Escala S em Força.
+Se preferir consultar uma tabela, o total de Degraus para cada combinação de letra e Atributo é o seguinte. Para Atributos ímpares, use a coluna do par imediatamente inferior. Para Atributos acima de 20, use a fórmula.
 
-- Força 1 concede 0 Degraus.
-- Como seu Atributo é inferior a 2, a Escala S também não concede Degraus adicionais.
-- Você possui 0 Degraus de Escala no total.
+|Escala|Atr. 2|Atr. 4|Atr. 6|Atr. 8|Atr. 10|Atr. 12|Atr. 14|Atr. 16|Atr. 18|Atr. 20|
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+|E|1|2|3|4|5|6|7|8|9|10|
+|D|2|3|4|5|6|7|8|9|10|11|
+|C|3|4|5|6|7|8|9|10|11|12|
+|B|4|5|6|7|8|9|10|11|12|13|
+|A|5|6|7|8|9|10|11|12|13|14|
+|S|6|7|8|9|10|11|12|13|14|15|
 
-## Convertendo Degraus em bônus
+### Itens com duas Escalas
 
-O total de Degraus de Escala é convertido em um bônus. No caso das Armas, esse bônus é adicionado ao dano dos seus Ataques. O valor concedido por cada Degrau depende do Traço de Classe da Arma:
+Quando um item possui duas Escalas, calcule os Degraus de cada uma separadamente e some os dois totais.
 
-- **Arma Leve:** cada Degrau concede 2 de dano adicional.
-- **Arma Média:** cada Degrau concede 4 de dano adicional.
-- **Arma Pesada:** cada Degrau concede 7 de dano adicional.
+Exemplo: um item possui Escala B em Força e Escala D em Destreza. Você tem 7 de Força e 4 de Destreza.
 
-Para descobrir o bônus, multiplique a quantidade de Degraus pelo valor correspondente à classe da Arma.
+- Escala em Força: 3 Degraus do Atributo + 3 da letra = 6 Degraus.
+- Escala em Destreza: 2 Degraus do Atributo + 1 da letra = 3 Degraus.
+- Total: 9 Degraus de Escala.
+
+### Atributos acima de 10
+
+As Escalas não possuem limite máximo de Atributo. Acima de 10, você continua recebendo 1 Degrau do Atributo a cada 2 pontos. Assim, um Atributo 11 concede a mesma quantidade de Degraus que um Atributo 10, enquanto um Atributo 12 concede 1 Degrau a mais.
+
+Valores acima de 10 são possíveis por meio de certas Habilidades, ao empunhar uma Arma em duas mãos (o que dobra a sua Força) ou pela regra opcional de evoluir além do Nível 20, disponível no Capítulo 2.1 - Evoluindo de Nível e predefinições.
+
+## Passo 2 – Convertendo os Degraus em bônus
+
+Com os Degraus em mãos, basta multiplicá-los pelo valor do item:
+
+|Item|Bônus por Degrau|
+|---|---|
+|Arma Leve|2 de dano adicional|
+|Arma Média|4 de dano adicional|
+|Arma Pesada|7 de dano adicional|
+|Armadura|5 de Postura Máxima adicional|
 
 **Bônus da Escala = Degraus de Escala × bônus por Degrau**
 
-Retomando o exemplo anterior: você possui 5 Degraus de Escala. Se a Arma for Leve, cada Degrau concede 2 de dano adicional. Portanto, a Escala concede 5 × 2 = 10 de dano adicional.
+Nas Armas, o valor depende do Traço de Classe. Nas Armaduras, o valor é sempre o mesmo, pois elas não possuem Traços de Classe.
 
-Se a mesma Escala estivesse em uma Arma Média, concederia 20 de dano adicional. Em uma Arma Pesada, concederia 35.
+Retomando o exemplo de 5 Degraus de Escala (Força 7 com Escala C):
 
-Os bônus são inteiros, fixos e não cumulativos. Use apenas o bônus correspondente aos valores atuais do Atributo e da letra da Escala. Por exemplo, se o seu Atributo aumentar, calcule novamente os Degraus e substitua o bônus anterior pelo novo; não some os dois.
+- em uma Arma Leve, o bônus é 5 × 2 = 10 de dano adicional;
+- em uma Arma Média, o bônus é 5 × 4 = 20 de dano adicional;
+- em uma Arma Pesada, o bônus é 5 × 7 = 35 de dano adicional; e
+- em uma Armadura, o bônus é 5 × 5 = 25 de Postura Máxima adicional.
 
-## Itens com duas Escalas
+No exemplo do item com duas Escalas, que totalizou 9 Degraus:
 
-Um item pode possuir duas Escalas, desde que cada uma esteja ligada a um Atributo diferente. Nesse caso, calcule os Degraus de cada Escala separadamente, converta cada uma em seu respectivo bônus e some os bônus obtidos.
+- em uma Arma Leve, o bônus é 9 × 2 = 18 de dano adicional;
+- em uma Arma Média, o bônus é 9 × 4 = 36 de dano adicional;
+- em uma Arma Pesada, o bônus é 9 × 7 = 63 de dano adicional; e
+- em uma Armadura, o bônus é 9 × 5 = 45 de Postura Máxima adicional.
 
-Exemplo: uma Arma possui Escala B em Força e Escala D em Destreza. Você tem 7 de Força e 4 de Destreza.
-
-Escala em Força:
-
-- Força 7 concede 3 Degraus.
-- Escala B concede 3 Degraus adicionais.
-- Total: 6 Degraus de Escala.
-
-Escala em Destreza:
-
-- Destreza 4 concede 2 Degraus.
-- Escala D concede 1 Degrau adicional.
-- Total: 3 Degraus de Escala.
-
-Somando as duas Escalas, você possui 9 Degraus. Se a Arma for Leve, cada Degrau concede 2 de dano adicional, totalizando 18 de dano adicional. Se for Média, o bônus será 36; se for Pesada, será 63.
+Uma dica é anotar na ficha o bônus já calculado ao lado do item e atualizá-lo apenas quando o seu Atributo ou a letra da Escala mudarem.
 
 ## Melhorando uma Escala
 
-Quando a letra de uma Escala sobe, você ganha 1 Degrau adicional para cada letra avançada, desde que o valor do Atributo ligado a ela seja 2 ou superior.
+A letra de uma Escala sobe por meio do Aprimoramento do item, explicado no Capítulo 4.7 - Aprimoramento e Infusões. Cada letra avançada concede 1 Degrau adicional, desde que o Atributo ligado à Escala seja 2 ou superior.
 
-Por exemplo, ao melhorar uma Escala de C para A, você avança duas letras e ganha 2 Degraus adicionais.
+## Tabelas de consulta
 
-A letra mais alta que uma Escala pode alcançar depende do Nível do item. As regras para isso estão no Capítulo 4.7 - Aprimoramento e Infusões.
+As tabelas a seguir mostram o bônus de uma Escala para cada Armas e Armaduras, já calculado. Para consultá-las, siga estes passos:
 
-## Escalas acima de 10
+1. escolha a tabela do seu item;
+2. encontre a linha da letra da Escala e a coluna do valor do Atributo ligado a ela. Para Atributos ímpares, use a coluna do par imediatamente inferior. Por exemplo, para um Atributo 7, consulte a coluna Atr. 6;
+3. o número na interseção é o bônus da Escala. Nas Armas, ele é dano adicional, e, nas Armaduras, é Postura Máxima adicional; e
+4. se o item possuir duas Escalas, consulte a tabela para cada uma e some os dois bônus.
 
-As Escalas não possuem um limite máximo de Atributo. Caso o valor do seu Atributo passe de 10, você continua ganhando 1 Degrau do Atributo a cada 2 pontos adicionais, sempre nos valores pares: 12, 14, 16 e assim por diante.
+Atributos inferiores a 2 não concedem bônus. As tabelas apresentam valores até 20 de Atributo. É extremamente raro uma Campanha chegar a esse ponto, mas, caso aconteça, utilize o cálculo explicado nos passos anteriores.
 
-Assim, um Atributo 11 concede a mesma quantidade de Degraus que um Atributo 10, enquanto um Atributo 12 concede 1 Degrau a mais. Isso é possível por meio de certas Habilidades, ao empunhar uma Arma em duas mãos, o que dobra sua Força, ou pela regra opcional de evoluir além do Nível 20, disponível no Capítulo 2.1 - Evoluindo de Nível.
-
-## Escalas de Arma
-
-O bônus concedido a uma Arma pelas Escalas depende do Traço de Classe da Arma. As tabelas a seguir mostram o bônus total de dano para cada combinação de valor de Atributo e letra da Escala.
-
-Para consultar uma tabela, encontre a linha correspondente à letra da Escala e a coluna correspondente ao valor do Atributo. O número na interseção é o bônus de dano concedido pela Escala.
-
-As tabelas mostram apenas valores pares de Atributo porque os valores ímpares concedem os mesmos Degraus que o par imediatamente inferior. Por exemplo, para um Atributo 7, consulte a coluna Atr. 6; para um Atributo 9, consulte a coluna Atr. 8.
+Exemplo: você possui 7 de Força e utiliza um item com Escala C em Força. Na coluna Atr. 6 e na linha C, o bônus é 10 em uma Arma Leve, 20 em uma Arma Média, 35 em uma Arma Pesada e 25 em uma Armadura.
 
 ### Armas Leves
 
@@ -144,52 +123,33 @@ As tabelas mostram apenas valores pares de Atributo porque os valores ímpares c
 
 ### Armas Médias
 
-|Escala|Atr. 2|Atr. 4|Atr. 6|Atr. 8|Atr. 10|Atr. 12|Atr. 14|Atr. 16|Atr. 18|Atr. 20|
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|E|4|8|12|16|20|24|28|32|36|40|
-|D|8|12|16|20|24|28|32|36|40|44|
-|C|12|16|20|24|28|32|36|40|44|48|
-|B|16|20|24|28|32|36|40|44|48|52|
-|A|20|24|28|32|36|40|44|48|52|56|
-|S|24|28|32|36|40|44|48|52|56|60|
+| Escala | Atr. 2 | Atr. 4 | Atr. 6 | Atr. 8 | Atr. 10 | Atr. 12 | Atr. 14 | Atr. 16 | Atr. 18 | Atr. 20 |
+| ------ | -----: | -----: | -----: | -----: | ------: | ------: | ------: | ------: | ------: | ------: |
+| E      |      4 |      8 |     12 |     16 |      20 |      24 |      28 |      32 |      36 |      40 |
+| D      |      8 |     12 |     16 |     20 |      24 |      28 |      32 |      36 |      40 |      44 |
+| C      |     12 |     16 |     20 |     24 |      28 |      32 |      36 |      40 |      44 |      48 |
+| B      |     16 |     20 |     24 |     28 |      32 |      36 |      40 |      44 |      48 |      52 |
+| A      |     20 |     24 |     28 |     32 |      36 |      40 |      44 |      48 |      52 |      56 |
+| S      |     24 |     28 |     32 |     36 |      40 |      44 |      48 |      52 |      56 |      60 |
 
 ### Armas Pesadas
 
-|Escala|Atr. 2|Atr. 4|Atr. 6|Atr. 8|Atr. 10|Atr. 12|Atr. 14|Atr. 16|Atr. 18|Atr. 20|
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|E|7|14|21|28|35|42|49|56|63|70|
-|D|14|21|28|35|42|49|56|63|70|77|
-|C|21|28|35|42|49|56|63|70|77|84|
-|B|28|35|42|49|56|63|70|77|84|91|
-|A|35|42|49|56|63|70|77|84|91|98|
-|S|42|49|56|63|70|77|84|91|98|105|
+| Escala | Atr. 2 | Atr. 4 | Atr. 6 | Atr. 8 | Atr. 10 | Atr. 12 | Atr. 14 | Atr. 16 | Atr. 18 | Atr. 20 |
+| ------ | -----: | -----: | -----: | -----: | ------: | ------: | ------: | ------: | ------: | ------: |
+| E      |      7 |     14 |     21 |     28 |      35 |      42 |      49 |      56 |      63 |      70 |
+| D      |     14 |     21 |     28 |     35 |      42 |      49 |      56 |      63 |      70 |      77 |
+| C      |     21 |     28 |     35 |     42 |      49 |      56 |      63 |      70 |      77 |      84 |
+| B      |     28 |     35 |     42 |     49 |      56 |      63 |      70 |      77 |      84 |      91 |
+| A      |     35 |     42 |     49 |     56 |      63 |      70 |      77 |      84 |      91 |      98 |
+| S      |     42 |     49 |     56 |     63 |      70 |      77 |      84 |      91 |      98 |     105 |
 
-As tabelas apresentam os valores até 20 de Atributo para facilitar a consulta. É extremamente raro uma Campanha chegar a esse ponto, mas, caso isso aconteça, basta consultar o valor atual e anotar o bônus na sua ficha. Para Atributos acima de 20, utilize a fórmula opcional a seguir.
+### Armaduras
 
-## Fórmula opcional
-
-A fórmula abaixo reproduz o cálculo dos Degraus de Escala. Ela serve para quem deseja compreender a matemática por trás das tabelas ou precisa calcular o bônus para Atributos acima de 20.
-
-Para Atributo inferior a 2:
-
-$$
-D = 0
-$$
-
-Para Atributo igual ou superior a 2:
-
-$$
-D = \left\lfloor\frac{A}{2}\right\rfloor + G - 1
-$$
-
-O bônus da Arma é calculado de acordo com sua classe:
-
-- **Leve:** bônus = 2D
-- **Média:** bônus = 4D
-- **Pesada:** bônus = 7D
-
-Sendo:
-
-- **A**: valor atual do Atributo;
-- **G**: grau numérico da Escala (E = 1, D = 2, C = 3, B = 4, A = 5, S = 6);
-- **D**: quantidade total de Degraus de Escala.
+| Escala | Atr. 2 | Atr. 4 | Atr. 6 | Atr. 8 | Atr. 10 | Atr. 12 | Atr. 14 | Atr. 16 | Atr. 18 | Atr. 20 |
+| ------ | -----: | -----: | -----: | -----: | ------: | ------: | ------: | ------: | ------: | ------: |
+| E      |      5 |     10 |     15 |     20 |      25 |      30 |      35 |      40 |      45 |      50 |
+| D      |     10 |     15 |     20 |     25 |      30 |      35 |      40 |      45 |      50 |      55 |
+| C      |     15 |     20 |     25 |     30 |      35 |      40 |      45 |      50 |      55 |      60 |
+| B      |     20 |     25 |     30 |     35 |      40 |      45 |      50 |      55 |      60 |      65 |
+| A      |     25 |     30 |     35 |     40 |      45 |      50 |      55 |      60 |      65 |      70 |
+| S      |     30 |     35 |     40 |     45 |      50 |      55 |      60 |      65 |      70 |      75 |
