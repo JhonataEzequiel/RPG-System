@@ -137,13 +137,13 @@ Na coluna "Dados + média", o jogador rola até 3 dados e o restante vira valor 
 
 Evoluir o Nível de uma Arma também aumenta o dano à Postura que ela causa. Utilizando 4 no vetor 1:2:3, temos:
 
-|NV da Arma|Leve|Média|Pesada|Média por Rodada (3 Ataques)|
-|---|---|---|---|---|
-|1–2|4|8|12|24|
-|3–4|6|12|18|36|
-|5–6|8|16|24|48|
-|7–9|10|20|30|60|
-|10|12|24|36|72|
+| NV da Arma | Leve | Média | Pesada | Média por Rodada (3 Ataques) |
+| ---------- | ---- | ----- | ------ | ---------------------------- |
+| 1–2        | 4    | 8     | 12     | 24                           |
+| 3–4        | 6    | 12    | 18     | 36                           |
+| 5–6        | 8    | 16    | 24     | 48                           |
+| 7–9        | 10   | 20    | 30     | 60                           |
+| 10         | 12   | 24    | 36     | 72                           |
 
 A fórmula seria:
 
@@ -166,6 +166,77 @@ Escolhendo uma faixa melhor, ficaria:
 - Leve: entre 5 e 10 de dano.
 - Média: entre 10 e 20 de dano.
 - Pesada: entre 17 e 35 de dano.
+
+# Combinações de Dados de RPG (por Média)
+
+Valores médios base (d4 a d12):
+- 1d4 = 2,5
+- 1d6 = 3,5
+- 1d8 = 4,5
+- 1d10 = 5,5
+- 1d12 = 6,5
+
+---
+
+## Leve (média entre 5 e 10)
+
+| Dado | Média | Status |
+| :--- | :---: | :----: |
+| 2d4  |   5   |   V    |
+| 1d10 |  5,5  |   V    |
+| 1d12 |  6,5  |   V    |
+| 2d6  |   7   |   V    |
+| 3d4  |  7,5  |   V    |
+| 2d8  |   9   |   V    |
+| 4d4  |  10   |   V    |
+
+## Média (média entre 10 e 20)
+
+| Dado | Média | Status |
+| :--- | :---: | :----: |
+| 4d4  |  10   |   V    |
+| 3d6  | 10,5  |   V    |
+| 2d10 |  11   |   V    |
+| 2d12 |  13   |   V    |
+| 3d8  | 13,5  |   V    |
+| 4d6  |  14   |   V    |
+| 3d10 | 16,5  |   V    |
+| 4d8  |  18   |   V    |
+| 3d12 | 19,5  |   V    |
+| 5d4  | 12,5  |   F    |
+| 6d4  |  15   |   F    |
+| 5d6  | 17,5  |   F    |
+| 7d4  | 17,5  |   F    |
+| 8d4  |  20   |   F    |
+
+## Pesada (média entre 17 e 35)
+
+| Dado | Média | Status |
+| :--- | :---: | :----: |
+| 5d6  | 17,5  |   V    |
+| 4d8  |  18   |   V    |
+| 3d12 | 19,5  |   V    |
+| 4d10 |  22   |   V    |
+| 5d8  | 22,5  |   V    |
+| 4d12 |  26   |   V    |
+| 5d10 | 27,5  |   V    |
+| 5d12 | 32,5  |   V    |
+| 7d4  | 17,5  |   F    |
+| 8d4  |  20   |   F    |
+| 6d6  |  21   |   F    |
+| 9d4  | 22,5  |   F    |
+| 7d6  | 24,5  |   F    |
+| 10d4 |  25   |   F    |
+| 6d8  |  27   |   F    |
+| 11d4 | 27,5  |   F    |
+| 8d6  |  28   |   F    |
+| 12d4 |  30   |   F    |
+| 7d8  | 31,5  |   F    |
+| 9d6  | 31,5  |   F    |
+| 13d4 | 32,5  |   F    |
+| 6d10 |  33   |   F    |
+| 10d6 |  35   |   F    |
+| 14d4 |  35   |   F    |
 
 ## Escalas
 
@@ -296,18 +367,18 @@ A fórmula de unidades é a mesma das Armas (U = ⌊A/2⌋ + G − 1). Cada unid
 
 Para o jogador em progressão esperada, com duas Escalas e Atributo no teto do par de Níveis, a Postura Total (40 + bônus) fica assim:
 
-|NV da Armadura|Escala máx.|U por Escala|Postura Total|Postura ÷ dano por Rodada da Média|
-|---|---|---|---|---|
-|1|E|2|60|2,5|
-|2|E|2|60|2,5|
-|3|D|4|80|2,2|
-|4|D|4|80|2,2|
-|5|C|6|100|2,1|
-|6|C|6|100|2,1|
-|7|B|8|120|2,0|
-|8|B|8|120|2,0|
-|9|A|9|130|2,2|
-|10|S|10|140|1,9|
+| NV da Armadura | Escala máx. | U por Escala | Postura Total | Postura ÷ dano por Rodada da Média |
+| -------------- | ----------- | ------------ | ------------- | ---------------------------------- |
+| 1              | E           | 2            | 60            | 2,5                                |
+| 2              | E           | 2            | 60            | 2,5                                |
+| 3              | D           | 4            | 80            | 2,2                                |
+| 4              | D           | 4            | 80            | 2,2                                |
+| 5              | C           | 6            | 100           | 2,1                                |
+| 6              | C           | 6            | 100           | 2,1                                |
+| 7              | B           | 8            | 120           | 2,0                                |
+| 8              | B           | 8            | 120           | 2,0                                |
+| 9              | A           | 9            | 130           | 2,2                                |
+| 10             | S           | 10           | 140           | 1,9                                |
 
 ## Defesa por Nível de Armadura
 

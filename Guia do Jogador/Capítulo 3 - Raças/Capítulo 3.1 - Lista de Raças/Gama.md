@@ -14,7 +14,7 @@ O povo Gama é uma Raça de sapos humanoides. Em sua cultura, é dito que eles n
     - **Sucesso**: nada acontece.
     - **Repetição da Salvaguarda**: no início de cada um dos seus Turnos, o alvo Agarrado pode gastar 1 de Vigor para refazer a Salvaguarda.
         - **Falha**: o alvo continua Agarrado.
-        - **Sucesso**: o alvo deixa de estar Agarrado e tem 1 Bênção na Salvaguarda para resistir a essa Habilidade.
+        - **Sucesso**: o alvo deixa de estar Agarrado e tem 1 Bênção na Salvaguarda para resistir a essa Habilidade pelo resto do Encontro.
 - **Puxar Alvo** (Ativa | Custo de Vigor: 1 | Alvo: uma Criatura | Requisitos de Uso: ter uma Criatura Agarrada por Esticar Língua): você puxa o alvo para perto de você, colocando-o em um local Adjacente a você. O alvo não perde a Condição Agarrado ao ser puxado.
 
 Você só pode agarrar um alvo por vez e pode soltá-lo quando quiser. Você pode agir normalmente enquanto agarra o alvo, mas não pode sair do lugar por conta própria. O alvo deixa de estar Agarrado caso a distância entre vocês ultrapasse o alcance de Esticar Língua.

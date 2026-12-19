@@ -485,11 +485,13 @@ Toda Runa possui uma de três raridades, e o preço cresce de acordo com ela e r
 
 O custo total de uma Runa é o preço da própria Runa somado ao da transcrição (veja a seção 6.3).
 
-|Raridade|Preço da Runa|Transcrição|Custo total|
-|---|---|---|---|
-|Rara|1.500 PO|500 PO|2.000 PO|
-|Mítica|8.000 PO|3.000 PO|11.000 PO|
-|Lendária|30.000 PO|5.000 PO|35.000 PO|
+| Raridade | Preço da Runa | Transcrição | Custo total |
+| -------- | ------------- | ----------- | ----------- |
+| Comum    | 10 PO         | 10 PO       | 35 PO       |
+| Incomum  | 100 PO        | 50 PO       | 150 PO      |
+| Rara     | 1.500 PO      | 500 PO      | 2.000 PO    |
+| Mítica   | 8.000 PO      | 3.000 PO    | 11.000 PO   |
+| Lendária | 30.000 PO     | 5.000 PO    | 35.000 PO   |
 
 Como referência, o custo total de cada raridade supera o preço de comprar uma Arma ou Armadura já com uma Escala de força equivalente (veja a seção 3.2): a Rara supera a Escala C (1.500 PO), a Mítica supera a Escala A (10.000 PO) e a Lendária supera a Escala S (20.000 PO).
 
