@@ -2,7 +2,7 @@ Armas e Armaduras possuem Escalas. Uma Escala transforma um dos seus Atributos e
 
 Nas Armas, o bônus é adicionado ao dano dos seus Ataques. Nas Armaduras, ele é adicionado à sua Postura Máxima. Os bônus são sempre inteiros, fixos e não cumulativos: vale apenas o bônus correspondente ao Atributo e à letra atuais da Escala, e, quando um dos dois mudar, o bônus anterior é substituído pelo novo, sem somar os dois.
 
-Você não precisa aprender como o cálculo funciona para utilizar as Escalas. Basta consultar as tabelas no fim deste subcapítulo: encontre a linha da letra da Escala e a coluna do valor do seu Atributo (ou a coluna do par imediatamente inferior, caso o valor seja ímpar) e adicione ao item o bônus que estiver na interseção. O restante do subcapítulo explica de onde vêm esses números, para quem quiser compreender a matemática por trás deles.
+Você não precisa aprender como o cálculo funciona para utilizar as Escalas. Basta consultar as tabelas no fim deste subcapítulo: encontre a linha da letra da Escala e a coluna do valor do seu Atributo (ou a coluna do par imediatamente inferior, caso o valor seja ímpar) e aplique o bônus que estiver na interseção. O restante do subcapítulo explica de onde vêm esses números, para quem quiser compreender a matemática por trás deles.
 
 O cálculo é o mesmo para Armas e Armaduras e tem dois passos:
 
@@ -60,7 +60,7 @@ Exemplo: um item possui Escala B em Força e Escala D em Destreza. Você tem 7 d
 
 As Escalas não possuem limite máximo de Atributo. Acima de 10, você continua recebendo 1 Degrau do Atributo a cada 2 pontos. Assim, um Atributo 11 concede a mesma quantidade de Degraus que um Atributo 10, enquanto um Atributo 12 concede 1 Degrau a mais.
 
-Valores acima de 10 são possíveis por meio de certas Habilidades, ao empunhar uma Arma em duas mãos (o que dobra a sua Força) ou pela regra opcional de evoluir além do Nível 20, disponível no Capítulo 2.1 - Evoluindo de Nível e predefinições.
+Valores acima de 10 são possíveis por meio de certas Habilidades, do uso de uma Arma em duas mãos (o que dobra a sua Força) ou da regra opcional de evoluir além do Nível 20, disponível no Capítulo 2.1 – Evoluindo de Nível e predefinições.
 
 ## Passo 2 – Convertendo os Degraus em bônus
 
@@ -95,15 +95,15 @@ Uma dica é anotar na ficha o bônus já calculado ao lado do item e atualizá-l
 
 ## Melhorando uma Escala
 
-A letra de uma Escala sobe por meio do Aprimoramento do item, explicado no Capítulo 4.7 - Aprimoramento e Infusões. Cada letra avançada concede 1 Degrau adicional, desde que o Atributo ligado à Escala seja 2 ou superior.
+A letra de uma Escala sobe por meio do Aprimoramento do item, explicado no Capítulo 4.7 – Aprimoramento. Cada letra avançada concede 1 Degrau adicional, desde que o Atributo ligado à Escala seja 2 ou superior.
 
 ## Tabelas de consulta
 
-As tabelas a seguir mostram o bônus de uma Escala para cada Armas e Armaduras, já calculado. Para consultá-las, siga estes passos:
+As tabelas a seguir mostram o bônus de uma Escala para Armas e Armaduras, já calculado. Para consultá-las, siga estes passos:
 
 1. escolha a tabela do seu item;
 2. encontre a linha da letra da Escala e a coluna do valor do Atributo ligado a ela. Para Atributos ímpares, use a coluna do par imediatamente inferior. Por exemplo, para um Atributo 7, consulte a coluna Atr. 6;
-3. o número na interseção é o bônus da Escala. Nas Armas, ele é dano adicional, e, nas Armaduras, é Postura Máxima adicional; e
+3. o número na interseção é o bônus da Escala. Nas Armas, ele é dano adicional e, nas Armaduras, é Postura Máxima adicional; e
 4. se o item possuir duas Escalas, consulte a tabela para cada uma e some os dois bônus.
 
 Atributos inferiores a 2 não concedem bônus. As tabelas apresentam valores até 20 de Atributo. É extremamente raro uma Campanha chegar a esse ponto, mas, caso aconteça, utilize o cálculo explicado nos passos anteriores.
@@ -112,36 +112,36 @@ Exemplo: você possui 7 de Força e utiliza um item com Escala C em Força. Na c
 
 ### Armas Leves
 
-| Escala | Atr. 2 | Atr. 4 | Atr. 6 | Atr. 8 | Atr. 10 | Atr. 12 | Atr. 14 | Atr. 16 | Atr. 18 | Atr. 20 |
-| ------ | -----: | -----: | -----: | -----: | ------: | ------: | ------: | ------: | ------: | ------: |
-| E      |      2 |      4 |      6 |      8 |      10 |      12 |      14 |      16 |      18 |      20 |
-| D      |      4 |      6 |      8 |     10 |      12 |      14 |      16 |      18 |      20 |      22 |
-| C      |      6 |      8 |     10 |     12 |      14 |      16 |      18 |      20 |      22 |      24 |
-| B      |      8 |     10 |     12 |     14 |      16 |      18 |      20 |      22 |      24 |      26 |
-| A      |     10 |     12 |     14 |     16 |      18 |      20 |      22 |      24 |      26 |      28 |
-| S      |     12 |     14 |     16 |     18 |      20 |      22 |      24 |      26 |      28 |      30 |
+|Escala|Atr. 2|Atr. 4|Atr. 6|Atr. 8|Atr. 10|Atr. 12|Atr. 14|Atr. 16|Atr. 18|Atr. 20|
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+|E|2|4|6|8|10|12|14|16|18|20|
+|D|4|6|8|10|12|14|16|18|20|22|
+|C|6|8|10|12|14|16|18|20|22|24|
+|B|8|10|12|14|16|18|20|22|24|26|
+|A|10|12|14|16|18|20|22|24|26|28|
+|S|12|14|16|18|20|22|24|26|28|30|
 
 ### Armas Médias
 
-| Escala | Atr. 2 | Atr. 4 | Atr. 6 | Atr. 8 | Atr. 10 | Atr. 12 | Atr. 14 | Atr. 16 | Atr. 18 | Atr. 20 |
-| ------ | -----: | -----: | -----: | -----: | ------: | ------: | ------: | ------: | ------: | ------: |
-| E      |      4 |      8 |     12 |     16 |      20 |      24 |      28 |      32 |      36 |      40 |
-| D      |      8 |     12 |     16 |     20 |      24 |      28 |      32 |      36 |      40 |      44 |
-| C      |     12 |     16 |     20 |     24 |      28 |      32 |      36 |      40 |      44 |      48 |
-| B      |     16 |     20 |     24 |     28 |      32 |      36 |      40 |      44 |      48 |      52 |
-| A      |     20 |     24 |     28 |     32 |      36 |      40 |      44 |      48 |      52 |      56 |
-| S      |     24 |     28 |     32 |     36 |      40 |      44 |      48 |      52 |      56 |      60 |
+|Escala|Atr. 2|Atr. 4|Atr. 6|Atr. 8|Atr. 10|Atr. 12|Atr. 14|Atr. 16|Atr. 18|Atr. 20|
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+|E|4|8|12|16|20|24|28|32|36|40|
+|D|8|12|16|20|24|28|32|36|40|44|
+|C|12|16|20|24|28|32|36|40|44|48|
+|B|16|20|24|28|32|36|40|44|48|52|
+|A|20|24|28|32|36|40|44|48|52|56|
+|S|24|28|32|36|40|44|48|52|56|60|
 
 ### Armas Pesadas
 
-| Escala | Atr. 2 | Atr. 4 | Atr. 6 | Atr. 8 | Atr. 10 | Atr. 12 | Atr. 14 | Atr. 16 | Atr. 18 | Atr. 20 |
-| ------ | -----: | -----: | -----: | -----: | ------: | ------: | ------: | ------: | ------: | ------: |
-| E      |      7 |     14 |     21 |     28 |      35 |      42 |      49 |      56 |      63 |      70 |
-| D      |     14 |     21 |     28 |     35 |      42 |      49 |      56 |      63 |      70 |      77 |
-| C      |     21 |     28 |     35 |     42 |      49 |      56 |      63 |      70 |      77 |      84 |
-| B      |     28 |     35 |     42 |     49 |      56 |      63 |      70 |      77 |      84 |      91 |
-| A      |     35 |     42 |     49 |     56 |      63 |      70 |      77 |      84 |      91 |      98 |
-| S      |     42 |     49 |     56 |     63 |      70 |      77 |      84 |      91 |      98 |     105 |
+|Escala|Atr. 2|Atr. 4|Atr. 6|Atr. 8|Atr. 10|Atr. 12|Atr. 14|Atr. 16|Atr. 18|Atr. 20|
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+|E|7|14|21|28|35|42|49|56|63|70|
+|D|14|21|28|35|42|49|56|63|70|77|
+|C|21|28|35|42|49|56|63|70|77|84|
+|B|28|35|42|49|56|63|70|77|84|91|
+|A|35|42|49|56|63|70|77|84|91|98|
+|S|42|49|56|63|70|77|84|91|98|105|
 
 ### Armaduras
 

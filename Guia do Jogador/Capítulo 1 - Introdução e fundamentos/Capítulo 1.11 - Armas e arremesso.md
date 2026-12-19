@@ -2,7 +2,9 @@
 
 Alguns itens necessitam que você os segure em uma das mãos para que possam ser usados. Você pode segurar uma quantidade de itens igual à sua quantidade de mãos. Por padrão, uma Criatura possui duas mãos, e o mesmo vale para todas as Raças jogáveis. Apenas alguns PDMs possuem mais de duas.
 
-Você pode soltar um item que esteja segurando como uma Ação Livre e gastar 1 de Vigor para apanhá-lo do chão. Trocar um item equipado por outro que você possua custa 1 de Vigor.
+Você pode soltar um item que esteja segurando como uma Ação Livre e gastar 1 de Vigor para apanhá-lo do chão.
+
+Trocar um item equipado por outro que você possua, mas que não esteja equipado, custa 1 de Vigor, qualquer que seja o item. Por exemplo, trocar a Arma que você está empunhando por uma outra que estava guardada custa 1 de Vigor. Mudar apenas a forma de empunhar o mesmo item, como passar de uma mão para as duas, não é uma troca de item e segue as regras do próprio item.
 
 ### Desarme
 

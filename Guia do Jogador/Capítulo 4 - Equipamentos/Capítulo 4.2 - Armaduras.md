@@ -1,24 +1,24 @@
-Armaduras são proteções vestidas em volta do seu corpo. Elas concedem um bônus de Defesa, Postura, ou os dois. Vestir uma Armadura leva 10 minutos, e retirá-la leva metade desse tempo.
+Armaduras são proteções vestidas em volta do seu corpo. Elas concedem um bônus de Defesa, um de Postura ou ambos. Vestir uma Armadura leva 10 minutos, e retirá-la leva metade desse tempo.
 
-Armaduras possuem Requisitos. Caso você não atenda aos Requisitos de uma Armadura, você não tem nenhum benefício dela (o que inclui Escalas). Resumindo, elas viram um peso inútil.
+Armaduras possuem Requisitos. Caso você não atenda aos Requisitos de uma Armadura, você não recebe nenhum benefício dela (o que inclui Escalas). Resumindo, ela vira um peso inútil.
 
 ## Roupas
 
-Vestimentas normais não são consideradas Armaduras, nem têm peso. Você pode se vestir como quiser sem isso ter impacto mecânico, mas algumas Roupas especiais possuem efeitos adicionais advindos de uma Runa Comum (confira o Capítulo 4.7 - Itens Mágicos), listadas na tabela a seguir. Qualquer Roupa com efeito adicional impede o uso de Armaduras enquanto você a estiver vestindo. Isso inclui Roupas que possuem Escalas ou efeitos adicionais.
+Vestimentas normais não são consideradas Armaduras, nem têm Peso. Você pode se vestir como quiser sem isso ter impacto mecânico, mas algumas Roupas especiais possuem efeitos adicionais advindos de uma Runa Comum (confira o Capítulo 4.8 – Itens Mágicos). Elas estão listadas na tabela a seguir. Qualquer Roupa com Escala ou efeito adicional impede o uso de Armaduras enquanto você a estiver vestindo.
 
-| Armadura            | Preço | Escalas        | Requisitos     | Penalidades | Efeitos adicionais                                                                                              | Peso |
-| ------------------- | ----- | -------------- | -------------- | ----------- | --------------------------------------------------------------------------------------------------------------- | ---- |
-| Roupa Comum         | 1 PC  | -              | -              | -           | -                                                                                                               | 0    |
-| Túnica de Monge     |       | E em Sabedoria | 1 de Sabedoria | -           | O dano à Postura de Ataques Desarmados aumenta em 2                                                             | 0    |
-| Túnica de Mago      |       | E em Arcano    | 1 de Arcano    | -           | 1d4 de PMs Temporários. Você os obtém ao finalizar um Descanso, e os perde ao gastá-los ou iniciar um Descanso. | 0    |
-| Vestimenta de Bardo |       | E em Carisma   | 1 de Carisma   | -           | 1d4 de PMs Temporários. Você os obtém ao finalizar um Descanso, e os perde ao gastá-los ou iniciar um Descanso. | 0    |
-| Manto Clerical      |       | E em Vínculo   | 1 de Vínculo   | -           | 1d4 de PMs Temporários. Você os obtém ao finalizar um Descanso, e os perde ao gastá-los ou iniciar um Descanso. | 0    |
+|Roupa|Preço|Escalas|Requisitos|Penalidades|Efeitos adicionais|Peso|
+|---|---|---|---|---|---|---|
+|Roupa Comum|1 PC|–|–|–|–|0|
+|Túnica de Monge||E em Sabedoria|1 de Sabedoria|–|O dano à Postura de Ataques Desarmados aumenta em 2.|0|
+|Túnica de Mago||E em Arcano|1 de Arcano|–|1d4 de PMs Temporários. Você os obtém ao finalizar um Descanso e os perde ao gastá-los ou ao iniciar um Descanso.|0|
+|Vestimenta de Bardo||E em Carisma|1 de Carisma|–|1d4 de PMs Temporários. Você os obtém ao finalizar um Descanso e os perde ao gastá-los ou ao iniciar um Descanso.|0|
+|Manto Clerical||E em Vínculo|1 de Vínculo|–|1d4 de PMs Temporários. Você os obtém ao finalizar um Descanso e os perde ao gastá-los ou ao iniciar um Descanso.|0|
 
 ## Lista de Armaduras
 
 | Armadura                      | Preço | Defesa Física | Defesa Mágica | Postura adicional | Escalas                       | Requisitos                | Peso |
 | ----------------------------- | ----- | ------------- | ------------- | ----------------- | ----------------------------- | ------------------------- | ---- |
-| Armadura de Tecido Acolchoado |       | 3             | 0             | 5                 | E em Força                    | -                         | 3    |
+| Armadura de Tecido Acolchoado |       | 3             | 0             | 5                 | E em Força                    | –                         | 3    |
 | Couro Curtido                 |       | 3             | 1             | 5                 | E em Destreza                 | 2 de Destreza             | 4    |
 | Armadura de Peles             |       | 3             | 2             | 5                 | E em Destreza                 | 2 de Destreza             | 4    |
 | Gambeson                      |       | 4             | 2             | 5                 | E em Destreza, E em Força     | 1 de Destreza, 1 de Força | 4    |

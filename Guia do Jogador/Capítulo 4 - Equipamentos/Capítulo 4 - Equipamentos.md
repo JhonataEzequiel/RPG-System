@@ -1,4 +1,4 @@
-Este capítulo é dedicado a destrinchar as principais regras de equipamentos. Cada tipo de item possui um subcapítulo destinado a ele. De início, conceitos fundamentais para o entendimento dos equipamentos serão explicados aqui. Haverá um subcapítulo para Escalas, Armas, Armaduras, Escudos, Grimórios, Itens Consumíveis, Aprimoramento, Itens Mágicos, e outros itens.
+Este capítulo é dedicado a destrinchar as principais regras de equipamentos. Cada tipo de item possui um subcapítulo destinado a ele. De início, conceitos fundamentais para o entendimento dos equipamentos serão explicados aqui. Haverá subcapítulos para Escalas, Armaduras, Armas, Escudos, Grimórios, Itens Consumíveis, Aprimoramento, Itens Mágicos e outros itens.
 
 ## Capacidade de Carga
 
@@ -8,9 +8,9 @@ A Capacidade de Carga é dada por:
 
 **Capacidade de Carga = 20 + Força + Constituição**
 
-Nela, Força é o seu valor de Força. Um valor de Força negativo é contado como 0. O cálculo sempre usa o valor que você possui no momento. O Mestre decide se os efeitos temporários sobre o seu valor de Força influenciam a Capacidade de Carga.
+Nela, Força e Constituição são os seus valores nesses Atributos, e valores negativos são contados como 0. O cálculo sempre usa o valor que você possui no momento. O Mestre decide se os efeitos temporários sobre o seu valor de Força influenciam a Capacidade de Carga.
 
-### Metade da Carga
+### Metade da carga
 
 Caso você passe da metade da sua Capacidade de Carga, você recebe 1 Maldição para Desviar.
 
@@ -18,9 +18,9 @@ Caso você passe da metade da sua Capacidade de Carga, você recebe 1 Maldição
 
 Você está sobrecarregado caso o Peso total que você carrega exceda a sua Capacidade de Carga. Enquanto estiver sobrecarregado, o seu Deslocamento é reduzido pela metade. Caso qualquer outro efeito que diminua o seu Deslocamento esteja ativo, o seu Deslocamento passa a ser 0.
 
-Caso o Peso total exceda o dobro da Capacidade de Carga, o seu valor de exaustão aumenta em 1. Além disso, ele aumenta em mais 1 para cada 5 unidades de Peso acima do dobro da Capacidade de Carga.
+Caso o Peso total exceda o dobro da Capacidade de Carga, o seu valor de Exausto aumenta em 1. Além disso, ele aumenta em 1 adicional para cada 5 unidades de Peso acima do dobro da Capacidade de Carga.
 
-Ao reduzir o Peso, os efeitos da sobrecarga deixam de valer na mesma medida. O Deslocamento volta ao normal quando o Peso total se torna igual ou inferior à Capacidade de Carga, e o valor de exaustão causado pela sobrecarga diminui conforme o Peso total cai abaixo dos limites que o causaram.
+Ao reduzir o Peso, os efeitos da sobrecarga deixam de valer na mesma medida. O Deslocamento volta ao normal quando o Peso total se torna igual ou inferior à Capacidade de Carga, e o valor de Exausto causado pela sobrecarga diminui conforme o Peso total cai abaixo dos limites que o causaram.
 
 ## Moedas
 

@@ -1,6 +1,6 @@
-Escudos ocupam uma das mãos. Ao utilizar um Escudo enquanto entra em Guarda, ela concede o dobro de Defesas. Escudos também proporcionam um adicional a sua Defesa Física e Defesa Mágica. Um Escudo pode ser melhorado seguindo as regras do Capítulo 4.7 - Aprimoramento e Infusões.
+Escudos ocupam uma das mãos. Ao entrar em Guarda utilizando um Escudo, a Guarda concede o dobro das Defesas. Escudos também concedem Defesa Física e Defesa Mágica adicionais. Um Escudo pode ser melhorado seguindo as regras do Capítulo 4.7 – Aprimoramento.
 
-Escudos também possuem Requisitos. Ao não atender aos Requisitos de um Escudo, você não recebe a Defesa Física e Mágica adicional, nem dobra as Defesas concedidas por Guarda.
+Escudos também possuem Requisitos. Se você não atender aos Requisitos de um Escudo, não recebe a Defesa Física e a Defesa Mágica adicionais nem dobra as Defesas concedidas pela Guarda.
 
 ## Lista de Escudos
 
