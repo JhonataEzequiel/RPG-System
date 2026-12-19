@@ -4,11 +4,11 @@ Os Okuri são um povo de "homens-cão". Eles têm uma aparência diversa, assumi
 
 ### Faro Aguçado
 
-- **Faro Aguçado** (Passiva | Requisitos de Uso: não estar com a Condição Debilitado (Olfato)): você tem +2 em Testes de Percepção.
+- **Faro Aguçado** (Passiva): você tem +2 em Testes de Percepção.
 
 ### Seguidor
 
-- **Seguidor** (Ativa | Reação | Gatilho: uma Criatura falhar em uma Salvaguarda | Custo de Vigor: o do Ataque usado | Alcance: Deslocamento | Alvo: uma Criatura): você fica sempre atento aos seus arredores. Você faz um Ataque de Oportunidade contra um alvo que esteja dentro do alcance. Se quem falhou foi um aliado, o alvo é a Criatura que causou a Salvaguarda. Se foi um inimigo, o alvo é o próprio inimigo. Você anda até o alvo e o ataca, terminando o movimento Adjacente a ele. Esse movimento não provoca Ataques de Oportunidade.
+- **Seguidor** (Ativa | Reação | Gatilho: uma Criatura falhar em uma Salvaguarda | Custo de Vigor: o do Ataque usado | Alcance: Deslocamento | Alvo: uma Criatura): você fica sempre atento aos seus arredores. Você faz um Ataque de Oportunidade contra um alvo que esteja dentro do alcance. Se quem falhou foi um aliado, o alvo é a Criatura que impôs a Salvaguarda. Se foi um inimigo, o alvo é o próprio inimigo. Você anda até o alvo e o ataca, terminando o movimento Adjacente a ele. Esse movimento não provoca Ataques de Oportunidade.
 
 ### Forma Espectral
 

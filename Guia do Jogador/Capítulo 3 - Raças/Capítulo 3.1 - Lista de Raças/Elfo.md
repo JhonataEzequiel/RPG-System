@@ -8,7 +8,7 @@ Os Altos Elfos têm facilidade em aprender sobre temas diversos. São uma Raça 
 
 Você aprende com os seus erros.
 
-- **Adaptação Élfica** (Passiva): ao falhar em um Teste, você recebe 1 Bênção no seu próximo Teste. Você acumula Bênçãos a cada Falha consecutiva e perde todas ao ser bem-sucedido em um Teste. Os Testes feitos ao Desviar não recebem o benefício dessas Bênçãos, mas ainda contam para acumulá-las caso você falhe neles.
+- **Adaptação Élfica** (Passiva): ao falhar em um Teste, você recebe 1 Bênção no seu próximo Teste. Você acumula Bênçãos a cada Falha consecutiva e perde todas ao ser bem-sucedido em um Teste. Você não recebe o benefício dessas Bênçãos ao Desviar, mas uma Falha ao Desviar ainda conta para acumulá-las.
 
 #### Descanso Élfico
 

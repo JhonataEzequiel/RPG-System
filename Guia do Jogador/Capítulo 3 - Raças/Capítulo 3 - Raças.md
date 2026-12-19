@@ -2,7 +2,7 @@ Cada Raça possui um Deslocamento e um Tamanho característicos, além de Habili
 
 As Habilidades de Raça seguem as regras de Habilidades, disponíveis no Capítulo 5 – Habilidades.
 
-Algumas Raças permitem que você escolha uma Procedência. Não se trata de uma sub-raça, mas sim de onde o seu personagem veio. Os Halflings, os Revenãs e os Sideria são as Raças com essa opção.
+Algumas Raças permitem que você escolha uma Procedência. Não se trata de uma sub-raça, mas sim de onde o seu personagem veio. Os Halflings e os Revenãs são as Raças com essa opção.
 
 As escolhas ligadas à Raça, como a Procedência de um Halfling, são sempre feitas durante a criação do PDJ e são permanentes.
 

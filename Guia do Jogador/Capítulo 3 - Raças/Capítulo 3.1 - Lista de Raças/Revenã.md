@@ -1,8 +1,8 @@
 A magia necrótica é perigosa não só por causa da sua natureza sombria, mas também porque há uma pequenina chance de que seus usos tenham efeitos inesperados. Um cadáver revivido por necromancia sempre serve ao seu criador e não possui consciência própria. Há, no entanto, uma exceção. Quando seu criador morre sem dar nenhum comando ao servo, o cadáver ganha consciência e para de apodrecer.
 
-Essa é apenas uma das maneiras de se criar um Revenã. Também podem ser criados por gênios do mal que dedicaram suas vidas a evitar a morte. Há inúmeras formas de se criar um Revenã, mas, resumindo, trata-se de mortos-vivos com consciência.
+Essa é apenas uma das maneiras de se criar um Revenã. Também podem ser criados por gênios do mal que dedicaram suas vidas a evitar a morte. Há inúmeras formas de se criar um Revenã, mas, resumindo, trata-se de Mortos-Vivos com consciência.
 
-Os Revenãs são mal vistos pela sociedade e vivem à margem dela. É comum que escondam seus rostos com máscaras ou capuzes para não serem identificados. Outras partes do corpo costumam estar cobertas também, pois, muitas vezes, elas os tornam alvos facilmente identificáveis. Dependendo do Revenã, ele pode até emanar um cheiro de podridão, tornando ainda mais difícil seu convívio em sociedade.
+Os Revenãs são mal vistos pela sociedade e vivem à margem dela. É comum que escondam seus rostos com máscaras ou capuzes para não serem identificados. Outras partes do corpo costumam estar cobertas também, pois, muitas vezes, elas os tornam alvos facilmente identificáveis. Dependendo do Revenã, pode haver até um cheiro de podridão que dificulta ainda mais o convívio em sociedade.
 
 Como Revenã, você escolhe uma Procedência: Zumbi ou Esqueleto. Ambas compartilham algumas características, mas têm outras que são únicas. Para todos os efeitos, você é considerado um Morto-Vivo.
 
@@ -18,7 +18,7 @@ Como Revenã, você escolhe uma Procedência: Zumbi ou Esqueleto. Ambas comparti
 
 ### Pária
 
-- **Pária** (Passiva): você tem Desvantagem em Testes de Persuasão e Enganação caso não esteja disfarçado, e +3 em Testes de Intimidação. Para se disfarçar, faça um Teste de Ladroagem ou Enganação (à sua escolha) com CD 11 ao finalizar um Descanso. Com uma Falha, você não se disfarça. Com um Sucesso, você se disfarça, e as penalidades e os benefícios dessa Habilidade são anulados. A CD pode variar, a depender das circunstâncias, e você também pode realizar esse Teste em outros momentos, caso o Mestre permita.
+- **Pária** (Passiva): você tem 1 Maldição em Testes de Persuasão e Enganação caso não esteja disfarçado, e +3 em Testes de Intimidação. Para se disfarçar, faça um Teste de Ladroagem ou Enganação (à sua escolha) com CD 11 ao finalizar um Descanso. Com uma Falha, você não se disfarça. Com um Sucesso, você se disfarça, e as penalidades e os benefícios dessa Habilidade são anulados. A CD pode variar, a depender das circunstâncias, e você também pode realizar esse Teste em outros momentos, caso o Mestre permita.
 
 ## Revenã Zumbi
 
@@ -28,7 +28,7 @@ Os Revenãs Zumbis são cadáveres reanimados que mantêm a carne, ainda que apo
 
 #### Incansável
 
-- **Incansável** (Passiva): você é Imune a qualquer valor de exaustão, podendo escolher por quais é afetado, se desejar. A exceção é a exaustão ocasionada por estar sobrecarregado (exceder a Capacidade de Carga). Para mais detalhes, confira o Capítulo 4 - Equipamentos. Além disso, caso esteja Morrendo, seu Vigor não é diminuído e é recuperado normalmente. Os demais efeitos das Condições Morrendo continuam valendo, como as falhas automáticas em Salvaguardas de Reflexos e as regras de instâncias de dano recebidas.
+- **Incansável** (Passiva): você é Imune a qualquer valor da Condição Exausto, podendo escolher por quais valores é afetado, se desejar. A exceção é a Condição Exausto ocasionada por estar sobrecarregado (exceder a Capacidade de Carga). Para mais detalhes, confira o Capítulo 4 – Equipamentos. Além disso, caso esteja Morrendo, seu Vigor não é diminuído e é recuperado normalmente. Os demais efeitos da Condição Morrendo continuam valendo, como as falhas automáticas em Salvaguardas de Reflexos e as regras de instâncias de dano recebidas.
 
 #### Regeneração dos Mortos
 
@@ -52,7 +52,7 @@ Os Revenãs Esqueletos são mortos reduzidos aos ossos, capazes de separar os pr
 
 Você pode separar do corpo os seus quatro membros: os dois braços e as duas pernas. Um membro desencaixado ainda é considerado parte do seu corpo até que ultrapasse uma distância máxima de 120 metros em relação ao seu corpo. Você controla a parte removida livremente. Caso ela seja afastada ainda mais, você perde o controle dela, e ela deixa de fazer parte do seu corpo e se torna um Objeto, sendo considerada um membro perdido.
 
-Partes desencaixadas têm 1 de Vigor e 4,5 metros de Deslocamento, e só podem realizar Ações Livres ou Andar. Elas se movem e agem apenas durante o seu Turno, em paralelo a você, e não podem agir fora dele.
+Partes desencaixadas têm 1 de Vigor e 4,5 metros de Deslocamento, e só podem realizar Ações Livres ou Andar. Elas se movem e agem apenas durante o seu Turno, em paralelo a você.
 
 Caso uma parte desencaixada receba dano, você não o recebe, mas perde o controle dela, e ela passa a ser um membro perdido. Caso você receba dano em todos os seus membros após já tê-los desencaixado, seus PVs Máximos são reduzidos pela metade do total até receber uma instância de cura.
 
@@ -61,7 +61,7 @@ Caso uma parte desencaixada receba dano, você não o recebe, mas perde o contro
 
 #### Cálcio
 
-- **Cálcio** (Passiva): ao receber uma instância de cura, você recupera quaisquer membros perdidos. Além disso, você pode escolher recuperar um membro que você desencaixou. Nesse caso, você perde o controle do membro desencaixado e recebe um novo. Sempre que receber uma instância de cura que não venha de uma Poção, você recupera PVs adicionais iguais ao valor de um Atributo, à sua escolha. Ao tomar uma Poção de Cura, você a derrama em seus ossos, que a absorvem, curando sempre o máximo possível dela. Para mais detalhes, confira o Capítulo 4.5 - Itens Consumíveis.
+- **Cálcio** (Passiva): ao receber uma instância de cura, você recupera quaisquer membros perdidos. Além disso, você pode escolher recuperar um membro que você desencaixou. Nesse caso, você perde o controle do membro desencaixado e recebe um novo. Sempre que receber uma instância de cura que não venha de uma Poção, você recupera PVs adicionais iguais ao valor de um Atributo, à sua escolha. Ao tomar uma Poção de Cura, você a derrama em seus ossos, que a absorvem, recuperando sempre o máximo possível dela. Para mais detalhes, confira o Capítulo 4.5 – Itens Consumíveis.
 
 #### Se Juntar
 

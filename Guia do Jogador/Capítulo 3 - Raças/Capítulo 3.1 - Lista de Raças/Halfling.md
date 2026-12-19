@@ -10,13 +10,13 @@ Os Halflings de Pés Sorrateiros são os mais ágeis do seu povo e têm facilida
 
 #### Agilidade nos Pés
 
-- **Agilidade nos Pés** (Passiva): seu Deslocamento Vertical é igual ao seu Deslocamento Terrestre. Você também recebe 1 Bênção em Testes para Desviar.
+- **Agilidade nos Pés** (Passiva): seu Deslocamento Vertical é igual ao seu Deslocamento Terrestre. Você também recebe 1 Bênção ao Desviar.
 
 #### Escorregadio
 
 Você se concentra para ficar mais ágil e esguio.
 
-- **Escorregadio** (Ativa | Custo de Vigor: 2 | Custo de Mana: 2 PMs | Duração: até o início do seu próximo Turno): os inimigos recebem -4 de Precisão em Ataques contra você.
+- **Escorregadio** (Ativa | Custo de Vigor: 2 | Custo de Mana: 2 | Duração: até o início do seu próximo Turno): os inimigos recebem -4 de Precisão em Ataques contra você.
 
 ## Halfling de Pés Aconchegantes
 
@@ -26,11 +26,11 @@ Os Halflings de Pés Aconchegantes valorizam o lar e o descanso acima de tudo e 
 
 #### Caseiro
 
-- **Caseiro** (Passiva | Duração: até o próximo Descanso): ao final de todo Descanso, você recebe PVs Temporários iguais ao seu Nível + 1.
+- **Caseiro** (Passiva | Duração: até o próximo Descanso): ao final de todo Descanso, você recebe PVs Temporários iguais ao seu Nível, mais 1.
 
 #### Preparação
 
-- **Preparação** (Passiva | Duração: até o fim do seu próximo Encontro): sempre que fizer um Descanso, você pode estendê-lo por mais duas horas. Caso faça isso, você tem 1 Bênção em todos os Testes que realizar. O aumento não se acumula em Descansos consecutivos.
+- **Preparação** (Passiva | Duração: até o fim do seu próximo Encontro): sempre que fizer um Descanso, você pode estendê-lo por mais duas horas. Caso faça isso, você tem 1 Bênção em todos os Testes que realizar. A Bênção não se acumula ao estender Descansos consecutivos.
 
 ## Halfling de Pés Andarilhos
 
@@ -40,8 +40,8 @@ Os Halflings de Pés Andarilhos vivem na estrada, viajando pelo mundo e fazendo 
 
 #### Vagante
 
-- **Vagante** (Passiva | Requisitos de Uso: estar fora de combate; não estar com uma Condição Negativa): você tem 1 Bênção em Testes de Sobrevivência.
+- **Vagante** (Passiva | Requisitos de Uso: estar fora de combate; não estar com uma Condição negativa): você tem 1 Bênção em Testes de Sobrevivência.
 
 #### Mercador
 
-- **Mercador** (Passiva | Duração: duas vezes por Descanso): ao vender ou comprar 5 itens, você aumenta recebe 1 Bênção em Testes de Carisma. Você pode fazer isso até 3 vezes. O valor mínimo do primeiro item deve ser de 20 PL e aumenta em 20 PL a cada item, ao longo de todos os 15 itens. O valor de um item é o que foi efetivamente pago ou recebido por ele, e itens iguais contam como um item só. Um item só conta para essa Habilidade caso você o negocie com um PDM com quem ainda não negociou nenhum item contado por ela. As Bênçãos são permanentes.
+- **Mercador** (Passiva): ao vender ou comprar 5 itens, você recebe 1 Bênção em Testes de Carisma. Você pode fazer isso até 3 vezes. O valor mínimo do primeiro item deve ser de 20 PL e aumenta em 20 PL a cada item, ao longo de todos os 15 itens. O valor de um item é o que foi efetivamente pago ou recebido por ele, e itens iguais contam como um item só. Um item só conta para essa Habilidade caso você o negocie com um PDM com quem ainda não negociou nenhum item contado por ela. As Bênçãos são permanentes.
