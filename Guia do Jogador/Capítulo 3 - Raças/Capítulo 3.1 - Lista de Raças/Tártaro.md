@@ -10,9 +10,9 @@ Os cascos dos Tártaros são diferentes dos cascos de tartarugas comuns, parecen
 
 Seu Deslocamento natural é de 15 metros, mas o Casco impõe uma penalidade a ele. A penalidade vale apenas para o Deslocamento Terrestre e não afeta o Deslocamento Aquático.
 
-- **Casco Equipado** (Passiva | Alvo: você | Duração: enquanto estiver com o Casco): você tem uma penalidade de 10,5 metros no Deslocamento e recebe +10 em todas as suas Defesas. Ao atingir o Nível 20, caso seu valor de Força seja 0 ou superior, você perde a penalidade do Deslocamento.
-- **Soltar Casco** (Ativa | Custo de Vigor: 1 | Alvo: você | Duração: até colocar o Casco novamente): você retira o Casco de suas costas, jogando-o no chão. Você perde as Defesas adicionais concedidas pelo Casco, e seu Deslocamento base volta ao normal até que coloque seu Casco novamente.
-- **Colocar Casco** (Ativa | Custo de Vigor: 4 | Alvo: você): você veste o Casco novamente. Fora de combate, isso leva 10 segundos.
+- **Casco Equipado** (Passiva | Duração: enquanto estiver com o Casco): você tem uma penalidade de 10,5 metros no Deslocamento e recebe +10 em todas as suas Defesas. Ao atingir o Nível 20, caso seu valor de Força seja 0 ou superior, você perde a penalidade do Deslocamento.
+- **Soltar Casco** (Ativa | Custo de Vigor: 1 | Duração: até colocar o Casco novamente): você retira o Casco de suas costas, jogando-o no chão. Você perde as Defesas adicionais concedidas pelo Casco, e seu Deslocamento base volta ao normal até que coloque seu Casco novamente.
+- **Colocar Casco** (Ativa | Custo de Vigor: 4): você veste o Casco novamente. Fora de combate, isso leva 10 segundos.
 - **Casco como Escudo** (Passiva | Alvo: o Casco): caso outra Criatura queira segurar seu Casco, ele tem 15 de Peso e as mesmas estatísticas de um Escudo de Aço, disponível no Capítulo 4.4 – Escudos. Você também pode utilizar seu Casco como Escudo. Fazendo isso, ele tem 0 de Peso e você sofre a penalidade no Deslocamento, mas não recebe as Defesas concedidas pelo Casco, e ele tem as características de um Escudo padrão. Você não precisa atender aos Requisitos do Escudo de Aço para utilizar seu Casco como Escudo, mas outras Criaturas, sim.
 
 ### Escola da Tartaruga

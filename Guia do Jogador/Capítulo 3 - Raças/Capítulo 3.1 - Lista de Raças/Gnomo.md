@@ -10,7 +10,7 @@ Os Gnomos Feéricos são encontrados em florestas encantadas, em terras de fadas
 
 Você possui uma barreira mágica que o protege, a qual o acompanha o tempo todo e é desfeita ao receber dano.
 
-- **Proteção das Fadas** (Passiva | Duração: até receber dano que a desfaça | Limite de Usos: uma vez por Encontro): você tem metade do seu Nível, mais 1, como adicional em todas as suas Defesas até receber a primeira instância de dano em um Encontro. Esse bônus vale para essa instância, mesmo que as Defesas a reduzam a 0, e a proteção é desfeita logo em seguida. Dano Contínuo não desfaz a proteção, mas Dano Persistente desfaz.
+- **Proteção das Fadas** (Passiva | Limite de Usos: uma vez por Encontro): você tem metade do seu Nível, mais 1, como adicional em todas as suas Defesas até receber a primeira instância de dano em um Encontro. Esse bônus vale para essa instância, mesmo que as Defesas a reduzam a 0, e a proteção é desfeita logo em seguida. Dano Contínuo não desfaz a proteção, mas Dano Persistente desfaz.
 
 ## Gnomo da Natureza
 

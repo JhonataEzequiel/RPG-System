@@ -12,7 +12,7 @@ Os Sideria são Elfos que vieram do espaço há muito tempo. Eles refletem a anc
 
 ### Aurora
 
-- **Aurora** (Ativa | Custo de Vigor: 1 | Alvo: você | Duração: Instantânea | Requisitos de Uso: ter uma carga de Aurora): você gasta a sua carga de Aurora e recupera todos os seus PVs e PMs instantaneamente. Essa recuperação conta como uma instância de cura e uma instância de recuperação de Mana.
+- **Aurora** (Ativa | Custo de Vigor: 1 | Requisitos de Uso: ter uma carga de Aurora): você gasta a sua carga de Aurora e recupera todos os seus PVs e PMs instantaneamente. Essa recuperação conta como uma instância de cura e uma instância de recuperação de Mana.
 
 ### Filho da Luz
 
