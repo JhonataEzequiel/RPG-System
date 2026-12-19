@@ -10,16 +10,16 @@ Algumas predefinições possuem duas linhas. Nesse caso, use a primeira linha no
 
 Você pode trocar de predefinição a qualquer Nível, e nada impede que você ajuste uma compra por conta própria, desde que você respeite os custos e os tetos. Os Pontos de Atributo da tabela são os comprados com Pontos de Evolução, ou seja, não incluem os 7 iniciais.
 
-| Predefinição               | Pontos de Atributo | Pontos de Habilidade | PVs | PMs | Pontos de Evolução gastos |
-| -------------------------- | ------------------ | -------------------- | --- | --- | ------------------------- |
-| Equilibrado (Nível ímpar)  | 1                  | 1                    | 14  | 4   | 50                        |
-| Equilibrado (Nível par)    | 1                  | 2                    | 10  | 2   | 50                        |
-| Tanque (Nível ímpar)       | 1                  | 0                    | 30  | 0   | 50                        |
-| Tanque (Nível par)         | 0                  | 3                    | 26  | 0   | 50                        |
-| Conjurador                 | 1                  | 1                    | 2   | 10  | 50                        |
-| Especialista (Nível ímpar) | 2                  | 1                    | 2   | 0   | 50                        |
-| Especialista (Nível par)   | 1                  | 3                    | 6   | 0   | 50                        |
-| Versátil                   | 1                  | 2                    | 14  | 0   | 50                        |
+|Predefinição|Pontos de Atributo|Pontos de Habilidade|PVs|PMs|Pontos de Evolução gastos|
+|---|---|---|---|---|---|
+|Equilibrado (Nível ímpar)|1|1|14|4|50|
+|Equilibrado (Nível par)|1|2|10|2|50|
+|Tanque (Nível ímpar)|1|0|30|0|50|
+|Tanque (Nível par)|0|3|26|0|50|
+|Conjurador|1|1|2|10|50|
+|Especialista (Nível ímpar)|2|1|2|0|50|
+|Especialista (Nível par)|1|3|6|0|50|
+|Versátil|1|2|14|0|50|
 
 ### Equilibrado
 
@@ -87,9 +87,13 @@ Nela, NV é o seu Nível atual. A tabela a seguir mostra os valores já calculad
 
 Os valores da tabela indicam a XP necessária para cada avanço de Nível, e não um total acumulado. Uma vez atingida a quantidade necessária, o seu Nível aumenta, e você ganha as recompensas cabíveis por isso, descritas no restante deste capítulo. A XP sobressalente conta para o próximo Nível. Por exemplo, no Modo Padrão, ao receber 110 de XP no NV 1, você sobe para o NV 2 e já tem 10 de XP para o NV 3.
 
-## Pontos de Evolução adicionais e Vigor adicional
+## Pontos de Evolução, PVs, PMs e Vigor adicionais
 
 Você recebe mais 50 Pontos de Evolução a cada Nível para gastar como quiser, respeitando os tetos por Nível.
+
+### PVs e PMs gratuitos
+
+A cada Nível que você alcança, os seus PVs Máximos aumentam em 35 e os seus PMs Máximos aumentam em 5, de maneira gratuita. Esse ganho se soma ao que você compra com Pontos de Evolução e não conta para os tetos por Nível, que limitam apenas as compras.
 
 ### Vigor adicional
 
@@ -97,6 +101,6 @@ Ao chegar a um Nível múltiplo de 5, o seu Vigor Máximo aumenta em 1.
 
 ## Além do Nível 20
 
-Caso o Mestre permita, é possível ir além do Nível 20. Nesse caso, os Pontos de Evolução continuam sendo concedidos normalmente, mas os tetos são dobrados, e a XP necessária para subir continua seguindo a fórmula do Modo de Evolução da Campanha, em que NV é o seu Nível atual. Por exemplo, no Modo Padrão, subir do NV 20 para o NV 21 exige 100 × 20² = 40.000 de XP.
+Caso o Mestre permita, é possível ir além do Nível 20. Nesse caso, os Pontos de Evolução, assim como os PVs e os PMs gratuitos, continuam sendo concedidos normalmente, mas os tetos são dobrados, e a XP necessária para subir continua seguindo a fórmula do Modo de Evolução da Campanha, em que NV é o seu Nível atual. Por exemplo, no Modo Padrão, subir do NV 20 para o NV 21 exige 100 × 20² = 40.000 de XP.
 
 A partir do Nível 21, o Limite de Atributo volta a seguir a fórmula, sem o máximo de 10. Com isso, você pode aumentar um Atributo para além do valor 10. Você também continua aumentando seu Vigor Máximo a cada Nível múltiplo de 5.
