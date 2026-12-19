@@ -11,7 +11,7 @@ O bloco a seguir mostra todos os campos possíveis. Na prática, cada Habilidade
 
 Descrição geral: regras que valem para todos os efeitos da Habilidade.
 
-- **Nome do Efeito 1** (Ativa | Tipo de Ação | Custo de Vigor: X | Custo de Mana: Y | Alcance: Z | Alvo: W | Duração: V | Limite de Usos: U | Requisitos de Uso: R): descrição do efeito, incluindo a Salvaguarda, se houver.
+- **Nome do Efeito 1** (Ativa | Tipo de Ação | Custo de Vigor: X | Custo de Mana: Y | Alcance: Z | Alvo: W | Área: A | Ponto de Origem: O | Duração: V | Limite de Usos: U | Requisitos de Uso: R): descrição do efeito, incluindo a Salvaguarda, se houver.
   - **Falha**: o que acontece.
   - **Sucesso**: o que acontece.
   - **Nome da Intensificação** (Custo de Mana adicional: Y): descrição da intensificação.
@@ -63,8 +63,10 @@ Cada efeito é um item da lista, com os seus próprios campos entre parênteses.
 |Gatilho|Reação|A situação que permite usar a Reação, escrita no infinitivo, como em "ser atingido por um Ataque".|
 |Custo de Vigor|Ativa, exceto Ação Livre|A quantidade de Vigor. Omitido quando o efeito não custa Vigor.|
 |Custo de Mana|Ativa|A quantidade de PMs. Omitido quando o efeito não custa Mana.|
-|Alcance|Todo efeito|Apenas a distância até a qual o efeito pode ser usado: Adjacente, uma distância em metros, Deslocamento, uma fórmula que resulte em uma distância ou Ilimitado. Omitido quando o alcance não é relevante, como em efeitos que afetam apenas você.|
-|Alvo|Todo efeito|Apenas quem ou o que é afetado: você, uma Criatura, múltiplas Criaturas, um Objeto, uma Área de Efeito (formato e tamanho) etc. Não indica distância. Costuma ser omitido quando a descrição já deixa claro quem é afetado, como nos efeitos que afetam apenas você. Só é escrito se ajudar no entendimento.|
+|Alcance|Todo efeito|Apenas a distância até a qual o efeito pode ser usado: Adjacente, uma distância em metros, Deslocamento, uma fórmula que resulte em uma distância ou Ilimitado. Em efeitos com uma Área centrada em um ponto, é a distância até esse ponto. Omitido quando o alcance não é relevante, como em efeitos que afetam apenas você.|
+|Alvo|Todo efeito|Apenas quem ou o que é afetado: você, uma Criatura, até 3 Criaturas, um Objeto etc. Pode trazer a Propagação, como em "uma Criatura, Propagação 1". Não indica distância e não é usado em efeitos com Área, pois a Área já define o que é afetado. Costuma ser omitido quando a descrição já deixa claro quem é afetado, como nos efeitos que afetam apenas você. Só é escrito se ajudar no entendimento.|
+|Área|Efeito com área|A forma e o tamanho da área de efeito, escritos como no Capítulo 1.12 – Manobras e posicionamento: Linha C x L, Linha Livre C x L, Cone C, Cubo L, Cilindro R x A, Círculo R ou Esfera R, sempre com as medidas em metros. Um efeito usa Alvo ou Área, e não os dois. Quem a área afeta e as restrições a isso ficam na descrição do efeito. Omitida se o efeito não tiver área.|
+|Ponto de Origem|Efeito com Linha Livre ou Cone|Onde a área começa, quando não for você, como em "qualquer local no alcance". Omitido quando a área parte de você e nas áreas com centro em um ponto dentro do alcance (Cubo, Cilindro, Círculo e Esfera), em que o ponto já é escolhido dentro do alcance.|
 |Duração|Todo efeito|Instantânea, uma quantidade de Rodadas, um Encontro, uma quantidade de horas ou de dias etc. Omitida quando o efeito é Instantâneo ou quando a duração já está explicada na descrição.|
 |Limite de Usos|Todo efeito|Quantas vezes o efeito pode ser usado e o período que o recarrega, como uma vez por Turno, por Rodada, por Encontro, por Tratamento ou por Descanso, ou duas vezes por Descanso. Em um efeito Passivo, que não é usado, o limite se refere a quantas vezes ele pode ter efeito. Omitido se não houver limite.|
 |Requisitos de Uso|Todo efeito|As condições que precisam estar cumpridas para usar o efeito ou, se ele for Passivo, para que ele tenha efeito: itens, estado do personagem ou circunstância. Escrito no infinitivo, como em "estar com uma Arma que cause Dano Perfurante equipada". Quando o requisito for uma Arma com um Traço, segue o formato descrito em "Armas com Traço". Havendo mais de uma condição, são separadas por ponto e vírgula. Omitido se não houver.|
@@ -82,6 +84,18 @@ O tipo de Ação diz como o efeito se encaixa nas regras do jogo, pois outras re
 ```
 
 Um efeito Ativo com dois tipos de Ação conta como os dois para todos os efeitos. O custo de Vigor do efeito é o único pago, e não o das Ações básicas de cada tipo.
+
+## Alvo e Área
+
+O campo Alvo vale para efeitos com alvo único ou múltiplos alvos, e o campo Área vale para efeitos que afetam uma região. Um efeito usa um ou outro. As notações seguem o Capítulo 1.12 – Manobras e posicionamento. Por exemplo:
+
+```
+- **Míssil Arcano** (Ativa | Custo de Mana: 1 | Alcance: 18 metros | Alvo: até 3 Criaturas): descrição do efeito.
+- **Corrente de Raios** (Ativa | Custo de Mana: 3 | Alcance: 18 metros | Alvo: uma Criatura, Propagação 2): descrição do efeito.
+- **Bola de Fogo** (Ativa | Custo de Mana: 5 | Alcance: 18 metros | Área: Esfera 3): descrição do efeito.
+- **Sopro Gélido** (Ativa | Custo de Vigor: 2 | Área: Cone 9): descrição do efeito.
+- **Glifo Flamejante** (Ativa | Custo de Mana: 3 | Alcance: 9 metros | Área: Cone 6 | Ponto de Origem: qualquer local no alcance): descrição do efeito.
+```
 
 ## Requisitos de Uso
 
@@ -141,7 +155,9 @@ Se o personagem empunhar uma Arma com o Traço Haste em uma mão e uma Adaga na 
 - Requisitos de Uso que exigem uma Arma com Traço são escritos como "uma Arma com o Traço X" (confira a seção "Armas com Traço").
 - Quando mais de um efeito da mesma Habilidade tem o mesmo Requisito de Uso, ele é repetido em cada um deles. Efeitos sem o requisito não o recebem.
 - Requisitos de aquisição que não sejam de Atributos nem de Habilidades, como um Nível mínimo ou ser Proficiente em um tipo de Arma, ficam no campo Outros Requisitos do cabeçalho, e não na descrição geral.
-- Alcance e Alvo são campos separados. O Alcance traz apenas a distância, e o Alvo traz apenas quem ou o que é afetado, sem mencionar o alcance. Por exemplo, "Alcance: 9 metros | Alvo: múltiplas Criaturas", e não "Alvo: Criaturas no alcance".
+- Alcance e Alvo são campos separados. O Alcance traz apenas a distância, e o Alvo traz apenas quem ou o que é afetado, sem mencionar o alcance. Por exemplo, "Alcance: 9 metros | Alvo: até 3 Criaturas", e não "Alvo: Criaturas no alcance".
+- Efeitos com área usam o campo Área no lugar do campo Alvo. A Área traz apenas a forma e o tamanho, e o Alcance traz a distância até o ponto de origem, quando houver. Por exemplo, "Alcance: 18 metros | Área: Esfera 3", e não "Alvo: Esfera de 3 metros no alcance".
+- O campo Ponto de Origem só é usado em efeitos com Linha Livre ou Cone, para indicar que a área não parte de você. A Linha parte sempre de você, e as demais áreas têm o centro em um ponto dentro do alcance.
 - Quando o efeito afeta apenas quem possui a Habilidade, o campo Alvo costuma ser omitido, pois a descrição já deixa isso claro. Ele só é escrito se ajudar no entendimento.
 - Condições com valor concedidas a outras Criaturas são escritas com "recebe", como em "o alvo recebe Amedrontado 1", pois receber novamente uma Condição que o alvo já tem aumenta o valor dela. Condições sem valor usam "fica", como em "o alvo fica Agarrado".
 - Quando o efeito depende da distância até outra Criatura, e não de um alcance de uso, essa distância é um Requisito de Uso, como em "ter um aliado a até 18 metros de você".
@@ -163,7 +179,7 @@ Se o personagem empunhar uma Arma com o Traço Haste em uma mão e uma Adaga na 
 
 Cada Arquétipo pode começar com uma tabela para consulta rápida. A tabela é opcional, mas, quando existir, deve ter sempre as cinco colunas a seguir, na mesma ordem, e todas elas são obrigatórias: Habilidade, Custo de Pontos de Habilidade, Requisitos de Atributos, Requisitos de Habilidades e Outros Requisitos. A coluna Outros Requisitos nunca é omitida, mesmo que nenhuma Habilidade do Arquétipo tenha esse tipo de requisito. Todas as Habilidades do Arquétipo devem aparecer na tabela. Ela segue os mesmos formatos do cabeçalho: os Atributos escritos por extenso, as Habilidades requeridas com o custo e, quando for o caso, o Arquétipo, e os Outros Requisitos escritos como no cabeçalho, separados por ponto e vírgula. Células sem requisitos recebem "–", e nenhuma célula fica vazia.
 
-| Habilidade         | Custo de Pontos de Habilidade | Requisitos de Atributos | Requisitos de Habilidades                                | Outros Requisitos |
-| ------------------ | ----------------------------- | ----------------------- | -------------------------------------------------------- | ----------------- |
-| Nome da Habilidade | X                             | 3 de Arcano             | "Nome da Habilidade Requerida" de Custo X                | –                 |
-| Nome da Habilidade | X                             | –                       | "Nome da Habilidade Requerida" de Custo X do Arquétipo Y | estar no Nível 5  |
+|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Nome da Habilidade|X|3 de Arcano|"Nome da Habilidade Requerida" de Custo X|–|
+|Nome da Habilidade|X|–|"Nome da Habilidade Requerida" de Custo X do Arquétipo Y|estar no Nível 5|
