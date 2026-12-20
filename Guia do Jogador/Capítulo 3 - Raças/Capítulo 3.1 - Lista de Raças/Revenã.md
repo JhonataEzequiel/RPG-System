@@ -61,7 +61,7 @@ Caso uma parte desencaixada receba dano, você não o recebe, mas perde o contro
 
 #### Cálcio
 
-- **Cálcio** (Passiva): ao receber uma instância de cura, você recupera quaisquer membros perdidos. Além disso, você pode escolher recuperar um membro que você desencaixou. Nesse caso, você perde o controle do membro desencaixado e recebe um novo. Sempre que receber uma instância de cura que não venha de uma Poção, você recupera PVs adicionais iguais ao valor de um Atributo, à sua escolha. Ao tomar uma Poção de Cura, você a derrama em seus ossos, que a absorvem, recuperando sempre o máximo possível dela. Para mais detalhes, confira o Capítulo 4.5 – Itens Consumíveis.
+- **Cálcio** (Passiva): ao receber uma instância de cura, você recupera quaisquer membros perdidos. Além disso, você pode escolher recuperar um membro que você desencaixou. Nesse caso, você perde o controle do membro desencaixado e recebe um novo. Sempre que receber uma instância de cura que não venha de uma Poção, você recupera PVs adicionais iguais ao valor de um Atributo, à sua escolha. Ao tomar uma Poção de Cura, você a derrama em seus ossos, que a absorvem, recuperando sempre o máximo possível dela. Para mais detalhes, confira o Capítulo 4.6 – Itens Consumíveis.
 
 #### Se Juntar
 

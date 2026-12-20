@@ -1,4 +1,4 @@
-Este documento define como toda Habilidade é escrita, tanto as adquiridas com Pontos de Habilidade quanto as Habilidades de Raça. A estrutura tem dois níveis: o cabeçalho, com os dados da Habilidade inteira, e os efeitos, cada um com os seus próprios dados. Toda Habilidade usa este mesmo layout, ainda que tenha apenas um efeito. A única exceção são as Habilidades de Raça, que não têm cabeçalho (confira "Regras de escrita"). Nenhum campo é obrigatório: cada campo só é escrito quando é necessário para o entendimento da Habilidade ou quando o autor quiser deixá-lo explícito. A única parte fixa é o tipo do efeito (Ativa ou Passiva), que sempre abre os parênteses.
+Este documento define como toda Habilidade é escrita, tanto as adquiridas com Pontos de Habilidade quanto as Habilidades de Raça. A estrutura tem dois níveis: o cabeçalho, com os dados da Habilidade inteira, e os efeitos, cada um com os seus próprios dados. Toda Habilidade usa este mesmo layout, ainda que tenha apenas um efeito. As únicas exceções são as Habilidades de Raça e as Habilidades básicas de combate, que não têm cabeçalho (confira "Regras de escrita"). Nenhum campo é obrigatório: cada campo só é escrito quando é necessário para o entendimento da Habilidade ou quando o autor quiser deixá-lo explícito. A única parte fixa é o tipo do efeito (Ativa ou Passiva), que sempre abre os parênteses.
 
 ## Layout
 
@@ -11,12 +11,14 @@ O bloco a seguir mostra todos os campos possíveis. Na prática, cada Habilidade
 
 Descrição geral: regras que valem para todos os efeitos da Habilidade.
 
-- **Nome do Efeito 1** (Ativa | Tipo de Ação | Custo de Vigor: X | Custo de Mana: Y | Alcance: Z | Alvo: W | Área: A | Ponto de Origem: O | Duração: V | Limite de Usos: U | Requisitos de Uso: R): descrição do efeito, incluindo a Salvaguarda, se houver.
+- **Nome do Efeito 1** (Ativa | Tipo de Ação | Custo de Vigor: X | Custo de Mana: Y | Alcance: Z | Alvo: W | Área: A | Ponto de Origem: O | Duração: V | Limite de Usos: U | Requisitos de Uso: R): descrição do efeito, incluindo a Salvaguarda ou o Teste, se houver.
+  - **Falha Absoluta**: o que acontece.
   - **Falha**: o que acontece.
   - **Sucesso**: o que acontece.
+  - **Sucesso Absoluto**: o que acontece.
   - **Nome da Intensificação** (Custo de Mana adicional: Y): descrição da intensificação.
 - **Nome do Efeito 2** (Ativa | Ação de Movimento | Custo de Vigor: X | Alcance: Z): descrição do efeito.
-- **Nome do Efeito 3** (Ativa | Reação, Técnica | Gatilho: T | Custo de Vigor: X | Alcance: Z | Alvo: W): descrição do efeito.
+- **Nome do Efeito 3** (Ativa | Reação | Gatilho: T | Custo de Vigor: X | Alcance: Z | Alvo: W): descrição do efeito.
 - **Nome do Efeito 4** (Ativa | Ação Livre | Alcance: Z | Alvo: W | Duração: V): descrição do efeito.
 - **Nome do Efeito 5** (Passiva | Alvo: W | Duração: V | Requisitos de Uso: R): descrição do efeito.
 
@@ -59,13 +61,13 @@ Cada efeito é um item da lista, com os seus próprios campos entre parênteses.
 |Campo|Aplica-se a|Preenchimento|
 |---|---|---|
 |Tipo (Ativa ou Passiva)|Todo efeito|Sempre o primeiro item. A Ativa é usada por você, é uma Ação e, em geral, custa Vigor. A Passiva não é usada, não é uma Ação e não custa nada.|
-|Tipo de Ação|Ativa|O segundo item de um efeito Ativo, quando escrito. Um ou mais tipos de Ação: Reação, Ação Livre, Ação de Movimento ou Técnica. Havendo mais de um, são separados por vírgula, com Reação ou Ação Livre sempre primeiro. Quando omitido em um efeito Ativo, ele é uma Ação sem tipo específico. Efeitos Passivos não têm tipo de Ação.|
+|Tipo de Ação|Ativa|O segundo item de um efeito Ativo, quando escrito. Um ou mais tipos de Ação: Reação, Ação Livre ou Ação de Movimento. Havendo mais de um, são separados por vírgula, com Reação ou Ação Livre sempre primeiro. Quando omitido em um efeito Ativo, ele é uma Ação sem tipo específico. Efeitos Passivos não têm tipo de Ação.|
 |Gatilho|Reação|A situação que permite usar a Reação, escrita no infinitivo, como em "ser atingido por um Ataque".|
 |Custo de Vigor|Ativa, exceto Ação Livre|A quantidade de Vigor. Omitido quando o efeito não custa Vigor.|
 |Custo de Mana|Ativa|A quantidade de PMs. Omitido quando o efeito não custa Mana.|
 |Alcance|Todo efeito|Apenas a distância até a qual o efeito pode ser usado: Adjacente, uma distância em metros, Deslocamento, uma fórmula que resulte em uma distância ou Ilimitado. Em efeitos com uma Área centrada em um ponto, é a distância até esse ponto. Omitido quando o alcance não é relevante, como em efeitos que afetam apenas você.|
 |Alvo|Todo efeito|Apenas quem ou o que é afetado: você, uma Criatura, até 3 Criaturas, um Objeto etc. Pode trazer a Propagação, como em "uma Criatura, Propagação 1". Não indica distância e não é usado em efeitos com Área, pois a Área já define o que é afetado. Costuma ser omitido quando a descrição já deixa claro quem é afetado, como nos efeitos que afetam apenas você. Só é escrito se ajudar no entendimento.|
-|Área|Efeito com área|A forma e o tamanho da área de efeito, escritos como no Capítulo 1.12 – Manobras e posicionamento: Linha C x L, Linha Livre C x L, Cone C, Cubo L, Cilindro R x A, Círculo R ou Esfera R, sempre com as medidas em metros. Um efeito usa Alvo ou Área, e não os dois. Quem a área afeta e as restrições a isso ficam na descrição do efeito. Omitida se o efeito não tiver área.|
+|Área|Efeito com área|A forma e o tamanho da área de efeito, escritos como no Capítulo 1.10 – Posicionamento: Linha C x L, Linha Livre C x L, Cone C, Cubo L, Cilindro R x A, Círculo R ou Esfera R, sempre com as medidas em metros. Um efeito usa Alvo ou Área, e não os dois. Quem a área afeta e as restrições a isso ficam na descrição do efeito. Omitida se o efeito não tiver área.|
 |Ponto de Origem|Efeito com Linha Livre ou Cone|Onde a área começa, quando não for você, como em "qualquer local no alcance". Omitido quando a área parte de você e nas áreas com centro em um ponto dentro do alcance (Cubo, Cilindro, Círculo e Esfera), em que o ponto já é escolhido dentro do alcance.|
 |Duração|Todo efeito|Instantânea, uma quantidade de Rodadas, um Encontro, uma quantidade de horas ou de dias etc. Omitida quando o efeito é Instantâneo ou quando a duração já está explicada na descrição.|
 |Limite de Usos|Todo efeito|Quantas vezes o efeito pode ser usado e o período que o recarrega, como uma vez por Turno, por Rodada, por Encontro, por Tratamento ou por Descanso, ou duas vezes por Descanso. Em um efeito Passivo, que não é usado, o limite se refere a quantas vezes ele pode ter efeito. Omitido se não houver limite.|
@@ -80,14 +82,13 @@ O tipo de Ação diz como o efeito se encaixa nas regras do jogo, pois outras re
 - **Investida** (Ativa | Ação de Movimento | Custo de Vigor: 3 | Alcance: Deslocamento | Alvo: uma Criatura): descrição do efeito.
 - **Contragolpe** (Ativa | Reação | Gatilho: ser atingido por um Ataque Corpo a Corpo | Custo de Vigor: 2 | Alcance: Adjacente | Alvo: uma Criatura): descrição do efeito.
 - **Palavra Rápida** (Ativa | Ação Livre | Alcance: 9 metros | Alvo: um aliado): descrição do efeito.
-- **Estocada** (Ativa | Técnica | Custo de Vigor: 2 | Alvo: uma Criatura): descrição do efeito.
 ```
 
 Um efeito Ativo com dois tipos de Ação conta como os dois para todos os efeitos. O custo de Vigor do efeito é o único pago, e não o das Ações básicas de cada tipo.
 
 ## Alvo e Área
 
-O campo Alvo vale para efeitos com alvo único ou múltiplos alvos, e o campo Área vale para efeitos que afetam uma região. Um efeito usa um ou outro. As notações seguem o Capítulo 1.12 – Manobras e posicionamento. Por exemplo:
+O campo Alvo vale para efeitos com alvo único ou múltiplos alvos, e o campo Área vale para efeitos que afetam uma região. Um efeito usa um ou outro. As notações seguem o Capítulo 1.10 – Posicionamento. Por exemplo:
 
 ```
 - **Míssil Arcano** (Ativa | Custo de Mana: 1 | Alcance: 18 metros | Alvo: até 3 Criaturas): descrição do efeito.
@@ -114,21 +115,45 @@ Itens, equipamentos, estados do personagem e circunstâncias exigidos para usar 
 
 ## Salvaguardas
 
-Todo efeito que causa uma Salvaguarda descreve o que acontece em cada um dos dois resultados possíveis: Falha e Sucesso. Os dois são sempre descritos.
+Todo efeito que causa uma Salvaguarda descreve o que acontece em cada um dos quatro resultados possíveis: Falha Absoluta, Falha, Sucesso e Sucesso Absoluto. Os quatro são sempre descritos, e nenhum deles é omitido.
 
-- Os resultados ficam em itens recuados dentro do efeito, logo depois da descrição e antes das Intensificações, sempre na ordem Falha e Sucesso.
+- Os resultados ficam em itens recuados dentro do efeito, logo depois da descrição e antes das Intensificações, sempre na ordem Falha Absoluta, Falha, Sucesso e Sucesso Absoluto.
 - Cada item tem o nome do resultado em negrito, sem parênteses, seguido de dois-pontos e da descrição do que acontece.
 - A descrição do efeito diz qual é a Salvaguarda, escrita como "Salvaguarda de Reflexos", "Salvaguarda de Fortitude" ou "Salvaguarda de Vontade", sem a CD.
-- Um resultado sem consequência escreve "nada acontece". Um resultado igual ao outro pode ser escrito como "igual à Falha", por exemplo, mas nunca é omitido.
-- Quando um mesmo efeito causa mais de uma Salvaguarda, cada uma abre um item recuado com o nome dela em negrito, e a Falha e o Sucesso ficam recuados abaixo dele.
+- Um resultado sem consequência escreve "nada acontece". Um resultado igual a outro pode ser escrito como "igual à Falha" ou "igual ao Sucesso", por exemplo, mas nunca é omitido.
+- Quando um mesmo efeito causa mais de uma Salvaguarda, cada uma abre um item recuado com o nome dela em negrito, e os quatro resultados ficam recuados abaixo dele.
 - Quando a Salvaguarda pode ser refeita durante o efeito, os resultados da repetição são descritos no mesmo formato.
 
 Exemplo:
 
 ```
 - **Grito Aterrador** (Ativa | Custo de Vigor: 2 | Alcance: 9 metros | Alvo: uma Criatura | Duração: 1 Rodada): o alvo faz uma Salvaguarda de Vontade.
+  - **Falha Absoluta**: o alvo recebe Amedrontado 3.
   - **Falha**: o alvo recebe Amedrontado 2.
   - **Sucesso**: nada acontece.
+  - **Sucesso Absoluto**: nada acontece, e o alvo tem 1 Bênção em Salvaguardas contra esta Habilidade até o fim do Encontro.
+```
+
+## Testes
+
+Todo efeito que exige um Teste, como um Teste de Atividade, também descreve o que acontece nos quatro resultados, no mesmo formato e na mesma ordem das Salvaguardas. A descrição do efeito diz qual é o Teste e, quando não forem os padrões, os Atributos e a CD dele. Um resultado sem consequência escreve "nada acontece", e nenhum dos quatro é omitido. A exceção são os Testes de Ataque: a Falha e a Falha Absoluta seguem o padrão descrito no Capítulo 1.16 (seção "Testes de Ataque") e só são escritas quando o efeito foge dele. O Sucesso e o Sucesso Absoluto são sempre escritos.
+
+Exemplo (o efeito é fictício e serve apenas para ilustrar o formato):
+
+```
+- **Arrombar Fechadura** (Ativa | Custo de Vigor: 1 | Alvo: um Objeto): você faz um Teste de Ladroagem (CD 9).
+  - **Falha Absoluta**: a fechadura emperra e não pode mais ser aberta por esse meio.
+  - **Falha**: nada acontece.
+  - **Sucesso**: a fechadura se abre.
+  - **Sucesso Absoluto**: a fechadura se abre sem fazer barulho.
+```
+
+Exemplo de um Teste de Ataque, que segue o padrão para a Falha e a Falha Absoluta:
+
+```
+- **Golpe Certeiro** (Ativa | Custo de Vigor: 2 | Alvo: uma Criatura): você faz um Teste de Ataque (CD 8).
+  - **Sucesso**: o alvo recebe 1 Maldição para Desviar do Ataque.
+  - **Sucesso Absoluto**: o alvo recebe 2 Maldições para Desviar do Ataque.
 ```
 
 ## Armas com Traço
@@ -143,7 +168,7 @@ Quando um efeito depende de uma Arma com um Traço específico, o Requisito de U
 Exemplo de um efeito Ativo, que só funciona se o Ataque for feito com uma Arma com o Traço Haste:
 
 ```
-- **Guarda Longa** (Ativa | Técnica | Custo de Vigor: 2 | Alvo: uma Criatura | Requisitos de Uso: uma Arma com o Traço Haste): descrição do efeito.
+- **Guarda Longa** (Ativa | Custo de Vigor: 2 | Alvo: uma Criatura | Requisitos de Uso: uma Arma com o Traço Haste): descrição do efeito.
 ```
 
 Se o personagem empunhar uma Arma com o Traço Haste em uma mão e uma Adaga na outra, e fizer o Ataque com a Adaga, o efeito não vale. Para efeitos Passivos que não estejam ligados a uma atividade, basta ter a Arma equipada.
@@ -170,10 +195,12 @@ Se o personagem empunhar uma Arma com o Traço Haste em uma mão e uma Adaga na 
 - Uma Intensificação é uma modificação opcional de um efeito que não seja Passivo, paga com Mana adicional. Ela fica recuada dentro do efeito que modifica e tem um nome próprio, como "Aumentar Fogo", e não "Intensificação: Aumentar Fogo".
 - Parágrafos adicionais que pertencem a um efeito ficam recuados dentro dele.
 - Tabelas nunca ficam dentro de um item da lista, pois o Obsidian não as renderiza ali. Quando pertencem ao último efeito, vêm logo depois da lista. Caso contrário, ficam na descrição geral, e o efeito faz referência a elas.
-- Salvaguardas (com os quatro graus de sucesso), tipos de dano, dados, Condições e demais detalhes vão na descrição de cada efeito.
+- Salvaguardas e Testes (com os quatro graus de resultado), tipos de dano, dados, Condições e demais detalhes vão na descrição de cada efeito.
+- Todo efeito com Salvaguarda ou Teste descreve os quatro resultados: Falha Absoluta, Falha, Sucesso e Sucesso Absoluto (confira as seções "Salvaguardas" e "Testes"). Os Testes de Ataque são a exceção (confira a seção "Testes").
 - O título principal de cada arquivo é o próprio nome dele, exibido pelo Obsidian. Por isso, as seções começam em "##": o título de cada Habilidade é "##", e os níveis abaixo dele são "###" ou inferiores.
 - O texto é escrito em segunda pessoa, e "você" é quem possui a Habilidade.
 - Habilidades de Raça não têm os campos do cabeçalho, pois são gratuitas e não possuem requisitos de aquisição. Os efeitos delas podem ter Requisitos de Uso normalmente. Todas têm título "###" dentro de "## Habilidades de Raça". Quando um mesmo arquivo reúne mais de uma Raça, cada Raça tem um título "##", com "### Habilidades de Raça" logo abaixo, e as Habilidades de cada Raça ficam em "####".
+- As Habilidades básicas de combate também não têm os campos do cabeçalho, pois são gratuitas e não possuem requisitos de aquisição. Os efeitos delas podem ter Requisitos de Uso normalmente.
 
 ## Tabela-índice de Arquétipo
 

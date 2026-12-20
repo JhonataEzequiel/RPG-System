@@ -29,11 +29,11 @@ Uma Criatura é considerada Adjacente à outra caso esteja em até 1,5 metro de 
 
 ## Locomoção ao Desviar
 
-Ao Desviar de um Ataque, você se desloca até o local adjacente desocupado mais próximo, inclusive na diagonal.
+Ao Desviar de um Ataque, você tema a opção de se deslocar até o local adjacente desocupado mais próximo, inclusive na diagonal.
 
 ### Desviar de Ataques em Área
 
-Ao tentar Desviar de um Ataque em Área, você deve gastar 1 de Vigor adicional e realizar a Salvaguarda de Reflexos normalmente. Em caso de Sucesso, você evita completamente o Ataque, recupera 5 pontos de Postura e pode se deslocar até o limite da área, terminando em um espaço válido fora dela. A distância necessária para sair da área não pode ultrapassar seu Deslocamento.
+Ao tentar Desviar de um Ataque em Área, você deve gastar 1 de Vigor adicional e realizar a Salvaguarda de Reflexos normalmente. Em caso de Sucesso, você evita completamente o Ataque, recupera 5 pontos de Postura se desloca, passando o limite da área, terminando em um espaço válido fora dela. A distância necessária para sair da área não pode ultrapassar seu Deslocamento.
 
 Você pode gastar 1 ponto de Vigor adicional para ampliar esse limite, permitindo que a distância percorrida seja de até o dobro do seu Deslocamento, totalizando 4 de Vigor para Desviar. Caso você não tenha distância suficiente para Desviar de um Ataque em área, você é afetado por ele, mesmo tendo Sucesso na Salvaguarda.
 

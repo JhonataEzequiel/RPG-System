@@ -111,3 +111,7 @@ A CD da Salvaguarda é 4 mais o valor de um dos Atributos presentes nos Requisit
 **CD = 4 + valor do Atributo escolhido**
 
 O tipo da CD de uma Salvaguarda imposta por uma Criatura é o padrão para o Nível dessa Criatura, a menos que a descrição do efeito diga outro tipo. Você também é afetado por essa regra, ou seja, o tipo das CDs ocasionadas por você também avança conforme o seu Nível aumenta.
+
+## Sucessos Absolutos e Falhas Absolutas
+
+Caso você tenha 3 Bênçãos em um mesmo Teste e obtenha um Sucesso, você obtém um Sucesso Absoluto. Caso tenha 3 Maldições e obtenha uma Falha, você obtém uma Falha Absoluta. A contagem é feita depois que Bênçãos e Maldições se anularem. Cada Teste possui um efeitos extras ao ter um Sucesso Absoluto ou Falha Absoluta. Os efeitos são indicados individualmente em cada Teste. Isso também se aplica às Salvaguardas.
