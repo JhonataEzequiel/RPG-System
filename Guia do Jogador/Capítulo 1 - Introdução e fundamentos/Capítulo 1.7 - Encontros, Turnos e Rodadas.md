@@ -14,15 +14,26 @@ No início do Encontro, o Mestre rola 1d4. Com 1 ou 2, os inimigos abrem o comba
 
 ## Turnos e Rodadas
 
-Em um combate, os dois lados agem em grupos que se alternam: de um lado, você e seus aliados, e do outro, os inimigos. Um Turno é todo o momento em que um dos grupos age. Os Turnos sempre se alternam na ordem definida no início do Encontro, e, quando os dois se completam, uma Rodada está concluída. Ela começa no Turno do grupo que abriu o combate e termina no do outro.
+Em um combate, os dois lados agem em grupos que se alternam: de um lado, você e seus aliados, e do outro, os inimigos. Um Turno é todo o momento em que um dos grupos age. Os Turnos sempre se alternam na ordem definida no início do Encontro.
 
-Sempre que uma regra citar o "seu Turno", ela se refere ao Turno do grupo ao qual você pertence.
+Uma Rodada é um ciclo completo de combate. Ela começa no início de um Turno e termina no início do próximo Turno desse mesmo grupo. Nesse intervalo, o seu grupo age uma vez, e o grupo adversário também. Ou seja, a Rodada do seu grupo termina exatamente quando o Turno dele começa de novo, e a Rodada seguinte já começa nesse mesmo momento.
+
+Sempre que uma regra citar o "seu Turno", ela se refere ao Turno do grupo ao qual você pertence. Da mesma forma, sempre que uma regra citar o início ou o final da Rodada de uma Criatura, ela se refere ao momento em que o Turno do grupo dessa Criatura começa.
 
 Dentro do Turno de um grupo, cada integrante age quando quiser, e os integrantes podem intercalar suas atividades entre si. Os aliados decidem entre si a ordem em que agem. No Turno dos inimigos, o Mestre decide essa ordem. O Turno termina quando todos os integrantes do grupo declaram que terminaram.
 
 Um Turno dura em média 10 segundos no mundo do jogo, e uma Rodada, 20 segundos. Um minuto, portanto, equivale a 3 Rodadas.
 
-Se em algum lugar é dito que a duração de um efeito é de uma Rodada, isso significa que o efeito está em vigor até que a Rodada atual acabe. Isso dá uma vantagem ao grupo que abre o combate, visto que o efeito pode ficar ativo por mais tempo, inclusive durante o Turno do grupo adversário. Caso a duração desse efeito seja de múltiplas Rodadas, por exemplo, três Rodadas, então ele dura até que três Rodadas se encerrem, contando a atual.
+### Duração em Rodadas
+
+Quando um efeito dura uma ou mais Rodadas, a contagem começa no momento em que ele é aplicado e acompanha o Turno em que isso aconteceu:
+
+- se ele for aplicado durante o Turno do seu grupo, dura até o início do próximo Turno do seu grupo;
+- se ele for aplicado durante o Turno do grupo adversário, como em uma Reação, dura até o início do próximo Turno do grupo adversário.
+
+Assim, um efeito de 1 Rodada sempre dura um ciclo completo, não importa se o seu grupo abriu o combate ou não. Por exemplo, se você aplicar em um inimigo um efeito de 1 Rodada durante o seu Turno, ele permanece pelo resto do seu Turno, passa por todo o Turno dos inimigos e termina quando o seu próximo Turno começa.
+
+Efeitos de mais de 1 Rodada repetem esse ciclo. Um efeito de 3 Rodadas aplicado no seu Turno, por exemplo, atravessa três ciclos completos e termina quando o seu grupo começar o Turno pela terceira vez depois de ele ter sido aplicado. O mesmo raciocínio vale para qualquer outra quantidade de Rodadas.
 
 ## Dano e cura ao longo do tempo
 

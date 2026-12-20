@@ -13,7 +13,7 @@ Ao Desviar, o defensor faz uma Salvaguarda de Reflexos contra a Precisão do ata
 
 **Precisão = 4 + valor do Atributo escolhido**
 
-O defensor tem Sucesso automático para Desviar quando o tipo de CD da Precisão for um dos que são Sucesso automático para o Nível dele, seguindo a regra dos tipos de CD. O tipo de CD da Precisão varia de acordo com o Nível do atacante, indo de Trivial até Lendária, seguindo a tabela a seguir:
+O tipo de CD da Precisão varia de acordo com o Nível do atacante, indo de Trivial até Lendária, seguindo a tabela a seguir:
 
 |Nível do atacante|Tipo de CD da Precisão|
 |---|---|
@@ -26,6 +26,16 @@ O defensor tem Sucesso automático para Desviar quando o tipo de CD da Precisão
 ## Adjacência
 
 Uma Criatura é considerada Adjacente à outra caso esteja em até 1,5 metro de distância, medida a partir dos pontos mais próximos entre elas. Caso esteja utilizando um Grid, uma Criatura é considerada Adjacente à outra caso um dos quadrados que ela ocupa esteja entre os quadrados que circundam os quadrados ocupados pela outra, incluindo as diagonais.
+
+## Locomoção ao Desviar
+
+Ao Desviar de um Ataque, você se desloca até o local adjacente desocupado mais próximo, inclusive na diagonal.
+
+### Desviar de Ataques em Área
+
+Ao tentar Desviar de um Ataque em Área, você deve gastar 1 de Vigor adicional e realizar a Salvaguarda de Reflexos normalmente. Em caso de Sucesso, você evita completamente o Ataque, recupera 5 pontos de Postura e pode se deslocar até o limite da área, terminando em um espaço válido fora dela. A distância necessária para sair da área não pode ultrapassar seu Deslocamento.
+
+Você pode gastar 1 ponto de Vigor adicional para ampliar esse limite, permitindo que a distância percorrida seja de até o dobro do seu Deslocamento, totalizando 4 de Vigor para Desviar. Caso você não tenha distância suficiente para Desviar de um Ataque em área, você é afetado por ele, mesmo tendo Sucesso na Salvaguarda.
 
 ## Alcance de Ataques
 
@@ -40,6 +50,14 @@ Um Ataque de Oportunidade custa a mesma quantidade de Vigor que um Ataque normal
 ## Guarda
 
 Ao ser alvo de um Ataque, mas antes de saber o dano causado pelo Ataque, você pode entrar em Guarda, colocando-se em posição para receber o Ataque. Você não pode entrar em Guarda se já tiver tentado Desviar e tiver falhado, e não pode Desviar de um Ataque contra o qual já tenha entrado em Guarda. Entrar em Guarda custa 1 de Vigor e é considerado uma Reação. Você adiciona o seu valor de Força, com mínimo de 1, à Defesa Física e à Defesa Mágica. A duração é Instantânea, valendo somente para aquele Ataque, e você só pode entrar em Guarda uma vez por Ataque recebido.
+
+## Empurrar
+
+Você pode Empurrar uma Criatura-alvo que esteja Adjacente a você. Empurrar custa 1 de Vigor. A Criatura faz uma Salvaguarda de Fortitude, com CD igual a 4 mais o seu valor de Força. Com uma Falha, ela é empurrada para longe de você em 1,5 metro por ponto no seu valor de Força, e valores negativos de Força contam como 0. Com um Sucesso, ela permanece onde está.
+
+## Flanquear
+
+Caso você e um aliado seu estejam em lados opostos de uma Criatura, ela recebe 1 Maldição para Desviar dos Ataques de qualquer um dos dois. Se outros aliados seus também estiverem ao redor da Criatura, cercando-a por diversas direções, ela recebe 1 Maldição adicional para cada um deles. As Maldições valem para os Ataques de todos os que a estiverem flanqueando.
 
 ## Postura
 
@@ -92,7 +110,7 @@ Caso o grupo atacante opte por não realizar o Ataque Crítico, a Criatura deixa
 
 ### Exemplo de Quebra de Postura
 
-Durante o seu Turno, você reduz a Postura de um lobo a 0. O lobo fica Vulnerável, e o combate é pausado. O seu grupo decide tentar o Ataque Crítico: um aliado seu, que estava distante, Anda até o lobo e, como nenhum aliado do lobo está por perto para realizar um Ataque de Oportunidade, ele realiza o Ataque Crítico sem pagar Vigor. O dano é multiplicado conforme a Arma utilizada, o lobo deixa de estar Vulnerável, e a Postura dele volta ao máximo.
+Durante o seu Turno, você reduz a Postura de um lobo a 0. O lobo fica Vulnerável, e o combate é pausado. O seu grupo decide tentar o Ataque Crítico: um aliado seu, que estava distante, anda até o lobo e, como nenhum aliado do lobo está por perto para realizar um Ataque de Oportunidade, ele realiza o Ataque Crítico sem pagar Vigor. O dano é multiplicado conforme a Arma utilizada, o lobo deixa de estar Vulnerável, e a Postura dele volta ao máximo.
 
 Se o seu grupo tivesse recusado o Ataque Crítico, o lobo também deixaria de estar Vulnerável e teria a Postura restaurada, mas sofreria uma penalidade de -3 no Vigor Máximo até o fim do próximo Turno dele e não poderia realizar Ações de Movimento até lá.
 

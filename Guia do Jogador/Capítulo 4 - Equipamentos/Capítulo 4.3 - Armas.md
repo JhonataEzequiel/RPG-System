@@ -60,43 +60,43 @@ Ao atacar com duas Armas ao mesmo tempo, o multiplicador de dano no Ataque Crít
 
 ## Lista de Armas
 
-|Arma|Preço|Dano|Tipo de Dano|Escalas|Requisitos|Traço de Estilo|Traço de Classe|Característica Única|Aumento de Alcance|Peso|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Manopla de Ferro||1d12|Impacto|E em Força|2 de Força|Punho|Leve|–|–|1|
-|Clava Pesada||4d12|Impacto|E em Força|4 de Força|Contundente|Pesada|–|–|8|
-|Soco Inglês||2d6|Impacto|E em Força|1 de Força|Punho|Leve|–|–|1|
-|Katar||3d4|Perfurante|E em Força|1 de Força|Punho, Monge|Leve|–|–|1|
-|Rapieira||3d4|Perfurante|E em Destreza|2 de Destreza|Lâmina, Ágil, Estocada|Leve|–|–|1|
-|Clava||2d10|Impacto|E em Força|1 de Força|Contundente|Média|–|–|2|
-|Cimitarra||3d8|Cortante|E em Destreza|2 de Destreza|Lâmina, Ágil|Média|–|–|2|
-|Maça||4d6|Impacto|E em Força|2 de Força|Contundente|Média|–|–|3|
-|Tonfa||1d10|Impacto|E em Força|1 de Força|Punho, Monge|Leve|–|–|1|
-|Bastão||2d12|Impacto|E em Força, E em Destreza|1 de Força, 1 de Destreza|Monge, Ágil|Média|–|–|2|
-|Maça-Estrela||2d6 e 2d6|Impacto e Perfurante|E em Força|2 de Força|Contundente|Média|–|–|3|
-|Adaga||3d4|Cortante ou Perfurante|E em Destreza|–|Lâmina, Ágil|Leve|–|–|1|
-|Lâmina Gêmea||3d12|Cortante|E em Destreza|3 de Destreza|Lâmina|Pesada|Causa dano adicional igual ao dobro do seu valor de Destreza a cada Ataque.|–|5|
-|Karambit||4d4|Cortante ou Perfurante|E em Destreza|3 de Destreza|Lâmina, Punho, Ágil|Leve|–|–|1|
-|Espada Curta||2d8|Cortante ou Perfurante|E em Força, E em Destreza|1 de Força, 1 de Destreza|Lâmina|Leve|–|–|2|
-|Clava Imensa||5d10|Impacto|E em Força|5 de Força|Contundente|Pesada|–|–|10|
-|Machado de Batalha||3d10|Cortante|E em Força|3 de Força|Lâmina|Média|–|–|4|
-|Nunchaku||2d8|Impacto|E em Destreza|2 de Destreza|Monge, Flexível, Ágil|Leve|–|–|2|
-|Katana||4d8|Cortante|E em Força, E em Destreza|2 de Força, 1 de Destreza|Lâmina, Ágil|Média|–|–|3|
-|Martelo de Guerra||5d8|Impacto ou Perfurante|E em Força|5 de Força|Contundente|Pesada|–|–|7|
-|Espada Colossal||5d12|Cortante|E em Força|6 de Força|Lâmina|Pesada|–|+1,5 metro|10|
-|Lança||2d10|Perfurante|E em Destreza|3 de Destreza|Haste, Estocada|Média|–|+1,5 metro|3|
-|Espada Longa||3d12|Cortante ou Perfurante|E em Força, E em Destreza|1 de Força, 1 de Destreza|Lâmina|Média|–|–|3|
-|Urumi||2d12|Cortante|E em Destreza|2 de Destreza|Lâmina, Flexível, Ágil|Média|–|+1,5 metro|3|
-|Chicote||2d10|Impacto|E em Destreza|1 de Destreza|Flexível, Ágil|Média|–|+1,5 metro|2|
-|Foice Grande||4d12|Cortante|E em Força, E em Destreza|3 de Força, 3 de Destreza|Lâmina, Haste|Pesada|–|+1,5 metro|7|
-|Mangual||3d4 e 1d12|Impacto e Perfurante|E em Força|3 de Força|Contundente, Flexível|Média|–|+1,5 metro|4|
-|Shotel||2d12|Cortante ou Perfurante|E em Força, E em Destreza|1 de Força, 2 de Destreza|Lâmina, Ágil|Média|Ignora 5 de Defesa Física quando o alvo entrar em Guarda.|–|2|
-|Kanabo||2d10 e 2d10|Impacto e Perfurante|E em Força|5 de Força|Contundente|Pesada|–|–|9|
-|Glaive||4d12|Cortante ou Perfurante|E em Destreza|3 de Destreza|Lâmina, Haste, Estocada|Pesada|–|+1,5 metro|4|
-|Alabarda||5d10|Cortante, Perfurante ou Impacto|E em Força|4 de Força|Lâmina, Haste, Estocada|Pesada|–|+1,5 metro|5|
-|Claymore||4d12|Cortante ou Perfurante|E em Força, E em Destreza|5 de Força, 3 de Destreza|Lâmina|Pesada|–|–|6|
-|Pique||3d12|Perfurante|E em Destreza|3 de Destreza|Haste, Estocada|Pesada|–|+3 metros|5|
-|Lança de Cavalaria||5d8|Perfurante|E em Força|4 de Força|Haste, Estocada|Pesada|–|+1,5 metro|6|
-|Guandao||5d12|Cortante ou Perfurante|E em Força, E em Destreza|4 de Força, 1 de Destreza|Lâmina, Haste, Estocada|Pesada|–|+1,5 metro|6|
+| Arma               | Preço | Dano        | Tipo de Dano                    | Escalas                   | Requisitos                | Traço de Estilo         | Traço de Classe | Característica Única                                                        | Aumento de Alcance | Peso |
+| ------------------ | ----- | ----------- | ------------------------------- | ------------------------- | ------------------------- | ----------------------- | --------------- | --------------------------------------------------------------------------- | ------------------ | ---- |
+| Manopla de Ferro   |       | 1d12        | Impacto                         | E em Força                | 2 de Força                | Punho                   | Leve            | –                                                                           | –                  | 1    |
+| Clava Pesada       |       | 4d12        | Impacto                         | E em Força                | 4 de Força                | Contundente             | Pesada          | –                                                                           | –                  | 8    |
+| Soco Inglês        |       | 2d6         | Impacto                         | E em Força                | 1 de Força                | Punho                   | Leve            | –                                                                           | –                  | 1    |
+| Katar              |       | 3d4         | Perfurante                      | E em Força                | 1 de Força                | Punho, Monge            | Leve            | –                                                                           | –                  | 1    |
+| Rapieira           |       | 3d4         | Perfurante                      | E em Destreza             | 2 de Destreza             | Lâmina, Ágil, Estocada  | Leve            | –                                                                           | –                  | 1    |
+| Clava              |       | 2d10        | Impacto                         | E em Força                | 1 de Força                | Contundente             | Média           | –                                                                           | –                  | 2    |
+| Cimitarra          |       | 3d8         | Cortante                        | E em Destreza             | 2 de Destreza             | Lâmina, Ágil            | Média           | –                                                                           | –                  | 2    |
+| Maça               |       | 4d6         | Impacto                         | E em Força                | 2 de Força                | Contundente             | Média           | –                                                                           | –                  | 3    |
+| Tonfa              |       | 1d10        | Impacto                         | E em Força                | 1 de Força                | Punho, Monge            | Leve            | –                                                                           | –                  | 1    |
+| Bastão             |       | 2d12        | Impacto                         | E em Força, E em Destreza | 1 de Força, 1 de Destreza | Monge, Ágil             | Média           | –                                                                           | –                  | 2    |
+| Maça-Estrela       |       | 2d6 e 2d6   | Impacto e Perfurante            | E em Força                | 2 de Força                | Contundente             | Média           | –                                                                           | –                  | 3    |
+| Adaga              |       | 3d4         | Cortante ou Perfurante          | E em Destreza             | –                         | Lâmina, Ágil            | Leve            | –                                                                           | –                  | 1    |
+| Lâmina Gêmea       |       | 3d12        | Cortante                        | E em Destreza             | 3 de Destreza             | Lâmina                  | Pesada          | Causa dano adicional igual ao dobro do seu valor de Destreza a cada Ataque. | –                  | 5    |
+| Karambit           |       | 4d4         | Cortante ou Perfurante          | E em Destreza             | 3 de Destreza             | Lâmina, Punho, Ágil     | Leve            | –                                                                           | –                  | 1    |
+| Espada Curta       |       | 2d8         | Cortante ou Perfurante          | E em Força, E em Destreza | 1 de Força, 1 de Destreza | Lâmina                  | Leve            | –                                                                           | –                  | 2    |
+| Clava Imensa       |       | 5d10        | Impacto                         | E em Força                | 5 de Força                | Contundente             | Pesada          | –                                                                           | –                  | 10   |
+| Machado de Batalha |       | 3d10        | Cortante                        | E em Força                | 3 de Força                | Lâmina                  | Média           | –                                                                           | –                  | 4    |
+| Nunchaku           |       | 2d8         | Impacto                         | E em Destreza             | 2 de Destreza             | Monge, Flexível, Ágil   | Leve            | –                                                                           | –                  | 2    |
+| Katana             |       | 4d8         | Cortante                        | E em Força, E em Destreza | 2 de Força, 1 de Destreza | Lâmina, Ágil            | Média           | –                                                                           | –                  | 3    |
+| Martelo de Guerra  |       | 5d8         | Impacto ou Perfurante           | E em Força                | 5 de Força                | Contundente             | Pesada          | –                                                                           | –                  | 7    |
+| Espada Colossal    |       | 5d12        | Cortante                        | E em Força                | 6 de Força                | Lâmina                  | Pesada          | –                                                                           | +1,5 metro         | 10   |
+| Lança              |       | 2d10        | Perfurante                      | E em Destreza             | 3 de Destreza             | Haste, Estocada         | Média           | –                                                                           | +1,5 metro         | 3    |
+| Espada Longa       |       | 3d12        | Cortante ou Perfurante          | E em Força, E em Destreza | 1 de Força, 1 de Destreza | Lâmina                  | Média           | –                                                                           | –                  | 3    |
+| Urumi              |       | 2d12        | Cortante                        | E em Destreza             | 2 de Destreza             | Lâmina, Flexível, Ágil  | Média           | –                                                                           | +1,5 metro         | 3    |
+| Chicote            |       | 2d10        | Impacto                         | E em Destreza             | 1 de Destreza             | Flexível, Ágil          | Média           | –                                                                           | +1,5 metro         | 2    |
+| Foice Grande       |       | 4d12        | Cortante                        | E em Força, E em Destreza | 3 de Força, 3 de Destreza | Lâmina, Haste           | Pesada          | –                                                                           | +1,5 metro         | 7    |
+| Mangual            |       | 3d4 e 1d12  | Impacto e Perfurante            | E em Força                | 3 de Força                | Contundente, Flexível   | Média           | –                                                                           | +1,5 metro         | 4    |
+| Shotel             |       | 2d12        | Cortante ou Perfurante          | E em Força, E em Destreza | 1 de Força, 2 de Destreza | Lâmina, Ágil            | Média           | Ignora 5 de Defesa Física quando o alvo entrar em Guarda.                   | –                  | 2    |
+| Kanabo             |       | 2d10 e 2d10 | Impacto e Perfurante            | E em Força                | 5 de Força                | Contundente             | Pesada          | –                                                                           | –                  | 9    |
+| Glaive             |       | 4d12        | Cortante ou Perfurante          | E em Destreza             | 3 de Destreza             | Lâmina, Haste, Estocada | Pesada          | –                                                                           | +1,5 metro         | 4    |
+| Alabarda           |       | 5d10        | Cortante, Perfurante ou Impacto | E em Força                | 4 de Força                | Lâmina, Haste, Estocada | Pesada          | –                                                                           | +1,5 metro         | 5    |
+| Claymore           |       | 4d12        | Cortante ou Perfurante          | E em Força, E em Destreza | 5 de Força, 3 de Destreza | Lâmina                  | Pesada          | –                                                                           | –                  | 6    |
+| Pique              |       | 3d12        | Perfurante                      | E em Destreza             | 3 de Destreza             | Haste, Estocada         | Pesada          | –                                                                           | +3 metros          | 5    |
+| Lança de Cavalaria |       | 5d8         | Perfurante                      | E em Força                | 4 de Força                | Haste, Estocada         | Pesada          | –                                                                           | +1,5 metro         | 6    |
+| Guandao            |       | 5d12        | Cortante ou Perfurante          | E em Força, E em Destreza | 4 de Força, 1 de Destreza | Lâmina, Haste, Estocada | Pesada          | –                                                                           | +1,5 metro         | 6    |
 
 ## Armas à Distância
 

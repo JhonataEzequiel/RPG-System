@@ -162,11 +162,11 @@ Toda Criatura começa com 30 de Postura. O dano que uma Arma causa à Postura é
 
 Normalmente, os danos à Postura ficam nessa faixa:
 
-|Traço de Classe|Vigor|Postura por golpe|Postura por Vigor gasto|Vigor gasto para quebrar 30|
-|---|---|---|---|---|
-|Leve|2|3 a 4|1,5 a 2|16 a 20|
-|Média|3|6 a 8|2 a 2,7|12 a 15|
-|Pesada|4|12 a 15|3 a 3,75|8 a 12|
+| Traço de Classe | Vigor | Postura por golpe | Postura por Vigor gasto | Vigor gasto para quebrar 30 |
+| --------------- | ----- | ----------------- | ----------------------- | --------------------------- |
+| Leve            | 2     | 3 a 4             | 1,5 a 2                 | 16 a 20                     |
+| Média           | 3     | 6 a 8             | 2 a 2,7                 | 12 a 15                     |
+| Pesada          | 4     | 12 a 15           | 3 a 3,75                | 8 a 12                      |
 
 Os Traços de Classe são exclusivos entre si, ou seja, não se pode ter mais de um na mesma Arma.
 

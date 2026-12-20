@@ -8,22 +8,22 @@ Na maioria das vezes em que você quiser fazer algo, é necessário rolar dados.
 
 #### Rolando muitos dados
 
-Ao precisar rolar muitos dados, você pode, se preferir, optar por uma das regras a seguir:
+Ao precisar rolar muitos dados, você pode, se preferir, optar por uma das regras a seguir. Elas são completamente opcionais, e precisam da aprovação do seu Mestre. Converse com o Mestre para saber em quais momentos você pode ou não optar por uma dessas regras ao rolar os dados.
 
 - **Multiplicar a média**: você multiplica a média do dado pela quantidade de dados que precisa rolar. Isso deve ser feito para cada tipo de dado diferente, com as respectivas quantidades, somando os resultados. Se você tiver uma calculadora, arredonde apenas o total para cima. Se não tiver, arredonde para cima a média de cada dado antes de multiplicar.
-- **Rolar uma parte**: você rola uma quantidade específica de dados e multiplica a quantidade restante pela média. Você escolhe a quantidade.
+- **Rolar uma parte**: você rola uma quantidade específica de dados e multiplica a quantidade restante pela média. Você escolhe a quantidade. Algumas regras do sistema já vem com tabelas prontas com uma quantidade de dados sugerida acrescida da média do restante.
 - **Rolar uma vez**: você rola apenas um dado de cada tipo e multiplica o resultado pela quantidade de dados daquele tipo. Esse método é o mais caótico, pois todas as possibilidades possuem a mesma probabilidade, incluindo as extremas.
 - **Qualquer outra regra**: você e seu grupo podem criar uma regra própria para a rolagem de muitos dados, caso ela funcione melhor para vocês.
 
-Converse com o Mestre para saber em quais momentos você pode ou não optar por uma dessas regras ao rolar os dados. As médias dos dados principais são as seguintes:
+As médias dos dados principais são as seguintes:
 
-|Dado|Média|
-|---|---|
-|1d4|2,5|
-|1d6|3,5|
-|1d8|4,5|
-|1d10|5,5|
-|1d12|6,5|
+| Dado | Média |
+| ---- | ----- |
+| 1d4  | 2,5   |
+| 1d6  | 3,5   |
+| 1d8  | 4,5   |
+| 1d10 | 5,5   |
+| 1d12 | 6,5   |
 
 ## Níveis
 
@@ -78,12 +78,12 @@ Caso um Atributo ultrapasse o valor 10, seja por uma regra à parte ou por um b�
 
 ### Descrição básica dos Atributos
 
-| Atributo     | Descrição                                                                                                |
-| ------------ | -------------------------------------------------------------------------------------------------------- |
-| Constituição | Determina a tenacidade física. É o Atributo que melhora sua resistência a efeitos diversos.              |
-| Sabedoria    | Determina o conhecimento empírico e espiritual adquirido ao longo da vida e a resistência mental.        |
-| Força        | Dita o quão apto fisicamente um personagem é para realizar tarefas que exijam muita força física.        |
-| Destreza     | Determina a agilidade e os reflexos de um personagem.                                                    |
-| Arcano       | Representa a capacidade de raciocínio lógico, memória, aprendizado teórico e conexão com a Magia arcana. |
-| Vínculo      | Determina o grau de conexão com o divino e o oculto.                                                     |
-| Carisma      | Dita o quão bom alguém é em inteligência interpessoal e na capacidade de socializar.                     |
+| Atributo     | Descrição                                                                                                                                                   |
+| ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Constituição | Determina a tenacidade física. É o Atributo que melhora sua resistência a efeitos diversos.                                                                 |
+| Sabedoria    | Determina o conhecimento empírico e espiritual adquirido ao longo da vida e a resistência mental.                                                           |
+| Força        | Dita o quão apto fisicamente um personagem é para realizar tarefas que exijam muita força física.                                                           |
+| Destreza     | Determina a agilidade e os reflexos de um personagem.                                                                                                       |
+| Arcano       | Representa a capacidade de raciocínio lógico, memória, aprendizado teórico e conexão com a Magia arcana. É a sua inteligência e sua capacidade de aprender. |
+| Vínculo      | Determina o grau de conexão com o divino e o oculto.                                                                                                        |
+| Carisma      | Dita o quão bom alguém é em inteligência interpessoal e na capacidade de socializar.                                                                        |

@@ -1,11 +1,3 @@
-## Empurrar
-
-Você pode Empurrar uma Criatura-alvo que esteja Adjacente a você. Empurrar custa 1 de Vigor. A Criatura faz uma Salvaguarda de Fortitude, com CD igual a 4 mais o seu valor de Força. Com uma Falha, ela é empurrada para longe de você em 1,5 metro por ponto no seu valor de Força, e valores negativos de Força contam como 0. Com um Sucesso, ela permanece onde está.
-
-## Flanquear
-
-Caso você e um aliado seu estejam em lados opostos de uma Criatura, ela recebe 1 Maldição para Desviar dos Ataques de qualquer um dos dois. Se outros aliados seus também estiverem ao redor da Criatura, cercando-a por diversas direções, ela recebe 1 Maldição adicional para cada um deles. As Maldições valem para os Ataques de todos os que a estiverem flanqueando.
-
 ## Cobertura
 
 Você pode proteger-se atrás de elementos do cenário, ganhando alguns efeitos. Há dois tipos de Cobertura, a Parcial e a Total:
@@ -126,20 +118,20 @@ Não existe regra especial para diagonais. Uma Linha ou um Cone na diagonal é d
 
 ### Regras e o Grid
 
-|Regra|No Grid|
-|---|---|
-|Adjacência|quadrados vizinhos, incluindo as diagonais|
-|Alcance|contado em quadrados, com as diagonais valendo 1 quadrado|
-|Deslocamento|cada quadrado percorrido custa 1,5 metro de Deslocamento, inclusive nas diagonais|
-|Propagação|cada passo inclui todos os quadrados Adjacentes aos que já foram atingidos|
-|Linha|faixa com L ÷ 1,5 quadrados de largura, partindo de um vértice do seu espaço|
-|Linha Livre|faixa traçada sobre o Grid, com L ÷ 1,5 quadrados de largura, contando todo quadrado tocado|
-|Cone|triângulo cuja largura na ponta é igual ao comprimento|
-|Cubo|quadrado alinhado ao Grid, com L ÷ 1,5 quadrados de lado|
-|Círculo e Esfera|círculo com R ÷ 1,5 quadrados de raio, com o centro em um vértice ou no centro de um quadrado|
-|Cilindro|o mesmo círculo da Esfera, com a altura medida em metros acima do ponto de origem|
-|Empurrar|1 quadrado por ponto de Força|
-|Flanquear|você e o aliado estão em lados opostos quando uma linha reta entre os dois atravessa o espaço da Criatura|
-|Terreno Alto|9 metros equivalem a 6 quadrados de altura|
-|Queda Livre|quedas de até 3 quadrados não causam dano, e cada 2 quadrados completos além disso causam 1d6 de Dano de Impacto|
-|Cobertura|vale quando um elemento do cenário está entre o atacante, ou o ponto de origem da área, e o alvo|
+| Regra            | No Grid                                                                                                          |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Adjacência       | quadrados vizinhos, incluindo as diagonais                                                                       |
+| Alcance          | contado em quadrados, com as diagonais valendo 1 quadrado                                                        |
+| Deslocamento     | cada quadrado percorrido custa 1,5 metro de Deslocamento, inclusive nas diagonais                                |
+| Propagação       | cada passo inclui todos os quadrados Adjacentes aos que já foram atingidos                                       |
+| Linha            | faixa com L ÷ 1,5 quadrados de largura, partindo de um vértice do seu espaço                                     |
+| Linha Livre      | faixa traçada sobre o Grid, com L ÷ 1,5 quadrados de largura, contando todo quadrado tocado                      |
+| Cone             | triângulo cuja largura na ponta é igual ao comprimento                                                           |
+| Cubo             | quadrado alinhado ao Grid, com L ÷ 1,5 quadrados de lado                                                         |
+| Círculo e Esfera | círculo com R ÷ 1,5 quadrados de raio, com o centro em um vértice ou no centro de um quadrado                    |
+| Cilindro         | o mesmo círculo da Esfera, com a altura medida em metros acima do ponto de origem                                |
+| Empurrar         | 1 quadrado por ponto de Força                                                                                    |
+| Flanquear        | você e o aliado estão em lados opostos quando uma linha reta entre os dois atravessa o espaço da Criatura        |
+| Terreno Alto     | 9 metros equivalem a 6 quadrados de altura                                                                       |
+| Queda Livre      | quedas de até 3 quadrados não causam dano, e cada 2 quadrados completos além disso causam 1d6 de Dano de Impacto |
+| Cobertura        | vale quando um elemento do cenário está entre o atacante, ou o ponto de origem da área, e o alvo                 |

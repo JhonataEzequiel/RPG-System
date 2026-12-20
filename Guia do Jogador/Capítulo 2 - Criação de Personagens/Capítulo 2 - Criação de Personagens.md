@@ -51,12 +51,12 @@ A tabela a seguir mostra o custo de cada compra.
 
 Algumas compras possuem um teto, que limita a quantidade que você pode comprar durante um mesmo Nível.
 
-|Compra|Teto por Nível|
-|---|---|
-|PVs Máximos|30|
-|PMs Máximos|10|
-|Pontos de Atributo|3|
-|Pontos de Habilidade|sem teto|
+| Compra               | Teto por Nível |
+| -------------------- | -------------- |
+| PVs Máximos          | 30             |
+| PMs Máximos          | 10             |
+| Pontos de Atributo   | 3              |
+| Pontos de Habilidade | sem teto       |
 
 ### Comprando Pontos de Atributo
 
