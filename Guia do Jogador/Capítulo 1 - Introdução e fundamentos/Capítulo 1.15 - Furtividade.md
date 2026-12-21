@@ -2,7 +2,7 @@ Furtividade é a capacidade de se mover ou agir sem ser percebido. Ela permite q
 
 ## Furtivo
 
-Estar Furtivo significa estar escondido das Criaturas das quais você escolheu se esconder. Você deixa de estar Furtivo ao realizar uma Ação que não seja de Movimento nem um Teste de Perícia, fazer um barulho maior que um sussurro, ser percebido por uma dessas Criaturas ou fazer qualquer outra coisa que revele a sua posição. Algumas Habilidades também podem ser usadas enquanto você está Furtivo sem revelar a sua posição. Enquanto estiver Furtivo, o seu próximo Ataque contra uma Criatura da qual você está escondido 1 Bênção para acertar. Qualquer outra Criatura também pode ficar Furtiva, seguindo as mesmas regras.
+Estar Furtivo significa estar escondido das Criaturas das quais você escolheu se esconder. Você deixa de estar Furtivo ao realizar uma Ação que não seja de Movimento nem um Teste de Perícia, fazer um barulho maior que um sussurro, ser percebido por uma dessas Criaturas ou fazer qualquer outra coisa que revele a sua posição. Algumas Habilidades também podem ser usadas enquanto você está Furtivo sem revelar a sua posição. Enquanto estiver Furtivo, o seu próximo Ataque contra uma Criatura da qual você está escondido recebe 1 Bênção para acertar. Qualquer outra Criatura também pode ficar Furtiva, seguindo as mesmas regras.
 
 ## CD de Percepção
 

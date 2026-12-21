@@ -1,14 +1,14 @@
 Armas possuem Requisitos, assim como as Armaduras. Se você não atender aos Requisitos, o Ataque com a Arma sempre causa 1 de Dano de Impacto, cada Ataque custa 6 de Vigor e você não recebe nenhum bônus de Escalas. Ataques de Oportunidade também ficam indisponíveis. Utilizar uma Arma ocupa uma ou duas mãos. Todas as Armas da Lista de Armas ocupam uma mão, mas você pode empunhá-las em duas, como explicado em "Equipar uma Arma em duas mãos". As únicas Armas que ocupam duas mãos por padrão são algumas Armas à Distância, e isso está indicado na seção Armas à Distância.
 
-## Precisão da Arma
+## Atributos associados
 
-Todas as Armas possuem, por padrão, ao menos um Atributo com Escala E. Algumas possuem dois. Você escolhe um entre os Atributos disponíveis para calcular a Precisão de seus Ataques com aquela Arma, seguindo a regra do Capítulo 1.10 – Combate.
+Todas as Armas possuem, por padrão, ao menos um Atributo com Escala E. Algumas possuem dois. Estes são os Atributos que você usará nos seus Testes de Ataque.
 
 ## Equipar uma Arma em duas mãos
 
-Ao equipar uma Arma em duas mãos, você dobra a sua Força. Isso vale tanto para as Escalas (você atinge patamares mais altos delas mais cedo) quanto para os Requisitos (você talvez possa utilizar uma Arma que exige mais Força do que você tem atualmente ao empunhá-la em duas mãos). Não há limite para o valor dobrado: ele pode ultrapassar 10, e as Escalas continuam concedendo os seus bônus a cada valor par. A Força dobrada vale apenas enquanto a Arma estiver equipada em duas mãos.
+Ao equipar uma Arma em duas mãos, você dobra a sua Força. Isso vale tanto para as Escalas (você atinge patamares mais altos delas mais cedo) quanto para os Requisitos (você talvez possa utilizar uma Arma que exige mais Força do que você tem atualmente ao empunhá-la em duas mãos). Nenhuma outra regra se beneficiará da Força dobrada. 
 
-Passar a empunhar a Arma em duas mãos, assim como voltar a empunhá-la em uma mão, não custa Vigor e é considerado uma Ação Livre.
+Não há limite para o valor dobrado: ele pode ultrapassar 10, e as Escalas continuam concedendo os seus bônus a cada valor par. A Força dobrada vale apenas enquanto a Arma estiver equipada em duas mãos. Passar a empunhar a Arma em duas mãos, assim como voltar a empunhá-la em uma mão, não custa Vigor e é considerado uma Ação Livre.
 
 ## Duas Armas ao mesmo tempo
 
@@ -100,7 +100,7 @@ Ao atacar com duas Armas ao mesmo tempo, o multiplicador de dano no Ataque Crít
 
 ## Armas à Distância
 
-O alcance de cada Arma está na Lista de Armas à Distância e varia de uma Arma para outra. Atacar além dele impõe -2 de Precisão, com -1 de Precisão adicional para cada 9 metros além do alcance, sem limite de distância.
+O alcance de cada Arma está na Lista de Armas à Distância e varia de uma Arma para outra. Atacar além dele impõe 1 Maldição para acertar, com 1 Maldição adicional para cada 9 metros além do alcance, sem limite de distância.
 
 Existem três tipos de Armas à Distância: Arcos, Bestas e Armas de Fogo. Bestas e Armas de Fogo precisam recarregar. Recarregar custa 2 de Vigor, e o custo é o mesmo ao recarregar uma ou duas Armas ao mesmo tempo. O Arquétipo "Bucaneiro" tem Habilidades que tornam essas Armas opções interessantes. Confira-o no Capítulo 5.1 – Arquétipos.
 
@@ -112,11 +112,11 @@ Os Arcos não precisam recarregar e necessitam de duas mãos para serem usados. 
 
 ### Bestas
 
-As Bestas precisam recarregar a cada disparo e necessitam de apenas uma mão para serem usadas. Não possuem Requisitos nem Escalas naturalmente. Equipá-las com as duas mãos aumenta a Precisão em 3, mas não dobra a sua Força.
+As Bestas precisam recarregar a cada disparo e necessitam de apenas uma mão para serem usadas. Não possuem Requisitos nem Escalas naturalmente. Equipá-las com as duas mãos adiciona 1 Bênção para acertar seus Ataques, mas não dobra a sua Força.
 
 ### Armas de Fogo
 
-As Armas de Fogo podem disparar uma quantidade de vezes, definida em cada Arma, antes de precisarem recarregar. Algumas precisam de apenas uma mão, enquanto outras precisam de duas. Isso está especificado em cada Arma. Equipar com as duas mãos uma Arma de Fogo que precisa de apenas uma aumenta a Precisão em 1 e também dobra a sua Força. Não possuem Escalas naturalmente, mas possuem Requisitos.
+As Armas de Fogo podem disparar uma quantidade de vezes, definida em cada Arma, antes de precisarem recarregar. Algumas precisam de apenas uma mão, enquanto outras precisam de duas. Isso está especificado em cada Arma. Equipar com as duas mãos uma Arma de Fogo que precisa de apenas uma adiciona 1 Bênção para acertar os seus Ataques se o alvo estiver a até 9 metros de distância, e também dobra a sua Força. Não possuem Escalas naturalmente, mas possuem Requisitos.
 
 ### Lista de Armas à Distância
 

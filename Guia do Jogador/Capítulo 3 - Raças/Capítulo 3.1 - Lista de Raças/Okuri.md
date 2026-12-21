@@ -4,7 +4,7 @@ Os Okuri são um povo de "homens-cão". Eles têm uma aparência diversa, assumi
 
 ### Faro Aguçado
 
-- **Faro Aguçado** (Passiva): você tem +2 em Testes de Percepção.
+- **Faro Aguçado** (Passiva): você tem 1 Bênção em Testes de Percepção.
 
 ### Seguidor
 
