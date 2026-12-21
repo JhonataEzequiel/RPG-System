@@ -1,4 +1,4 @@
-Uma Ação é qualquer atividade que uma Criatura realiza de forma deliberada: andar, atacar, conjurar uma Magia, empurrar um inimigo, trocar de Arma ou tentar convencer um guarda.
+Uma Ação é qualquer ato que uma Criatura realiza de forma deliberada: andar, atacar, conjurar uma Magia, empurrar um inimigo, trocar de Arma ou tentar convencer um guarda.
 
 ## Vigor
 
@@ -12,9 +12,9 @@ Cada Criatura tem o seu próprio Vigor, e o limite dele é chamado de Vigor Máx
 
 Assim como os PVs e os PMs, o Vigor também pode ser Temporário. O Vigor Temporário é uma quantidade extra de Vigor concedida por algum efeito, que se soma ao seu Vigor e pode ultrapassar o Vigor Máximo. Ao pagar um custo de Vigor, você gasta primeiro o Vigor Temporário e só depois o Vigor normal. Diferentemente do Vigor normal, o Vigor Temporário não é perdido no início de cada Rodada. Por padrão, ele acaba quando o Encontro termina, mas pode acabar mais cedo ou mais tarde, dependendo da fonte do efeito.
 
-## Testes de Atividade e Ações
+## Testes de Perícia e Ações
 
-Realizar um Teste de Atividade em combate custa 1 de Vigor e é considerado uma Ação. Salvo as exceções descritas a seguir (Reação e Ação Livre), você só pode realizar Ações no seu Turno.
+Realizar um Teste de Perícia em combate custa 1 de Vigor e é considerado uma Ação. Salvo as exceções descritas a seguir (Reação e Ação Livre), você só pode realizar Ações no seu Turno. Você só pode realizar um Teste de Perícia por Turno, no seu Turno.
 
 ## Reação
 
@@ -22,7 +22,7 @@ Uma Reação pode ser realizada a qualquer momento, inclusive durante o Turno do
 
 ## Ação Livre
 
-Uma Ação Livre pode ser realizada a qualquer momento, inclusive fora do seu Turno, e não custa Vigor. Atividades que exigem pouquíssimo esforço são Ações Livres. Alguns exemplos são falar, gesticular e interagir com um Objeto de maneira simples, como abrir uma porta ou puxar uma alavanca.
+Uma Ação Livre pode ser realizada a qualquer momento, inclusive fora do seu Turno, e não custa Vigor. Ações que exigem pouquíssimo esforço são Ações Livres. Alguns exemplos são falar, gesticular e interagir com um Objeto de maneira simples, como abrir uma porta ou puxar uma alavanca.
 
 ## Pontos de Atuação
 

@@ -6,40 +6,42 @@ As recompensas por subir de Nível, descritas no restante deste capítulo, só t
 
 Uma predefinição é uma lista pronta de compras para um Nível. A cada Nível, você escolhe uma predefinição e compra exatamente o que ela indica. Todas as predefinições gastam os 50 Pontos de Evolução recebidos no Nível, sem sobra, e respeitam os tetos por Nível.
 
-Algumas predefinições possuem duas linhas. Nesse caso, use a primeira linha nos Níveis ímpares (incluindo o Nível 1) e a segunda nos Níveis pares.
+Todas as predefinições possuem duas linhas. Use a primeira linha nos Níveis ímpares (incluindo o Nível 1) e a segunda nos Níveis pares. Todas as predefinições gastam todos os seus 50 Pontos de Evolução todos os Níveis.
 
-Você pode trocar de predefinição a qualquer Nível, e nada impede que você ajuste uma compra por conta própria, desde que você respeite os custos e os tetos. Os Pontos de Atributo da tabela são os comprados com Pontos de Evolução, ou seja, não incluem os 7 iniciais.
+Você pode trocar de predefinição a qualquer Nível, e nada impede que você ajuste uma compra por conta própria, desde que você respeite os custos e os tetos. Os Pontos de Atributo da tabela são os comprados com Pontos de Evolução, ou seja, não incluem os 7 iniciais. O valor na coluna Perícias indica quantas compras de Perícia você faz naquele Nível; você escolhe quais Perícias comprar e se deseja Treinar uma nova ou se tornar Especialista em uma que já seja Treinado.
 
-| Predefinição               | Pontos de Atributo | Pontos de Habilidade | PVs | PMs | Pontos de Evolução gastos |
-| -------------------------- | ------------------ | -------------------- | --- | --- | ------------------------- |
-| Equilibrado (Nível ímpar)  | 1                  | 1                    | 14  | 4   | 50                        |
-| Equilibrado (Nível par)    | 1                  | 2                    | 10  | 2   | 50                        |
-| Tanque (Nível ímpar)       | 1                  | 0                    | 30  | 0   | 50                        |
-| Tanque (Nível par)         | 0                  | 3                    | 26  | 0   | 50                        |
-| Conjurador                 | 1                  | 1                    | 2   | 10  | 50                        |
-| Especialista (Nível ímpar) | 2                  | 1                    | 2   | 0   | 50                        |
-| Especialista (Nível par)   | 1                  | 3                    | 6   | 0   | 50                        |
-| Versátil                   | 1                  | 2                    | 14  | 0   | 50                        |
+| Predefinição         | Atributos | Habilidades | Perícias | PVs | PMs |
+| -------------------- | --------- | ----------- | -------- | --- | --- |
+| Equilibrado (ímpar)  | 1         | 1           | 1        | 10  | 4   |
+| Equilibrado (par)    | 1         | 2           | 0        | 10  | 2   |
+| Tanque (ímpar)       | 1         | 0           | 0        | 30  | 0   |
+| Tanque (par)         | 0         | 3           | 1        | 22  | 0   |
+| Conjurador (ímpar)   | 1         | 1           | 0        | 2   | 10  |
+| Conjurador (par)     | 1         | 1           | 1        | 2   | 8   |
+| Especialista (ímpar) | 2         | 1           | 0        | 2   | 0   |
+| Especialista (par)   | 1         | 3           | 1        | 2   | 0   |
+| Versátil (ímpar)     | 1         | 1           | 1        | 18  | 0   |
+| Versátil (par)       | 1         | 2           | 0        | 14  | 0   |
 
 ### Equilibrado
 
-Um meio-termo entre poder, vida e Mana. Você compra 1 Ponto de Atributo por Nível e alterna a quantidade de Habilidades.
+Um meio-termo entre poder, vida e Mana. Você compra 1 Ponto de Atributo e 1 Perícia por Nível, alternando a quantidade de Habilidades.
 
 ### Tanque
 
-Foco em resistência. Você compra o teto de PVs em todos os Níveis ímpares e quase o teto nos pares, mas fica com poucos Atributos e sem investir em Mana.
+Foco em resistência. Você compra muitos PVs em todos os Níveis, além de 1 Perícia por Nível, mas fica com poucos Atributos e sem investir em Mana.
 
 ### Conjurador
 
-Foco em Mana. Você compra o teto de PMs em todos os Níveis e quase não investe em vida.
+Foco em Mana. Você compra o teto de PMs nos Níveis ímpares e reduz um pouco esse investimento nos pares para adquirir 1 Perícia.
 
 ### Especialista
 
-Foco em poder bruto. Você tem mais Atributos e Habilidades do que a média, mas investe pouco em vida e em Mana, e fica frágil.
+Foco em poder bruto. Você concentra mais Pontos de Atributo nos Níveis ímpares e mais Pontos de Habilidade nos pares. Também adquire 1 Perícia nos Níveis pares, mas investe pouco em vida e em Mana, e fica frágil.
 
 ### Versátil
 
-Foco em Habilidades. Você tem mais opções de Habilidades do que a média, com vida próxima da média e sem investir em Mana.
+Foco em Habilidades e Perícias. Você adquire 1 Perícia por Nível e alterna a quantidade de Pontos de Habilidade, mantendo uma reserva de PVs próxima da média e sem investir em Mana.
 
 ## Alcançando um novo Nível
 

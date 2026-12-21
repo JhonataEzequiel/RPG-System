@@ -31,7 +31,7 @@ O Nível (NV) de um PDJ representa o acúmulo total de Pontos de Experiência (X
 
 ## Atributos
 
-Os Atributos são estatísticas que representam suas capacidades básicas de agência no mundo. Cada um representa uma característica diferente e dita a taxa de sucesso de suas diversas ações possíveis. São sete Atributos no total: Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma.
+Os Atributos são estatísticas que representam suas capacidades básicas de agência no mundo. Cada um representa uma característica diferente e dita a taxa de sucesso de suas diversas ações possíveis. São oito Atributos no total: Constituição, Sabedoria, Adaptabilidade, Força, Destreza, Arcano, Vínculo e Carisma.
 
 ### Valor do Atributo
 
@@ -78,12 +78,13 @@ Caso um Atributo ultrapasse o valor 10, seja por uma regra à parte ou por um b�
 
 ### Descrição básica dos Atributos
 
-| Atributo     | Descrição                                                                                                                                                   |
-| ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Constituição | Determina a tenacidade física. É o Atributo que melhora sua resistência a efeitos diversos.                                                                 |
-| Sabedoria    | Determina o conhecimento empírico e espiritual adquirido ao longo da vida e a resistência mental.                                                           |
-| Força        | Dita o quão apto fisicamente um personagem é para realizar tarefas que exijam muita força física.                                                           |
-| Destreza     | Determina a agilidade e os reflexos de um personagem.                                                                                                       |
-| Arcano       | Representa a capacidade de raciocínio lógico, memória, aprendizado teórico e conexão com a Magia arcana. É a sua inteligência e sua capacidade de aprender. |
-| Vínculo      | Determina o grau de conexão com o divino e o oculto.                                                                                                        |
-| Carisma      | Dita o quão bom alguém é em inteligência interpessoal e na capacidade de socializar.                                                                        |
+| Atributo       | Descrição                                                                                                                                                                      |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Constituição   | Determina a tenacidade física. É o Atributo que melhora sua resistência a efeitos diversos.                                                                                    |
+| Sabedoria      | Determina o conhecimento empírico e espiritual adquirido ao longo da vida e a resistência mental.                                                                              |
+| Adaptabilidade | Representa a capacidade de ajustar seus movimentos e comportamento às circunstâncias, melhorando sua eficiência em tarefas que exigem equilíbrio, coordenação e versatilidade. |
+| Força          | Dita o quão apto fisicamente um personagem é para realizar tarefas que exijam muita força física.                                                                              |
+| Destreza       | Determina a agilidade e os reflexos de um personagem.                                                                                                                          |
+| Arcano         | Representa a capacidade de raciocínio lógico, memória, aprendizado teórico e conexão com a Magia arcana. É a sua inteligência e sua capacidade de aprender.                    |
+| Vínculo        | Determina o grau de conexão com o divino e o oculto.                                                                                                                           |
+| Carisma        | Dita o quão bom alguém é em inteligência interpessoal e na capacidade de socializar.                                                                                           |

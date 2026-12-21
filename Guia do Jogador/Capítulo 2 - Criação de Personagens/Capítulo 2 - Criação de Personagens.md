@@ -40,12 +40,13 @@ Independentemente de como você gaste os seus Pontos de Evolução, você começ
 
 A tabela a seguir mostra o custo de cada compra.
 
-|Compra|Custo em Pontos de Evolução|
-|---|---|
-|1 PV Máximo|1|
-|1 PM Máximo|2|
-|1 Ponto de Habilidade|8|
-|1 Ponto de Atributo|20|
+| Compra                | Custo em Pontos de Evolução |
+| --------------------- | --------------------------- |
+| 1 PV Máximo           | 1                           |
+| 1 PM Máximo           | 2                           |
+| 1 Ponto de Habilidade | 8                           |
+| 1 Ponto de Atributo   | 20                          |
+| Perícias              | 4                           |
 
 ### Tetos por Nível
 
@@ -57,10 +58,15 @@ Algumas compras possuem um teto, que limita a quantidade que você pode comprar 
 | PMs Máximos          | 10             |
 | Pontos de Atributo   | 3              |
 | Pontos de Habilidade | sem teto       |
+| Perícias             | 2              |
 
 ### Comprando Pontos de Atributo
 
 Os Pontos de Atributo comprados com Pontos de Evolução seguem as regras normais de Atributos. Você pode comprar um Ponto de Atributo mesmo que o seu Limite de Atributo não permita que você o aloque. Nesse caso, ele fica guardado até você decidir alocá-lo em um Nível futuro.
+
+### Comprando Perícias
+
+Ao comprar uma Perícia, você se torna Treinado nela. Se já for Treinado, você se torna Especialista. Você só pode ser Perito em até 10 Perícias ao mesmo tempo, e ser Especialista em até 5.
 
 ## Passo 4 – Habilidades
 

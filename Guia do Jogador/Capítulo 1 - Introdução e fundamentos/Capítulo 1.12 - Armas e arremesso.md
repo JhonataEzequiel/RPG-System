@@ -14,7 +14,7 @@ Caso uma Criatura seja desarmada, ela perde o acesso à sua Arma. A Arma pode ca
 
 Qualquer item pode ser arremessado. Você precisa estar segurando o item para arremessá-lo, e isso ocupa uma de suas mãos.
 
-Arremessar um item com o intuito de ferir uma Criatura é um Ataque Físico à Distância. O alvo pode Desviar como em qualquer outro Ataque, e a Precisão é calculada usando o valor de Força ou de Destreza, à sua escolha. Arremessar custa 2 de Vigor.
+Arremessar um item com o intuito de ferir uma Criatura é um Ataque Físico à Distância. O alvo pode Desviar como em qualquer outro Ataque, e os Atributos associados são Força ou Destreza, à sua escolha (você deve optar por um). Arremessar custa 2 de Vigor.
 
 O dano de um Ataque com um item arremessado é definido pelo próprio item. Por padrão, o dano é igual ao Peso do item arremessado e é do tipo Impacto.
 

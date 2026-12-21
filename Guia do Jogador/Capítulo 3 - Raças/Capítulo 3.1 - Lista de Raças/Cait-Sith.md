@@ -14,4 +14,4 @@ Tudo é feito de energia, em um grau maior ou menor. Quando um corpo qualquer so
 
 ### Garras Felinas
 
-- **Garras Felinas** (Passiva): você possui a Habilidade "Mãos Versáteis" de Custo 1 do Arquétipo Pugilista (Batedor).
+- **Garras Felinas** (Passiva): você possui a Habilidade "Mãos Versáteis" de Custo 1 do Arquétipo Pugilista.

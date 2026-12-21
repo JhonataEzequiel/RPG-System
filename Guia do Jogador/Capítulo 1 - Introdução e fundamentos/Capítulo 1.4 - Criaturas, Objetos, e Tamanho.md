@@ -1,6 +1,4 @@
-## Objetos e Criaturas
-
-### Objetos
+## Objetos
 
 Um Objeto é qualquer entidade que atenda a estas quatro condições:
 
@@ -11,11 +9,11 @@ Um Objeto é qualquer entidade que atenda a estas quatro condições:
 
 Com exceção dos Objetos de acionamento automático (explicados a seguir), caso algo deixe de atender a pelo menos uma dessas condições, não é considerado um Objeto. Para coisas que têm uma definição mais nebulosa, a decisão de considerá-las Objetos fica a critério do Mestre.
 
-#### Objetos de acionamento automático
+### Objetos de acionamento automático
 
 Alguns Objetos possuem acionamento automático. Eles continuam sendo Objetos, mas são uma exceção às condições 2 e 3, pois conseguem agir por conta própria ou reagir ao ambiente ao seguirem ordens ou ao serem ativados por um gatilho. Exemplos: armadilhas, autômatos e robôs. Esses Objetos têm diversos meios de interação com os personagens, mas, por não terem vontade nem consciência (condição 1), apenas executam aquilo para o que foram feitos. As demais regras de cada um estão especificadas na descrição do próprio Objeto.
 
-### Criaturas
+## Criaturas
 
 Uma Criatura é toda entidade que não se enquadra na definição de Objeto. Isso inclui os PDJs e os PDMs.
 

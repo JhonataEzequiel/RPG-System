@@ -8,7 +8,7 @@ Os Altos Elfos têm facilidade em aprender sobre temas diversos. São uma Raça 
 
 Você aprende com os seus erros.
 
-- **Adaptação Élfica** (Passiva): ao falhar em um Teste, você recebe 1 Bênção no seu próximo Teste. Você acumula Bênçãos a cada Falha consecutiva e perde todas ao ser bem-sucedido em um Teste. Você não recebe o benefício dessas Bênçãos ao Desviar, mas uma Falha ao Desviar ainda conta para acumulá-las.
+- **Adaptação Élfica** (Passiva): ao falhar em um Teste, você recebe 1 Bênção no seu próximo Teste. Você acumula Bênçãos a cada Falha consecutiva e perde todas ao ser bem-sucedido em um Teste.
 
 #### Descanso Élfico
 
@@ -22,7 +22,7 @@ Os Elfos da Floresta vivem próximos a locais verdes e ricos em vegetação, nor
 
 #### Visão de Caçador
 
-- **Visão de Caçador** (Passiva | Alcance: 27 metros): você tem Visão no Escuro.
+- **Visão de Caçador** (Passiva | Alcance: 18 metros): você tem Visão no Escuro.
 
 #### Olheiro
 

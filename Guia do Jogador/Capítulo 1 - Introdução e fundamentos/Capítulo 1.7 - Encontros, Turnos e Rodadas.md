@@ -47,7 +47,7 @@ Dano Contínuo não é um tipo de dano, mas uma forma de se aplicar dano. Ele po
 
 ### Regeneração
 
-Trata-se de curas que ocorrem ao final de cada um dos seus Turnos por algum período de tempo. É semelhante ao Dano Contínuo, mas para as curas, com a diferença de que a Regeneração ocorre ao final do seu Turno, e não no início dele.
+Trata-se de curas que ocorrem no início de cada um dos seus Turnos por algum período de tempo.
 
 ### Dano Persistente
 

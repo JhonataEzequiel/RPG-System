@@ -32,7 +32,7 @@ O Terreno Difícil é uma circunstância que afeta o cenário em que um personag
 
 ## Andar, Correr e Desengajar
 
-Andar é a principal forma de movimentação e custa 1 de Vigor, qualquer que seja o tipo de Deslocamento utilizado. Ao Andar, você percorre uma distância de até o seu Deslocamento, podendo mover-se menos. Se você parar e realizar outra atividade que custe Vigor, o restante do Deslocamento é perdido, e voltar a mover-se exige pagar o custo novamente. O mesmo vale para Correr e Desengajar, cada um com o seu respectivo custo de Vigor.
+Andar é a principal forma de movimentação e custa 1 de Vigor, qualquer que seja o tipo de Deslocamento utilizado. Ao Andar, você percorre uma distância de até o seu Deslocamento, podendo mover-se menos. Se você parar e realizar outra coisa que custe Vigor, o restante do Deslocamento é perdido, e voltar a mover-se exige pagar o custo novamente. O mesmo vale para Correr e Desengajar, cada um com o seu respectivo custo de Vigor.
 
 Ao Correr, você gasta 2 de Vigor e o seu Deslocamento é dobrado. Desengajar custa 3 de Vigor, dobra o seu Deslocamento e impede Ataques de Oportunidade contra você até o fim do seu Turno (explicados no próximo subcapítulo).
 

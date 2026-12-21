@@ -10,5 +10,4 @@ Determinado como é, um Anão dificilmente recua em combate, permanecendo sempre
 
 ### Joia Bruta
 
-- **Joia Bruta** (Passiva): ao entrar em Guarda, você adiciona o valor de um Atributo, à sua escolha, às Defesas. Esse Atributo não pode ser Força, e o valor adicionado se soma ao de Força que a Guarda já concede.
-- **Guarda Gratuita** (Passiva | Limite de Usos: duas vezes por Encontro): você não gasta Vigor ao entrar em Guarda. Você escolhe quando usá-la.
+- **Joia Bruta** (Passiva | Limite de Usos: duas vezes por Encontro): você não gasta Vigor ao entrar em Guarda. Você escolhe quando usá-la.

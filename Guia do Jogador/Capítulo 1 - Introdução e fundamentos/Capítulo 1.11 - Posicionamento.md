@@ -7,7 +7,11 @@ Você pode proteger-se atrás de elementos do cenário, ganhando alguns efeitos.
 
 ## Terreno Alto
 
-Caso você esteja posicionado a pelo menos 9 metros acima de uma Criatura, ela recebe 1 Maldição para Desviar dos seus Ataques à Distância. Ela passa a receber 1 Maldição adicional para cada 9 metros completos além dos 9 metros iniciais, até um máximo de 3 Maldições (a partir de 27 metros de altura).
+Caso você esteja posicionado a pelo menos 9 metros acima de uma Criatura, você recebe 1 Bênção para acertar seus Ataques à Distância. Você passa a receber 1 Bênção adicional para cada 9 metros completos além dos 9 metros iniciais, até um máximo de 3 Bênçãos (a partir de 27 metros de altura).
+
+## Flanquear
+
+Caso você e um aliado seu estejam em lados opostos de uma Criatura, vocês dois recebem 1 Bênção para acertar os Ataques na Criatura. Se outros aliados seus também estiverem ao redor da Criatura, cercando-a por diversas direções, eles também recebem a Bênção.
 
 ## Alvos e áreas de efeito
 
