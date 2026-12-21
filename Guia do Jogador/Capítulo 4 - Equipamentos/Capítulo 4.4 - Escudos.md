@@ -4,11 +4,11 @@ Escudos também possuem Requisitos. Se você não atender aos Requisitos de um E
 
 ## Lista de Escudos
 
-| Escudo                | Preço | Defesa Física | Defesa Mágica | Requisitos                | Peso |
-| --------------------- | ----- | ------------- | ------------- | ------------------------- | ---- |
-| Broquel               |       | 1             | 1             | 1 de Destreza             | 1    |
-| Targe                 |       | 2             | 1             | 1 de Força                | 1    |
-| Hoplon                |       | 3             | 2             | 2 de Destreza             | 3    |
-| Escudo Gota           |       | 3             | 3             | 1 de Força, 1 de Destreza | 3    |
-| Scutum                |       | 4             | 3             | 2 de Força, 1 de Destreza | 8    |
-| Escudo Torre de Ferro |       | 5             | 4             | 3 de Força, 1 de Destreza | 10   |
+| Escudo                | Preço | Defesa Física | Defesa Mágica | Requisitos                      | Peso |
+| --------------------- | ----- | ------------- | ------------- | ------------------------------- | ---- |
+| Broquel               |       | 1             | 1             | 1 de Destreza                   | 1    |
+| Targe                 |       | 2             | 1             | 1 de Força                      | 1    |
+| Hoplon                |       | 3             | 2             | 2 de Destreza                   | 3    |
+| Escudo Gota           |       | 3             | 3             | 1 de Força, 1 de Adaptabilidade | 3    |
+| Scutum                |       | 4             | 3             | 2 de Força, 1 de Constituição   | 8    |
+| Escudo Torre de Ferro |       | 5             | 4             | 3 de Força, 1 de Constituição   | 10   |

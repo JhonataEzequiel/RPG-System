@@ -18,7 +18,12 @@ Como Revenã, você escolhe uma Procedência: Zumbi ou Esqueleto. Ambas comparti
 
 ### Pária
 
-- **Pária** (Passiva): você tem 1 Maldição em Testes de Persuasão e Enganação caso não esteja disfarçado, e +3 em Testes de Intimidação. Para se disfarçar, faça um Teste de Ladroagem ou Enganação (à sua escolha) com CD 11 ao finalizar um Descanso. Com uma Falha, você não se disfarça. Com um Sucesso, você se disfarça, e as penalidades e os benefícios dessa Habilidade são anulados. A CD pode variar, a depender das circunstâncias, e você também pode realizar esse Teste em outros momentos, caso o Mestre permita.
+- **Pária** (Passiva): você tem 1 Maldição em Testes de Persuasão e Enganação caso não esteja disfarçado, e 1 Bênção em Testes de Intimidação. Para se disfarçar, faça um Teste de Ladroagem ou Enganação (à sua escolha) com CD 11 ao finalizar um Descanso. 
+	- **Falha Absoluta**: a quantidade de Maldições em Testes de Persuasão e Enganação aumenta em 1.
+	- **Falha**: você não se disfarça.
+	- **Sucesso**: você se disfarça, e as penalidades e benefícios dessa Habilidade são anulados.
+	- **Sucesso Absoluto**: você se disfarça, e anula apenas as penalidades dessa Habilidade.
+A CD pode variar, a depender das circunstâncias, e você também pode realizar esse Teste em outros momentos, caso o Mestre permita.
 
 ## Revenã Zumbi
 
@@ -32,7 +37,7 @@ Os Revenãs Zumbis são cadáveres reanimados que mantêm a carne, ainda que apo
 
 #### Regeneração dos Mortos
 
-- **Regeneração dos Mortos** (Passiva | Requisitos de Uso: não estar Morrendo): você recupera PVs iguais ao dobro do seu Nível ao final de cada Encontro. Essa recuperação conta como uma instância de cura.
+- **Regeneração dos Mortos** (Passiva | Requisitos de Uso: não estar Morrendo): você recupera PVs iguais ao triplo do seu Nível ao final de cada Encontro. Essa recuperação conta como uma instância de cura.
 
 #### Praga
 

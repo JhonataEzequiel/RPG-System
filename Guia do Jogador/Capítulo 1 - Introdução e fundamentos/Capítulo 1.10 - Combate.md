@@ -23,10 +23,10 @@ A CD para o Teste de Ataque é chamada de Evasão. Todas as Criaturas possuem Ev
 
 O tipo de CD da Evasão acompanha o padrão para o Nível da Criatura, ou seja, conforme a Criatura sobe de Nível, acertá-la se torna mais difícil. Essa regra também vale para você. Os efeitos ao fazer um Teste de Ataque são:
 
-- **Falha Absoluta**: você erra o Ataque e se desequilibra um pouco, recebendo 10 de dano à Postura.
+- **Falha Absoluta**: você erra o Ataque e se desequilibra um pouco, recebendo 10 de dano à sua Postura.
 - **Falha**: você erra o Ataque.
 - **Sucesso**: você acerta o Ataque.
-- **Sucesso Absoluto**: você acerta o Ataque, causando 10 de dano adicional à Postura do alvo.
+- **Sucesso Absoluto**: você acerta o Ataque, causando o dobro do custo de Vigor do Ataque de dano adicional à Postura do alvo.
 
 Caso vários alvos sejam atingidos ao mesmo tempo por um só Ataque, você rola um só Teste contra a maior Evasão entre os alvos. Se acertar, o Ataque acerta todos os alvos. Se errar, o Ataque erra todos os alvos.
 
@@ -42,13 +42,15 @@ O alcance de um Ataque varia de acordo com o tipo. No caso de um Ataque Corpo a 
 
 Quando você estiver para receber um Ataque, mas antes de saber o resultado da rolagem do Teste, você pode tentar Desviar. Desviar é uma Reação que custa 2 de Vigor. Você adiciona 1 Maldição ao Ataque. Desviar do Ataque com sucesso é fazer com que o Ataque obtenha uma Falha após você Desviar.
 
+Caso o Ataque atinja vários alvos, apenas aquele com a maior Evasão pode Desviar, já que ele quem determina a CD do Teste de Ataque.
+
 ### Locomoção ao Desviar
 
 Ao Desviar de um Ataque, você tem a opção de se deslocar até o local adjacente desocupado mais próximo, inclusive na diagonal.
 
 ## Guarda
 
-Ao ser alvo de um Ataque, mas antes de saber o dano causado pelo Ataque, você pode entrar em Guarda, colocando-se em posição para receber o Ataque. Você não pode entrar em Guarda se já tiver tentado Desviar e tiver falhado, e não pode Desviar de um Ataque contra o qual já tenha entrado em Guarda. Entrar em Guarda custa 1 de Vigor e é considerado uma Reação. Você adiciona o seu valor de Força e de Adaptabilidade, com mínimo de 1, à Defesa Física e à Defesa Mágica. A duração é Instantânea, valendo somente para aquele Ataque, e você só pode entrar em Guarda uma vez por Ataque recebido.
+Ao ser alvo de um Ataque, mas antes de saber o dano causado pelo Ataque, você pode entrar em Guarda, colocando-se em posição para receber o Ataque. Você não pode entrar em Guarda se já tiver tentado Desviar e tiver falhado, e não pode Desviar de um Ataque contra o qual já tenha entrado em Guarda. Entrar em Guarda custa 1 de Vigor e é considerado uma Reação. Você adiciona o seu valor de Força e de Constituição, com mínimo de 1, à Defesa Física e à Defesa Mágica. A duração é Instantânea, valendo somente para aquele Ataque, e você só pode entrar em Guarda uma vez por Ataque recebido.
 
 ### Efeitos de Desviar e Guarda na Postura
 

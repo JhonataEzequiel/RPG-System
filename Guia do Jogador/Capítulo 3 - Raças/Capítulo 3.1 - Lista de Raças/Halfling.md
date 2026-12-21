@@ -16,7 +16,7 @@ Os Halflings de Pés Sorrateiros são os mais ágeis do seu povo e têm facilida
 
 Você se concentra para ficar mais ágil e esguio.
 
-- **Escorregadio** (Ativa | Custo de Vigor: 2 | Custo de Mana: 2 | Duração: até o início do seu próximo Turno): os inimigos recebem -4 de Precisão em Ataques contra você.
+- **Escorregadio** (Ativa | Custo de Vigor: 2 | Custo de Mana: 2 | Duração: até o início do seu próximo Turno): os inimigos recebem 1 Maldição para acertar Ataques contra você.
 
 ## Halfling de Pés Aconchegantes
 
@@ -26,11 +26,11 @@ Os Halflings de Pés Aconchegantes valorizam o lar e o descanso acima de tudo e 
 
 #### Caseiro
 
-- **Caseiro** (Passiva | Duração: até o próximo Descanso): ao final de todo Descanso, você recebe PVs Temporários iguais ao seu Nível, mais 1.
+- **Caseiro** (Passiva | Duração: até o próximo Descanso): ao final de todo Descanso, você recebe PVs Temporários iguais ao seu Nível + 15.
 
 #### Preparação
 
-- **Preparação** (Passiva | Duração: até o fim do seu próximo Encontro): sempre que fizer um Descanso, você pode estendê-lo por mais duas horas. Caso faça isso, você tem 1 Bênção em todos os Testes que realizar. A Bênção não se acumula ao estender Descansos consecutivos.
+- **Preparação** (Passiva | Duração: até o fim do seu próximo Encontro): sempre que fizer um Descanso, você pode estendê-lo por mais 12 horas. Caso faça isso, você tem 1 Bênção em todos os Testes que realizar. A Bênção não se acumula ao estender Descansos consecutivos.
 
 ## Halfling de Pés Andarilhos
 
@@ -44,4 +44,4 @@ Os Halflings de Pés Andarilhos vivem na estrada, viajando pelo mundo e fazendo 
 
 #### Mercador
 
-- **Mercador** (Passiva): ao vender ou comprar 5 itens, você recebe 1 Bênção em Testes de Carisma. Você pode fazer isso até 3 vezes. O valor mínimo do primeiro item deve ser de 20 PL e aumenta em 20 PL a cada item, ao longo de todos os 15 itens. O valor de um item é o que foi efetivamente pago ou recebido por ele, e itens iguais contam como um item só. Um item só conta para essa Habilidade caso você o negocie com um PDM com quem ainda não negociou nenhum item contado por ela. As Bênçãos são permanentes.
+- **Mercador** (Passiva): ao vender ou comprar 5 itens, você anula todas as Maldições de um Teste, à sua escolha, uma vez por Descanso. Você pode repetir a compra e venda de 5 itens até 3 vezes. O valor mínimo do primeiro item deve ser de 20 PL e aumenta em 20 PL a cada item, ao longo de todos os 15 itens. O valor de um item é o que foi efetivamente pago ou recebido por ele, e itens iguais contam como um item só. Um item só conta para essa Habilidade caso você o negocie com um PDM com quem ainda não negociou nenhum item contado por ela. Cada vez que você compra e vende 5 itens, você ganha um uso adicional dessa Habilidade por Descanso.

@@ -2,7 +2,7 @@ Armas possuem Requisitos, assim como as Armaduras. Se você não atender aos Req
 
 ## Precisão da Arma
 
-Todas as Armas possuem, por padrão, ao menos um Atributo com Escala E. Algumas possuem dois. Você escolhe um entre os Atributos disponíveis para calcular a Precisão de seus Ataques com aquela Arma, seguindo a regra do Capítulo 1.11 – Introdução ao combate.
+Todas as Armas possuem, por padrão, ao menos um Atributo com Escala E. Algumas possuem dois. Você escolhe um entre os Atributos disponíveis para calcular a Precisão de seus Ataques com aquela Arma, seguindo a regra do Capítulo 1.10 – Combate.
 
 ## Equipar uma Arma em duas mãos
 

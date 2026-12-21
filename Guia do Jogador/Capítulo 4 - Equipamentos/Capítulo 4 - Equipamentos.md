@@ -12,7 +12,7 @@ Nela, Força e Constituição são os seus valores nesses Atributos, e valores n
 
 ### Metade da carga
 
-Caso você passe da metade da sua Capacidade de Carga, você recebe 1 Maldição para Desviar.
+Caso você passe da metade da sua Capacidade de Carga, você não pode Desviar. Para cada ponto no seu valor de Adaptabilidade, você consegue carregar 1 de Peso a mais antes de não poder mais Desviar. Se a Adaptabilidade for negativa, nada acontece.
 
 ### Sobrecarga
 

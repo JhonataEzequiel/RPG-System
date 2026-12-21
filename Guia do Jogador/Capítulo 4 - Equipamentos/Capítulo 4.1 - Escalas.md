@@ -13,7 +13,7 @@ O cálculo é o mesmo para Armas e Armaduras e tem dois passos:
 
 Toda Escala tem duas informações:
 
-- **Atributo**: o Atributo ao qual ela está ligada. Pode ser qualquer um dos sete Atributos, a depender do item.
+- **Atributo**: o Atributo ao qual ela está ligada. Pode ser qualquer um dos oito Atributos, a depender do item.
 - **Letra**: E, D, C, B, A ou S, em ordem crescente. Uma Escala S é superior a uma Escala A, que é superior a uma B, e assim por diante.
 
 Um mesmo item pode ter até duas Escalas, mas não pode ter duas Escalas ligadas ao mesmo Atributo. Os bônus só valem enquanto você estiver com o item equipado e atender aos Requisitos dele.

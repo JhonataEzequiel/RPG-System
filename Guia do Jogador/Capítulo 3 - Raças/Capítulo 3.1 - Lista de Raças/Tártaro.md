@@ -17,7 +17,7 @@ Seu Deslocamento natural é de 15 metros, mas o Casco impõe uma penalidade a el
 
 ### Escola da Tartaruga
 
-- **Escola da Tartaruga** (Passiva): ao finalizar um Encontro sem ter removido o seu Casco durante ele, esse Encontro é contado por esta Habilidade. A cada 4 Encontros contados, você ganha +1 em Desviar ou +3 em todas as suas Defesas quando estiver com o Casco, à sua escolha. Os Encontros não precisam ser consecutivos: apenas o Encontro em que você removeu o Casco não é contado. O máximo de benefícios concedidos por esta Habilidade é 2. Após alcançar os dois, você diminui a penalidade de Deslocamento do Casco em 1,5 metro.
+- **Escola da Tartaruga** (Passiva): ao finalizar um Encontro sem ter removido o seu Casco durante ele, esse Encontro é contado por esta Habilidade. A cada 4 Encontros contados, você ganha +3 em todas as suas Defesas quando estiver com o Casco. Os Encontros não precisam ser consecutivos: apenas o Encontro em que você removeu o Casco não é contado. O máximo de benefícios concedidos por esta Habilidade é 3. Após alcançar os três, você diminui a penalidade de Deslocamento do Casco em 1,5 metro.
 
 ### Respiração Aquática
 
