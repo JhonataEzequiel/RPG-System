@@ -1,7 +1,5 @@
 ## Problema e objetivo
 
-### Problema
-
 O maior problema a ser resolvido no sistema é como balancear a existência de Armas com custos de Vigor diferentes.
 
 Os Traços de Classe são Leve, Média e Pesada. Cada um gasta, respectivamente, 2, 3 e 4 de Vigor para Atacar.
@@ -12,13 +10,13 @@ Os Traços de Classe são Leve, Média e Pesada. Cada um gasta, respectivamente,
 
 Considerando 10 de Vigor Máximo:
 
-|Traço de Classe|Custo de Vigor|Ataques por Rodada|Vigor que sobra|
-|:--|:-:|:-:|:-:|
-|Leve|2|5|0|
-|Média|3|3|1|
-|Pesada|4|2|2|
+| Traço de Classe | Custo de Vigor | Ataques por Rodada | Vigor que sobra |
+| :-------------- | :------------: | :----------------: | :-------------: |
+| Leve            |       2        |         5          |        0        |
+| Média           |       3        |         3          |        1        |
+| Pesada          |       4        |         2          |        2        |
 
-O Vigor Máximo de 10 só é atingido no Nível 20 (o Vigor inicial é 6 e sobe 1 nos Níveis 5, 10, 15 e 20). Nos Níveis menores, a diferença será compensada por outras mecânicas, como as Técnicas, que valorizam todas as Armas igualmente.
+O Vigor Máximo de 10 só é atingido no Nível 20 (o Vigor inicial é 6 e sobe 1 nos Níveis 5, 10, 15 e 20). Nos Níveis menores, a diferença será compensada por outras mecânicas, como as Habilidades e Ações de combate como o Ataque Forte ou o Ataque Carregado, que valorizam todas as Armas igualmente.
 
 ### Identidade dos Traços de Classe
 
@@ -37,7 +35,7 @@ O Vigor Máximo de 10 só é atingido no Nível 20 (o Vigor inicial é 6 e sobe 
 - **Prós**: maior dano, maior alcance e maior dano à Postura.
 - **Contra**: maior custo de Vigor, o que as torna pouco versáteis.
 
-Para isso ser possível, cada Traço de Classe precisa ter o seu próprio sistema de Aprimoramento e os seus próprios bônus de Escala. Não é possível manter o sistema balanceado se todas as classes de Arma possuírem os mesmos bônus e Aprimoramentos.
+Para isso ser possível, cada Traço de Classe precisa ter o seu próprio sistema de aprimoramento e os seus próprios bônus de Escala. Não é possível manter o sistema balanceado se todas as classes de Arma possuírem os mesmos bônus e aprimoramentos.
 
 ### Restrições
 
@@ -92,21 +90,19 @@ A última coluna é o valor de Atributo considerado nos cálculos deste arquivo,
 
 ### Composição do dano
 
-**Dano do Ataque = dano base + Bônus de Melhoria + Bônus de Escala**
+**Dano do Ataque = dano base + bônus de melhoria + bônus de Escala**
 
-O dano base é o dano da Arma no NV 1. O Bônus de Melhoria começa no NV 2 da Arma.
+O dano base é o dano da Arma no NV 1. O bônus de melhoria começa no NV 2 da Arma.
 
 ### Dano base
 
-No NV 1, as Armas causam entre 1 e 5 vezes o vetor de dano. Escolhendo uma faixa melhor, ficam as faixas da última coluna:
+No NV 1, as Armas causam entre 1 e 5 vezes o vetor de dano. Para obter faixas melhores, foram escolhidas as faixas da última coluna:
 
 |Traço de Classe|Vetor de dano|Faixa bruta (1 a 5 vezes o vetor)|Faixa escolhida|
 |:--|:-:|:-:|:-:|
 |Leve|2|2 a 10|5 a 10|
 |Média|4|4 a 20|10 a 20|
 |Pesada|7|7 a 35|17 a 35|
-
-A faixa escolhida equivale a 2,5 a 5 vezes o vetor. Na Pesada, o limite inferior de 17,5 é arredondado para baixo.
 
 ### Combinações de dados por média
 
@@ -118,7 +114,7 @@ Médias dos dados principais:
 - 1d10 = 5,5
 - 1d12 = 6,5
 
-Legenda da coluna Status: V indica uma combinação aceita, e F indica uma combinação descartada.
+Legenda da coluna Status: V indica uma combinação aceita, e F indica uma combinação descartada. Uma combinação é descartada se tiver mais de 4 dados (Leve e Média), ou 5 dados (Pesada).
 
 #### Leve (média entre 5 e 10)
 
@@ -180,31 +176,31 @@ Legenda da coluna Status: V indica uma combinação aceita, e F indica uma combi
 |10d6|35|F|
 |14d4|35|F|
 
-### Bônus de Melhoria
+### Bônus de melhoria
 
-O Bônus de Melhoria acumulado de uma Arma é o vetor de dano (2 : 4 : 7) multiplicado por uma unidade de dados, que depende do NV da Arma. A unidade usada é esta:
+O bônus de melhoria acumulado de uma Arma é o vetor de dano (2 : 4 : 7) multiplicado por uma unidade de dados, que depende do NV da Arma. A unidade usada é esta:
 
-|NV da Arma|2|3|4|5|6|7|8|9|10|
-|---|---|---|---|---|---|---|---|---|---|
-|Unidade|1d4|1d6|1d8|1d10|1d12|2d6|2d8|2d10|2d12|
+| NV da Arma | 2   | 3   | 4   | 5    | 6    | 7   | 8   | 9    | 10   |
+| ---------- | --- | --- | --- | ---- | ---- | --- | --- | ---- | ---- |
+| Unidade    | 1d4 | 1d6 | 1d8 | 1d10 | 1d12 | 2d6 | 2d8 | 2d10 | 2d12 |
 
-Como a proporção 2 : 4 : 7 vale em toda linha, o vetor é preservado, a quantidade de dados nunca diminui e a média sobe a cada Nível. O NV 1 não tem Bônus, apenas o dano base da Arma.
+Como a proporção 2 : 4 : 7 vale em toda linha, o vetor é preservado, a quantidade de dados nunca diminui e a média sobe a cada Nível. O NV 1 não tem bônus, apenas o dano base da Arma.
 
 Na coluna "Dados + média", o jogador rola até 3 dados e o restante vira valor fixo, arredondado para cima. Quando o Bônus já tem 3 dados ou menos, essa coluna repete a rolagem. A coluna "Só média" arredonda o total para cima.
 
 #### Armas Leves
 
-|Nível|Só dados|Dados + média|Só média|
-|---|---|---|---|
-|2|2d4|2d4|5|
-|3|2d6|2d6|7|
-|4|2d8|2d8|9|
-|5|2d10|2d10|11|
-|6|2d12|2d12|13|
-|7|4d6|3d6 + 4|14|
-|8|4d8|3d8 + 5|18|
-|9|4d10|3d10 + 6|22|
-|10|4d12|3d12 + 7|26|
+| Nível | Só dados | Dados + média | Só média |
+| ----- | -------- | ------------- | -------- |
+| 2     | 2d4      | 2d4           | 5        |
+| 3     | 2d6      | 2d6           | 7        |
+| 4     | 2d8      | 2d8           | 9        |
+| 5     | 2d10     | 2d10          | 11       |
+| 6     | 2d12     | 2d12          | 13       |
+| 7     | 4d6      | 3d6 + 4       | 14       |
+| 8     | 4d8      | 3d8 + 5       | 18       |
+| 9     | 4d10     | 3d10 + 6      | 22       |
+| 10    | 4d12     | 3d12 + 7      | 26       |
 
 #### Armas Médias
 
@@ -222,17 +218,17 @@ Na coluna "Dados + média", o jogador rola até 3 dados e o restante vira valor 
 
 #### Armas Pesadas
 
-|Nível|Só dados|Dados + média|Só média|
-|---|---|---|---|
-|2|7d4|3d4 + 10|18|
-|3|7d6|3d6 + 14|25|
-|4|7d8|3d8 + 18|32|
-|5|7d10|3d10 + 22|39|
-|6|7d12|3d12 + 26|46|
-|7|14d6|3d6 + 39|49|
-|8|14d8|3d8 + 50|63|
-|9|14d10|3d10 + 61|77|
-|10|14d12|3d12 + 72|91|
+| Nível | Só dados | Dados + média | Só média |
+| ----- | -------- | ------------- | -------- |
+| 2     | 7d4      | 3d4 + 10      | 18       |
+| 3     | 7d6      | 3d6 + 14      | 25       |
+| 4     | 7d8      | 3d8 + 18      | 32       |
+| 5     | 7d10     | 3d10 + 22     | 39       |
+| 6     | 7d12     | 3d12 + 26     | 46       |
+| 7     | 14d6     | 3d6 + 39      | 49       |
+| 8     | 14d8     | 3d8 + 50      | 63       |
+| 9     | 14d10    | 3d10 + 61     | 77       |
+| 10    | 14d12    | 3d12 + 72     | 91       |
 
 ### Bônus de Escala
 
@@ -267,7 +263,7 @@ Sendo:
 - **G**: grau numérico da Escala (E = 1, D = 2, C = 3, B = 4, A = 5, S = 6);
 - **U**: unidades de Escala.
 
-O valor de $\left\lfloor A/2 \right\rfloor$ faz com que Atributos ímpares usem o par imediatamente inferior. O cálculo é feito para cada Atributo da Arma separadamente, e depois os bônus são somados. Por exemplo, uma Arma Média SS com dois Atributos 10 recebe +40 de cada Escala, totalizando +80.
+O valor de $\left\lfloor A/2 \right\rfloor$ faz com que Atributos ímpares usem o par imediatamente inferior. O cálculo é feito para cada Atributo da Arma separadamente, e depois os bônus são somados. Por exemplo, uma Arma Média com duas Escalas S, ligadas a dois Atributos de valor 10, recebe +40 de cada Escala, totalizando +80.
 
 No NV 10 da Arma, uma Escala S em dois Atributos com valor 10 concede +80 de dano em uma Arma Média (+40 na Leve e +140 na Pesada).
 
@@ -306,7 +302,7 @@ No NV 10 da Arma, uma Escala S em dois Atributos com valor 10 concede +80 de dan
 
 ### Dano médio da Arma Média por NV
 
-Composição do dano médio de uma Arma Média, com dano base médio 15 (faixa 10–20), o Bônus de Melhoria da coluna "Só média" e duas Escalas no teto de cada NV (Escala máxima e Atributo considerados na tabela de Progressão da Arma).
+Composição do dano médio de uma Arma Média, com dano base médio 15 (faixa 10–20), o Bônus de Melhoria da coluna "Só média" e duas Escalas no teto de cada NV (Escala máxima e Atributo considerado, conforme a tabela de Progressão da Arma).
 
 |NV da Arma|Dano base|Bônus de Melhoria|Bônus de Escala (2 Escalas)|Dano médio|
 |---|---|---|---|---|
@@ -337,7 +333,7 @@ Evoluir o NV de uma Arma também aumenta o dano à Postura que ela causa. O veto
 
 A coluna "Média por Rodada" é o dano à Postura de uma Arma Média em 3 Ataques.
 
-Em dano novo à Postura, cada degrau soma metade do dano base à Postura de cada classe. Com a unidade 4, isso resulta em +2 na Leve, +4 na Média e +6 na Pesada.
+A cada degrau de evolução, o dano à Postura sobe metade do dano base à Postura de cada classe. Com a unidade 4, isso resulta em +2 na Leve, +4 na Média e +6 na Pesada.
 
 ## Armaduras
 
@@ -390,21 +386,192 @@ No NV 1, a Defesa das Armaduras aumentará conforme o Peso delas. O valor do NV 
 
 ## Calibragem de PVs
 
-Uma Espada Longa (Média) com Escala SS no NV 10 fica com:
+Uma Espada Longa (Média) com duas Escalas S, ligadas a dois Atributos de valor 10, no NV 10 fica com:
 
 **Dano = 10 a 20 + 52 + 80 = 142 a 152**
 
 Considerando 147 de dano por Ataque e 40% de mitigação com as Defesas, o dano efetivo é 147 × 0,6 = 88,2 por Ataque.
 
-Para aguentar 4 Rodadas com 3 Ataques por Rodada (12 Ataques), os PVs precisam ser próximos de 1.060. Dividindo por 20 Níveis, são 53 PVs por Nível.
+Para aguentar 4 Rodadas com 3 Ataques por Rodada (12 Ataques), os PVs precisam ser próximos de 1.060. Dividindo por 20 Níveis, são 53 PVs por Nível: 35 gratuitos (Capítulo 2.1) mais 18 comprados com Pontos de Evolução.
 
-## Pontos a conferir
+## Aprimoramento
 
-Estes pontos foram levantados durante a organização do arquivo. Podem ser apagados depois de resolvidos.
+### Aprimorar Armas
 
-1. **PVs gratuitos por Nível**: o Capítulo 2 diz que o personagem "começa com" 35 PVs Máximos e 5 PMs Máximos gratuitos, e o Capítulo 2.1 não repete isso. O texto atual se lê como um valor único do NV 1. Se a intenção é 35 PVs por Nível (e talvez 5 PMs por Nível), as duas regras precisam dizer isso. Com 35 PVs gratuitos por Nível mais 18 comprados, a meta de 53 PVs por Nível (cerca de 1.060 no NV 20) cabe nas regras.
-2. **Mitigação nos NVs 2 e 4**: a nova tabela de Escala máxima reduziu a mitigação nos NVs 1, 2 e 4 (31%, 33% e 36%, contra cerca de 40% nos demais). No NV 1, isso é intencional. Se não for para os NVs 2 e 4, a Defesa a 40% seria 20 e 29, em vez de 16 e 26.
-3. **Status V/F nas combinações de dados**: assumi que V é "aceita" e F é "descartada". Os descartes parecem seguir um limite de quantidade de dados (até 4 dados na Leve e na Média, e até 5 na Pesada). Confirme se esse é o critério.
-4. **Armaduras**: a Defesa Física e a Defesa Mágica são iguais nesta tabela, mas na Lista de Armaduras do Capítulo 4.2 elas são diferentes. Os valores do NV 1 desta nota (4 a 16, de 2 em 2) também não batem com a Defesa Física atual da lista (3 a 15). A Postura Total da tabela de Escalas das Armaduras também não inclui a Postura adicional da própria Armadura (5 a 10).
-5. **Arredondamento**: a tabela de Defesa foi arredondada para o inteiro mais próximo (por exemplo, 35,6 virou 36), mas a regra geral do sistema é arredondar para baixo.
-6. **Notação das Escalas**: a fórmula destas notas (U = ⌊A/2⌋ + G − 1, com E = 1) equivale à do Capítulo 4.1 (Degraus = ⌊A/2⌋ + letra, com E = 0). Vale manter apenas uma.
+Aprimorar uma Arma aumenta o dano dela por meio do Bônus de Melhoria e torna possíveis Escalas mais poderosas. Cada aprimoramento leva 8 horas, independentemente do NV da Arma, e exige Materiais. Há cinco tipos de Materiais para aprimorar Armas:
+
+- **Fragmentos Brutos**: utilizados para aprimorar Armas para os NV 2 e 3. Encontrados em minas, cavernas e Criaturas comuns.
+- **Fragmentos Refinados**: utilizados para aprimorar Armas para os NV 4 e 5. Encontrados em masmorras e Criaturas mais perigosas.
+- **Núcleos Minerais**: utilizados para aprimorar Armas para os NV 6 e 7. Obtidos em regiões perigosas e de inimigos poderosos.
+- **Núcleos Ancestrais**: utilizados para aprimorar Armas para os NV 8 e 9. Encontrados em locais antigos, chefes e Tesouros excepcionais.
+- **Pedras Primordiais**: utilizadas para aprimorar Armas para o NV 10. Extremamente raras, associadas a Criaturas lendárias e acontecimentos extraordinários.
+
+É possível que comerciantes também vendam esses itens.
+
+|Item|Preço por unidade|
+|---|---|
+|Fragmentos Brutos|25 PO|
+|Fragmentos Refinados|75 PO|
+|Núcleos Minerais|150 PO|
+|Núcleos Ancestrais|250 PO|
+|Pedras Primordiais|1.000 PO|
+
+O aprimoramento tem três Princípios:
+
+1. **Progressão esperada, não obrigatória**: o jogador pode aprimorar a Arma antes ou depois do Nível recomendado (veja a tabela de Progressão da Arma).
+2. **Materiais como incentivo à exploração**: encontrar Materiais deve ser uma recompensa interessante por explorar masmorras, derrotar Criaturas e realizar missões.
+3. **Aprimoramento previsível**: o jogador precisa saber quais Materiais está procurando e quanto falta para o próximo Nível.
+
+A tabela a seguir mostra a quantidade de Materiais necessários para cada aprimoramento e o preço que um ferreiro normalmente cobra:
+
+|Aprimoramento|Material|Quantidade|Preço cobrado pelo ferreiro|Custo total comprando os Materiais|Custo acumulado|
+|---|---|---|---|---|---|
+|NV 1 → 2|Fragmento Bruto|2|25 PO|75 PO|75 PO|
+|NV 2 → 3|Fragmento Bruto|3|25 PO|100 PO|175 PO|
+|NV 3 → 4|Fragmento Refinado|2|75 PO|225 PO|400 PO|
+|NV 4 → 5|Fragmento Refinado|3|75 PO|300 PO|700 PO|
+|NV 5 → 6|Núcleo Mineral|2|150 PO|450 PO|1.150 PO|
+|NV 6 → 7|Núcleo Mineral|3|150 PO|600 PO|1.750 PO|
+|NV 7 → 8|Núcleo Ancestral|2|250 PO|750 PO|2.500 PO|
+|NV 8 → 9|Núcleo Ancestral|3|250 PO|1.000 PO|3.500 PO|
+|NV 9 → 10|Pedra Primordial|1|500 PO|1.500 PO|5.000 PO|
+
+O ferreiro cobra apenas pela mão de obra, e os Materiais são levados pelo jogador. Comprando os Materiais, o custo total é a soma dos Materiais com o ferreiro. O custo acumulado é o valor a somar ao preço de uma Arma de NV 1 para obter o preço da mesma Arma no NV indicado.
+
+### Aprimorar Escalas
+
+Aprimorar uma Escala, adicionar uma nova ou trocar o Atributo de uma exige Materiais e tempo. Esses Materiais são chamados de Pedras de Afinidade: minerais que alteram a maneira como um item se comporta de acordo com o usuário, de forma mais ou menos poderosa dependendo do mineral. Há cinco tipos:
+
+- **Fragmentos de Afinidade**: Materiais relativamente comuns, utilizados para despertar o potencial inicial das Escalas.
+- **Cristais de Afinidade**: Materiais encontrados em regiões perigosas e masmorras.
+- **Núcleos de Afinidade**: Materiais raros, associados a Criaturas poderosas.
+- **Essências de Afinidade**: Materiais muito raros, encontrados como Tesouros excepcionais.
+- **Relíquias de Afinidade**: Materiais lendários, reservados às últimas etapas de desenvolvimento.
+
+É possível que comerciantes também vendam as Pedras de Afinidade.
+
+|Atividade|Tempo necessário|Materiais necessários|Preço cobrado pelo ferreiro|
+|---|---|---|---|
+|Aprimorar uma Escala existente para a próxima letra|8 h|Depende da letra da Escala|Depende da letra da Escala|
+|Adicionar uma Escala nova (máximo de 2)|8 h|1x Fragmento de Afinidade|150 PO|
+|Trocar o Atributo associado a uma Escala por outro|4 h|1x Fragmento de Afinidade|100 PO|
+
+|Item|Preço por unidade|
+|---|---|
+|Fragmentos de Afinidade|350 PO|
+|Cristais de Afinidade|750 PO|
+|Núcleos de Afinidade|1.750 PO|
+|Essências de Afinidade|3.500 PO|
+|Relíquias de Afinidade|7.500 PO|
+
+|Aprimoramento da Escala|Material|Quantidade necessária|Preço cobrado pelo ferreiro|Custo total comprando os Materiais|Custo acumulado|
+|---|---|---|---|---|---|
+|Escala E → D|Fragmento de Afinidade|1|150 PO|500 PO|500 PO|
+|Escala D → C|Cristal de Afinidade|1|250 PO|1.000 PO|1.500 PO|
+|Escala C → B|Núcleo de Afinidade|1|750 PO|2.500 PO|4.000 PO|
+|Escala B → A|Essência de Afinidade|1|1.500 PO|5.000 PO|9.000 PO|
+|Escala A → S|Relíquia de Afinidade|1|2.500 PO|10.000 PO|19.000 PO|
+
+### Aprimorar Armaduras
+
+Aprimorar o Nível de uma Armadura funciona exatamente como aprimorar uma Arma (veja Aprimorar Armas): os mesmos Materiais, nas mesmas quantidades, o mesmo preço do ferreiro, as mesmas 8 horas por aprimoramento e a mesma progressão esperada por Nível do personagem. O custo acumulado também é o mesmo: 5.000 PO do NV 1 ao NV 10. Esse valor é somado ao preço de uma Armadura de NV 1 para obter o preço da mesma Armadura no NV indicado. Assim como na Arma, esses preços indicam raridade e esforço. Aprimorar o Nível de uma Armadura aumenta a sua Defesa Física e Mágica.
+
+Aprimorar as Escalas também funciona da mesma forma: custa o mesmo em moedas, assim como em tempo e Materiais, que nas Armas (veja Aprimorar Escalas).
+
+## Runas Mágicas
+
+Runas são o que torna um Item Mágico. Todo Item Mágico é, no fim, um item com Runas: um efeito mágico transcrito nele por um ferreiro mágico. Esta seção define apenas os limites e os preços. A lista de efeitos disponíveis fica no Capítulo 4.8 – Itens Mágicos.
+
+### Limite de Runas
+
+A quantidade de Runas que um item aceita depende do tipo dele.
+
+**Armas, Armaduras e Escudos**: o limite depende do Nível do item, conforme a tabela a seguir.
+
+|NV do item|Limite de Runas|
+|---|---|
+|1|1|
+|2–3|2|
+|4–5|3|
+|6–8|4|
+|9–10|5|
+
+**Outros itens**: aceitam apenas 1 Runa. O Mestre decide quando conceder esses itens e quais são.
+
+O limite restringe a quantidade de Runas, e não a raridade. Qualquer item que aceite uma Runa pode recebê-la em qualquer raridade, desde que o jogador consiga pagar. Assim, uma Arma NV 5 pode receber uma Runa Lendária.
+
+### Raridades e preços
+
+Toda Runa possui uma de cinco raridades, e o preço cresce de acordo com ela e reflete o poder da Runa.
+
+- **Runa Comum**: um item simples, encontrado com facilidade em lojas comuns.
+- **Runa Incomum**: um pouco mais difícil de encontrar do que a Comum, com um efeito mais interessante e um preço de acordo.
+- **Runa Rara**: um item raro, mas não absurdamente caro, acessível a quem já está bem avançado na Campanha.
+- **Runa Mítica**: bem mais poderosa que a Rara, com um preço que reflete isso.
+- **Runa Lendária**: extremamente rara, com um preço enorme.
+
+O custo total de uma Runa é o preço da própria Runa somado ao da transcrição (veja Ferreiro mágico e transcrição).
+
+|Raridade|Preço da Runa|Transcrição|Custo total|
+|---|---|---|---|
+|Comum|10 PO|300 PO|310 PO|
+|Incomum|100 PO|300 PO|400 PO|
+|Rara|1.500 PO|500 PO|2.000 PO|
+|Mítica|8.000 PO|3.000 PO|11.000 PO|
+|Lendária|30.000 PO|5.000 PO|35.000 PO|
+
+Como referência, o custo total das raridades Rara, Mítica e Lendária supera o preço de comprar uma Arma ou Armadura já com uma Escala de força equivalente (veja Aprimorar Escalas): a Rara supera a Escala C (1.500 PO), a Mítica supera a Escala A (9.000 PO) e a Lendária supera a Escala S (19.000 PO). Essa comparação não se aplica à Comum e à Incomum: o custo total delas (310 PO e 400 PO) fica abaixo dos 500 PO da Escala de referência.
+
+### Ferreiro mágico e transcrição
+
+Apenas um ferreiro mágico pode transcrever Runas. Ele é um mago especializado em ferraria, capaz de extrair o poder mágico de uma Runa e colocá-lo em um item. O jogador diz qual efeito deseja, dentre os efeitos da lista do Capítulo 4.8 – Itens Mágicos, e o ferreiro mágico o transcreve no item. A Runa é consumida na transcrição.
+
+A transcrição leva 1 hora, qualquer que seja a Runa, e é muito custosa para a mente do ferreiro mágico. Por isso, e pelo conhecimento necessário para realizá-la, o preço cobrado é bem superior ao de aprimorar uma Arma comum: é sempre o dobro da mão de obra que um ferreiro comum cobra para aprimorar (ou adicionar) a Escala de referência da raridade (veja Aprimorar Escalas).
+
+|Raridade|Escala de referência|Ferreiro comum|Transcrição|
+|---|---|---|---|
+|Comum|E (adicionar Escala nova)|150 PO|300 PO|
+|Incomum|D (E → D)|150 PO|300 PO|
+|Rara|C (D → C)|250 PO|500 PO|
+|Mítica|A (B → A)|1.500 PO|3.000 PO|
+|Lendária|S (A → S)|2.500 PO|5.000 PO|
+
+Assim como nos demais serviços de ferreiro, o jogador leva a Runa, e o ferreiro mágico cobra apenas pela transcrição. Quem não tiver a Runa pode comprá-la pelo preço da tabela de Raridades e preços, caso algum comerciante a venda.
+
+### Transbordar
+
+Ao receber 5 Runas, no caso de Armas, Armaduras e Escudos, ou 1 Runa, no caso dos demais itens, o item fica Transbordando e não pode receber mais Runas, pois o seu poder mágico já é grande demais.
+
+Transbordar não substitui o limite por Nível (veja Limite de Runas). Uma Arma NV 5 com 3 Runas atingiu o limite dela, mas não está Transbordando e pode receber mais Runas ao ser aprimorada.
+
+### Remover Runas
+
+Um ferreiro mágico também pode remover uma Runa de um item. A remoção custa metade do preço da transcrição da raridade da Runa, e a Runa removida é perdida para sempre, não podendo ser reaproveitada em outro item. Ao remover uma Runa, um item Transbordando deixa de estar Transbordando.
+
+|Raridade|Preço da remoção|
+|---|---|
+|Comum|150 PO|
+|Incomum|150 PO|
+|Rara|250 PO|
+|Mítica|1.500 PO|
+|Lendária|2.500 PO|
+
+## Seção de testes
+
+Esta seção reúne regras ainda em teste, que podem mudar ou ser removidas.
+
+### Aprimorar Escudos
+
+Aprimorar um Escudo leva as mesmas 8 horas, usa os mesmos Materiais de Aprimorar Armas e segue a mesma progressão esperada por Nível do personagem. O custo, porém, é metade do de uma Armadura: 2.500 PO do NV 1 ao NV 10, contra 5.000 PO. Cada aprimoramento pede apenas 1 Material, e o ferreiro cobra uma parcela menor do total do que nas Armas e Armaduras.
+
+|Aprimoramento|Material|Quantidade|Preço cobrado pelo ferreiro|Custo total comprando os Materiais|Custo acumulado|
+|---|---|---|---|---|---|
+|NV 1 → 2|Fragmento Bruto|1|5 PO|30 PO|30 PO|
+|NV 2 → 3|Fragmento Bruto|1|5 PO|30 PO|60 PO|
+|NV 3 → 4|Fragmento Refinado|1|25 PO|100 PO|160 PO|
+|NV 4 → 5|Fragmento Refinado|1|25 PO|100 PO|260 PO|
+|NV 5 → 6|Núcleo Mineral|1|50 PO|200 PO|460 PO|
+|NV 6 → 7|Núcleo Mineral|1|50 PO|200 PO|660 PO|
+|NV 7 → 8|Núcleo Ancestral|1|70 PO|320 PO|980 PO|
+|NV 8 → 9|Núcleo Ancestral|1|70 PO|320 PO|1.300 PO|
+|NV 9 → 10|Pedra Primordial|1|200 PO|1.200 PO|2.500 PO|

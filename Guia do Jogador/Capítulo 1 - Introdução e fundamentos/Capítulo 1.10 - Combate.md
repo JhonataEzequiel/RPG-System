@@ -11,7 +11,7 @@ Toda Criatura possui uma Postura. A Postura é um medidor numérico que represen
 
 Assim como os PVs, a Postura se divide em Postura Máxima, Postura Atual e Postura Temporária. A Postura Temporária segue regras análogas às dos PVs Temporários, mas dura até o fim do Encontro por padrão, podendo durar mais ou menos, dependendo da fonte do efeito.
 
-A grande maioria das formas de causar dano do jogo causam também dano à Postura. A quantidade de dano à Postura que elas causam é especificada em cada uma dessas diversas maneiras de causar dano. Todas as Criaturas recuperam 5 pontos de Postura perdidos ao final da Rodada, até o limite da Postura Máxima.
+A grande maioria das formas de causar dano do jogo causam também dano à Postura. A quantidade de dano à Postura que elas causam é especificada em cada uma dessas diversas maneiras de causar dano.
 
 ## Testes de Ataque e Evasão
 
@@ -150,6 +150,10 @@ Por padrão, caso um inimigo esteja no alcance dos seus Ataques Corpo a Corpo e 
 
 Um Ataque de Oportunidade custa a mesma quantidade de Vigor que um Ataque normal custaria com o mesmo meio utilizado e causa a mesma quantidade de dano se não for evitado. Sem Vigor suficiente, você não pode realizar um Ataque de Oportunidade. Caso haja mais de uma Criatura apta a realizar um Ataque de Oportunidade contra o mesmo alvo, o segundo só ocorre após o primeiro, sendo Desviado ou não.
 
-## Empurrar
+### Empurrar
 
 Você pode Empurrar uma Criatura-alvo que esteja Adjacente a você. Empurrar custa 1 de Vigor. A Criatura faz uma Salvaguarda de Fortitude, com CD igual a 4 mais o seu valor de Força. Com uma Falha, ela é empurrada para longe de você em 1,5 metro por ponto no seu valor de Força, e valores negativos de Força contam como 0. Com um Sucesso, ela permanece onde está.
+
+### Equilibrar-se
+
+Você pode se Equilibrar, recuperando parte de sua Postura. Você recupera 5 de Postura ao custo de 2 de Vigor.

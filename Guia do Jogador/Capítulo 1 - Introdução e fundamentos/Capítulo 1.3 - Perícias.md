@@ -16,6 +16,7 @@ Você pode também se tornar Perito em uma Perícia. Existem dois graus de maest
 | Intuição      | Carisma e Vínculo             | Perceber mentiras, ler expressões corporais, sentir as reais intenções de alguém e notar desconfortos.                         |
 | Investigação  | Arcano e Destreza             | Procurar pistas minuciosas, encontrar passagens secretas, deduzir o funcionamento de mecanismos e analisar cenas.              |
 | Ladroagem     | Destreza e Vínculo            | Arrombar fechaduras, bater carteiras, desarmar mecanismos delicados e realizar truques de prestidigitação.                     |
+| Linguística   | Arcano e Adaptabilidade       | Traduzir escritos antigos, aprender novos Idiomas e decifrar códigos.                                                          |
 | Medicina      | Sabedoria e Constituição      | Estancar sangramentos, tratar aliados, diagnosticar problemas de saúde e preparar curativos.                                   |
 | Natureza      | Sabedoria e Carisma           | Identificar plantas e animais, acalmar feras selvagens, prever mudanças climáticas e reconhecer ervas venenosas.               |
 | Ocultismo     | Vínculo e Arcano              | Compreender rituais proibidos, identificar entidades sobrenaturais, decifrar símbolos sombrios e lidar com seres amaldiçoados. |
