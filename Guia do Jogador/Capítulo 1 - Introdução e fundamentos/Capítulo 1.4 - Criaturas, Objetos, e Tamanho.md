@@ -1,6 +1,6 @@
 ## Objetos
 
-Um Objeto é qualquer entidade que atenda a estas quatro condições:
+Um Objeto é qualquer entidade que atenda a estas 4 condições:
 
 1. não possui vontade, consciência ou capacidade decisória;
 2. não realiza ações por conta própria;

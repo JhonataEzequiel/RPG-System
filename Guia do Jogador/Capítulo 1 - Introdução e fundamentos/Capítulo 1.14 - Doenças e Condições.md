@@ -32,9 +32,9 @@ A única forma de locomoção possível é Esgueirar-se, mesmo em espaços amplo
 
 ### Cego
 
-Conforme o seu valor de Cego aumenta, qualquer Teste de Perícia em que você precise utilizar os olhos recebe uma penalidade. Você subtrai o seu valor de Cego desses Testes e também recebe 1 Maldição para acertar os seus Ataques para cada valor de Cego que tiver. 
+Conforme o seu valor de Cego aumenta, qualquer Teste de Arte em que você precise utilizar os olhos recebe uma penalidade. Você subtrai o seu valor de Cego desses Testes e também recebe 1 Maldição para acertar os seus Ataques para cada valor de Cego que tiver.
 
-O valor máximo que Cego pode assumir é 4. Ao chegar a esse valor, você tem Falha automática nesses Testes, e todos os seus Ataques não atingem o alvo, pois você não consegue mais enxergar. O Mestre decide se um Teste de uma Perícia recebe a penalidade ou não.
+O valor máximo que Cego pode assumir é 4. Ao chegar a esse valor, você tem Falha automática nesses Testes, e todos os seus Ataques não atingem o alvo, pois você não consegue mais enxergar. O Mestre decide se um Teste de Arte recebe a penalidade ou não.
 
 ### Encantado
 
@@ -55,11 +55,11 @@ Venenos são itens que podem ter diversos usos além de apenas causar Dano Venen
 
 ### Exausto
 
-O valor de Exausto vai de 1 a 6. Você recebe seu valor de Exausto como quantidade de Maldições em todos os Testes que fizer. A exceção é o valor 6, onde você morre se recebê-lo. A cada 48 horas sem fazer um Descanso, o valor de Exausto aumenta em 1. A cada Descanso feito, ele diminui em 2.
+O valor de Exausto vai de 1 a 6. Você recebe seu valor de Exausto como quantidade de Maldições em todos os Testes que fizer. A exceção é o valor 6: ao recebê-lo, você morre. A cada 48 horas sem fazer um Descanso, o valor de Exausto aumenta em 1. A cada Descanso feito, ele diminui em 2.
 
 ### Invisível
 
-Você não pode ser identificado pela visão. Você deixa de estar Invisível ao realizar uma Ação que custe Vigor, exceto Ações de Movimento e Testes de Perícia.
+Você não pode ser identificado pela visão. Você deixa de estar Invisível ao realizar uma Ação que custe Vigor, exceto Ações de Movimento e Testes de Arte.
 
 ### Morrendo
 
@@ -69,10 +69,10 @@ Seu Vigor, incluindo o Vigor Temporário, é 0 e não é recuperado enquanto voc
 
 Um aliado pode realizar um Teste de Medicina (CD 8) para estabilizar você:
 
-- **Falha Absoluta**: nada acontece, e o aliado não pode realizar o Teste em você por mais uma hora.
+- **Falha Crítica**: nada acontece, e o aliado não pode realizar o Teste em você por mais 1 hora.
 - **Falha**: nada acontece.
-- **Sucesso**: você volta à consciência com uma quantidade de PVs igual a 35 + o seu valor de Constituição, e tem -4 de Vigor Máximo até o início do seu próximo Turno. A Condição é encerrada.
-- **Sucesso Absoluto**: o mesmo efeito de Sucesso, mas a penalidade de Vigor é anulada.
+- **Sucesso**: você volta à consciência com uma quantidade de PVs igual a 5 mais o triplo do seu Nível e tem -4 de Vigor Máximo até o início do seu próximo Turno. A Condição é encerrada.
+- **Sucesso Crítico**: o mesmo efeito de Sucesso, mas a penalidade de Vigor é anulada.
 
 Instâncias de cura também funcionam. Você recupera a quantidade de PVs especificada e sofre a penalidade de -4 de Vigor Máximo até o início do seu próximo Turno. A Condição é encerrada.
 
@@ -94,4 +94,4 @@ Como exceção à regra geral, caso você receba a Condição Sangrando quando j
 
 ### Surdo
 
-Conforme o seu valor de Surdo aumenta, qualquer Teste de Perícia em que você precise utilizar os ouvidos recebe uma penalidade. Você subtrai o seu valor de Surdo desses Testes. O valor máximo que Surdo pode assumir é 4. Ao chegar a esse valor, você tem Falha automática nesses Testes. O Mestre decide se um Teste de uma Perícia recebe a penalidade ou não.
+Conforme o seu valor de Surdo aumenta, qualquer Teste de Arte em que você precise utilizar os ouvidos recebe uma penalidade. Você subtrai o seu valor de Surdo desses Testes. O valor máximo que Surdo pode assumir é 4. Ao chegar a esse valor, você tem Falha automática nesses Testes. O Mestre decide se um Teste de Arte recebe a penalidade ou não.

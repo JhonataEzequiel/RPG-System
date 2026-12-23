@@ -1,4 +1,4 @@
-Toda instância de dano possui um tipo, que indica a natureza da agressão sofrida pelo alvo. Existem doze tipos de dano, divididos entre Dano Físico e Dano Mágico.
+Toda instância de dano possui um tipo, que indica a natureza da agressão sofrida pelo alvo. Existem 12 tipos de dano, divididos entre Dano Físico e Dano Mágico.
 
 ## Fórmula de dano
 
@@ -10,7 +10,7 @@ Toda instância de dano tem um componente aleatório e pode ter um componente fi
 
 ### Dano Físico
 
-Dano Físico vem de ferimentos causados por forças ou elementos físicos e químicos. Existem cinco tipos de Dano Físico:
+Dano Físico vem de ferimentos causados por forças ou elementos físicos e químicos. Existem 5 tipos de Dano Físico:
 
 - **Dano Cortante**: causado por lâminas e outras bordas afiadas.
 - **Dano Perfurante**: causado por elementos capazes de perfurar, como pontas e espinhos.
@@ -20,7 +20,7 @@ Dano Físico vem de ferimentos causados por forças ou elementos físicos e quí
 
 ### Dano Mágico
 
-Existem sete tipos de Dano Mágico, causados por efeitos mágicos, como as próprias Magias que causam dano. Os Danos Ígneo, Elétrico e Gélido são chamados, em conjunto, de Dano Elemental e representam três elementos distintos da natureza.
+Existem 7 tipos de Dano Mágico, causados por efeitos mágicos, como as próprias Magias que causam dano. Os Danos Ígneo, Elétrico e Gélido são chamados, em conjunto, de Dano Elemental e representam três elementos distintos da natureza.
 
 - **Dano Ígneo**: representa o elemento fogo.
 - **Dano Elétrico**: representa o elemento eletricidade.
@@ -32,9 +32,9 @@ Existem sete tipos de Dano Mágico, causados por efeitos mágicos, como as próp
 
 ## Defesa
 
-Toda Criatura possui um valor de Defesa individual para cada um dos doze tipos de dano. Caso algum efeito influencie sua Defesa Física ou Mágica, ele influencia todas as Defesas Físicas ou todas as Defesas Mágicas, respectivamente. Quando você recebe dano, o valor da Defesa é subtraído do dano, e só então o resultado é descontado dos seus PVs.
+Toda Criatura possui um valor de Defesa individual para cada um dos 12 tipos de dano. Caso algum efeito influencie sua Defesa Física ou Mágica, ele influencia todas as Defesas Físicas ou todas as Defesas Mágicas, respectivamente. Quando você recebe dano, o valor da Defesa é subtraído do dano, e só então o resultado é descontado dos seus PVs.
 
-Caso uma mesma instância de dano cause dois tipos de dano diferentes (por exemplo, um golpe que cause Dano de Impacto e Dano Perfurante ao mesmo tempo), a Defesa em questão, seja Física ou Mágica, se aplica uma vez para cada tipo causado.
+Caso uma mesma instância de dano cause 2 tipos de dano diferentes (por exemplo, um golpe que cause Dano de Impacto e Dano Perfurante ao mesmo tempo), a Defesa em questão, seja Física ou Mágica, se aplica uma vez para cada tipo causado.
 
 ### Defesas negativas
 

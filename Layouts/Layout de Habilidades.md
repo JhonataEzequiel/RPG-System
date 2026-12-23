@@ -1,4 +1,4 @@
-Este documento define como toda Habilidade é escrita, tanto as adquiridas com Pontos de Habilidade quanto as Habilidades de Raça. A estrutura tem dois níveis: o cabeçalho, com os dados da Habilidade inteira, e os efeitos, cada um com os seus próprios dados. Toda Habilidade usa este mesmo layout, ainda que tenha apenas um efeito. As únicas exceções são as Habilidades de Raça e as Habilidades básicas de combate, que não têm cabeçalho (confira "Regras de escrita"). Nenhum campo é obrigatório: cada campo só é escrito quando é necessário para o entendimento da Habilidade ou quando o autor quiser deixá-lo explícito. A única parte fixa é o tipo do efeito (Ativa ou Passiva), que sempre abre os parênteses.
+Este documento define como toda Habilidade é escrita, tanto as adquiridas com Pontos de Habilidade quanto as Habilidades de Raça. A estrutura tem dois níveis: o cabeçalho, com os dados da Habilidade inteira, e os efeitos, cada um com os seus próprios dados. Toda Habilidade usa este mesmo layout, ainda que tenha apenas um efeito. A única exceção são as Habilidades de Raça, que não têm cabeçalho (confira "Regras de escrita"). Nenhum campo é obrigatório: cada campo só é escrito quando é necessário para o entendimento da Habilidade ou quando o autor quiser deixá-lo explícito. A única parte fixa é o tipo do efeito (Ativa ou Passiva), que sempre abre os parênteses.
 
 ## Layout
 
@@ -12,10 +12,10 @@ O bloco a seguir mostra todos os campos possíveis. Na prática, cada Habilidade
 Descrição geral: regras que valem para todos os efeitos da Habilidade.
 
 - **Nome do Efeito 1** (Ativa | Tipo de Ação | Custo de Vigor: X | Custo de Mana: Y | Alcance: Z | Alvo: W | Área: A | Ponto de Origem: O | Duração: V | Limite de Usos: U | Requisitos de Uso: R): descrição do efeito, incluindo a Salvaguarda ou o Teste, se houver.
-  - **Falha Absoluta**: o que acontece.
+  - **Falha Crítica**: o que acontece.
   - **Falha**: o que acontece.
   - **Sucesso**: o que acontece.
-  - **Sucesso Absoluto**: o que acontece.
+  - **Sucesso Crítico**: o que acontece.
   - **Nome da Intensificação** (Custo de Mana adicional: Y): descrição da intensificação.
 - **Nome do Efeito 2** (Ativa | Ação de Movimento | Custo de Vigor: X | Alcance: Z): descrição do efeito.
 - **Nome do Efeito 3** (Ativa | Reação | Gatilho: T | Custo de Vigor: X | Alcance: Z | Alvo: W): descrição do efeito.
@@ -32,9 +32,9 @@ O cabeçalho reúne apenas o que vale para a Habilidade inteira. Os requisitos d
 |Campo|Preenchimento|
 |---|---|
 |Custo de Pontos de Habilidade|De 1 a 3.|
-|Requisitos de Atributos|O nome de cada Atributo exigido e o valor mínimo, como em "3 de Arcano, Vínculo ou Carisma". Os Atributos são sempre escritos por extenso, sem siglas. Omitido se não houver Requisitos de Atributos.|
+|Requisitos de Atributos|O nome de cada Atributo exigido e o valor mínimo, como em "3 de Inteligência, Instinto ou Presença". Os Atributos são sempre escritos por extenso, sem siglas. Omitido se não houver Requisitos de Atributos.|
 |Requisitos de Habilidades|Cada Habilidade que precisa ser adquirida antes, com o nome entre aspas e o custo dela, como em "Nome da Habilidade Requerida" de Custo X. Quando a Habilidade requerida pertence a outro Arquétipo, o Arquétipo também é indicado, como em "Nome da Habilidade Requerida" de Custo X do Arquétipo Y. Havendo mais de uma, são separadas por vírgulas. Omitido se não houver Requisitos de Habilidades.|
-|Outros Requisitos|Todo requisito de aquisição que não seja de Atributos nem de Habilidades, como um Nível mínimo, ser Proficiente em um tipo de Arma, ter um item ou não ter adquirido determinada Habilidade. Cada requisito é escrito no infinitivo, como em "estar no Nível 5". Havendo mais de um, são separados por ponto e vírgula. Omitido se não houver Outros Requisitos.|
+|Outros Requisitos|Todo requisito de aquisição que não seja de Atributos nem de Habilidades, como um Nível mínimo, ter um item ou não ter adquirido determinada Habilidade. Cada requisito é escrito no infinitivo, como em "estar no Nível 5". Havendo mais de um, são separados por ponto e vírgula. Omitido se não houver Outros Requisitos.|
 
 ## Outros Requisitos
 
@@ -49,7 +49,7 @@ Este campo é sempre o último do cabeçalho e reúne os requisitos de aquisiç�
 ```
 ## Arte Nobre
 
-**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 10 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo ou Carisma | **Outros Requisitos**: estar no Nível 14; não ter outro Atributo com valor 10
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 10 de Força, Destreza, Inteligência, Instinto, Presença ou Sorte | **Outros Requisitos**: estar no Nível 14; não ter outro Atributo com valor 10
 ```
 
 Não confunda com os Requisitos de Uso. Um item que você só precisa ter no momento de adquirir a Habilidade, como um Grimório, vai em Outros Requisitos. Um item que você precisa ter para que o efeito funcione vai em Requisitos de Uso, no próprio efeito.
@@ -67,7 +67,7 @@ Cada efeito é um item da lista, com os seus próprios campos entre parênteses.
 |Custo de Mana|Ativa|A quantidade de PMs. Omitido quando o efeito não custa Mana.|
 |Alcance|Todo efeito|Apenas a distância até a qual o efeito pode ser usado: Adjacente, uma distância em metros, Deslocamento, uma fórmula que resulte em uma distância ou Ilimitado. Em efeitos com uma Área centrada em um ponto, é a distância até esse ponto. Omitido quando o alcance não é relevante, como em efeitos que afetam apenas você.|
 |Alvo|Todo efeito|Apenas quem ou o que é afetado: você, uma Criatura, até 3 Criaturas, um Objeto etc. Pode trazer a Propagação, como em "uma Criatura, Propagação 1". Não indica distância e não é usado em efeitos com Área, pois a Área já define o que é afetado. Costuma ser omitido quando a descrição já deixa claro quem é afetado, como nos efeitos que afetam apenas você. Só é escrito se ajudar no entendimento.|
-|Área|Efeito com área|A forma e o tamanho da área de efeito, escritos como no Capítulo 1.10 – Posicionamento: Linha C x L, Linha Livre C x L, Cone C, Cubo L, Cilindro R x A, Círculo R ou Esfera R, sempre com as medidas em metros. Um efeito usa Alvo ou Área, e não os dois. Quem a área afeta e as restrições a isso ficam na descrição do efeito. Omitida se o efeito não tiver área.|
+|Área|Efeito com área|A forma e o tamanho da área de efeito, escritos como no Capítulo 1.11 – Posicionamento: Linha C x L, Linha Livre C x L, Cone C, Cubo L, Cilindro R x A, Círculo R ou Esfera R, sempre com as medidas em metros. Um efeito usa Alvo ou Área, e não os dois. Quem a área afeta e as restrições a isso ficam na descrição do efeito. Omitida se o efeito não tiver área.|
 |Ponto de Origem|Efeito com Linha Livre ou Cone|Onde a área começa, quando não for você, como em "qualquer local no alcance". Omitido quando a área parte de você e nas áreas com centro em um ponto dentro do alcance (Cubo, Cilindro, Círculo e Esfera), em que o ponto já é escolhido dentro do alcance.|
 |Duração|Todo efeito|Instantânea, uma quantidade de Rodadas, um Encontro, uma quantidade de horas ou de dias etc. Omitida quando o efeito é Instantâneo ou quando a duração já está explicada na descrição.|
 |Limite de Usos|Todo efeito|Quantas vezes o efeito pode ser usado e o período que o recarrega, como uma vez por Turno, por Rodada, por Encontro, por Tratamento ou por Descanso, ou duas vezes por Descanso. Em um efeito Passivo, que não é usado, o limite se refere a quantas vezes ele pode ter efeito. Omitido se não houver limite.|
@@ -88,7 +88,7 @@ Um efeito Ativo com dois tipos de Ação conta como os dois para todos os efeito
 
 ## Alvo e Área
 
-O campo Alvo vale para efeitos com alvo único ou múltiplos alvos, e o campo Área vale para efeitos que afetam uma região. Um efeito usa um ou outro. As notações seguem o Capítulo 1.10 – Posicionamento. Por exemplo:
+O campo Alvo vale para efeitos com alvo único ou múltiplos alvos, e o campo Área vale para efeitos que afetam uma região. Um efeito usa um ou outro. As notações seguem o Capítulo 1.11 – Posicionamento. Por exemplo:
 
 ```
 - **Míssil Arcano** (Ativa | Custo de Mana: 1 | Alcance: 18 metros | Alvo: até 3 Criaturas): descrição do efeito.
@@ -105,7 +105,7 @@ O Requisito de Uso pertence ao efeito, e não à Habilidade. Uma Habilidade com 
 ```
 ## Linha de Frente
 
-**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Força e 1 de Constituição
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Força e 1 de Instinto
 
 - **Linha de Frente** (Ativa | Custo de Vigor: 1 | Requisitos de Uso: ter um aliado a até 18 metros de você; estar usando uma Armadura com Peso superior a 6): descrição do efeito.
 - **Desativar Linha de Frente** (Ativa | Custo de Vigor: 1): descrição do efeito.
@@ -115,9 +115,9 @@ Itens, equipamentos, estados do personagem e circunstâncias exigidos para usar 
 
 ## Salvaguardas
 
-Todo efeito que causa uma Salvaguarda descreve o que acontece em cada um dos quatro resultados possíveis: Falha Absoluta, Falha, Sucesso e Sucesso Absoluto. Os quatro são sempre descritos, e nenhum deles é omitido.
+Todo efeito que causa uma Salvaguarda descreve o que acontece em cada um dos quatro resultados possíveis: Falha Crítica, Falha, Sucesso e Sucesso Crítico. Os quatro são sempre descritos, e nenhum deles é omitido.
 
-- Os resultados ficam em itens recuados dentro do efeito, logo depois da descrição e antes das Intensificações, sempre na ordem Falha Absoluta, Falha, Sucesso e Sucesso Absoluto.
+- Os resultados ficam em itens recuados dentro do efeito, logo depois da descrição e antes das Intensificações, sempre na ordem Falha Crítica, Falha, Sucesso e Sucesso Crítico.
 - Cada item tem o nome do resultado em negrito, sem parênteses, seguido de dois-pontos e da descrição do que acontece.
 - A descrição do efeito diz qual é a Salvaguarda, escrita como "Salvaguarda de Reflexos", "Salvaguarda de Fortitude" ou "Salvaguarda de Vontade", sem a CD.
 - Um resultado sem consequência escreve "nada acontece". Um resultado igual a outro pode ser escrito como "igual à Falha" ou "igual ao Sucesso", por exemplo, mas nunca é omitido.
@@ -128,32 +128,24 @@ Exemplo:
 
 ```
 - **Grito Aterrador** (Ativa | Custo de Vigor: 2 | Alcance: 9 metros | Alvo: uma Criatura | Duração: 1 Rodada): o alvo faz uma Salvaguarda de Vontade.
-  - **Falha Absoluta**: o alvo recebe Amedrontado 3.
+  - **Falha Crítica**: o alvo recebe Amedrontado 3.
   - **Falha**: o alvo recebe Amedrontado 2.
   - **Sucesso**: nada acontece.
-  - **Sucesso Absoluto**: nada acontece, e o alvo tem 1 Bênção em Salvaguardas contra esta Habilidade até o fim do Encontro.
+  - **Sucesso Crítico**: nada acontece, e o alvo tem 1 Bênção em Salvaguardas contra esta Habilidade até o fim do Encontro.
 ```
 
 ## Testes
 
-Todo efeito que exige um Teste, como um Teste de Atividade, também descreve o que acontece nos quatro resultados, no mesmo formato e na mesma ordem das Salvaguardas. A descrição do efeito diz qual é o Teste e, quando não forem os padrões, os Atributos e a CD dele. Um resultado sem consequência escreve "nada acontece", e nenhum dos quatro é omitido. A exceção são os Testes de Ataque: a Falha e a Falha Absoluta seguem o padrão descrito no Capítulo 1.16 (seção "Testes de Ataque") e só são escritas quando o efeito foge dele. O Sucesso e o Sucesso Absoluto são sempre escritos.
+Todo efeito que exige um Teste, como um Teste de Arte, também descreve o que acontece nos quatro resultados, no mesmo formato e na mesma ordem das Salvaguardas. A descrição do efeito diz qual é o Teste e, quando não forem os padrões, os Atributos e a CD dele. Um resultado sem consequência escreve "nada acontece", e nenhum dos quatro é omitido. A exceção são os Testes de Ataque: a Falha e a Falha Crítica seguem o padrão descrito no Capítulo 1.10 – Combate (seção "Testes de Ataque e Evasão") e só são escritas quando o efeito foge dele. O Sucesso e o Sucesso Crítico são sempre escritos.
 
 Exemplo (o efeito é fictício e serve apenas para ilustrar o formato):
 
 ```
-- **Arrombar Fechadura** (Ativa | Custo de Vigor: 1 | Alvo: um Objeto): você faz um Teste de Ladroagem (CD 9).
-  - **Falha Absoluta**: a fechadura emperra e não pode mais ser aberta por esse meio.
+- **Arrombar Fechadura** (Ativa | Custo de Vigor: 1 | Alvo: um Objeto): você faz um Teste de Furtividade (CD 9).
+  - **Falha Crítica**: a fechadura emperra e não pode mais ser aberta por esse meio.
   - **Falha**: nada acontece.
   - **Sucesso**: a fechadura se abre.
-  - **Sucesso Absoluto**: a fechadura se abre sem fazer barulho.
-```
-
-Exemplo de um Teste de Ataque, que segue o padrão para a Falha e a Falha Absoluta:
-
-```
-- **Golpe Certeiro** (Ativa | Custo de Vigor: 2 | Alvo: uma Criatura): você faz um Teste de Ataque (CD 8).
-  - **Sucesso**: o alvo recebe 1 Maldição para Desviar do Ataque.
-  - **Sucesso Absoluto**: o alvo recebe 2 Maldições para Desviar do Ataque.
+  - **Sucesso Crítico**: a fechadura se abre sem fazer barulho.
 ```
 
 ## Armas com Traço
@@ -179,7 +171,7 @@ Se o personagem empunhar uma Arma com o Traço Haste em uma mão e uma Adaga na 
 - Um efeito Ativo sem tipo de Ação escrito é uma Ação sem tipo específico. Efeitos Passivos não têm tipo de Ação.
 - Requisitos de Uso que exigem uma Arma com Traço são escritos como "uma Arma com o Traço X" (confira a seção "Armas com Traço").
 - Quando mais de um efeito da mesma Habilidade tem o mesmo Requisito de Uso, ele é repetido em cada um deles. Efeitos sem o requisito não o recebem.
-- Requisitos de aquisição que não sejam de Atributos nem de Habilidades, como um Nível mínimo ou ser Proficiente em um tipo de Arma, ficam no campo Outros Requisitos do cabeçalho, e não na descrição geral.
+- Requisitos de aquisição que não sejam de Atributos nem de Habilidades, como um Nível mínimo, ficam no campo Outros Requisitos do cabeçalho, e não na descrição geral.
 - Alcance e Alvo são campos separados. O Alcance traz apenas a distância, e o Alvo traz apenas quem ou o que é afetado, sem mencionar o alcance. Por exemplo, "Alcance: 9 metros | Alvo: até 3 Criaturas", e não "Alvo: Criaturas no alcance".
 - Efeitos com área usam o campo Área no lugar do campo Alvo. A Área traz apenas a forma e o tamanho, e o Alcance traz a distância até o ponto de origem, quando houver. Por exemplo, "Alcance: 18 metros | Área: Esfera 3", e não "Alvo: Esfera de 3 metros no alcance".
 - O campo Ponto de Origem só é usado em efeitos com Linha Livre ou Cone, para indicar que a área não parte de você. A Linha parte sempre de você, e as demais áreas têm o centro em um ponto dentro do alcance.
@@ -196,11 +188,10 @@ Se o personagem empunhar uma Arma com o Traço Haste em uma mão e uma Adaga na 
 - Parágrafos adicionais que pertencem a um efeito ficam recuados dentro dele.
 - Tabelas nunca ficam dentro de um item da lista, pois o Obsidian não as renderiza ali. Quando pertencem ao último efeito, vêm logo depois da lista. Caso contrário, ficam na descrição geral, e o efeito faz referência a elas.
 - Salvaguardas e Testes (com os quatro graus de resultado), tipos de dano, dados, Condições e demais detalhes vão na descrição de cada efeito.
-- Todo efeito com Salvaguarda ou Teste descreve os quatro resultados: Falha Absoluta, Falha, Sucesso e Sucesso Absoluto (confira as seções "Salvaguardas" e "Testes"). Os Testes de Ataque são a exceção (confira a seção "Testes").
+- Todo efeito com Salvaguarda ou Teste descreve os quatro resultados: Falha Crítica, Falha, Sucesso e Sucesso Crítico (confira as seções "Salvaguardas" e "Testes"). Os Testes de Ataque são a exceção (confira a seção "Testes").
 - O título principal de cada arquivo é o próprio nome dele, exibido pelo Obsidian. Por isso, as seções começam em "##": o título de cada Habilidade é "##", e os níveis abaixo dele são "###" ou inferiores.
 - O texto é escrito em segunda pessoa, e "você" é quem possui a Habilidade.
 - Habilidades de Raça não têm os campos do cabeçalho, pois são gratuitas e não possuem requisitos de aquisição. Os efeitos delas podem ter Requisitos de Uso normalmente. Todas têm título "###" dentro de "## Habilidades de Raça". Quando um mesmo arquivo reúne mais de uma Raça, cada Raça tem um título "##", com "### Habilidades de Raça" logo abaixo, e as Habilidades de cada Raça ficam em "####".
-- As Habilidades básicas de combate também não têm os campos do cabeçalho, pois são gratuitas e não possuem requisitos de aquisição. Os efeitos delas podem ter Requisitos de Uso normalmente.
 
 ## Tabela-índice de Arquétipo
 
@@ -208,5 +199,5 @@ Cada Arquétipo pode começar com uma tabela para consulta rápida. A tabela é 
 
 |Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
 |---|---|---|---|---|
-|Nome da Habilidade|X|3 de Arcano|"Nome da Habilidade Requerida" de Custo X|–|
+|Nome da Habilidade|X|3 de Inteligência|"Nome da Habilidade Requerida" de Custo X|–|
 |Nome da Habilidade|X|–|"Nome da Habilidade Requerida" de Custo X do Arquétipo Y|estar no Nível 5|

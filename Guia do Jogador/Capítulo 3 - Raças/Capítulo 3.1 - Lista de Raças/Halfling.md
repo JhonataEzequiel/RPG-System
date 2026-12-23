@@ -10,7 +10,7 @@ Os Halflings de Pés Sorrateiros são os mais ágeis do seu povo e têm facilida
 
 #### Agilidade nos Pés
 
-- **Agilidade nos Pés** (Passiva): seu Deslocamento Vertical é igual ao seu Deslocamento Terrestre. Você também recebe 1 Bênção ao Desviar.
+- **Agilidade nos Pés** (Passiva): seu Deslocamento Vertical é igual ao seu Deslocamento Terrestre. A Maldição que você impõe ao Desviar de um Ataque é mais eficaz que uma Maldição comum. Em vez de 1d4 subtraído do Teste, o atacante subtrai 1d6. As demais regras de Maldição permanecem válidas.
 
 #### Escorregadio
 
@@ -26,7 +26,7 @@ Os Halflings de Pés Aconchegantes valorizam o lar e o descanso acima de tudo e 
 
 #### Caseiro
 
-- **Caseiro** (Passiva | Duração: até o próximo Descanso): ao final de todo Descanso, você recebe PVs Temporários iguais ao seu Nível + 15.
+- **Caseiro** (Passiva | Duração: até o próximo Descanso): ao final de todo Descanso, você recebe PVs Temporários iguais ao seu Nível + 5.
 
 #### Preparação
 
@@ -44,4 +44,12 @@ Os Halflings de Pés Andarilhos vivem na estrada, viajando pelo mundo e fazendo 
 
 #### Mercador
 
-- **Mercador** (Passiva): ao vender ou comprar 5 itens, você anula todas as Maldições de um Teste, à sua escolha, uma vez por Descanso. Você pode repetir a compra e venda de 5 itens até 3 vezes. O valor mínimo do primeiro item deve ser de 20 PL e aumenta em 20 PL a cada item, ao longo de todos os 15 itens. O valor de um item é o que foi efetivamente pago ou recebido por ele, e itens iguais contam como um item só. Um item só conta para essa Habilidade caso você o negocie com um PDM com quem ainda não negociou nenhum item contado por ela. Cada vez que você compra e vende 5 itens, você ganha um uso adicional dessa Habilidade por Descanso.
+- **Mercador** (Passiva): toda vez que negociar o valor de um item comprado ou vendido por meio de um Teste de Social, você rola 1d4. O resultado do dado traz um efeito adicional aos seus Sucessos no Teste:
+    1. Você reduz o preço do item pela metade se ele custar até 10 PO. Se custar entre 11 PO e 50 PO, você reduz em 5 PO. Se custar entre 51 PO e 100 PO, você reduz em 15 PO. Se custar mais do que isso, você reduz em 25 PO. Essas reduções são efeitos adicionais, ou seja, caso o seu Mestre já garanta que você reduzirá o preço por conta do seu Sucesso, você reduz mais ainda.
+    2. Escolha um item dos que você comprará após esse Teste, se você comprar algum. Você poderá vendê-lo por até o dobro do preço sem que a maioria das pessoas perceba. Para perceber esse aumento de preço, o comprador deve passar por uma Salvaguarda de Vontade de CD Severa 14.
+        - **Falha Crítica**: o comprador, se tiver dinheiro, comprará o item pelo preço dobrado.
+        - **Falha**: ele não percebe que o valor do item está dobrado.
+        - **Sucesso**: ele nota que o valor do item está acima do padrão por uma margem considerável.
+        - **Sucesso Crítico**: ele buscará alertar outros possíveis compradores sobre o aumento de preço abusivo sempre que puder.
+    3. Você tem 1 Bênção na próxima negociação que fizer.
+    4. Role 1d4 novamente. Se cair 4 de novo, nada acontece.

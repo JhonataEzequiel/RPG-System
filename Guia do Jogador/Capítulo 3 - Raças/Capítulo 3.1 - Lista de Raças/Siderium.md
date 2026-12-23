@@ -8,7 +8,7 @@ Os Sideria são Elfos que vieram do espaço há muito tempo. Eles refletem a anc
 
 ### Requerimento Luminoso
 
-- **Requerimento Luminoso** (Passiva): ao terminar um Descanso em contato com uma luz forte, você absorve parte dessa luz e ganha uma carga de Aurora. Você só pode ter uma carga por vez. Luz forte é qualquer luz mais intensa que a de uma vela, como a de uma tocha ou de uma fogueira.
+- **Requerimento Luminoso** (Passiva): ao terminar um Descanso em contato com uma luz forte, você absorve parte dessa luz e ganha uma carga de Aurora. Você só pode ter 1 carga por vez. Luz forte é qualquer luz mais intensa que a de uma vela, como a de uma tocha ou de uma fogueira.
 
 ### Aurora
 

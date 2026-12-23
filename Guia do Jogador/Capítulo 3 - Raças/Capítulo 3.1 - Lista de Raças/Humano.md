@@ -4,4 +4,4 @@ Os Humanos são mais versáteis do que qualquer outra Raça, pois não têm um c
 
 ### Versatilidade Inata
 
-- **Versatilidade Inata** (Passiva): você pode escolher qualquer Habilidade do Capítulo 5 – Habilidades, não importando o custo, desde que atenda aos Requisitos dela.
+- **Versatilidade Inata** (Passiva): você adquire gratuitamente uma Habilidade do Capítulo 5 – Habilidades à sua escolha, não importando o custo, desde que atenda aos Requisitos dela.

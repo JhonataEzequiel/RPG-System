@@ -1,0 +1,15 @@
+Grimórios são livros mágicos que ampliam a capacidade de um conjurador de armazenar conhecimento arcano. Um conjurador pode, naturalmente, conhecer apenas um número limitado de Magias por vez. Uma das opções para exceder essa capacidade é anotar algumas Magias em um Grimório.
+
+Um Grimório tem uma capacidade limitada de Magias que podem ser escritas nele, e essa capacidade varia de acordo com a qualidade do material de confecção e com a quantidade de páginas. Normalmente, Magias requerem muitas páginas, pois, para descrever os seus efeitos, é necessário que nenhum detalhe seja deixado para trás. Portanto, um Grimório pode ter várias páginas e ainda assim conter um número bem pequeno de Magias.
+
+Para utilizar uma Magia anotada em um Grimório, você deve mantê-lo aberto e ir passando pelas páginas que contêm a Magia. Isso requer que você o segure com uma mão. A quantidade de Magias que cada Grimório pode comportar é dada pela tabela a seguir.
+
+|Item|Capacidade de Magias|Preço|Peso|
+|---|---|---|---|
+|Grimório Simples|5|25 PO|1|
+|Grimório Avançado|10|125 PO|1|
+|Grimório Arcano|15|250 PO|2|
+
+É necessário que você passe um tempo anotando uma Magia no Grimório para poder utilizá-la. Para isso, você precisa de algo capaz de escrever nele, como uma Pena de Escrita e um Frasco de Tinta, disponíveis no Capítulo 4.7 – Outros itens. O tempo para anotar qualquer Magia é de 1 hora. Você pode anotar uma Magia enquanto estiver em um Descanso, e isso não aumenta a quantidade de tempo necessária para descansar.
+
+Anotar uma Magia em um Grimório não dispensa os Requisitos dela: para utilizá-la, você precisa atender a todos eles, como os Requisitos de Atributo.

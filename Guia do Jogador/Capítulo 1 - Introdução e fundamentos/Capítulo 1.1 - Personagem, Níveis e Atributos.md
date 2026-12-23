@@ -4,11 +4,11 @@ Você assumirá o papel de um personagem fictício que agirá no mundo narrado p
 
 ## Funcionamento dos dados
 
-Na maioria das vezes em que você quiser fazer algo, é necessário rolar dados. O resultado de uma rolagem de dados determina o quão bem-sucedida foi a sua tentativa. Os dados são sempre escritos como 1d8 ou 2d6, em que o primeiro número é a quantidade de dados e o segundo é a quantidade de lados de cada um.
+Na maioria das vezes em que você quiser fazer algo, será necessário rolar dados. O resultado de uma rolagem de dados determina o quão bem-sucedida foi a sua tentativa. Os dados são sempre escritos como 1d8 ou 2d6, em que o primeiro número é a quantidade de dados e o segundo é a quantidade de lados de cada um.
 
 ### Rolando muitos dados
 
-Ao precisar rolar muitos dados, você pode, se preferir, optar por uma das regras a seguir. Elas são completamente opcionais, e precisam da aprovação do seu Mestre. Converse com o Mestre para saber em quais momentos você pode ou não optar por uma dessas regras ao rolar os dados.
+Ao precisar rolar muitos dados, você pode, se preferir, optar por uma das regras a seguir. Elas são completamente opcionais e precisam da aprovação do seu Mestre. Converse com o Mestre para saber em quais momentos você pode ou não optar por uma dessas regras ao rolar os dados.
 
 - **Multiplicar a média**: você multiplica a média do dado pela quantidade de dados que precisa rolar. Isso deve ser feito para cada tipo de dado diferente, com as respectivas quantidades, somando os resultados. Se você tiver uma calculadora consigo, arredonde apenas o total para cima. Se não tiver, arredonde para cima a média de cada dado antes de multiplicar.
 - **Rolar uma parte**: você rola uma quantidade específica de dados e multiplica a quantidade restante pela média. Você escolhe a quantidade.
@@ -17,13 +17,13 @@ Ao precisar rolar muitos dados, você pode, se preferir, optar por uma das regra
 
 As médias dos dados principais são as seguintes:
 
-| Dado | Média |
-| ---- | ----- |
-| 1d4  | 2,5   |
-| 1d6  | 3,5   |
-| 1d8  | 4,5   |
-| 1d10 | 5,5   |
-| 1d12 | 6,5   |
+|Dado|Média|
+|---|---|
+|1d4|2,5|
+|1d6|3,5|
+|1d8|4,5|
+|1d10|5,5|
+|1d12|6,5|
 
 ## Níveis
 
@@ -31,20 +31,18 @@ O Nível (NV) de um PDJ representa o acúmulo total de Pontos de Experiência (X
 
 ## Atributos
 
-Os Atributos são estatísticas que representam suas capacidades básicas de agência no mundo. Cada um representa uma característica diferente e dita a taxa de sucesso de suas diversas ações possíveis. São oito Atributos no total: Constituição, Sabedoria, Adaptabilidade, Força, Destreza, Arcano, Vínculo e Carisma.
+Os Atributos são estatísticas que representam suas capacidades básicas de agência no mundo. Cada um representa uma característica diferente e dita a taxa de sucesso de suas diversas ações possíveis. São 6 Atributos no total: Força, Destreza, Inteligência, Instinto, Presença e Sorte.
 
 ### Descrição básica dos Atributos
 
-| Atributo       | Descrição                                                                                                                                                         |
-| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Constituição   | Indica a sua saúde física e a sua resistência a efeitos que agem sobre o seu corpo.                                                                               |
-| Adaptabilidade | Representa a capacidade de ajustar seus movimentos e comportamento às circunstâncias, melhorando sua eficiência em tarefas que exigem equilíbrio e versatilidade. |
-| Sabedoria      | Mensura seu discernimento e a capacidade de avaliar as situações em que se encontra. Também determina sua capacidade de memorização de Magias.                    |
-| Força          | Dita o quão apto fisicamente um personagem é para realizar tarefas que exijam muita força física.                                                                 |
-| Destreza       | Determina a agilidade, precisão e os reflexos de um personagem.                                                                                                   |
-| Arcano         | Representa a capacidade de raciocínio lógico e aprendizado teórico, ou seja, o quão rápido e eficaz você adquire novos conhecimentos e chega a conclusões.        |
-| Vínculo        | Determina o grau de conexão com o divino, o oculto e o sobrenatural.                                                                                              |
-| Carisma        | Dita o quão bom alguém é em inteligência interpessoal e na capacidade de socializar. Também simboliza sua conexão com outros seres da natureza.                   |
+|Atributo|Descrição|
+|---|---|
+|Força|Dita o quão apto fisicamente um personagem é para realizar tarefas que exijam muita força física.|
+|Destreza|Determina a agilidade, a precisão e os reflexos de um personagem.|
+|Inteligência|Representa a capacidade de raciocínio lógico e aprendizado teórico, ou seja, o quão rápido e eficaz você adquire novos conhecimentos e chega a conclusões.|
+|Instinto|Representa a capacidade de perceber e intuir. Também determina o grau de conexão com o divino, o oculto e o sobrenatural, e simboliza sua conexão com a natureza.|
+|Presença|Dita o quão bom alguém é em inteligência interpessoal e na capacidade de socializar e impor sua vontade.|
+|Sorte|Determina quanto o destino influencia a sua vida, positiva ou negativamente.|
 
 ### Valor do Atributo
 
@@ -52,7 +50,7 @@ Cada Atributo possui um valor. O valor de um Atributo não tem máximo absoluto,
 
 Você usa Pontos de Atributo para decidir os valores dos seus Atributos ao criar o seu personagem e ao subir de Nível. Esses aspectos são explicados em capítulos futuros. Muitas regras e efeitos pedem que você some o valor do seu Atributo a elas. Nesse caso, Atributos de valor negativo subtraem, em vez de somar.
 
-**Notação**: sempre que uma regra afirmar que você realiza alguma operação matemática com o valor do Atributo, como somar ele em uma determinada estatística, ela utilizará o nome do Atributo para tal. Por exemplo, "3 + Constituição" significa somar o seu valor de Constituição ao número 3.
+**Notação**: sempre que uma regra afirmar que você realiza alguma operação matemática com o valor do Atributo, como somá-lo a uma determinada estatística, ela utilizará o nome do Atributo para tal. Por exemplo, "3 + Força" significa somar o seu valor de Força ao número 3.
 
 ### Limite de Atributo
 
@@ -84,5 +82,3 @@ Cada Atributo possui um dado associado a ele. Esse dado pode ser 1d4, 1d6, 1d8, 
 | 5 a 6             | 1d8  |
 | 7 a 8             | 1d10 |
 | 9 ou superior     | 1d12 |
-
-

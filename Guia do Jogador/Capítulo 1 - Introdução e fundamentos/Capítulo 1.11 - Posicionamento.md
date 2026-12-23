@@ -1,6 +1,6 @@
 ## Cobertura
 
-Você pode proteger-se atrás de elementos do cenário, ganhando alguns efeitos. Há dois tipos de Cobertura, a Parcial e a Total:
+Você pode proteger-se atrás de elementos do cenário, ganhando alguns efeitos. Há 2 tipos de Cobertura, a Parcial e a Total:
 
 - **Cobertura Parcial**: você está atrás de alguma estrutura que, por padrão, não cobre totalmente o seu corpo, sendo necessário que você se esgueire para que ela o cubra por completo. Nesse caso, ela passa a ser uma Cobertura Total. Enquanto estiver atrás de uma Cobertura Parcial, todas as suas Defesas aumentam em 10.
 - **Cobertura Total**: você está totalmente coberto atrás de uma estrutura e não pode ser detectado pela visão. Quem quiser atacá-lo precisa destruir a Cobertura primeiro, ou os Ataques não o atingem.
@@ -56,7 +56,7 @@ A Propagação atinge aliados e inimigos, a menos que a descrição do efeito di
 
 ### Áreas de efeito
 
-Uma área de efeito afeta tudo o que estiver dentro dela, incluindo Criaturas aliadas e inimigas e Objetos, a menos que a descrição do efeito diga o contrário. Uma Criatura ou um Objeto está dentro da área se qualquer parte do seu espaço estiver dentro dela. Há sete tipos de área: Linha, Linha Livre, Cone, Cubo, Cilindro, Círculo e Esfera.
+Uma área de efeito afeta tudo o que estiver dentro dela, incluindo Criaturas aliadas e inimigas e Objetos, a menos que a descrição do efeito diga o contrário. Uma Criatura ou um Objeto está dentro da área se qualquer parte do seu espaço estiver dentro dela. Há 7 tipos de área: Linha, Linha Livre, Cone, Cubo, Cilindro, Círculo e Esfera.
 
 Toda área tem um ponto de origem, o local de onde ela se propaga. Nas áreas com centro em um ponto (Cubo, Cilindro, Círculo e Esfera) e na Linha Livre, o ponto de origem faz parte da área. Na Linha e no Cone, ele não faz parte. Quando uma área parte de você, você não é afetado por ela, mesmo que o ponto de origem faça parte dela.
 
@@ -96,7 +96,7 @@ A Esfera é escrita como "Esfera R", em que R é o raio em metros. Por exemplo, 
 
 ### Colisão
 
-Alguns efeitos dependem de um projétil ou de um objeto lançado, como uma bomba. A descrição do efeito diz se ele precisa colidir. Nesse caso, o projétil segue em linha reta até o ponto escolhido, e o efeito ocorre no primeiro obstáculo do caminho, seja do cenário, seja uma Criatura. Se nada bloquear o caminho, o efeito ocorre no ponto escolhido.
+Alguns efeitos dependem de um projétil ou de um Objeto lançado, como uma bomba. A descrição do efeito diz se ele precisa colidir. Nesse caso, o projétil segue em linha reta até o ponto escolhido, e o efeito ocorre no primeiro obstáculo do caminho, seja ele parte do cenário, seja uma Criatura. Se nada bloquear o caminho, o efeito ocorre no ponto escolhido.
 
 ## Usando o Grid
 
@@ -116,7 +116,7 @@ O ponto de origem de uma área é sempre um vértice ou o centro de um quadrado.
 
 ### Quais quadrados são afetados
 
-Uma área é desenhada sobre o Grid com a sua forma exata. Qualquer quadrado que tenha qualquer parte dentro da área é incluído, mesmo que seja uma parte pequena. Uma Criatura é afetada se qualquer um dos quadrados que ela ocupa for incluído. Uma Criatura que ocupa vários quadrados precisa ter apenas um deles incluído.
+Uma área é desenhada sobre o Grid com a sua forma exata. Qualquer quadrado que tenha qualquer parte dentro da área é incluído, mesmo que seja uma parte pequena. Uma Criatura é afetada se qualquer um dos quadrados que ela ocupa for incluído. Uma Criatura que ocupa vários quadrados precisa ter apenas 1 deles incluído.
 
 Não existe regra especial para diagonais. Uma Linha ou um Cone na diagonal é desenhado do mesmo jeito que na ortogonal, e todo quadrado tocado por ele conta.
 

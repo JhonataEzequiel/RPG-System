@@ -6,8 +6,8 @@ Anãos são uma Raça que tem um apreço gigantesco por cavernas, montanhas, tes
 
 Determinado como é, um Anão dificilmente recua em combate, permanecendo sempre pronto.
 
-- **Determinação** (Ativa | Custo de Vigor: 4 | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso): você dobra a sua Postura Máxima.
+- **Determinação** (Passiva | Limite de Usos: uma vez por Encontro): você pode fazer Ações no Turno dos inimigos, mas apenas em um dos Turnos do Encontro, à sua escolha.
 
 ### Joia Bruta
 
-- **Joia Bruta** (Passiva | Limite de Usos: duas vezes por Encontro): você não gasta Vigor ao entrar em Guarda. Você escolhe quando usá-la.
+- **Joia Bruta** (Passiva | Limite de Usos: duas vezes por Encontro): você não gasta Vigor ao entrar em Guarda. Você escolhe quando usar essa Habilidade.

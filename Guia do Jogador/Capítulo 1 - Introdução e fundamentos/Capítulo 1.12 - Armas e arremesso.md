@@ -1,6 +1,6 @@
 ## Armas e itens equipados
 
-Alguns itens necessitam que você os segure em uma das mãos para que possam ser usados. Você pode segurar uma quantidade de itens igual à sua quantidade de mãos. Por padrão, uma Criatura possui duas mãos, e o mesmo vale para todas as Raças jogáveis. Apenas alguns PDMs possuem mais de duas.
+Alguns itens necessitam que você os segure em uma das mãos para que possam ser usados. Você pode segurar uma quantidade de itens igual à sua quantidade de mãos. Por padrão, uma Criatura possui 2 mãos, e o mesmo vale para todas as Raças jogáveis. Apenas alguns PDMs possuem mais de 2.
 
 Você pode soltar um item que esteja segurando como uma Ação Livre e gastar 1 de Vigor para apanhá-lo do chão.
 
@@ -20,4 +20,4 @@ O dano de um Ataque com um item arremessado é definido pelo próprio item. Por 
 
 O alcance de um arremesso é de 1,5 metro para cada ponto no seu valor de Força ou no de Destreza (à sua escolha), acrescido de 1,5 metro. Se o valor escolhido for negativo, considere-o 0. Não é possível Arremessar um item além desse alcance.
 
-**Alcance de arremesso = valor de Força ou Destreza × 1,5 metro + 1,5 metro**
+**Alcance de arremesso = Força ou Destreza × 1,5 metro + 1,5 metro**

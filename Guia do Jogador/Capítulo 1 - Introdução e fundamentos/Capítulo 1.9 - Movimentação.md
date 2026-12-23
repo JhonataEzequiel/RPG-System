@@ -1,6 +1,6 @@
 ## Deslocamento
 
-O Deslocamento é a medida principal do seu movimento e é dado em metros. Você só pode mover-se no seu Turno, a não ser que seja especificado o contrário. Há cinco tipos de Deslocamento: Terrestre, Aéreo, Aquático, Vertical e Subterrâneo.
+O Deslocamento é a medida principal do seu movimento e é dado em metros. Você só pode mover-se no seu Turno, a não ser que seja especificado o contrário. Há 5 tipos de Deslocamento: Terrestre, Aéreo, Aquático, Vertical e Subterrâneo.
 
 Caso utilize o Grid, o Deslocamento será sempre um múltiplo de 1,5 metro. Se um efeito resultar em um valor que não seja múltiplo de 1,5, arredonde-o para baixo, até o múltiplo de 1,5 imediatamente inferior. Utilizando ou não o Grid, o Deslocamento não pode ser menor do que 0 metro.
 
@@ -34,7 +34,7 @@ O Terreno Difícil é uma circunstância que afeta o cenário em que um personag
 
 Andar é a principal forma de movimentação e custa 1 de Vigor, qualquer que seja o tipo de Deslocamento utilizado. Ao Andar, você percorre uma distância de até o seu Deslocamento, podendo mover-se menos. Se você parar e realizar outra coisa que custe Vigor, o restante do Deslocamento é perdido, e voltar a mover-se exige pagar o custo novamente. O mesmo vale para Correr e Desengajar, cada um com o seu respectivo custo de Vigor.
 
-Ao Correr, você gasta 2 de Vigor e o seu Deslocamento é dobrado. Desengajar custa 3 de Vigor, dobra o seu Deslocamento e impede Ataques de Oportunidade contra você até o fim do seu Turno (explicados no próximo subcapítulo).
+Ao Correr, você gasta 2 de Vigor e o seu Deslocamento é dobrado. Desengajar custa 3 de Vigor, dobra o seu Deslocamento e impede Ataques de Oportunidade (explicados no próximo subcapítulo) contra você até o fim do seu Turno.
 
 ## Esgueirar
 
@@ -46,7 +46,7 @@ Você precisa escolher Esgueirar-se no momento em que começa a Andar. Depois de
 
 Pular custa 1 de Vigor e pode ser feito na horizontal ou na vertical.
 
-- **Pulo vertical**: você alcança bordas de até 1,5 metro de altura (apoiando-se ou puxando o corpo), mas só salta 1,5 metro completo (para pousar em cima) se tiver um valor de Força 4 ou maior, aumentando em 1,5 metro a cada 2 pontos acima disso.
+- **Pulo vertical**: você alcança bordas de até 1,5 metro de altura (apoiando-se ou puxando o corpo), mas só salta 1,5 metro completo (para pousar em cima) se tiver Força 4 ou maior, aumentando em 1,5 metro a cada 2 pontos acima disso.
 - **Pulo horizontal**: você salta 1,5 metro a cada 2 pontos no valor de Força (mínimo de 1,5 metro), mais metade do seu Deslocamento. Caso você utilize a Ação Correr e percorra ao menos 3 metros antes de Pular, a distância do pulo horizontal é dobrada.
 
 ## Ações de Movimento

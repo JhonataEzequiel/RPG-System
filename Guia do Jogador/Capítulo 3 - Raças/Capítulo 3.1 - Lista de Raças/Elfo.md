@@ -12,7 +12,7 @@ Você aprende com os seus erros.
 
 #### Descanso Élfico
 
-- **Descanso Élfico** (Passiva | Limite de Usos: uma vez por Descanso): ao fazer um Descanso, você recebe 1 Bênção no primeiro Teste que realizar em combate depois dele.
+- **Descanso Élfico** (Passiva | Limite de Usos: uma vez por Descanso): ao fazer um Descanso, você recebe 1 Bênção no primeiro Teste que realizar depois dele.
 
 ## Elfo da Floresta
 
@@ -32,7 +32,7 @@ Você analisa o local ao seu redor antes de começar um Encontro, estando um pas
 
 #### Bem no Alvo
 
-- **Bem no Alvo** (Passiva): sempre que causar dano à Postura de uma Criatura com um Ataque, você causa dano adicional à Postura dela igual ao custo de Vigor do Ataque.
+- **Bem no Alvo** (Passiva): você tem 1 Bênção para acertar Ataques em alvos afligidos por qualquer Condição negativa.
 
 ## Elfo Negro
 
@@ -42,4 +42,4 @@ Os Elfos Negros possuem tonalidades de pele mais acinzentadas ou levemente roxas
 
 #### Teletransporte Curto
 
-- **Teletransporte Curto** (Ativa | Ação de Movimento | Custo de Vigor: 1 | Custo de Mana: 1 | Alcance: 2 x Deslocamento + 1,5 metro): você se teletransporta para um local livre, dentro do alcance, que você consiga ver. Efeitos que diminuam o seu Deslocamento são ignorados nesse cálculo, e efeitos que o aumentem ampliam a distância máxima. O teletransporte não provoca Ataques de Oportunidade. Como exceção à Condição Agarrado, você pode usar este efeito mesmo Agarrado, e ele encerra essa Condição. Você também causa 5 de dano adicional à Postura no próximo Ataque que realizar após o teletransporte, desde que seja no mesmo Turno.
+- **Teletransporte Curto** (Ativa | Ação de Movimento | Custo de Vigor: 1 | Custo de Mana: 1 | Alcance: 2 x Deslocamento + 1,5 metro): você se teletransporta para um local livre, dentro do alcance, que você consiga ver. Efeitos que diminuam o seu Deslocamento são ignorados nesse cálculo, e efeitos que o aumentem ampliam a distância máxima. O teletransporte não provoca Ataques de Oportunidade. Como exceção à Condição Agarrado, você pode usar este efeito mesmo Agarrado, e ele encerra essa Condição.

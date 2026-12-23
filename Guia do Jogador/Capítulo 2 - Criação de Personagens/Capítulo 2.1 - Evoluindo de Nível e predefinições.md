@@ -1,47 +1,47 @@
-Existem duas maneiras de você aumentar o seu Nível. A primeira é por meio de Marcos de Campanha, e a segunda, por meio de Experiência. O Mestre pode utilizar apenas uma delas ou misturá-las da forma que preferir.
+Existem 2 maneiras de você aumentar o seu Nível. A primeira é por meio de Marcos de Campanha, e a segunda, por meio de Experiência. O Mestre pode utilizar apenas uma delas ou misturá-las da forma que preferir.
 
 As recompensas por subir de Nível, descritas no restante deste capítulo, só têm efeito após qualquer Descanso. É nele que você aloca os seus Pontos de Atributo e de Habilidade e ganha os seus PVs e PMs adicionais.
 
 ## Predefinições
 
-Uma predefinição é uma lista pronta de compras para um Nível. A cada Nível, você escolhe uma predefinição e compra exatamente o que ela indica. Todas as predefinições gastam os 50 Pontos de Evolução recebidos no Nível, sem sobra, e respeitam os tetos por Nível.
+Uma predefinição é uma lista pronta de compras para um Nível. A cada Nível, você escolhe uma predefinição e compra exatamente o que ela indica. Todas as predefinições gastam os 25 Pontos de Evolução recebidos no Nível, sem sobra, e respeitam os tetos por Nível.
 
-Todas as predefinições possuem duas linhas. Use a primeira linha nos Níveis ímpares (incluindo o Nível 1) e a segunda nos Níveis pares. Todas as predefinições gastam todos os seus 50 Pontos de Evolução todos os Níveis.
+Todas as predefinições possuem 2 linhas. Use a primeira linha nos Níveis ímpares (incluindo o Nível 1) e a segunda nos Níveis pares.
 
-Você pode trocar de predefinição a qualquer Nível, e nada impede que você ajuste uma compra por conta própria, desde que você respeite os custos e os tetos. Os Pontos de Atributo da tabela são os comprados com Pontos de Evolução, ou seja, não incluem os 7 iniciais. O valor na coluna Perícias indica quantas compras de Perícia você faz naquele Nível; você escolhe quais Perícias comprar e se deseja Treinar uma nova ou se tornar Especialista em uma que já seja Treinado.
+Você pode trocar de predefinição a qualquer Nível, e nada impede que você ajuste uma compra por conta própria, desde que respeite os custos e os tetos. Os Pontos de Atributo da tabela são os comprados com Pontos de Evolução, ou seja, não incluem os 7 iniciais. As colunas PVs e PMs indicam apenas os pontos comprados, que se somam aos gratuitos.
 
-| Predefinição         | Atributos | Habilidades | Perícias | PVs | PMs |
-| -------------------- | --------- | ----------- | -------- | --- | --- |
-| Equilibrado (ímpar)  | 1         | 1           | 1        | 10  | 4   |
-| Equilibrado (par)    | 1         | 2           | 0        | 10  | 2   |
-| Tanque (ímpar)       | 1         | 0           | 0        | 30  | 0   |
-| Tanque (par)         | 0         | 3           | 1        | 22  | 0   |
-| Conjurador (ímpar)   | 1         | 1           | 0        | 2   | 10  |
-| Conjurador (par)     | 1         | 1           | 1        | 2   | 8   |
-| Especialista (ímpar) | 2         | 1           | 0        | 2   | 0   |
-| Especialista (par)   | 1         | 3           | 1        | 2   | 0   |
-| Versátil (ímpar)     | 1         | 1           | 1        | 18  | 0   |
-| Versátil (par)       | 1         | 2           | 0        | 14  | 0   |
+|Predefinição|Atributos|Habilidades|PVs|PMs|
+|---|---|---|---|---|
+|Equilibrado (ímpar)|1|1|5|4|
+|Equilibrado (par)|1|2|5|0|
+|Tanque (ímpar)|1|1|9|0|
+|Tanque (par)|0|4|9|0|
+|Conjurador (ímpar)|1|0|3|10|
+|Conjurador (par)|0|2|7|10|
+|Especialista (ímpar)|2|0|1|0|
+|Especialista (par)|1|3|1|0|
+|Versátil (ímpar)|0|5|5|0|
+|Versátil (par)|1|2|3|2|
 
 ### Equilibrado
 
-Um meio-termo entre poder, vida e Mana. Você compra 1 Ponto de Atributo e 1 Perícia por Nível, alternando a quantidade de Habilidades.
+Um meio-termo entre poder, vida e Mana. Você compra 1 Ponto de Atributo por Nível, alternando a quantidade de Habilidades e de PMs.
 
 ### Tanque
 
-Foco em resistência. Você compra muitos PVs em todos os Níveis, além de 1 Perícia por Nível, mas fica com poucos Atributos e sem investir em Mana.
+Foco em resistência. Você compra muitos PVs em todos os Níveis e não investe em Mana. Nos Níveis pares, troca o Ponto de Atributo por mais Habilidades.
 
 ### Conjurador
 
-Foco em Mana. Você compra o teto de PMs nos Níveis ímpares e reduz um pouco esse investimento nos pares para adquirir 1 Perícia.
+Foco em Mana. Você compra o teto de PMs em todos os Níveis, adquirindo 1 Ponto de Atributo nos ímpares e 2 Pontos de Habilidade nos pares.
 
 ### Especialista
 
-Foco em poder bruto. Você concentra mais Pontos de Atributo nos Níveis ímpares e mais Pontos de Habilidade nos pares. Também adquire 1 Perícia nos Níveis pares, mas investe pouco em vida e em Mana, e fica frágil.
+Foco em poder bruto. Você concentra mais Pontos de Atributo nos Níveis ímpares e mais Pontos de Habilidade nos pares, mas investe pouco em vida e em Mana, e fica frágil.
 
 ### Versátil
 
-Foco em Habilidades e Perícias. Você adquire 1 Perícia por Nível e alterna a quantidade de Pontos de Habilidade, mantendo uma reserva de PVs próxima da média e sem investir em Mana.
+Foco em Habilidades. Você adquire muitas delas nos Níveis ímpares e equilibra Atributo, vida e Mana nos pares.
 
 ## Alcançando um novo Nível
 
@@ -91,11 +91,25 @@ Os valores da tabela indicam a XP necessária para cada avanço de Nível, e nã
 
 ## Pontos de Evolução, PVs, PMs e Vigor adicionais
 
-Você recebe mais 50 Pontos de Evolução a cada Nível para gastar como quiser, respeitando os tetos por Nível.
+Você recebe mais 25 Pontos de Evolução a cada Nível para gastar como quiser, respeitando os tetos por Nível.
 
 ### PVs e PMs gratuitos
 
-A cada Nível que você alcança, os seus PVs Máximos aumentam em 35 e os seus PMs Máximos aumentam em 5, de maneira gratuita. Esse ganho se soma ao que você compra com Pontos de Evolução e não conta para os tetos por Nível, que limitam apenas as compras.
+A cada Nível que você alcança, os seus PVs Máximos aumentam em 10 + metade da sua Força e os seus PMs Máximos aumentam em 5, de maneira gratuita. Você só adiciona a sua Força se ela for positiva. Esse ganho se soma ao que você compra com Pontos de Evolução e não conta para os tetos por Nível, que limitam apenas as compras.
+
+### PVs retroativos
+
+Sempre que o seu valor de Força atingir um número par positivo, você ganha 1 PV Máximo para cada Nível anterior ao atual. O Nível atual já recebe o valor novo no ganho normal. Apenas aumentos permanentes de Força contam para esta regra.
+
+Valores negativos de Força contam como 0. Assim, passar de -4 para 0 não concede nada, enquanto passar de -4 para 2 concede 1 PV Máximo por Nível anterior.
+
+Exemplo: no NV 14, a sua Força sobe de 8 para 10. Você ganha 13 PVs Máximos pelos Níveis anteriores.
+
+Para calcular os seus PVs Máximos a qualquer momento, use a seguinte fórmula:
+
+**PVs Máximos = NV × (10 + metade da Força) + PVs comprados**
+
+Nela, NV é o seu Nível atual, e a metade da Força é arredondada para baixo. Outros efeitos que modifiquem os seus PVs Máximos, como Habilidades de Raça, são aplicados sobre esse resultado.
 
 ### Vigor adicional
 

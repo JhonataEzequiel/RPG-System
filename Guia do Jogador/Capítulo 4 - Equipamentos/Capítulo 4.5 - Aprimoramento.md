@@ -45,17 +45,17 @@ O ferreiro cobra apenas pela mão de obra, e você leva os Materiais. Caso preci
 
 O custo acumulado é o valor a ser somado ao preço de um item de NV 1 para obter o preço do mesmo item no NV indicado.
 
-|Aprimoramento|Material|Quantidade|Preço do ferreiro|Custo total comprando os Materiais|Custo acumulado|
-|---|---|---|---|---|---|
-|NV 1 → 2|Fragmento Bruto|2|25 PO|75 PO|75 PO|
-|NV 2 → 3|Fragmento Bruto|3|25 PO|100 PO|175 PO|
-|NV 3 → 4|Fragmento Refinado|2|75 PO|225 PO|400 PO|
-|NV 4 → 5|Fragmento Refinado|3|75 PO|300 PO|700 PO|
-|NV 5 → 6|Núcleo Mineral|2|150 PO|450 PO|1.150 PO|
-|NV 6 → 7|Núcleo Mineral|3|150 PO|600 PO|1.750 PO|
-|NV 7 → 8|Núcleo Ancestral|2|250 PO|750 PO|2.500 PO|
-|NV 8 → 9|Núcleo Ancestral|3|250 PO|1.000 PO|3.500 PO|
-|NV 9 → 10|Pedra Primordial|1|500 PO|1.500 PO|5.000 PO|
+| Aprimoramento | Material           | Quantidade | Preço do ferreiro | Custo total comprando os Materiais | Custo acumulado |
+| ------------- | ------------------ | ---------- | ----------------- | ---------------------------------- | --------------- |
+| NV 1 → 2      | Fragmento Bruto    | 2          | 25 PO             | 75 PO                              | 75 PO           |
+| NV 2 → 3      | Fragmento Bruto    | 3          | 25 PO             | 100 PO                             | 175 PO          |
+| NV 3 → 4      | Fragmento Refinado | 2          | 75 PO             | 225 PO                             | 400 PO          |
+| NV 4 → 5      | Fragmento Refinado | 3          | 75 PO             | 300 PO                             | 700 PO          |
+| NV 5 → 6      | Núcleo Mineral     | 2          | 150 PO            | 450 PO                             | 1.150 PO        |
+| NV 6 → 7      | Núcleo Mineral     | 3          | 150 PO            | 600 PO                             | 1.750 PO        |
+| NV 7 → 8      | Núcleo Ancestral   | 2          | 250 PO            | 750 PO                             | 2.500 PO        |
+| NV 8 → 9      | Núcleo Ancestral   | 3          | 250 PO            | 1.000 PO                           | 3.500 PO        |
+| NV 9 → 10     | Pedra Primordial   | 1          | 500 PO            | 1.500 PO                           | 5.000 PO        |
 
 ### Bônus de Melhoria
 

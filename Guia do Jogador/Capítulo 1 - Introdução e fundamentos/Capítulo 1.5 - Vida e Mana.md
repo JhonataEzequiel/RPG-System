@@ -12,7 +12,7 @@ Restauração dos PVs causada por qualquer fonte. Instâncias de cura são o con
 
 ### Tipos de PVs
 
-Você tem três tipos de PVs: PVs Máximos, PVs Atuais e PVs Temporários.
+Você tem 3 tipos de PVs: PVs Máximos, PVs Atuais e PVs Temporários.
 
 #### PVs Máximos
 
@@ -32,9 +32,9 @@ O dano excedente aos seus PVs Temporários é passado para os seus PVs Atuais. V
 
 ## Mana
 
-Determina a resistência mental de um personagem de maneira quantificável. Não se trata apenas de um medidor mágico, mas sim de quanto a sua mente consegue suportar ao se esforçar. Manipular a Mana é impor sua vontade à realidade, afetando-a de forma direta e, muitas vezes, moldando-a.
+A Mana determina a resistência mental de um personagem de maneira quantificável. Não se trata apenas de um medidor mágico, mas sim de quanto a sua mente consegue suportar ao se esforçar. Manipular a Mana é impor sua vontade à realidade, afetando-a de forma direta e, muitas vezes, moldando-a.
 
-A Mana funciona de maneira análoga aos PVs. Os Pontos de Mana (PMs) também se subdividem em três tipos: PMs Máximos, PMs Atuais e PMs Temporários. Se os PVs representam a condição física, os PMs representam a condição mental de alguém.
+A Mana funciona de maneira análoga aos PVs. Os Pontos de Mana (PMs) também se subdividem em 3 tipos: PMs Máximos, PMs Atuais e PMs Temporários. Se os PVs representam a condição física, os PMs representam a condição mental de alguém.
 
 ### PMs Máximos
 

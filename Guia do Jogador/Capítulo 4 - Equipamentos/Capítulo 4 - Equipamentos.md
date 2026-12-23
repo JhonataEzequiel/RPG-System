@@ -1,18 +1,18 @@
-Este capítulo é dedicado a destrinchar as principais regras de equipamentos. Cada tipo de item possui um subcapítulo destinado a ele. De início, conceitos fundamentais para o entendimento dos equipamentos serão explicados aqui. Haverá subcapítulos para Escalas, Armaduras, Armas, Escudos, Grimórios, Itens Consumíveis, Aprimoramento, Itens Mágicos e outros itens.
+Este capítulo é dedicado a destrinchar as principais regras de equipamentos. Cada tipo de item possui um subcapítulo destinado a ele. De início, conceitos fundamentais para o entendimento dos equipamentos serão explicados aqui. Haverá subcapítulos para Armaduras e Escudos, Armas, Grimórios, Itens Consumíveis, Aprimoramento, Itens Mágicos e outros itens.
 
 ## Capacidade de Carga
 
-O valor que mede o quanto você pode carregar é chamado de Capacidade de Carga. Quanto maior a sua Capacidade de Carga, mais Peso você consegue carregar. Cada item pesa zero ou mais unidades de Peso.
+O valor que mede o quanto você pode carregar é chamado de Capacidade de Carga. Quanto maior a sua Capacidade de Carga, mais Peso você consegue carregar. Cada item pesa 0 ou mais unidades de Peso.
 
 A Capacidade de Carga é dada por:
 
-**Capacidade de Carga = 20 + Força + Constituição**
+**Capacidade de Carga = 20 + 2 x Força**
 
-Nela, Força e Constituição são os seus valores nesses Atributos, e valores negativos são contados como 0. O cálculo sempre usa o valor que você possui no momento. O Mestre decide se os efeitos temporários sobre o seu valor de Força influenciam a Capacidade de Carga.
+Nela, Força negativa é contada como 0. O cálculo sempre usa o valor que você possui no momento. O Mestre decide se os efeitos temporários sobre o seu valor de Força influenciam a Capacidade de Carga.
 
 ### Metade da carga
 
-Caso você passe da metade da sua Capacidade de Carga, você não pode Desviar. Para cada ponto no seu valor de Adaptabilidade, você consegue carregar 1 de Peso a mais antes de não poder mais Desviar. Se a Adaptabilidade for negativa, nada acontece.
+Caso você passe da metade da sua Capacidade de Carga, você não pode Desviar.
 
 ### Sobrecarga
 
@@ -24,7 +24,7 @@ Ao reduzir o Peso, os efeitos da sobrecarga deixam de valer na mesma medida. O D
 
 ## Moedas
 
-Moedas ditam a economia do jogo e servem como tesouro básico. Os preços variam por local e raridade do item. Há quatro tipos de moedas, sendo a principal a Peça de Ouro (PO). As demais são múltiplos ou frações da PO, conforme mostra a tabela a seguir. Cada linha da tabela mostra quanto vale uma moeda daquele tipo em moedas de cada coluna. Por exemplo, 1 PO vale 100 PC.
+Moedas ditam a economia do jogo e servem como tesouro básico. Os preços variam por local e raridade do item. Há 4 tipos de moedas, sendo a principal a Peça de Ouro (PO). As demais são múltiplos ou frações da PO, conforme mostra a tabela a seguir. Cada linha da tabela mostra quanto vale uma moeda daquele tipo em moedas de cada coluna. Por exemplo, 1 PO vale 100 PC.
 
 |Moeda|PC|PP|PO|PL|
 |---|---|---|---|---|

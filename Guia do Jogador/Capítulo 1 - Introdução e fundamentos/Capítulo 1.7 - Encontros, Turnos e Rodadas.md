@@ -14,7 +14,7 @@ No início do Encontro, o Mestre rola 1d4. Com 1 ou 2, os inimigos abrem o comba
 
 ## Turnos e Rodadas
 
-Em um combate, os dois lados agem em grupos que se alternam: de um lado, você e seus aliados, e do outro, os inimigos. Um Turno é todo o momento em que um dos grupos age. Os Turnos sempre se alternam na ordem definida no início do Encontro.
+Em um combate, os 2 lados agem em grupos que se alternam: de um lado, você e seus aliados, e do outro, os inimigos. Um Turno é todo o momento em que um dos grupos age. Os Turnos sempre se alternam na ordem definida no início do Encontro.
 
 Uma Rodada é um ciclo completo de combate. Ela começa no início de um Turno e termina no início do próximo Turno desse mesmo grupo. Nesse intervalo, o seu grupo age uma vez, e o grupo adversário também. Ou seja, a Rodada do seu grupo termina exatamente quando o Turno dele começa de novo, e a Rodada seguinte já começa nesse mesmo momento.
 
@@ -33,11 +33,11 @@ Quando um efeito dura uma ou mais Rodadas, a contagem começa no momento em que 
 
 Assim, um efeito de 1 Rodada sempre dura um ciclo completo, não importa se o seu grupo abriu o combate ou não. Por exemplo, se você aplicar em um inimigo um efeito de 1 Rodada durante o seu Turno, ele permanece pelo resto do seu Turno, passa por todo o Turno dos inimigos e termina quando o seu próximo Turno começa.
 
-Efeitos de mais de 1 Rodada repetem esse ciclo. Um efeito de 3 Rodadas aplicado no seu Turno, por exemplo, atravessa três ciclos completos e termina quando o seu grupo começar o Turno pela terceira vez depois de ele ter sido aplicado. O mesmo raciocínio vale para qualquer outra quantidade de Rodadas.
+Efeitos de mais de 1 Rodada repetem esse ciclo. Um efeito de 3 Rodadas aplicado no seu Turno, por exemplo, atravessa 3 ciclos completos e termina quando o seu grupo começar o Turno pela terceira vez depois de ele ter sido aplicado. O mesmo raciocínio vale para qualquer outra quantidade de Rodadas.
 
 ## Dano e cura ao longo do tempo
 
-Os tipos de cura e dano a seguir perduram por um certo período de tempo. O componente aleatório atrelado a uma cura ou dano, ou seja, os dados rolados, são rolados apenas uma vez, e o valor apenas é repetido a cada Turno, seguindo as regras de cada um.
+Os tipos de cura e dano a seguir perduram por um certo período de tempo. O componente aleatório atrelado a uma cura ou dano, ou seja, os dados rolados, é rolado apenas uma vez, e o valor é apenas repetido a cada Turno, seguindo as regras de cada um.
 
 ### Dano Contínuo
 

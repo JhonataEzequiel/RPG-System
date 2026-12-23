@@ -12,9 +12,9 @@ Cada Criatura tem o seu próprio Vigor, e o limite dele é chamado de Vigor Máx
 
 Assim como os PVs e os PMs, o Vigor também pode ser Temporário. O Vigor Temporário é uma quantidade extra de Vigor concedida por algum efeito, que se soma ao seu Vigor e pode ultrapassar o Vigor Máximo. Ao pagar um custo de Vigor, você gasta primeiro o Vigor Temporário e só depois o Vigor normal. Diferentemente do Vigor normal, o Vigor Temporário não é perdido no início de cada Rodada. Por padrão, ele acaba quando o Encontro termina, mas pode acabar mais cedo ou mais tarde, dependendo da fonte do efeito.
 
-## Testes de Perícia e Ações
+## Testes de Arte e Ações
 
-Realizar um Teste de Perícia em combate custa 1 de Vigor e é considerado uma Ação. Salvo as exceções descritas a seguir (Reação e Ação Livre), você só pode realizar Ações no seu Turno. Você só pode realizar um Teste de Perícia por Turno, no seu Turno.
+Realizar um Teste de Arte em combate custa 1 de Vigor e é considerado uma Ação. Salvo as exceções descritas a seguir (Reação e Ação Livre), você só pode realizar Ações no seu Turno. Você só pode realizar 1 Teste de Arte por Turno, no seu Turno.
 
 ## Reação
 
@@ -28,6 +28,6 @@ Uma Ação Livre pode ser realizada a qualquer momento, inclusive fora do seu Tu
 
 Você começa com 0 Pontos de Atuação. Caso o Mestre perceba que você está realmente interessado e interpretando bem o seu personagem, ele pode conceder-lhe Pontos de Atuação, no momento e na quantidade que desejar.
 
-Você pode gastar um Ponto de Atuação para receber 1 Bênção em um Teste que esteja prestes a realizar ou que tenha acabado de realizar. No segundo caso, você escolhe gastá-lo já após saber o resultado do Teste. Gastar um Ponto de Atuação é considerado uma Ação Livre, e você pode gastar apenas um por Teste.
+Você pode gastar um Ponto de Atuação para receber 1 Bênção em um Teste que esteja prestes a realizar ou que tenha acabado de realizar. No segundo caso, você escolhe gastá-lo depois de saber o resultado do Teste. Gastar um Ponto de Atuação é considerado uma Ação Livre, e você pode gastar apenas 1 por Teste.
 
 Pontos de Atuação não expiram, não têm limite de acúmulo e não podem ser dados a outros jogadores. Somente você decide quando gastar os seus.
