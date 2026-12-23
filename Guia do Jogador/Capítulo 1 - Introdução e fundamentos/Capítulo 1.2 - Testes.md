@@ -36,13 +36,17 @@ Exemplo: caso você receba 3 Bênçãos e 2 Maldições em um mesmo Teste, você
 
 ## Sucessos Críticos e Falhas Críticas
 
-Caso você tenha 3 Bênçãos em um mesmo Teste e obtenha um Sucesso, você obtém um Sucesso Crítico. Caso tenha 3 Maldições e obtenha uma Falha, você obtém uma Falha Crítica. A contagem é feita depois que Bênçãos e Maldições se anularem. Cada Teste possui efeitos extras ao ter um Sucesso Crítico ou Falha Crítica. Os efeitos são indicados individualmente em cada Teste.
+Caso os 2 dados de um Teste mostrem o mesmo número, e ele seja 6 ou superior, você obtém um Sucesso Crítico, ainda que o total não alcance a CD. Caso os 2 dados mostrem 1, você obtém uma Falha Crítica, ainda que o total alcance a CD. Os dados de Bênçãos e Maldições não contam para esta regra.
+
+Cada Teste possui efeitos extras ao ter um Sucesso Crítico ou Falha Crítica. Os efeitos são indicados individualmente em cada Teste.
+
+Exemplo: você faz uma Salvaguarda de Reflexos de CD Severa 14, rolando 1d8 de Destreza e 1d10 de Inteligência. Ambos os dados mostram 6. O total, 12, não alcança a CD, mas, como os dados são iguais e não são inferiores a 6, você obtém um Sucesso Crítico.
 
 ## Resultados garantidos
 
 Alguns efeitos garantem o resultado de um Teste. Um efeito que diga que você sempre falha em determinados Testes causa uma Falha, e um efeito que diga que você sempre é bem-sucedido causa um Sucesso.
 
-Caso efeitos que garantam um Sucesso e efeitos que garantam uma Falha estejam ativos em um mesmo Teste, eles se anulam, não importa quantos efeitos de cada lado estejam ativos, e você rola o Teste normalmente. Bênçãos não anulam uma Falha automática, nem Maldições anulam um Sucesso automático.
+Caso efeitos que garantam um Sucesso e efeitos que garantam uma Falha estejam ativos em um mesmo Teste, eles se anulam, não importa quantos efeitos de cada lado estejam ativos, e você rola o Teste normalmente. Bênçãos não anulam uma Falha automática, nem Maldições anulam um Sucesso automático. Resultados garantidos também prevalecem sobre os números mostrados nos dados.
 
 O mesmo é válido para o Sucesso Crítico e a Falha Crítica. Caso algum efeito conceda um Sucesso Crítico automático, ou uma Falha Crítica automática, isso estará explicitamente indicado no efeito. Se um efeito conceder um Sucesso automático e outro conceder uma Falha Crítica automática, a Falha Crítica tem prioridade. Se conceder uma Falha automática e outro conceder um Sucesso Crítico automático, o Sucesso Crítico tem prioridade.
 

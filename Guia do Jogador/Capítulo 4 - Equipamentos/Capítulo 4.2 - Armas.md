@@ -140,3 +140,5 @@ Armas que disparam projéteis consomem uma unidade de munição por Arma a cada 
 |10 Flechas|Arcos|1 PP|0|
 |10 Virotes|Bestas|1 PP|0|
 |10 Balas|Armas de Fogo|1 PP|0|
+
+Usar munições ou não é opcional. Caso sua Mesa opte por não utilizar, as munições são infinitas. Converse com seu Mestre e seus colegas de Mesa para tomar uma decisão sobre esta regra.

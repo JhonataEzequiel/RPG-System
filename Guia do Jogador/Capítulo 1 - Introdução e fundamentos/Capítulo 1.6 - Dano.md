@@ -36,6 +36,8 @@ Toda Criatura possui um valor de Defesa individual para cada um dos 12 tipos de 
 
 Caso uma mesma instância de dano cause 2 tipos de dano diferentes (por exemplo, um golpe que cause Dano de Impacto e Dano Perfurante ao mesmo tempo), a Defesa em questão, seja Física ou Mágica, se aplica uma vez para cada tipo causado.
 
+Na grande maioria das vezes você só precisa de preocupar com Defesa Física e Defesa Mágica num geral. Algumas Criaturas podem possuir uma ou outra Defesa individual com valores mais altos ou mais baixos.
+
 ### Defesas negativas
 
 Ter um valor de Defesa negativo faz com que ele seja somado ao dano recebido, em vez de subtraído. Por exemplo, se você tiver -5 de Defesa Física e receber 10 de Dano de Impacto, o dano total recebido será de 15.

@@ -31,7 +31,7 @@ Existem alguns Itens Arremessáveis capazes de causar dano ou um efeito negativo
 |Ventania Congelante|Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Gélido.||
 |Granada de Estilhaços|A granada explode, liberando dezenas de espinhos em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Perfurante.||
 |Frasco de Água Benta|Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Luminoso.||
-|Frasco de Ácido|Diminui a Defesa Física do alvo em 5.||
+|Frasco de Ácido|Diminui a Defesa Física do alvo em 5 por 2 Rodadas.||
 |Bomba Venenosa|Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Venenoso.||
 
 ## Poções
