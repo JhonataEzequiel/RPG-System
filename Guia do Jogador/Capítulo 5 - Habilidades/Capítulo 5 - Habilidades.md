@@ -6,7 +6,7 @@ Em geral, Habilidades podem ser Passivas ou Ativas. As Passivas concedem efeitos
 
 ## Custos e Requisitos
 
-O custo de uma Habilidade varia entre 1 e 3 Pontos de Habilidade (PHs). Quanto mais cara uma Habilidade, mais valiosa e útil ela é. Uma Habilidade pode não ter Requisito algum ou ter vários, de tipos diferentes. Você só pode adquirir uma Habilidade caso atenda aos Requisitos, que só são cobrados no momento da aquisição. Dentre os tipos de Requisitos de aquisição, temos:
+O custo de uma Habilidade varia entre 1 e 3 Pontos de Habilidade. Quanto mais cara uma Habilidade, mais valiosa e útil ela é. Uma Habilidade pode não ter Requisito algum ou ter vários, de tipos diferentes. Você só pode adquirir uma Habilidade caso atenda aos Requisitos, que só são cobrados no momento da aquisição. Dentre os tipos de Requisitos de aquisição, temos:
 
 - **Requisitos de Atributos**: você precisa ter o valor de Atributo requerido pela Habilidade ou maior. Uma mesma Habilidade pode requerer múltiplos Atributos.
 - **Requisitos de Habilidades**: você precisa ter adquirido previamente 1 ou mais Habilidades.
@@ -40,7 +40,7 @@ A única propriedade presente em todos os efeitos é o tipo (Ativa ou Passiva). 
 
 O cabeçalho reúne o que é necessário para adquirir a Habilidade:
 
-- **Custo de Pontos de Habilidade**: quantidade de PHs necessária para adquirir a Habilidade, de 1 a 3.
+- **Custo de Pontos de Habilidade**: quantidade de Pontos de Habilidade necessária para adquirir a Habilidade, de 1 a 3.
 - **Requisitos de Atributos**: Atributos exigidos e o valor mínimo de cada um.
 - **Requisitos de Habilidades**: Habilidades que precisam ser adquiridas antes.
 - **Outros Requisitos**: demais condições de aquisição, como estar em um Nível mínimo ou ter um item.
@@ -66,7 +66,7 @@ Cada efeito tem um nome e pode ter as seguintes propriedades, sempre nesta ordem
 - **Limite de Usos**: quantidade de vezes que o efeito pode ser usado, ou ter efeito, se for Passivo, e o período que o recarrega.
 - **Requisitos de Uso**: condições que precisam estar cumpridas para usar o efeito ou, se ele for Passivo, para que ele tenha efeito.
 
-Depois das propriedades vem a descrição do efeito. Quando ele exige uma Salvaguarda ou um Teste, são descritos os resultados de Falha Crítica, Falha, Sucesso e Sucesso Crítico. A exceção são os Testes de Ataque, em que a Falha e a Falha Crítica seguem o padrão do combate e só são descritas quando o efeito foge dele.
+Depois das propriedades vem a descrição do efeito. Quando ele exige uma Salvaguarda ou um Teste, são descritos os resultados de Falha Crítica, Falha, Sucesso e Sucesso Crítico. A exceção são os Testes de Ataque e as Salvaguardas de Anulação, em que os resultados seguem o padrão das regras do primeiro capítulo, e só são descritas quando o efeito foge delas.
 
 ### Intensificações
 

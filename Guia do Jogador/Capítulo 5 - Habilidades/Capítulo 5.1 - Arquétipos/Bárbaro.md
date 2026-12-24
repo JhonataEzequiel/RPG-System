@@ -30,7 +30,7 @@ O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalh
 
 **Custo de PHs**: 1 | **Outros Requisitos**: estar no Nível 1
 
-- **Mente Simples** (Passiva): sua Margem de Ameaça aumenta em 12. Ataques Críticos efetuados contra você são considerados apenas Ataques normais. Você também não tem mais Falhas Críticas em nenhum Teste, sendo consideradas agora como Falhas normais.
+- **Mente Simples** (Passiva): seus Ataques Críticos causam o triplo de dano ao invés do dobro. Ataques Críticos efetuados contra você são considerados apenas Ataques normais. Você também não tem mais Falhas Críticas em nenhum Teste, sendo consideradas agora como Falhas normais.
     
     Em troca, você abdica da sua capacidade de escolher outras Habilidades além desta para sempre. Habilidades de Raça ainda funcionam, incluindo a "Versatilidade Inata" do Humano.
 
@@ -38,7 +38,7 @@ O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalh
 
 **Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Força
 
-- **Arremessar Criaturas** (Passiva | Requisitos de Uso: você não pode estar Sobrecarregado): você agora pode arremessar uma criatura de tamanho igual ou menor que o seu. Ela só recebe dano se sofrer os efeitos de Queda Livre. Caso a criatura não queira ser arremessada, ela passa por uma Salvaguarda de Força para evitar o arremesso. Caso você seja NV 10 ou superior, você pode arremessar criaturas de até um patamar de tamanho superior ao seu.
+- **Arremessar Criaturas** (Passiva | Requisitos de Uso: você não pode estar Sobrecarregado): você agora pode arremessar uma criatura de tamanho igual ou menor que o seu. Ela só recebe dano se sofrer os efeitos de Queda Livre. Caso a criatura não queira ser arremessada, ela passa por uma Salvaguarda de Fortitude para evitar o arremesso. Caso você seja NV 10 ou superior, você pode arremessar criaturas de até um patamar de tamanho superior ao seu.
 - **Pulo Arremessado** (Ativa | Custo de Ações: uma Ação | Alcance: a criatura está adjacente a você | Alvo: uma criatura): você auxilia uma criatura em um Teste de Acrobacia quando ela precisar pular uma longa distância. Você adiciona seu Modificador de Força ao BA do Teste dessa criatura. Se o seu Modificador de Força for +5 ou superior, você também concede Vantagem a essa criatura. Caso opte por fazer isso, outras criaturas não poderão auxiliá-la neste Teste, ou seja, as regras do Capítulo 7.1 - Trabalho em equipe não se aplicam.
 
 ### Força Intimidadora

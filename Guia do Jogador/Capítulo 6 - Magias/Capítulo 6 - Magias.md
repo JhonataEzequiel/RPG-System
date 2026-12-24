@@ -134,7 +134,7 @@ As propriedades são as seguintes, sempre nesta ordem:
 - **Limite de Usos**: quantidade de vezes que a Magia pode ser conjurada e o período que a recarrega.
 - **Requisitos de Uso**: condições que precisam estar cumpridas para conjurar a Magia.
 
-Depois das propriedades vem a descrição da Magia. Quando ela exige uma Salvaguarda ou um Teste, são descritos os resultados de Falha Crítica, Falha, Sucesso e Sucesso Crítico.
+Depois das propriedades vem a descrição da Magia. Quando ela exige uma Salvaguarda ou um Teste, são descritos os resultados de Falha Crítica, Falha, Sucesso e Sucesso Crítico. A exceção é a Salvaguarda de Anulação, cujos resultados não são descritos.
 
 ### Magias que são Ataques
 

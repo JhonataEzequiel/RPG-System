@@ -15,7 +15,7 @@ A CD para o Teste de Ataque é chamada de Evasão. Todas as Criaturas possuem Ev
 
 **Evasão = 4 + Destreza**
 
-O tipo de CD da Evasão acompanha o padrão para o Nível da Criatura, ou seja, conforme a Criatura sobe de Nível, acertá-la se torna mais difícil, e conforme você sobe de Nível, acertar Criaturas mais fracas fica mais fácil. Essa regra também vale para você. Os efeitos ao fazer um Teste de Ataque são:
+A CD da Evasão é do tipo padrão para o Nível da Criatura, inclusive a sua. Os efeitos ao fazer um Teste de Ataque são:
 
 - **Falha Crítica**: você erra o Ataque e se desequilibra um pouco, recebendo 1 Maldição no próximo Ataque que realizar.
 - **Falha**: você erra o Ataque.

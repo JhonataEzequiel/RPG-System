@@ -115,7 +115,7 @@ Itens, equipamentos, estados do personagem e circunstâncias exigidos para usar 
 
 ## Salvaguardas
 
-Todo efeito que causa uma Salvaguarda descreve o que acontece em cada um dos quatro resultados possíveis: Falha Crítica, Falha, Sucesso e Sucesso Crítico. Os quatro são sempre descritos, e nenhum deles é omitido.
+Todo efeito que causa uma Salvaguarda descreve o que acontece em cada um dos quatro resultados possíveis: Falha Crítica, Falha, Sucesso e Sucesso Crítico. Os quatro são sempre descritos, e nenhum deles é omitido. A exceção é a Salvaguarda de Anulação (confira o Capítulo 1.2 – Testes), cujos resultados não são descritos.
 
 - Os resultados ficam em itens recuados dentro do efeito, logo depois da descrição e antes das Intensificações, sempre na ordem Falha Crítica, Falha, Sucesso e Sucesso Crítico.
 - Cada item tem o nome do resultado em negrito, sem parênteses, seguido de dois-pontos e da descrição do que acontece.
@@ -188,7 +188,7 @@ Se o personagem empunhar uma Arma com o Traço Haste em uma mão e uma Adaga na 
 - Parágrafos adicionais que pertencem a um efeito ficam recuados dentro dele.
 - Tabelas nunca ficam dentro de um item da lista, pois o Obsidian não as renderiza ali. Quando pertencem ao último efeito, vêm logo depois da lista. Caso contrário, ficam na descrição geral, e o efeito faz referência a elas.
 - Salvaguardas e Testes (com os quatro graus de resultado), tipos de dano, dados, Condições e demais detalhes vão na descrição de cada efeito.
-- Todo efeito com Salvaguarda ou Teste descreve os quatro resultados: Falha Crítica, Falha, Sucesso e Sucesso Crítico (confira as seções "Salvaguardas" e "Testes"). Os Testes de Ataque são a exceção (confira a seção "Testes").
+- Todo efeito com Salvaguarda ou Teste descreve os quatro resultados: Falha Crítica, Falha, Sucesso e Sucesso Crítico (confira as seções "Salvaguardas" e "Testes"). As exceções são os Testes de Ataque e a Salvaguarda de Anulação.
 - O título principal de cada arquivo é o próprio nome dele, exibido pelo Obsidian. Por isso, as seções começam em "##": o título de cada Habilidade é "##", e os níveis abaixo dele são "###" ou inferiores.
 - O texto é escrito em segunda pessoa, e "você" é quem possui a Habilidade.
 - Habilidades de Raça não têm os campos do cabeçalho, pois são gratuitas e não possuem requisitos de aquisição. Os efeitos delas podem ter Requisitos de Uso normalmente. Todas têm título "###" dentro de "## Habilidades de Raça". Quando um mesmo arquivo reúne mais de uma Raça, cada Raça tem um título "##", com "### Habilidades de Raça" logo abaixo, e as Habilidades de cada Raça ficam em "####".

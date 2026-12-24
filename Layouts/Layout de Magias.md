@@ -58,7 +58,7 @@ A descrição vem logo abaixo da linha de propriedades e traz tudo o que a Magia
 
 ## Salvaguardas, Testes e graus de sucesso
 
-Toda Magia que causa uma Salvaguarda ou exige um Teste descreve o que acontece em cada um dos quatro graus de sucesso. Os quatro são sempre descritos, com a exceção dos Testes de Ataque, explicada na próxima seção.
+Toda Magia que causa uma Salvaguarda ou exige um Teste descreve o que acontece em cada um dos quatro graus de sucesso. Os quatro são sempre descritos, com a exceção dos Testes de Ataque, explicada na próxima seção, e da Salvaguarda de Anulação (confira o Capítulo 1.2 – Testes). Nela, a Magia escreve apenas o tipo, como em "Salvaguarda de Anulação de Vontade", e o que acontece caso o efeito não seja anulado.
 
 - Os graus vêm logo depois da descrição e antes das Metamagias exclusivas, cada um em um parágrafo próprio, sempre na ordem Falha Crítica, Falha, Sucesso e Sucesso Crítico.
 - Cada parágrafo começa com o nome do grau em negrito, seguido de dois-pontos e da descrição do que acontece.
@@ -112,7 +112,7 @@ O título principal de cada arquivo é o próprio nome dele, exibido pelo Obsidi
 
 Cada arquivo deve começar com uma tabela para consulta rápida. Ela segue os mesmos formatos das propriedades: os Atributos escritos por extenso e o Custo de Mana em PMs.
 
-|Magia|Custo de Mana|Requisitos de Atributos|
-|---|---|---|
-|Nome da Magia|X PMs|3 de Inteligência e 2 de Instinto|
-|Nome da Magia|X PMs|3 de Presença|
+| Magia         | Custo de Mana | Requisitos de Atributos           |
+| ------------- | ------------- | --------------------------------- |
+| Nome da Magia | X PMs         | 3 de Inteligência e 2 de Instinto |
+| Nome da Magia | X PMs         | 3 de Presença                     |

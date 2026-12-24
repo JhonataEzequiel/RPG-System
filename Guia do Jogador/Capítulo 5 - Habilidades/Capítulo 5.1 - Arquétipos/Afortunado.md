@@ -1,15 +1,16 @@
 O Arquétipo do Afortunado contém Habilidades relacionadas à manipulação de probabilidades ou a apostas.
 
-|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Teste Sorteado|1|2 de Sorte|–|–|
-|Vida de Gato|1|3 de Sorte|–|estar no Nível 1|
-|Distopia|1|4 de Sorte|–|–|
-|Utopia|1|4 de Sorte|–|–|
-|Cartas do Destino|2|3 de Sorte e 3 de Inteligência, Instinto ou Presença|–|–|
-|Jackpot|2|5 de Sorte|–|–|
-|Dado de Sorte|2|6 de Sorte|–|–|
-|Jackpot Melhorado|3|7 de Sorte|"Jackpot" de Custo 2|–|
+| Habilidade           | Custo de Pontos de Habilidade | Requisitos de Atributos                              | Requisitos de Habilidades | Outros Requisitos |
+| -------------------- | ----------------------------- | ---------------------------------------------------- | ------------------------- | ----------------- |
+| Teste Sorteado       | 1                             | 2 de Sorte                                           | –                         | –                 |
+| Vida de Gato         | 1                             | 3 de Sorte                                           | –                         | estar no Nível 1  |
+| Dobrar Consequências | 1                             | 3 de Sorte                                           | –                         | –                 |
+| Distopia             | 1                             | 4 de Sorte                                           | –                         | –                 |
+| Utopia               | 1                             | 4 de Sorte                                           | –                         | –                 |
+| Cartas do Destino    | 2                             | 3 de Sorte e 3 de Inteligência, Instinto ou Presença | –                         | –                 |
+| Jackpot              | 2                             | 5 de Sorte                                           | –                         | –                 |
+| Dado de Sorte        | 2                             | 6 de Sorte                                           | –                         | –                 |
+| Jackpot Melhorado    | 3                             | 7 de Sorte                                           | "Jackpot" de Custo 2      | –                 |
 
 ## Teste Sorteado
 
@@ -25,7 +26,12 @@ O Arquétipo do Afortunado contém Habilidades relacionadas à manipulação de 
 - **Vida de Gato** (Passiva | Limite de Usos: 9 vezes): você é Imune à Condição Morrendo. Sempre que os seus PVs chegarem a 0, em vez de ficar Morrendo, você fica com 1 PV e fica Caído. Você é miraculosamente salvo da morte nessas 9 vezes, escapando até dos piores desastres. Ao perder todos os usos, você morre na próxima vez que cair para 0 PVs.
     
     Caso você morra e seja revivido especificamente pela Magia Sagrada "Ressurreição Completa", os usos desta Habilidade são restaurados. Caso contrário, não são restaurados. Caso você seja um Revenã Esqueleto, a Habilidade "Se Juntar" tem prioridade em relação a esta.
-    
+
+## Dobrar Consequências
+
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Sorte
+
+- **Dobrar Consequências** (Passiva): sempre que receber 1 Bênção ou Maldição, você receberá 2 no lugar.
 
 ## Distopia
 

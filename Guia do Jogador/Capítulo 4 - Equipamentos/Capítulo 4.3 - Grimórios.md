@@ -10,6 +10,6 @@ Para utilizar uma Magia anotada em um Grimório, você deve mantê-lo aberto e i
 |Grimório Avançado|10|125 PO|1|
 |Grimório Arcano|15|250 PO|2|
 
-É necessário que você passe um tempo anotando uma Magia no Grimório para poder utilizá-la. Para isso, você precisa de algo capaz de escrever nele, como uma Pena de Escrita e um Frasco de Tinta, disponíveis no Capítulo 4.7 – Outros itens. O tempo para anotar qualquer Magia é de 1 hora. Você pode anotar uma Magia enquanto estiver em um Descanso, e isso não aumenta a quantidade de tempo necessária para descansar.
+É necessário que você passe um tempo anotando uma Magia no Grimório para poder utilizá-la. Para isso, você precisa de algo capaz de escrever nele, como uma Pena de Escrita e um Frasco de Tinta, disponíveis no Capítulo 4.6 – Outros Itens. O tempo para anotar qualquer Magia é de 1 hora. Você pode anotar uma Magia enquanto estiver em um Descanso, e isso não aumenta a quantidade de tempo necessária para descansar.
 
 Anotar uma Magia em um Grimório não dispensa os Requisitos dela: para utilizá-la, você precisa atender a todos eles, como os Requisitos de Atributo.

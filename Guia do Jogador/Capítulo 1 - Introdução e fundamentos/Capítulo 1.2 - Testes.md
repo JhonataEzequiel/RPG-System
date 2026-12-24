@@ -24,7 +24,9 @@ Ele pode escolher valores de fora das faixas adequadas, se julgar necessário pa
 |Extrema|15 a 19|11 a 16|
 |Lendária|20|13 a 16|
 
-Alguns Testes não possuem um tipo de CD. Nesses casos, o Teste é adequado para todos os Níveis. Caso o Teste não tenha o tipo especificado de maneira explícita, ele é considerado um Teste com CD sem tipo determinado.
+Alguns Testes não possuem um tipo de CD. Nesses casos, o Teste é adequado para todos os Níveis. Caso o Teste não tenha o tipo especificado de maneira explícita, e nenhuma regra determine um, ele é considerado um Teste com CD sem tipo determinado.
+
+Toda CD imposta por uma Criatura segue o padrão do Nível dela, a menos que a descrição do efeito diga outro tipo. Isso vale também para você.
 
 ## Bênçãos e Maldições
 
@@ -126,4 +128,11 @@ A CD da Salvaguarda é 4 mais o valor de um dos Atributos presentes nos Requisit
 
 **CD = 4 + valor do Atributo escolhido**
 
-O tipo da CD de uma Salvaguarda imposta por uma Criatura é o padrão para o Nível dessa Criatura, a menos que a descrição do efeito diga outro tipo. Você também é afetado por essa regra, ou seja, o tipo das CDs ocasionadas por você também avança conforme o seu Nível aumenta.
+### Salvaguarda de Anulação
+
+Alguns efeitos pedem uma Salvaguarda de Anulação, escrita junto ao tipo de Salvaguarda, como em "o alvo faz uma Salvaguarda de Anulação de Fortitude". Nela, um Sucesso anula o efeito, e uma Falha não. A descrição do efeito diz apenas o que acontece caso ele não seja anulado.
+
+- **Falha Crítica**: o efeito é aplicado normalmente.
+- **Falha**: o efeito é aplicado normalmente.
+- **Sucesso**: o efeito é anulado.
+- **Sucesso Crítico**: o efeito é anulado.
