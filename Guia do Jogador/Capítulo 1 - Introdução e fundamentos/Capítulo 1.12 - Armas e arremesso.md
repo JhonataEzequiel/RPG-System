@@ -10,6 +10,14 @@ Trocar um item equipado por outro que você possua, mas que não esteja equipado
 
 Caso uma Criatura seja desarmada, ela perde o acesso à sua Arma. A Arma pode cair em algum lugar ou ser jogada longe, forçando a Criatura a ir até ela e apanhá-la do chão.
 
+## Ataques Desarmados
+
+Os Ataques Desarmados custam 2 de Vigor e causam, por padrão, 1d4 de Dano de Impacto. Os Atributos associados são Força ou Destreza, à sua escolha a cada Ataque. O Atributo escolhido é utilizado no Teste de Ataque e adicionado ao dano.
+
+Socos, chutes, cabeçadas e outros golpes com o próprio corpo são considerados Ataques Desarmados. Não é necessário estar com uma mão livre para realizá-los, com exceção dos socos e de outros Ataques com as mãos: nesses casos, a mão utilizada precisa estar desarmada para que o golpe seja considerado um Ataque Desarmado.
+
+Por padrão, você executa apenas um Ataque Desarmado por vez, mas alguns efeitos podem alterar isso.
+
 ## Arremessar
 
 Qualquer item pode ser arremessado. Você precisa estar segurando o item para arremessá-lo, e isso ocupa uma de suas mãos.
@@ -20,4 +28,4 @@ O dano de um Ataque com um item arremessado é definido pelo próprio item. Por 
 
 O alcance de um arremesso é de 1,5 metro para cada ponto no seu valor de Força ou no de Destreza (à sua escolha), acrescido de 1,5 metro. Se o valor escolhido for negativo, considere-o 0. Não é possível Arremessar um item além desse alcance.
 
-**Alcance de arremesso = Força ou Destreza × 1,5 metro + 1,5 metro**
+**Alcance de arremesso = (Força ou Destreza) × 1,5 metro + 1,5 metro**

@@ -1,23 +1,22 @@
 O Arquétipo do Afortunado contém Habilidades relacionadas à manipulação de probabilidades ou a apostas.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Sorte|1|-|-|-|
-|Vida de Gato|1|-|-|estar no Nível 1|
-|Distopia|1|-|-|-|
-|Utopia|1|-|-|-|
-|Cartas do Destino|2|3 de Arcano, Vínculo ou Carisma|-|-|
-|Jackpot|2|-|-|-|
-|Dado de Sorte|2|-|-|-|
-|Alterar Chances|2|-|"Sorte" de Custo 1|-|
-|Jackpot Melhorado|3|-|"Jackpot" de Custo 2|-|
+| Habilidade        | Custo de PHs | Requisitos de Atributos         | Requisitos de Habilidades | Outros Requisitos |
+| ----------------- | ------------ | ------------------------------- | ------------------------- | ----------------- |
+| Sortear Testes    | 1            | -                               | -                         | -                 |
+| Vida de Gato      | 1            | -                               | -                         | estar no Nível 1  |
+| Distopia          | 1            | -                               | -                         | -                 |
+| Utopia            | 1            | -                               | -                         | -                 |
+| Cartas do Destino | 2            | 3 de Arcano, Vínculo ou Carisma | -                         | -                 |
+| Jackpot           | 2            | -                               | -                         | -                 |
+| Dado de Sorte     | 2            | -                               | -                         | -                 |
+| Alterar Chances   | 2            | -                               | "Sorte" de Custo 1        | -                 |
+| Jackpot Melhorado | 3            | -                               | "Jackpot" de Custo 2      | -                 |
 
-### Sorte
+### Sortear Testes
 
 **Custo de PHs**: 1
 
-- **Atributo Sorte** (Passiva): você agora possui um oitavo Atributo chamado Sorte. Sorte é um Atributo especial e pode ser aumentado gastando Pontos de Atributo como qualquer outro Atributo. O valor inicial de Sorte é 0, o mínimo é -10 e o máximo é 20. A sigla do Modificador de Sorte é "Sor".
-- **Somar Sorte** (Passiva | Limite de Usos: três vezes por Descanso Longo): você pode adicionar o seu valor de Sorte a qualquer Teste que for realizar. Você deve adicionar esse valor antes de rolar o Teste.
+- **Somar Sorte** (Passiva | Limite de Usos: duas vezes por Descanso Longo): você pode adicionar metade do seu valor de Sorte a qualquer Teste que for realizar. Você deve adicionar esse valor antes de rolar o Teste.
 - **Rolar Novamente** (Passiva | Limite de Usos: uma quantidade de vezes igual ao seu Modificador de Sorte por Descanso Longo): você pode rolar novamente qualquer rolagem. Uma rolagem que envolva múltiplos dados simultaneamente, como Grau 10 de dano de uma Magia, conta como um único uso, independentemente da quantidade de dados envolvidos. Após rolar novamente, você escolhe qual dos resultados utilizar.
 
 ### Vida de Gato
