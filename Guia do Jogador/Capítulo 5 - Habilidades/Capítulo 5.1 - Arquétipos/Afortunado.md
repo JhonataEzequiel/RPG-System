@@ -74,8 +74,7 @@ Você tem acesso a um baralho de cartas que, a princípio, estão em branco. A o
     
     Se, após 10 tentativas, você não conseguir um Jackpot, passará a precisar de apenas 2 números iguais entre os 3 dados. Caso não o consiga até a 12ª tentativa, você tem um Jackpot garantido na 13ª.
     
-    Enquanto o Jackpot estiver ativo, você não pode ativá-lo novamente. Você pode tentar um novo Jackpot assim que o efeito do atual se encerrar. Quando isso acontece, a contagem de tentativas volta a 0, e as condições para conseguir um Jackpot voltam a ser as iniciais.
-    
+    Enquanto o Jackpot estiver ativo, você não pode ativá-lo novamente. Você pode tentar um novo Jackpot assim que o efeito do atual se encerrar. Quando isso acontece, a contagem de tentativas volta a 0, e as condições para conseguir um Jackpot voltam a ser as iniciais. Caso o combate se encerre, o contador volta a zero.
 
 ## Dado de Sorte
 
@@ -87,4 +86,4 @@ Você tem acesso a um baralho de cartas que, a princípio, estão em branco. A o
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 7 de Sorte | **Requisitos de Habilidades**: "Jackpot" de Custo 2
 
-- **Jackpot Melhorado** (Ativa | Custo de Vigor: 2 | Custo de Mana: 1 | Duração: 4 Rodadas | Requisitos de Uso: estar em combate): você tem um Jackpot garantido, com os mesmos benefícios de "Jackpot". Para isso, você precisa abrir mão de todos os benefícios do último Descanso que fez antes do Encontro atual. Isso inclui poder usar novamente as Habilidades que se recarregam em um Descanso e a recuperação de PVs e PMs, entre outros benefícios.
+- **Jackpot Melhorado** (Ativa | Custo de Vigor: 2 | Custo de Mana: 1 | Duração: 4 Rodadas | Requisitos de Uso: estar em combate): você tem um Jackpot garantido, com os mesmos benefícios de "Jackpot". Para isso, você precisa abrir mão de todos os benefícios do último Descanso que fez antes do Encontro atual. Isso inclui poder usar novamente as Habilidades que se recarregam em um Descanso e a recuperação de PVs e PMs, entre outros benefícios. Você toma essa decisão ao ter o Descanso, não ao usar essa Habilidade.
