@@ -4,7 +4,7 @@ Uma vez Iniciado, você poderá conjurar qualquer Magia que conheça, mas apenas
 
 Dentre todas as possibilidades que as Magias oferecem, vale destacar 2 delas: as Magias de Dano e as Magias de Cura. As Magias de Dano são todas aquelas que causam dano de maneira direta ou indireta. As Magias de Cura são análogas, mas causam uma instância de cura. Uma Magia que cause Dano Contínuo também é considerada uma Magia de Dano. De maneira análoga, uma Magia que cause Regeneração é considerada uma Magia de Cura.
 
-Sem PMs suficientes, você não poderá conjurar Magias. Elas não têm nenhum limite de uso além deste. O custo de Vigor para conjurar varia de uma Magia para outra e está indicado em cada uma delas.
+Sem PMs suficientes, você não poderá conjurar Magias. Por padrão, elas não têm nenhum limite de uso além deste, mas algumas Magias, ou alguns de seus efeitos, podem ter um Limite de Usos. O custo de Vigor ou o tempo de conjuração varia de uma Magia para outra e está indicado em cada uma delas.
 
 ## Categorias de Magias
 
@@ -71,9 +71,7 @@ Sem PMs suficientes, é impossível aplicar qualquer efeito metamágico. Você p
 
 Em cada conjuração, há um limite de PMs que você pode gastar em Metamagias, sejam elas gerais ou exclusivas. O custo base da Magia não conta para esse limite.
 
-**Limite de PMs em Metamagias = 2 + NV**
-
-Nela, NV é o seu Nível atual.
+**Limite de PMs em Metamagias = 2 + seu Nível atual**
 
 ### Lista de Metamagias gerais
 
@@ -116,3 +114,32 @@ Você aumenta o Alcance da Magia em 1,5 metro.
 Se a Magia conceder Defesas a um alvo, você aumenta a Defesa concedida em 1. A Defesa aumentada segue o tipo que a Magia aumenta. Por exemplo, se uma Magia aumentar a Defesa Física de um alvo e você utilizar essa Metamagia, você aumentará a Defesa Física em 1, e as outras continuarão como estavam.
 
 **Custo**: aumentar em 1 a Defesa a um único tipo de dano custa 1 PM. Aumentar em 1 a Defesa Física custa 3 PMs, aumentar em 1 a Defesa Mágica custa 4 PMs e aumentar em 1 todas as Defesas de uma vez custa 6 PMs.
+
+## Propriedades das Magias
+
+Toda Magia é escrita com uma linha de propriedades, seguida de uma descrição. Todas as Magias têm Requisitos de Atributos. As demais propriedades só são escritas quando necessárias, e uma propriedade omitida não impõe custo, limite nem requisito.
+
+As propriedades são as seguintes, sempre nesta ordem:
+
+- **Requisitos de Atributos**: Atributos exigidos e o valor mínimo de cada um.
+- **Tipo de Ação**: Reação, Ação Livre ou Ação de Movimento. Uma Magia sem essa indicação é uma Ação sem tipo específico.
+- **Gatilho**: situação que permite usar uma Reação.
+- **Conjuração**: quantidade de Vigor necessária para conjurar a Magia ou, nas Magias conjuradas fora de combate, o tempo de conjuração. Ações Livres não custam Vigor.
+- **Custo de Mana**: custo base da Magia em PMs.
+- **Alcance**: distância até a qual a Magia pode ser conjurada, como Adjacente, uma distância em metros, Deslocamento, uma fórmula ou Ilimitado. Sempre que a Magia permitir escolher uma Criatura Adjacente, você também pode escolher a si mesmo.
+- **Alvo**: quem ou o que é afetado, como você, uma Criatura ou um Objeto.
+- **Área**: forma e tamanho da área de efeito. Uma Magia usa Alvo ou Área, e não os dois.
+- **Ponto de Origem**: local onde começa uma Linha Livre ou um Cone que não parta de você.
+- **Duração**: tempo durante o qual a Magia permanece ativa. Quando omitida e não explicada na descrição, a Magia é Instantânea.
+- **Limite de Usos**: quantidade de vezes que a Magia pode ser conjurada e o período que a recarrega.
+- **Requisitos de Uso**: condições que precisam estar cumpridas para conjurar a Magia.
+
+Depois das propriedades vem a descrição da Magia. Quando ela exige uma Salvaguarda ou um Teste, são descritos os resultados de Falha Crítica, Falha, Sucesso e Sucesso Crítico.
+
+### Magias que são Ataques
+
+Toda Magia que, por padrão, cause dano é um Ataque, a não ser que a descrição diga o contrário. Os Atributos do Teste de Ataque são os Atributos requisitados pela Magia. A descrição pode trazer os resultados de Falha Crítica, Falha, Sucesso e Sucesso Crítico, caso sejam diferentes do padrão.
+
+### Metamagias exclusivas
+
+Algumas Magias possuem Metamagias exclusivas, listadas depois da descrição, cada uma com o seu Custo de Mana adicional.

@@ -58,11 +58,11 @@ Cada efeito tem um nome e pode ter as seguintes propriedades, sempre nesta ordem
 - **Gatilho**: situação que permite usar uma Reação.
 - **Custo de Vigor**: quantidade de Vigor necessária para usar um efeito Ativo. Ações Livres não custam Vigor.
 - **Custo de Mana**: quantidade de PMs necessária para usar um efeito Ativo.
-- **Alcance**: distância até a qual o efeito pode ser usado, como Adjacente, uma distância em metros, Deslocamento, uma fórmula ou Ilimitado.
+- **Alcance**: distância até a qual o efeito pode ser usado, como Adjacente, uma distância em metros, Deslocamento, uma fórmula ou Ilimitado. Sempre que o efeito permitir escolher uma Criatura Adjacente, você também pode escolher a si mesmo.
 - **Alvo**: quem ou o que é afetado, como você, uma Criatura ou um Objeto.
 - **Área**: forma e tamanho da área de efeito. Um efeito usa Alvo ou Área, e não os dois.
 - **Ponto de Origem**: local onde começa uma Linha Livre ou um Cone que não parta de você.
-- **Duração**: tempo durante o qual o efeito permanece ativo. Quando omitida e não explicada na descrição, o efeito é Instantâneo.
+- **Duração**: tempo durante o qual o efeito permanece ativo. Quando omitida e não explicada na descrição, um efeito Ativo é Instantâneo. Efeitos Passivos não possuem duração por padrão: eles permanecem ativos enquanto os seus Requisitos de Uso forem cumpridos, salvo indicação contrária.
 - **Limite de Usos**: quantidade de vezes que o efeito pode ser usado, ou ter efeito, se for Passivo, e o período que o recarrega.
 - **Requisitos de Uso**: condições que precisam estar cumpridas para usar o efeito ou, se ele for Passivo, para que ele tenha efeito.
 
@@ -70,4 +70,4 @@ Depois das propriedades vem a descrição do efeito. Quando ele exige uma Salvag
 
 ### Intensificações
 
-Alguns efeitos que não sejam Passivos possuem Intensificações. Uma Intensificação é uma modificação opcional do efeito, paga com o Custo de Mana adicional indicado nela.
+Alguns efeitos que não sejam Passivos possuem Intensificações. Uma Intensificação é um efeito adicional e opcional, que você pode acrescentar ao usar o efeito, pagando o Custo de Mana adicional indicado nela. Cada Intensificação só pode ser aplicada uma vez a cada uso do efeito e exige exatamente o Custo de Mana adicional indicado, a não ser que a descrição permita repeti-la ou gastar uma quantidade variável de Mana.
