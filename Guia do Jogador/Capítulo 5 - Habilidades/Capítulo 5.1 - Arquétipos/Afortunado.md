@@ -16,7 +16,7 @@ O Arquétipo do Afortunado contém Habilidades relacionadas à manipulação de 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Sorte
 
 - **Teste Sorteado** (Ativa | Ação Livre | Limite de Usos: 2 vezes por Descanso): você adiciona metade do seu valor de Sorte a um Teste que for realizar. Você deve usar este efeito antes de rolar o Teste.
-- **Rolar Novamente** (Ativa | Ação Livre | Limite de Usos: uma quantidade de vezes igual a metade do seu valor de Sorte por Descanso): você rola novamente uma rolagem qualquer e escolhe qual dos resultados utilizar. Uma rolagem que envolva múltiplos dados simultaneamente, como os 4d6 de dano de uma Magia, conta como um único uso, independentemente da quantidade de dados envolvidos.
+- **Rolar Novamente** (Ativa | Ação Livre | Limite de Usos: uma quantidade de vezes igual à metade do seu valor de Sorte por Descanso): você rola novamente uma rolagem qualquer e escolhe qual dos resultados utilizar. Uma rolagem que envolva múltiplos dados simultaneamente, como os 4d6 de dano de uma Magia, conta como um único uso, independentemente da quantidade de dados envolvidos. A rolagem deve partir de você, e você pode gastar vários usos deste efeito em uma só rolagem.
 
 ## Vida de Gato
 
@@ -37,7 +37,7 @@ O Arquétipo do Afortunado contém Habilidades relacionadas à manipulação de 
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 4 de Sorte
 
-- **Utopia** (Ativa | Reação | Gatilho: estar prestes a receber uma instância de dano | Limite de Usos: uma quantidade de vezes igual à metade do seu Nível, acrescida de 1, por Descanso): você anula a próxima instância de dano que receber, independentemente da origem, mas tem 3 Maldições para acertar Ataques por 2 Rodadas e não pode curar ninguém, nem mesmo você, durante esse tempo. Você pode se livrar dessas penalidades ao gastar 20 PMs e 4 de Vigor no início do seu próximo Turno. Você não pode utilizar esta Habilidade novamente enquanto as penalidades estiverem ativas. Esta Habilidade tem prioridade sobre quaisquer outros efeitos, incluindo Condições e Habilidades.
+- **Utopia** (Ativa | Reação | Gatilho: estar prestes a receber uma instância de dano | Limite de Usos: uma quantidade de vezes igual à metade do seu Nível, acrescida de 1, por Descanso | Requisitos de Uso: estar em combate): você anula a próxima instância de dano que receber, independentemente da origem, mas tem 3 Maldições para acertar Ataques por 2 Rodadas e não pode curar ninguém, nem mesmo você, durante esse tempo. Você pode se livrar dessas penalidades ao gastar 20 PMs e 4 de Vigor no início do seu próximo Turno. Você não pode utilizar esta Habilidade novamente enquanto as penalidades estiverem ativas. Esta Habilidade tem prioridade sobre quaisquer outros efeitos, incluindo Condições e Habilidades.
 
 ## Cartas do Destino
 
@@ -72,7 +72,7 @@ Você tem acesso a um baralho de cartas que, a princípio, estão em branco. A o
 
 - **Jackpot** (Ativa | Custo de Vigor: 2 | Custo de Mana: 1 | Duração: 4 Rodadas | Requisitos de Uso: estar em combate): você rola 3d6. Se os 3 dados mostrarem o mesmo número, você tem um Jackpot e ganha os seguintes benefícios enquanto ele durar: ao final de cada um dos seus Turnos, você recupera todos os seus PVs de uma vez, ignorando efeitos que possam impedi-lo de se curar, e regenera partes do corpo perdidas, como um braço amputado; além disso, também ao final de cada um dos seus Turnos, você recupera todos os seus PMs de uma vez, ignorando qualquer restrição que o impeça de recuperá-los.
     
-    Se, após 7 tentativas, você não conseguir um Jackpot, passará a precisar de apenas 2 números iguais entre os 3 dados. Caso não o consiga até a 12ª tentativa, você tem um Jackpot garantido na 13ª.
+    Se, após 10 tentativas, você não conseguir um Jackpot, passará a precisar de apenas 2 números iguais entre os 3 dados. Caso não o consiga até a 12ª tentativa, você tem um Jackpot garantido na 13ª.
     
     Enquanto o Jackpot estiver ativo, você não pode ativá-lo novamente. Você pode tentar um novo Jackpot assim que o efeito do atual se encerrar. Quando isso acontece, a contagem de tentativas volta a 0, e as condições para conseguir um Jackpot voltam a ser as iniciais.
     
@@ -81,7 +81,7 @@ Você tem acesso a um baralho de cartas que, a princípio, estão em branco. A o
 
 **Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 6 de Sorte
 
-- **Dado de Sorte** (Ativa | Ação Livre | Limite de Usos: uma vez por Tratamento): você escolhe o resultado de um dado qualquer.
+- **Dado de Sorte** (Ativa | Ação Livre | Alcance: Deslocamento | Limite de Usos: uma vez por Tratamento): você escolhe o resultado de um dado qualquer. Você escolhe o resultado antes ou depois de a rolagem ser executada. Qualquer rolagem pode ser alvo, inclusive a de uma outra Criatura, desde que ela esteja no alcance.
 
 ## Jackpot Melhorado
 
