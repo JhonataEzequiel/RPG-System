@@ -1,96 +1,106 @@
-O Arquétipo do Bruxo governa o oculto e seus poderes perigosos e desconhecidos.
+O Arquétipo do Bruxo governa o oculto e os seus poderes perigosos e desconhecidos.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
 |---|---|---|---|---|
-|Domínio|1|1 de Arcano e 1 de Vínculo|-|-|
-|Cemitério|1|1 de Arcano e 1 de Vínculo|-|-|
-|Desordem Estrutural|1|3 de Arcano e 3 de Vínculo|-|-|
-|Amor ao Pecado|1|1 de Arcano e 3 de Vínculo|-|-|
-|Mente Vazia|1|no máximo 0 de Sabedoria|-|-|
-|Contrato Fechado|1|-|"Mente Vazia" de Custo 1|-|
-|Impulso Sinistro|2|3 de Arcano e 3 de Vínculo|-|-|
-|Culto ao Desconhecido|3|7 de Arcano e 6 de Vínculo|-|-|
-|Dia das Bruxas|3|10 de Arcano e 10 de Vínculo|-|-|
-|Anjo Caído|3|5 de Arcano e 10 de Vínculo|"Amor ao Pecado" de Custo 1|-|
-|Fênix da Morte|3|10 de Arcano e 10 de Vínculo|-|-|
+|Domínio|1|1 de Inteligência e 1 de Instinto|–|–|
+|Cemitério|1|1 de Inteligência e 1 de Instinto|–|–|
+|Desordem Estrutural|1|3 de Inteligência e 3 de Instinto|–|–|
+|Amor ao Pecado|1|1 de Inteligência e 3 de Instinto|–|–|
+|Mente Vazia|1|máximo de 0 de Instinto|–|–|
+|Contrato Fechado|1|–|"Mente Vazia" de Custo 1|–|
+|Impulso Sinistro|2|3 de Inteligência e 3 de Instinto|–|–|
+|Culto ao Desconhecido|3|7 de Inteligência e 6 de Instinto|–|–|
+|Dia das Bruxas|3|10 de Inteligência e 10 de Instinto|–|–|
+|Anjo Caído|3|5 de Inteligência e 10 de Instinto|"Amor ao Pecado" de Custo 1|–|
+|Fênix da Morte|3|10 de Inteligência e 10 de Instinto|–|–|
 
-### Domínio
+## Domínio
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 1 de Arcano e 1 de Vínculo
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 1 de Inteligência e 1 de Instinto
 
-- **Domínio** (Passiva): toda vez que você conjurar uma Magia Sombria que não tenha custo base 0, adicione Grau 1 de Dano Sombrio às que causem dano.
+- **Domínio** (Passiva): as suas Magias Sombrias que causem dano e não tenham custo base 0 causam 1d4 de Dano Sombrio adicional.
 
-### Cemitério
+## Cemitério
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 1 de Arcano e 1 de Vínculo
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 1 de Inteligência e 1 de Instinto
 
-- **Cemitério** (Passiva | Alcance: 36 metros | Alvo: um aliado vivo): para cada cadáver reanimado dentro do seu Deslocamento, os Ataques do alvo causam um adicional de 1d4 de Dano Sombrio, até um limite de 8d4.
+- **Cemitério** (Passiva | Alcance: 36 metros | Alvo: um aliado vivo): para cada cadáver reanimado dentro do seu Deslocamento, os Ataques do alvo causam 1d4 de Dano Sombrio adicional, até um limite de 8d4.
 
-### Desordem Estrutural
+## Desordem Estrutural
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Arcano e 3 de Vínculo
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Inteligência e 3 de Instinto
 
-- **Desordem Estrutural** (Ativa | Custo de Ações: duas Ações | Alcance: 4,5 metros | Alvo: todas as criaturas | Duração: 4 Rodadas): você emana uma aura de terror e desordem. Aliados têm +2 de CA, enquanto inimigos têm +1. Opcionalmente, todo o dano causado por ambos os lados recebe um adicional de Grau 4 de Dano Sombrio.
+- **Desordem Estrutural** (Ativa | Custo de Vigor: 4 | Área: Esfera 4,5 | Duração: 4 Rodadas): você emana uma aura de terror e desordem. Aliados na área têm +2 de Evasão, enquanto inimigos têm +1. Opcionalmente, todo o dano causado por ambos os lados recebe 1d10 de Dano Sombrio adicional.
 
-### Amor ao Pecado
+## Amor ao Pecado
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 1 de Arcano e 3 de Vínculo
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 1 de Inteligência e 3 de Instinto
 
-- **Amor ao Pecado** (Passiva): você passa a ter Fraqueza 8 a Dano Luminoso, em troca de Resistência 15 a Dano Sombrio.
+- **Amor ao Pecado** (Passiva): você recebe -8 de Defesa a Dano Luminoso, em troca de +15 de Defesa a Dano Sombrio.
 
-### Mente Vazia
+## Mente Vazia
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: no máximo 0 de Sabedoria
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: máximo de 0 de Instinto
 
-Você só pode adquirir esta Habilidade caso o seu valor de Sabedoria seja 0 ou inferior no momento da aquisição. Você pode aumentá-lo a partir do próximo Nível após adquiri-la.
+Você só pode adquirir esta Habilidade caso o seu valor de Instinto seja 0 ou inferior no momento da aquisição. Você pode aumentá-lo a partir do próximo Nível após adquiri-la.
 
-- **Mente Vazia** (Passiva): sempre que conjurar uma Magia de Dano que não seja Sombria, ela causa um adicional de Grau 3 de Dano Sombrio.
+- **Mente Vazia** (Passiva): sempre que você conjurar uma Magia que cause dano e não seja Sombria, ela causa 1d8 de Dano Sombrio adicional.
 
-### Contrato Fechado
+## Contrato Fechado
 
-**Custo de PHs**: 1 | **Requisitos de Habilidades**: "Mente Vazia" de Custo 1
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Habilidades**: "Mente Vazia" de Custo 1
 
-- **Contrato Fechado** (Passiva): ao aumentar seus PMs Máximos ao subir de Nível, você passa a adicionar o seu valor total de Sabedoria, em vez do Modificador. Em troca, você não recupera mais PMs com Descansos. O contrato não afeta Níveis anteriores, ou seja, ele só entra em vigor a partir do momento em que você o aceita.
+- **Contrato Fechado** (Passiva): sempre que subir de Nível, você adiciona o seu valor de Instinto aos seus PMs Máximos. Em troca, você não recupera mais PMs com Tratamentos nem com Descansos. O contrato não afeta Níveis anteriores, ou seja, ele só entra em vigor a partir do momento em que você o aceita.
     
-    Quem ou o que é responsável por falar com você e oferecer esse contrato é um mistério. O Mestre pode usar esse personagem para oferecer outros contratos diferentes ou para ter relevância na Campanha, se assim desejar.
+    Quem ou o que é responsável por falar com você e oferecer esse contrato é um mistério. O Mestre pode usar esse personagem para oferecer outros contratos ou para ter relevância na Campanha, se assim desejar.
+    
 
-### Impulso Sinistro
+## Impulso Sinistro
 
-**Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Arcano e 3 de Vínculo
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Inteligência e 3 de Instinto
 
-- **Impulso Sinistro** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 5 | Alcance: Deslocamento | Alvo: um aliado e uma criatura hostil, à sua escolha | Duração: 4 Rodadas): você conecta o aliado à criatura hostil, fazendo um poder necrótico fluir entre ambos. No final do seu Turno, as Condições Negativas de ambos são removidas, e eles têm +3 de BA no próximo Ataque. Por último, ambos têm Fraqueza 7 a qualquer Dano Mágico, ainda que sejam inicialmente Imunes.
+- **Impulso Sinistro** (Ativa | Custo de Vigor: 2 | Custo de Mana: 5 | Alcance: Deslocamento | Alvo: um aliado e uma Criatura hostil, à sua escolha | Duração: 4 Rodadas): você conecta o aliado à Criatura hostil, fazendo um poder necrótico fluir entre ambos. No fim do seu Turno, as Condições negativas de ambos são removidas, e eles têm 1 Bênção no próximo Teste de Ataque. Por último, ambos perdem quaisquer Imunidades a Dano Mágico e recebem -7 de Defesa Mágica.
 
-### Culto ao Desconhecido
+## Culto ao Desconhecido
 
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 7 de Arcano e 6 de Vínculo
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 7 de Inteligência e 6 de Instinto
 
-- **Culto ao Desconhecido** (Ativa | Requisitos de Uso: estar fora de combate): você reza a uma entidade cósmica com a qual poucas pessoas podem se comunicar. A reza dura 10 minutos. O Mestre rola 1d4 em segredo para determinar o efeito:
-    1. A entidade responde na noite do mesmo dia, através de um sonho. Você faz uma Salvaguarda de Sabedoria autoimposta.
+- **Culto ao Desconhecido** (Ativa | Requisitos de Uso: estar fora de combate): você reza, por 10 minutos, a uma entidade cósmica com a qual poucas pessoas podem se comunicar. O Mestre rola 1d4 em segredo para determinar o efeito:
+    1. A entidade responde na noite do mesmo dia, através de um sonho. Você faz uma Salvaguarda de Vontade.
+        - **Falha Crítica**: igual à Falha.
+        - **Falha**: você sofre 2d8 de Dano Psíquico.
         - **Sucesso**: você ganha conhecimento detalhado sobre um assunto à sua escolha.
-        - **Falha**: você sofre Grau 7 de Dano Psíquico.
-    2. A entidade faz morada em sua mente, usando sua força mental para lhe conceder mais chances de vitória. Até ter um Descanso Longo, você tem +5 em qualquer rolagem de dados que fizer e ignora Falhas Críticas, que se tornam falhas normais. Toda vez que você fizer um Teste, sofre Grau 5 de Dano Psíquico. O Dano Psíquico recebido é totalmente curado com um Descanso Curto.
-    3. A entidade se manifesta em você. Criaturas que fizerem contato visual com você devem passar em uma Salvaguarda de Sabedoria, feita uma única vez, ou sofrer Grau 8 de Dano Psíquico no final de cada Turno delas até o fim do Encontro. Sempre que um inimigo sofrer esse dano, você se cura em metade do valor. Caso elas parem de fazer contato visual, deixam de sofrer o dano, mas têm -5 no BA de qualquer Ataque. Caso não tenham feito contato visual desde o início, têm -3 no BA de qualquer Ataque.
-    4. Você é levado ao plano da entidade e recebe um influxo de conhecimento. Você faz uma Salvaguarda de Sabedoria autoimposta.
-        - **Sucesso**: você escolhe uma Magia para aprender. Ela não custa nada até o fim do próximo Encontro, ignora os requisitos e pode ser usada como Ação Bônus. Você também tem Vantagem em Testes de Sabedoria e Arcano até o fim do Encontro.
-        - **Falha**: você sofre duas instâncias de Grau 10 de Dano Psíquico e fica Amedrontado até o fim do próximo Encontro.
+        - **Sucesso Crítico**: igual ao Sucesso.
+    2. A entidade faz morada na sua mente, usando a sua força mental para conceder-lhe mais chances de vitória. Até ter um Descanso, você tem 2 Bênçãos em todos os Testes, e as suas Falhas Críticas se tornam Falhas. Toda vez que fizer um Teste, você sofre 1d12 de Dano Psíquico. O Dano Psíquico recebido dessa forma é totalmente curado com um Tratamento.
+    3. A entidade se manifesta em você. Criaturas que fizerem contato visual com você fazem uma Salvaguarda de Vontade, uma única vez. Sempre que um inimigo sofrer o dano desse efeito, você se cura na metade do valor. Caso uma Criatura afetada pare de fazer contato visual, ela deixa de sofrer o dano, mas tem 2 Maldições em Testes de Ataque. Uma Criatura que não tenha feito contato visual desde o início tem 1 Maldição em Testes de Ataque.
+        - **Falha Crítica**: igual à Falha.
+        - **Falha**: a Criatura sofre 2d10 de Dano Psíquico no fim de cada Turno dela até o fim do Encontro.
+        - **Sucesso**: nada acontece.
+        - **Sucesso Crítico**: nada acontece.
+    4. Você é levado ao plano da entidade e recebe um influxo de conhecimento. Você faz uma Salvaguarda de Vontade.
+        - **Falha Crítica**: igual à Falha.
+        - **Falha**: você sofre 2 instâncias de 3d10 de Dano Psíquico e recebe Amedrontado 1, cujo valor não diminui até o fim do próximo Encontro.
+        - **Sucesso**: você escolhe uma Magia para aprender. Até o fim do próximo Encontro, ela não custa PMs, ignora os Requisitos e custa 1 de Vigor. Você também tem 1 Bênção em Testes que utilizem Instinto ou Inteligência até o fim do Encontro.
+        - **Sucesso Crítico**: igual ao Sucesso.
 
-### Dia das Bruxas
+## Dia das Bruxas
 
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Arcano e 10 de Vínculo
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Inteligência e 10 de Instinto
 
-- **Dia das Bruxas** (Ativa | Custo de Ações: três Ações | Custo de Mana: 10 | Duração: 1 Encontro): o céu toma uma coloração escura, como em tempos de tempestade, e todos em um raio de 120 metros conseguem ver isso. Suas próximas 3 Magias Sombrias conjuradas dentro da duração desta Habilidade não custam PMs. Alternativamente, você dobra todas as estatísticas de um servo conjurado ou reanimado, o que inclui PVs, PMs, Atributos, Salvaguardas e CA. Caso algum Atributo seja negativo, o valor dele é invertido. Por exemplo, -4 passa a ser 4.
+- **Dia das Bruxas** (Ativa | Custo de Vigor: 6 | Custo de Mana: 10 | Duração: 1 Encontro): o céu toma uma coloração escura, como em tempos de tempestade, e todos em um raio de 120 metros conseguem ver isso. As suas próximas 3 Magias Sombrias conjuradas pela duração não custam PMs. Alternativamente, você dobra todas as estatísticas de um servo conjurado ou reanimado, o que inclui PVs, PMs, Atributos, Defesas e Evasão. Caso algum Atributo dele seja negativo, o valor é invertido. Por exemplo, -4 passa a ser 4.
     
-    Após a duração, seu Valor de Exaustão aumenta em 2. Esse aumento só se acumula caso você use a Habilidade novamente. Cada vez que você conjurar uma Magia Sombria com os benefícios desta Habilidade, recebe Fraqueza 10 a Dano Físico, que dura até você ter um Descanso Longo. As Fraquezas se acumulam entre si.
+    Após a duração, você recebe Exausto 2. Esse valor só se acumula caso você use a Habilidade novamente. Cada vez que você conjurar uma Magia Sombria com os benefícios desta Habilidade, recebe -10 de Defesa Física até ter um Descanso. Essas reduções se acumulam entre si.
+    
 
-### Anjo Caído
+## Anjo Caído
 
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 5 de Arcano e 10 de Vínculo | **Requisitos de Habilidades**: "Amor ao Pecado" de Custo 1
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 5 de Inteligência e 10 de Instinto | **Requisitos de Habilidades**: "Amor ao Pecado" de Custo 1
 
 - **Anjo Caído** (Passiva): você ainda pode sofrer dano de Queda Livre, mas não pode mais morrer por ele. De maneira inconsciente, a sua própria mente utiliza Mana para impedir a morte por uma queda. Isso não tem gasto de PMs e é apenas uma justificativa narrativa.
-- **Pecado Original** (Passiva): sempre que enfrentar uma Criatura Lendária, adicione +5 ao seu BP. Confira o Capítulo 7.3 - Criaturas para mais detalhes.
+- **Pecado Original** (Passiva): sempre que enfrentar uma Criatura Lendária, você tem 2 Bênçãos nos Testes contra ela. Confira o Capítulo 7.3 – Criaturas para mais detalhes.
 
-### Fênix da Morte
+## Fênix da Morte
 
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Arcano e 10 de Vínculo
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Inteligência e 10 de Instinto
 
-- **Fênix da Morte** (Ativa | Custo de Ações: Ação Livre | Duração: 4 Rodadas | Limite de Usos: uma vez por Descanso Longo): você causa o dobro de dano com todas as suas Magias Sombrias que causem dano. Ao final da duração você terá a Condição Morrendo, e ao invés de apenas um Ferimento Profundo ser adicionado, dois serão.
+- **Fênix da Morte** (Ativa | Ação Livre | Duração: 4 Rodadas | Limite de Usos: uma vez por Descanso): você causa o dobro de dano com todas as suas Magias Sombrias. Ao fim da duração, você recebe Morrendo 2.

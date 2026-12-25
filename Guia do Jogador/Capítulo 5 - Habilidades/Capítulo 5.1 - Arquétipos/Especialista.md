@@ -1,59 +1,60 @@
 O Arquétipo do Especialista contém Habilidades características daqueles que decidem melhorar uma quantidade limitada de Atributos.
 
-| Habilidade      | Custo de PHs | Requisitos de Atributos                                                    | Requisitos de Habilidades | Outros Requisitos                                      |
-| --------------- | ------------ | -------------------------------------------------------------------------- | ------------------------- | ------------------------------------------------------ |
-| Divergente      | 1            | 5 de Sabedoria                                                             | -                         | -                                                      |
-| Armamento Único | 1            | -                                                                          | -                         | -                                                      |
-| Minhas Regras   | 2            | -                                                                          | -                         | estar no Nível 10 ou superior                          |
-| Esperteza       | 2            | -                                                                          | -                         | -                                                      |
-| Polivalente     | 3            | 10 de Sabedoria                                                            | "Divergente" de Custo 1   | -                                                      |
-| Impulso Inicial | 3            | 10 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo ou Carisma | -                         | -                                                      |
-| Adaptação       | 3            | 10 de Sabedoria e 10 de Constituição                                       | "Divergente" de Custo 1   | -                                                      |
+|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Divergente|1|5 de Instinto|–|–|
+|Armamento Único|1|–|–|–|
+|Minhas Regras|2|–|–|estar no Nível 10|
+|Esperteza|2|–|–|–|
+|Polivalente|3|10 de Instinto|"Divergente" de Custo 1|–|
+|Impulso Inicial|3|10 de Força, Destreza, Inteligência, Instinto ou Presença|–|–|
+|Adaptação|3|10 de Instinto e 10 de Força|"Divergente" de Custo 1|–|
 
-### Divergente
+## Divergente
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 5 de Sabedoria
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 5 de Instinto
 
 Conhecer a si mesmo é tão importante quanto conhecer o seu oponente.
 
-- **Divergente** (Ativa | Custo de Ações: uma Ação | Custo de Mana: 2 PMs | Alvo: você | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso Longo): o seu valor de Sabedoria permite que você troque entre si os valores de dois Atributos, à sua escolha. Você tem +2 no BA de Testes relacionados ao Atributo que originalmente tinha o menor valor. Você não pode trocar Atributos de mesmo valor.
+- **Divergente** (Ativa | Custo de Vigor: 2 | Custo de Mana: 2 | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso): o seu Instinto permite que você troque entre si os valores de 2 Atributos, à sua escolha. Você tem 1 Bênção em Testes relacionados ao Atributo que originalmente tinha o menor valor. Você não pode trocar Atributos de mesmo valor.
     
-    Por exemplo, se você tiver 6 em Destreza e 2 em Carisma e desejar trocá-los para tentar intimidar um oponente, passa a ter 6 em Carisma, ou seja, Modificador +3, mais +2 da Habilidade, totalizando +5 no BA do Teste de Intimidação.
+    Por exemplo, se você tiver 6 de Destreza e 2 de Presença e quiser trocá-los para tentar intimidar um oponente, passa a ter 6 de Presença, ou seja, rola 1d8 para esse Atributo, além de 1 Bênção no Teste.
+    
 
-### Armamento Único
+## Armamento Único
 
-**Custo de PHs**: 1
+**Custo de Pontos de Habilidade**: 1
 
-- **Armamento Único** (Passiva): escolha uma Arma Corpo a Corpo ou à Distância. Itens Arremessáveis não podem ser escolhidos, e a escolha não pode ser trocada depois. Você só pode causar dano por meio dela e de Habilidades que a utilizem, como as que peçam um Ataque. Você ainda recebe bônus de outras fontes para aumentar o dano da sua Arma. Em troca, você causa um adicional de Grau 5 de dano.
+- **Armamento Único** (Passiva): escolha uma Arma Corpo a Corpo ou à Distância. Itens Arremessáveis não podem ser escolhidos, e a escolha não pode ser trocada depois. Você só pode causar dano por meio dessa Arma e de Habilidades que a utilizem, como as que peçam um Ataque. Você ainda recebe bônus de outras fontes para aumentar o dano da Arma. Em troca, você causa 1d12 de dano adicional com ela.
 
-### Minhas Regras
+## Minhas Regras
 
-**Custo de PHs**: 2 | **Outros Requisitos**: estar no Nível 10 ou superior.
+**Custo de Pontos de Habilidade**: 2 | **Outros Requisitos**: estar no Nível 10
 
-- **Minhas Regras** (Passiva): você ignora o LA e quaisquer outros tetos de valor de Atributo.
+- **Minhas Regras** (Passiva): você ignora o Limite de Atributo e quaisquer outros tetos de valor de Atributo.
 
-### Esperteza
+## Esperteza
 
-**Custo de PHs**: 2
+**Custo de Pontos de Habilidade**: 2
 
-- **Esperteza** (Passiva): escolha qualquer característica na qual você é Proficiente, como uma Perícia, um tipo de Arma, uma Armadura ou uma Salvaguarda. Você passa a ter +5 no seu BP nessa característica. Você pode adquirir esta Habilidade múltiplas vezes, mas ela não afeta uma mesma característica mais de uma vez.
+- **Esperteza** (Passiva): escolha uma Arte da Caçada, um tipo de Arma ou uma Salvaguarda. Você passa a ter 2 Bênçãos nos Testes relacionados à escolha. Você pode adquirir esta Habilidade múltiplas vezes, mas ela não afeta uma mesma escolha mais de uma vez.
 
-### Polivalente
+## Polivalente
 
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Sabedoria | **Requisitos de Habilidades**: "Divergente" de Custo 1
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Instinto | **Requisitos de Habilidades**: "Divergente" de Custo 1
 
 Você atingiu um patamar de pensamento além do comum, tornando a sua mente mais afiada do que uma lâmina.
 
-- **Polivalente** (Ativa | Custo de Ações: Ação Bônus | Custo de Mana: 30 PMs | Alvo: você | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso Longo): você recebe +5 em todos os valores de Atributo.
+- **Polivalente** (Ativa | Custo de Vigor: 1 | Custo de Mana: 30 | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso): você recebe +5 em todos os valores de Atributo.
 
-### Impulso Inicial
+## Impulso Inicial
 
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo ou Carisma
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Força, Destreza, Inteligência, Instinto ou Presença
 
-- **Impulso Inicial** (Passiva | Duração: 1 Encontro | Requisitos de Uso: estar em um Encontro com pelo menos 3 inimigos): você começa o Encontro com uma Ação adicional nas três primeiras Rodadas. Após isso, um inimigo à escolha do Mestre recebe, uma única vez, três Ações adicionais em algum momento do Encontro, durante o Turno dele.
+- **Impulso Inicial** (Passiva | Duração: 1 Encontro | Requisitos de Uso: estar em um Encontro com pelo menos 3 inimigos): você recebe 2 de Vigor Temporário no início de cada um dos seus Turnos nas 3 primeiras Rodadas. Depois disso, um inimigo à escolha do Mestre recebe, uma única vez, 6 de Vigor Temporário em algum momento do Encontro, durante o Turno dele.
 
-### Adaptação
+## Adaptação
 
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Sabedoria e 10 de Constituição | **Requisitos de Habilidades**: "Divergente" de Custo 1
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Instinto e 10 de Força | **Requisitos de Habilidades**: "Divergente" de Custo 1
 
-- **Adaptação** (Passiva | Duração: até o fim do Encontro): ao receber uma instância de dano em um Encontro, você rola Grau 2 e adiciona o resultado à sua Resistência àquele tipo de dano até o fim do Encontro. Os resultados se somam a cada nova instância de dano do mesmo tipo. A Resistência só passa a valer a partir da instância de dano seguinte à que a concedeu.
+- **Adaptação** (Passiva | Duração: até o fim do Encontro): ao receber uma instância de dano em um Encontro, role 1d6 e adicione o resultado à sua Defesa àquele tipo de dano até o fim do Encontro. Os resultados se somam a cada nova instância de dano do mesmo tipo. O aumento só passa a valer a partir da instância de dano seguinte à que o concedeu.

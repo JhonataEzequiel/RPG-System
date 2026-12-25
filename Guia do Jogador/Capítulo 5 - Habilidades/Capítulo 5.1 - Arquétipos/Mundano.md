@@ -1,110 +1,112 @@
-Este Arquétipo herda o nome da Pedra de Infusão Mundana, descrita nas regras de Infusão, no Capítulo 4.6 - Aprimoramento e Infusões. Diz respeito a personagens generalistas. Nas Habilidades que utilizem o seu Atributo de menor valor, caso haja empate entre dois ou mais Atributos, você pode escolher qual deles utilizar.
+Este Arquétipo diz respeito a personagens generalistas. Nas Habilidades que utilizem o seu Atributo de menor valor, caso haja empate entre 2 ou mais Atributos, você pode escolher qual deles utilizar.
 
-| Habilidade            | Custo de PHs | Requisitos de Atributos                                                   | Requisitos de Habilidades          | Outros Requisitos                                            |
-| --------------------- | ------------ | ------------------------------------------------------------------------- | ---------------------------------- | ------------------------------------------------------------ |
-| Equilíbrio            | 1            | -                                                                         | -                                  | -                                                            |
-| Bônus Generalista     | 1            | 2 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma  | -                                  | -                                                            |
-| Sem Especialidade     | 1            | -                                                                         | -                                  | -                                                            |
-| Coveiro da Realeza    | 1            | -                                                                         | "Sem Especialidade" de Custo 1     | -                                                            |
-| Do Nada à Nata        | 1            | -                                                                         | -                                  | estar no Nível 1; não escolher outras Habilidades no Nível 1 |
-| Pau Para Toda Obra    | 2            | 3 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma  | -                                  | -                                                            |
-| Equilíbrio Aprimorado | 2            | -                                                                         | "Equilíbrio" de Custo 1            | -                                                            |
-| Agente Punitivo       | 2            | 3 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo ou Carisma | -                                  | -                                                            |
-| Equilíbrio Supremo    | 3            | -                                                                         | "Equilíbrio Aprimorado" de Custo 2 | -                                                            |
-| Escalonador           | 3            | 4 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma  | -                                  | -                                                            |
-| Véu Despedaçado       | 3            | 7 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma  | -                                  | -                                                            |
+|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|---|---|---|---|---|
+|Equilíbrio|1|–|–|–|
+|Bônus Generalista|1|2 de Força, Destreza, Inteligência, Instinto, Presença e Sorte|–|–|
+|Sem Especialidade|1|–|–|–|
+|Coveiro da Realeza|1|–|"Sem Especialidade" de Custo 1|–|
+|Do Nada à Nata|1|–|–|estar no Nível 1; não escolher outras Habilidades no Nível 1|
+|Pau para Toda Obra|2|3 de Força, Destreza, Inteligência, Instinto, Presença e Sorte|–|–|
+|Equilíbrio Aprimorado|2|–|"Equilíbrio" de Custo 1|–|
+|Agente Punitivo|2|3 de Força, Destreza, Inteligência, Instinto, Presença ou Sorte|–|–|
+|Equilíbrio Supremo|3|–|"Equilíbrio Aprimorado" de Custo 2|–|
+|Escalonador|3|4 de Força, Destreza, Inteligência, Instinto, Presença e Sorte|–|–|
+|Véu Despedaçado|3|7 de Força, Destreza, Inteligência, Instinto, Presença e Sorte|–|–|
 
-### Equilíbrio
+## Equilíbrio
 
-**Custo de PHs**: 1
+**Custo de Pontos de Habilidade**: 1
 
-- **Equilíbrio** (Passiva): você ganha 1 Ponto de Atributo adicional nos Níveis 5 e 10. No entanto, só pode investir esses pontos adicionais no seu Atributo de menor valor. Você pode adicionar o Modificador do seu Atributo de menor valor ao seu BP, se assim desejar.
+- **Equilíbrio** (Passiva): você ganha 1 Ponto de Atributo adicional nos Níveis 5 e 10, mas só pode investi-lo no seu Atributo de menor valor. Além disso, você tem 1 Bênção em Testes que utilizem o Atributo de menor valor.
     
-    Ao adquirir esta Habilidade, você também ganha Grau 1 de PVs Máximos e de PMs Máximos permanentemente.
-
-### Bônus Generalista
-
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma
-
-- **Bônus Generalista** (Passiva | Alvo: você | Duração: um Encontro | Limite de Usos: duas vezes por Descanso Longo): ao iniciar um Encontro, você pode rolar Grau 1 e adicionar o resultado a um Atributo, à sua escolha, temporariamente, inclusive ultrapassando o Limite de Atributo.
-
-### Sem Especialidade
-
-**Custo de PHs**: 1
-
-- **Sem Especialidade** (Passiva): sempre que você receber um Ponto de Atributo, ele vai automaticamente para o seu Atributo de menor valor, sem que você possa optar pelo contrário, inclusive os da criação de personagem. Você também adiciona Grau 3 aos seus PVs Máximos nos Níveis 1, 5, 10, 15 e 20, desde que já possua esta Habilidade ao atingi-los.
-
-### Coveiro da Realeza
-
-**Custo de PHs**: 1 | **Requisitos de Habilidades**: "Sem Especialidade" de Custo 1
-
-- **Coveiro da Realeza** (Passiva | Limite de Usos: uma vez por Descanso Curto): caso um inimigo tenha Vantagem em um Ataque direcionado a você, essa Vantagem é anulada automaticamente.
+    Ao adquirir esta Habilidade, você também recebe permanentemente 1d4 PVs Máximos e 1d4 PMs Máximos.
     
-    Se todos os seus Atributos tiverem valor 3 ou superior, o Limite de Usos desta Habilidade passa a ser igual ao valor do seu maior Atributo por Descanso Curto.
 
-### Do Nada à Nata
+## Bônus Generalista
 
-**Custo de PHs**: 1 | **Outros Requisitos**: estar no Nível 1; não escolher outras Habilidades no Nível 1
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Força, Destreza, Inteligência, Instinto, Presença e Sorte
+
+- **Bônus Generalista** (Passiva | Duração: 1 Encontro | Limite de Usos: 2 vezes por Descanso): ao iniciar um Encontro, você pode rolar 1d4 e adicionar temporariamente o resultado a um Atributo, à sua escolha, inclusive ultrapassando o Limite de Atributo.
+
+## Sem Especialidade
+
+**Custo de Pontos de Habilidade**: 1
+
+- **Sem Especialidade** (Passiva): sempre que você receber um Ponto de Atributo, ele vai automaticamente para o seu Atributo de menor valor, sem que você possa optar pelo contrário, inclusive os da criação de personagem. Você também adiciona 1d8 aos seus PVs Máximos nos Níveis 1, 5, 10, 15 e 20, desde que já possua esta Habilidade ao atingi-los.
+
+## Coveiro da Realeza
+
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Habilidades**: "Sem Especialidade" de Custo 1
+
+- **Coveiro da Realeza** (Passiva | Limite de Usos: uma vez por Tratamento): caso um inimigo tenha Bênçãos em um Ataque direcionado a você, uma delas é anulada automaticamente.
+    
+    Se todos os seus Atributos tiverem valor 3 ou superior, o Limite de Usos passa a ser igual ao valor do seu maior Atributo por Tratamento.
+    
+
+## Do Nada à Nata
+
+**Custo de Pontos de Habilidade**: 1 | **Outros Requisitos**: estar no Nível 1; não escolher outras Habilidades no Nível 1
 
 - **Do Nada à Nata** (Passiva): você não ganha nada ao adquirir esta Habilidade, mas, ao atingir Níveis superiores, recebe os seguintes benefícios:
-    - Nível 5: +1 no BA de uma Salvaguarda, à sua escolha.
-    - Nível 10: +2 na Iniciativa.
-    - Nível 15: +1 Ponto de Atributo.
+    - Nível 5: 1 Bênção em uma Salvaguarda, à sua escolha;
+    - Nível 10: 1 de Vigor Temporário no primeiro Turno de cada Encontro;
+    - Nível 15: +1 Ponto de Atributo;
     - Nível 20: +1 Ponto de Habilidade.
 
-### Pau Para Toda Obra
+## Pau para Toda Obra
 
-**Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Força, Destreza, Inteligência, Instinto, Presença e Sorte
 
 Devido à falta de especialização, você consegue fazer qualquer coisa um pouco melhor do que uma pessoa comum. No entanto, isso o impede de realmente ser o melhor em algo.
 
-- **Pau Para Toda Obra** (Passiva): você recebe os seguintes bônus:
-    1. O Grau do seu Dado de Vida e o do seu Dado de Mana aumentam em um, respeitando o máximo de Grau 5. Esse aumento ocorre uma única vez.
-    2. Você recebe Grau 1 de PMs Máximos permanentemente.
-    3. Você tem +1 no BA de todas as Salvaguardas.
-    4. Você tem +1 de CA.
-    5. Você ganha +1 Ponto de Atributo.
+- **Pau para Toda Obra** (Passiva): você recebe os seguintes bônus:
+    1. +2 PVs Máximos por Nível;
+    2. 1d4 PMs Máximos, permanentemente;
+    3. 1 Bênção em todas as Salvaguardas;
+    4. +1 de Evasão;
+    5. +1 Ponto de Atributo.
 
-### Equilíbrio Aprimorado
+## Equilíbrio Aprimorado
 
-**Custo de PHs**: 2 | **Requisitos de Habilidades**: "Equilíbrio" de Custo 1
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Habilidades**: "Equilíbrio" de Custo 1
 
-- **Equilíbrio Aprimorado** (Passiva): você pode adicionar o Modificador do seu Atributo de menor valor ao BA de qualquer Teste, se assim desejar. Você também ganha 1 Ponto de Atributo adicional no Nível 15, mas só pode investi-lo no seu Atributo de menor valor.
+- **Equilíbrio Aprimorado** (Passiva): caso o seu Atributo de menor valor seja 2 ou superior, você tem 1 Bênção em qualquer Teste, ou 2 Bênçãos caso ele seja 8 ou superior. Você também ganha 1 Ponto de Atributo adicional no Nível 15, mas só pode investi-lo no seu Atributo de menor valor.
     
-    Por último, você pode escolher uma Habilidade de Custo 1 para a qual atenda aos requisitos e adquiri-la.
+    Por último, você pode adquirir uma Habilidade de Custo 1 para a qual atenda aos requisitos.
     
-- **Iniciativa Equilibrada** (Passiva | Limite de Usos: uma vez por Descanso Longo): você adiciona metade do seu Nível à Iniciativa.
+- **Começo Equilibrado** (Passiva | Limite de Usos: uma vez por Descanso): você recebe 2 de Vigor Temporário no primeiro Turno de um Encontro.
 
-### Agente Punitivo
+## Agente Punitivo
 
-**Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo ou Carisma
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Força, Destreza, Inteligência, Instinto, Presença ou Sorte
 
-Você pode adquirir esta Habilidade até 3 vezes. Cada aquisição aumenta a CD em 1 ponto.
+Você pode adquirir esta Habilidade até 3 vezes.
 
-- **Agente Punitivo** (Passiva): caso um alvo de algum efeito causado por você precise passar por uma Salvaguarda, a CD aumenta em 1 ponto.
+- **Agente Punitivo** (Passiva): caso um alvo de algum efeito causado por você precise fazer uma Salvaguarda, a CD aumenta em 1.
 
-### Equilíbrio Supremo
+## Equilíbrio Supremo
 
-**Custo de PHs**: 3 | **Requisitos de Habilidades**: "Equilíbrio Aprimorado" de Custo 2
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Habilidades**: "Equilíbrio Aprimorado" de Custo 2
 
-- **Equilíbrio Supremo** (Passiva): você adiciona o valor do seu Atributo de menor valor aos seus PVs Máximos e PMs Máximos permanentemente. Sua CA aumenta de acordo com o Modificador do seu Atributo de menor valor, se assim desejar. Você também ganha 2 Pontos de Atributo adicionais no Nível 20, mas só pode investi-los no seu Atributo de menor valor.
-- **Primeiro Uso Gratuito** (Passiva | Limite de Usos: uma vez por Descanso Longo): na primeira vez que utilizar uma Habilidade que tenha custo de Ações e de Mana, você não gasta nenhuma Ação nem Mana, e ela passa a custar uma Ação Livre. Este efeito só ocorre se você não tiver nenhum Atributo com valor abaixo de 0.
+- **Equilíbrio Supremo** (Passiva): você adiciona permanentemente o valor do seu Atributo de menor valor aos seus PVs Máximos e PMs Máximos. A sua Evasão aumenta em 1 para cada 3 pontos desse Atributo, até um máximo de +3. Você também ganha 2 Pontos de Atributo adicionais no Nível 20, mas só pode investi-los no seu Atributo de menor valor.
+- **Primeiro Uso Gratuito** (Passiva | Limite de Usos: uma vez por Descanso | Requisitos de Uso: não ter nenhum Atributo com valor abaixo de 0): na primeira vez que utilizar uma Habilidade que custe Vigor e Mana, você não gasta nenhum dos 2, e ela se torna uma Ação Livre.
 
-### Escalonador
+## Escalonador
 
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 4 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 4 de Força, Destreza, Inteligência, Instinto, Presença e Sorte
 
-- **Escalonador** (Passiva): quaisquer Escalas que você tiver passam a conceder também os bônus do próximo valor de Atributo que concede bônus (2, 4, 6, 8 ou 10), ainda que o seu valor de Atributo não seja suficiente. Você pode adquirir essa Habilidade uma segunda vez por 2 PHs adicionais, concedendo também os bônus do valor de Atributo que concede bônus seguinte ao já concedidos por essa Habilidade.
+- **Escalonador** (Passiva): para determinar o seu Dado de Atributo, considere cada um dos seus Atributos 2 pontos acima do valor real. Você pode adquirir esta Habilidade uma segunda vez, por 2 Pontos de Habilidade, para somar mais 2 pontos a essa conta. O dado máximo continua sendo 1d12.
 
-### Véu Despedaçado
+## Véu Despedaçado
 
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 7 de Constituição, Sabedoria, Força, Destreza, Arcano, Vínculo e Carisma
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 7 de Força, Destreza, Inteligência, Instinto, Presença e Sorte
 
 Você ultrapassa o ciclo de morte e vida do universo, observando-o como uma entidade superior, capaz de ver a efemeridade do momento. Você se torna um ser de natureza maior, atuando na realidade de maneira mais significativa.
 
-- **Ações Lendárias** (Passiva): você tem 3 Ações Lendárias, que podem ser usadas quando você quiser, independentemente da ordem de Iniciativa ou de ser o seu Turno. Você recarrega todas as suas Ações Lendárias a cada Rodada. Cada Ação Lendária permite realizar um dos efeitos a seguir:
-    - Passar em um Teste no qual tenha falhado.
-    - Remover completamente qualquer Condição Negativa que o esteja afetando.
-    - Realizar um Ataque.
-    - Estabilizar um aliado Morrendo apenas o tocando, fazendo com que ele volte à vida com metade dos seus PVs Máximos e removendo todos os seus Ferimentos Profundos. Você só pode fazer isso uma vez por Descanso Longo.
-    - Converter a Ação Lendária em uma Reação extra.
+- **Ações Lendárias** (Passiva): você tem 3 Ações Lendárias, que podem ser usadas quando você quiser, mesmo fora do seu Turno. Você recarrega todas elas a cada Rodada. Cada Ação Lendária permite realizar um dos efeitos a seguir:
+    - ser bem-sucedido em um Teste no qual tenha falhado;
+    - remover completamente qualquer Condição negativa que o esteja afetando;
+    - realizar um Ataque;
+    - estabilizar um aliado Morrendo apenas tocando-o, fazendo com que ele se levante com metade dos PVs Máximos e perca a Condição Morrendo. Você só pode fazer isso uma vez por Descanso;
+    - converter a Ação Lendária em 2 de Vigor Temporário, que só podem ser usados em Reações.

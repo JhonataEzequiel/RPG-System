@@ -1,86 +1,87 @@
-O Arquétipo do Ilusionista contém Habilidades que afetam diretamente o uso de Magias de Ilusão e de efeitos similares. Também faz referência a efeitos mentais, a Dano Psíquico e à comunicação entre as diferentes partes da psique.
+O Arquétipo do Ilusionista contém Habilidades que afetam diretamente o uso de Magias Ilusórias e de efeitos similares. Também faz referência a efeitos mentais, a Dano Psíquico e à comunicação entre as diferentes partes da psique.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
 |---|---|---|---|---|
-|Ventriloquia|1|3 de Carisma e 2 de Sabedoria|-|-|
-|Forçar Invisibilidade|1|2 de Carisma e 2 de Arcano|-|-|
-|Trapaceiro|1|1 de Carisma ou de Arcano|-|-|
-|Persona|1|2 de Carisma|-|-|
-|Sombra|2|3 de Carisma e 3 de Arcano|-|-|
-|Ego|2|3 de Carisma ou de Arcano|"Persona" de Custo 1|-|
-|Submundo|3|5 de Carisma ou de Arcano|-|-|
-|Herói|3|10 de Carisma|-|-|
-|Si-Mesmo|3|10 de Arcano ou de Carisma|"Herói" de Custo 3, "Submundo" de Custo 3|-|
+|Ventriloquia|1|3 de Presença e 2 de Instinto|–|–|
+|Forçar Invisibilidade|1|2 de Presença e 2 de Inteligência|–|–|
+|Trapaceiro|1|1 de Presença ou Inteligência|–|–|
+|Persona|1|2 de Presença|–|–|
+|Sombra|2|3 de Presença e 3 de Inteligência|–|–|
+|Ego|2|3 de Presença ou Inteligência|"Persona" de Custo 1|–|
+|Submundo|3|5 de Presença ou Inteligência|–|–|
+|Herói|3|10 de Presença|–|–|
+|Si-Mesmo|3|10 de Inteligência ou Presença|"Herói" de Custo 3, "Submundo" de Custo 3|–|
 
-### Ventriloquia
+## Ventriloquia
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Carisma e 2 de Sabedoria
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Presença e 2 de Instinto
 
 - **Ventriloquia** (Passiva): as suas Magias que façam um alvo ficar Encantado têm +2 na CD das Salvaguardas para resistir a elas.
 
-### Forçar Invisibilidade
+## Forçar Invisibilidade
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Carisma e 2 de Arcano
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Presença e 2 de Inteligência
 
-- **Forçar Invisibilidade** (Passiva | Limite de Usos: uma vez por alvo por Descanso Longo): ao fazer um alvo ficar Invisível de qualquer maneira, seja por Magias, Poções ou quaisquer outros meios, ele não perde mais a Condição Invisível na primeira Ação, Ação Bônus ou Reação que realizar, apenas na segunda. Por exemplo, se o alvo Atacar alguém, ele não sai mais da Invisibilidade, mas, caso use outra Ação, Ação Bônus ou Reação após isso, a Invisibilidade é quebrada. Esta Habilidade tem efeito apenas na primeira vez que você deixar um mesmo alvo Invisível. O limite é restaurado após um Descanso Longo. Você também pode ser alvo desta Habilidade.
+- **Forçar Invisibilidade** (Passiva | Limite de Usos: uma vez por alvo por Descanso): ao fazer um alvo ficar Invisível de qualquer maneira, seja por Magias, Poções ou quaisquer outros meios, ele não perde a Condição na primeira vez que fizer algo que a encerraria, apenas na segunda. Por exemplo, se o alvo Atacar alguém, ele continua Invisível, mas, caso Ataque novamente, a Condição é perdida. Você também pode ser o alvo desta Habilidade.
 
-### Trapaceiro
+## Trapaceiro
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 1 de Carisma ou de Arcano
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 1 de Presença ou Inteligência
 
-- **Trapaceiro** (Passiva | Limite de Usos: uma vez por Encontro): você pode conjurar uma Magia de custo base 0 de uma categoria de Magia que não seja de Ilusão e cujos requisitos você não atenda. Você não pode conhecer a Magia a priori. Você escolhe essa Magia ao ter um Descanso Longo e pode trocá-la a cada Descanso Longo.
+- **Trapaceiro** (Passiva | Limite de Usos: uma vez por Encontro): você pode conjurar uma Magia de custo base 0 que não seja Ilusória e cujos requisitos você não atenda. Você não pode conhecer a Magia previamente. Você a escolhe ao ter um Descanso e pode trocá-la a cada Descanso.
 
-### Persona
+## Persona
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Carisma
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Presença
 
-- **Persona** (Passiva): ao realizar um Teste de qualquer Perícia de Carisma, você pode adicionar Grau 1 ao resultado.
+- **Persona** (Passiva): você tem 1 Bênção em Testes de Arte que utilizem Presença.
     
-    Além disso, você não tem mais Falhas Críticas em Testes de Perícias de Carisma, nunca deixando a sua máscara social ser completamente desfeita quando precisa dela. Uma Falha Crítica nesses Testes é considerada uma falha normal.
+    Além disso, você nunca deixa a sua máscara social ser completamente desfeita quando precisa dela: uma Falha Crítica nesses Testes é considerada uma Falha.
+    
 
-### Sombra
+## Sombra
 
-**Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Carisma e 3 de Arcano
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Presença e 3 de Inteligência
 
-- **Sombra** (Passiva): qualquer Magia de Ilusão que tenha um efeito negativo sobre o alvo tem a CD para resistir a esses efeitos aumentada em 1 ponto. Além disso, sempre que uma Magia de Ilusão causar Dano Psíquico a um alvo, você pode converter metade desse dano em qualquer outro tipo de Dano Mágico, uma vez por Descanso Longo.
+- **Sombra** (Passiva): qualquer Magia Ilusória que tenha um efeito negativo sobre o alvo tem a CD para resistir a esse efeito aumentada em 1.
+- **Sombra Mutável** (Passiva | Limite de Usos: uma vez por Descanso): sempre que uma Magia Ilusória causar Dano Psíquico a um alvo, você pode converter metade desse dano em qualquer outro tipo de Dano Mágico.
 
-### Ego
+## Ego
 
-**Custo de PHs**: 2 | **Requisitos de Atributos**: 3 de Carisma ou de Arcano | **Requisitos de Habilidades**: "Persona" de Custo 1
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Presença ou Inteligência | **Requisitos de Habilidades**: "Persona" de Custo 1
 
 Ao escrever em um diário, você expõe parte da sua psique.
 
-- **Ego** (Passiva | Duração: até o fim do seu próximo Encontro | Requisitos de Uso: ter algo com que escrever, como Papel e Carvão): você pode escrever em um diário. Você escreve no seu diário ao ter um Descanso Longo. Ao fazer isso, role 1d4 e receba um dos bônus a seguir, de acordo com o resultado. Eles duram até o fim do seu próximo Encontro:
+- **Ego** (Passiva | Duração: até o fim do seu próximo Encontro | Requisitos de Uso: ter um diário e algo com que escrever, como Papel e Carvão): você escreve no seu diário ao ter um Descanso. Ao fazer isso, role 1d4 e receba um dos bônus a seguir, de acordo com o resultado:
+    1. você ganha 1 Ponto de Atuação;
+    2. você aprende uma Magia nova de custo base 1, de qualquer categoria que não seja a Ilusória, ignorando os requisitos;
+    3. as suas Magias Ilusórias que causem Dano Psíquico somam metade do seu Nível ao dano;
+    4. você recebe +10 de Defesa a Dano Psíquico.
+
+## Submundo
+
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 5 de Presença ou Inteligência
+
+- **Submundo** (Passiva): quando estiver Morrendo, adicione o seu valor de Presença à primeira instância de cura que receber.
+- **Retorno do Submundo** (Passiva | Limite de Usos: uma vez por Descanso): ao ser estabilizado, o seu valor de Morrendo diminui em 1.
+
+## Herói
+
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Presença
+
+- **Herói** (Ativa | Ação Livre | Limite de Usos: uma vez por Rodada): você abre mão de realizar Reações até o fim da Rodada atual para receber 2 de Vigor Temporário no seu próximo Turno. Esse Vigor não pode ser usado para causar efeitos negativos a nenhum alvo. Você pode conjurar uma Magia Ilusória cuja Conjuração custe 4 de Vigor ou menos gastando apenas esses 2 de Vigor Temporário. Isso não se aplica a Magias de Reação.
+
+## Si-Mesmo
+
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Inteligência ou Presença | **Requisitos de Habilidades**: "Herói" de Custo 3, "Submundo" de Custo 3
+
+Você controla a sua mente em sua totalidade, tendo total agência sobre si mesmo.
+
+- **Si-Mesmo** (Ativa | Ação Livre | Custo de Mana: 10 | Duração: até o fim do próximo Encontro): você se torna Imune à Condição Encantado.
+- **Tudo em Um** (Ativa | Custo de Mana: 10 | Alcance: Adjacente | Alvo: uma Criatura | Duração: até o fim do próximo Encontro ou até o alvo ter um Descanso, o que ocorrer primeiro | Limite de Usos: uma vez por Descanso | Requisitos de Uso: estar fora de combate, meditando durante um Descanso): você transfere uma característica sua para o alvo, que precisa aceitar recebê-la. Dentre as características que você pode passar, estão:
     
-    1. Você ganha 1 Ponto de Atuação;
-    2. Você aprende uma Magia nova de custo base 1 de qualquer categoria que não seja de Ilusão, ignorando os requisitos;
-    3. Adicione metade do seu BP ao dano de Magias de Ilusão que causem Dano Psíquico;
-    4. Você tem +10 de Resistência a Dano Psíquico.
-
-### Submundo
-
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 5 de Carisma ou de Arcano
-
-- **Submundo** (Passiva): quando estiver Morrendo, adicione o seu Modificador de Carisma ao resultado da primeira instância de cura que receber, aumentando-a. Você se estabiliza totalmente ao receber apenas duas instâncias de cura.
-
-### Herói
-
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Carisma
-
-- **Herói** (Ativa | Custo de Ações: Ação Livre | Alvo: você): você abdica da sua Reação da Rodada atual para obter uma Ação extra no seu próximo Turno. Essa Ação extra não pode ser direcionada a causar efeitos negativos a qualquer alvo. Você pode conjurar uma Magia de Ilusão cujo tempo de conjuração seja de duas Ações ou menos utilizando apenas a sua Ação extra, em vez de gastar duas Ações. Isso não se aplica a Magias cujo tempo de conjuração seja de uma Reação.
-
-### Si-Mesmo
-
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Arcano ou de Carisma | **Requisitos de Habilidades**: "Herói" de Custo 3, "Submundo" de Custo 3
-
-Você controla a sua mente em sua totalidade, tendo total agência de si mesmo.
-
-- **Si-Mesmo** (Ativa | Custo de Ações: Ação Livre | Custo de Mana: 10 PMs | Alvo: você | Duração: até o fim do próximo Encontro): você se torna Imune à Condição Encantado.
-    
-- **Tudo em Um** (Ativa | Custo de Mana: 10 PMs | Alcance: Toque | Alvo: uma criatura | Duração: até o fim do próximo Encontro ou até o alvo ter um Descanso Longo, o que ocorrer primeiro | Limite de Usos: uma vez por Descanso Longo): fora de combate, em uma meditação durante um Descanso Longo, você pode transferir uma característica sua para o alvo. A criatura precisa aceitar receber essa característica. Dentre as características que você pode passar, estão:
-    
-    - Quaisquer Resistências, Fraquezas ou Imunidades que você tiver (apenas uma);
-    - Algum bônus em um tipo de Teste específico;
-    - Características biológicas, como respirar debaixo d'água ou voar (a criatura adquire magicamente as partes biológicas necessárias).
+    - uma Defesa positiva ou negativa a um tipo de dano, ou uma Imunidade que você tiver;
+    - algum bônus em um tipo de Teste específico;
+    - características biológicas, como respirar debaixo d'água ou voar (a Criatura adquire magicamente as partes biológicas necessárias).
     
     Você não pode transferir Habilidades. Uma característica transferida é apenas copiada, o que significa que você ainda pode utilizá-la.
