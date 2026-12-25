@@ -1,32 +1,36 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Munição Elemental|3 PMs|5 de Arcano|
-|Esmagamento de Rochas|3 PMs|5 de Arcano|
-|Águas Dançantes|14 PMs|5 de Arcano|
-|Corpo Elemental|2 PMs|5 de Arcano|
+|Munição Elemental|3 PMs|5 de Inteligência|
+|Esmagamento de Rochas|3 PMs|5 de Inteligência|
+|Águas Dançantes|14 PMs|5 de Inteligência|
+|Corpo Elemental|2 PMs|5 de Inteligência|
 
-### Munição Elemental
+## Munição Elemental
 
-**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Ação Bônus | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 5 de Inteligência | **Conjuração**: 1 de Vigor | **Custo de Mana**: 3 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura | **Duração**: 1 Encontro
 
-Descrição: você conjura uma aljava ou uma bolsa pequena, à sua escolha, que guarda munição infinita até o fim da duração. A munição é do tipo correspondente à Arma equipada no momento, podendo ser Flechas, Virotes ou Balas. Cada munição causa um adicional de Grau 3 de Dano Elemental, à sua escolha entre Ígneo, Elétrico ou Gélido.
+Você conjura uma aljava ou uma bolsa pequena, à sua escolha, que guarda munição infinita até o fim da duração. A munição é do tipo correspondente à Arma equipada no momento, podendo ser Flechas, Virotes ou Balas. Cada munição causa uma instância adicional de Dano Elemental, à sua escolha entre Ígneo, Elétrico ou Gélido.
 
-### Esmagamento de Rochas
+## Esmagamento de Rochas
 
-**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 9 metros + Deslocamento | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 5 de Inteligência | **Conjuração**: 4 de Vigor | **Custo de Mana**: 3 PMs | **Alcance**: 9 metros + Deslocamento | **Alvo**: uma Criatura
 
-Descrição: você comanda o solo ao redor para se reunir e formar duas pilastras que saem do chão e pressionam o alvo, causando Grau 6 de Dano de Impacto.
+Você comanda o solo ao redor para se reunir e formar 2 pilastras que saem do chão e pressionam o alvo, causando uma instância de Dano de Impacto.
 
-### Águas Dançantes
+## Águas Dançantes
 
-**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 14 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Alvo**: até duas criaturas | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 5 de Inteligência | **Conjuração**: 6 de Vigor | **Custo de Mana**: 14 PMs | **Alcance**: 18 metros | **Alvo**: até 2 Criaturas | **Duração**: 3 Rodadas
 
-Descrição: uma pequena corrente de água começa a serpentear pelo campo de batalha e se divide entre os alvos, os atingindo e se mesclando ao corpo deles, o que diminui a potência de ataques direcionados a eles. A CA dos alvos aumenta em 2 pontos pela duração. Quando a Magia acabar, eles ganham +1,5 metro de Deslocamento pelo resto do Encontro.
+Uma pequena corrente de água começa a serpentear pelo campo de batalha e se divide entre os alvos, atingindo-os e mesclando-se ao corpo deles, o que diminui a potência dos Ataques direcionados a eles. A Defesa Física e a Defesa Mágica dos alvos aumentam em 3 pela duração. Quando a Magia acaba, eles ganham +1,5 metro de Deslocamento pelo resto do Encontro.
 
-### Corpo Elemental
+## Corpo Elemental
 
-**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: Reação | **Alvo**: você | **Duração**: até o início do seu próximo Turno | **Requisitos de Uso**: ser alvo de uma instância de Dano Elemental
+**Requisitos de Atributos**: 5 de Inteligência | **Tipo de Ação**: Reação | **Gatilho**: ser alvo de uma instância de Dano Elemental | **Conjuração**: 1 de Vigor | **Custo de Mana**: 2 PMs | **Duração**: até o início do seu próximo Turno
 
-Descrição: você escolhe um dos três elementos (Ígneo, Elétrico ou Gélido) e muda temporariamente a composição do seu corpo para ele, ficando Imune ao tipo de dano escolhido pela duração.
+Você escolhe um dos 3 elementos (Ígneo, Elétrico ou Gélido) e muda temporariamente a composição do seu corpo para ele, ficando Imune ao tipo de dano escolhido pela duração.
 
-- **Aura Elemental** (Custo de Mana adicional: 11 PMs): você cria uma aura ao seu redor que emana o poder do elemento escolhido. A duração da Magia passa a ser de 3 Rodadas, e todas as criaturas que terminarem o Turno dentro de uma Esfera de 4,5 metros de raio com origem em você fazem uma Salvaguarda de Destreza. Em caso de falha, recebem Grau 6 de dano do elemento escolhido. Em caso de sucesso, recebem metade do dano.
+- **Aura Elemental** (Custo de Mana adicional: 11): você cria ao seu redor uma aura que emana o poder do elemento escolhido, em uma Esfera 4,5 centrada em você. A duração da Magia passa a ser de 3 Rodadas, e todas as Criaturas que terminarem o Turno dentro da aura fazem uma Salvaguarda de Reflexos. A aura não é um Ataque.
+    - **Falha Crítica**: igual à Falha.
+    - **Falha**: a Criatura recebe uma instância de dano do elemento escolhido.
+    - **Sucesso**: a Criatura recebe metade do dano.
+    - **Sucesso Crítico**: igual ao Sucesso.

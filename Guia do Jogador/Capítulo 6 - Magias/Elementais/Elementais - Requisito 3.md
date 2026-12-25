@@ -1,32 +1,48 @@
-| Magia            | Custo Base de Mana | Requisitos de Atributos |
-| ---------------- | ------------------ | ----------------------- |
-| Bola de Fogo     | 5 PMs              | 3 de Arcano             |
-| Muralha de Vento | 5 PMs              | 3 de Arcano             |
-| Relâmpago        | 2 PMs              | 3 de Arcano             |
-| Lâmina Corrosiva | 5 PMs              | 3 de Arcano             |
+| Magia            | Custo de Mana | Requisitos de Atributos |
+| ---------------- | ------------- | ----------------------- |
+| Bola de Fogo     | 5 PMs         | 3 de Inteligência       |
+| Muralha de Vento | 5 PMs         | 3 de Inteligência       |
+| Relâmpago        | 2 PMs         | 3 de Inteligência       |
+| Lâmina Corrosiva | 5 PMs         | 3 de Inteligência       |
 
-### Bola de Fogo
+## Bola de Fogo
 
-**Requisitos de Atributos**: 3 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 45 metros | **Alvo**: criaturas em uma Esfera de 6 metros de raio | **Duração**: Instantânea
+**Requisitos de Atributos**: 3 de Inteligência | **Conjuração**: 4 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: 45 metros | **Área**: Esfera 6
 
-Descrição: você arremessa uma bola de fogo que explode no local do impacto, causando Grau 5 de Dano Ígneo a todas as criaturas na área. Elas fazem uma Salvaguarda de Destreza. Em caso de sucesso, recebem metade do dano.
+Você arremessa uma bola de fogo que explode no local do impacto, causando uma instância de Dano Ígneo a todas as Criaturas na área. Elas fazem uma Salvaguarda de Reflexos. Esta Magia não é um Ataque.
 
-### Muralha de Vento
+**Falha Crítica**: igual à Falha.
 
-**Requisitos de Atributos**: 3 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: Reação | **Alcance**: 3 metros | **Alvo**: criaturas atrás de uma Linha de 3 metros | **Duração**: Instantânea
+**Falha**: a Criatura recebe o dano.
 
-Descrição: você traça uma linha horizontal no chão à sua frente, que tem como extensão o alcance da Magia, e faz surgir uma barreira de vento que bloqueia qualquer projétil que cause Dano Físico, anulando completamente o dano. A barreira desaparece logo após bloquear o projétil. Caso o projétil cause algum tipo de Dano Mágico, ele ainda passa pela barreira, mas a potência dele é diminuída: quem estiver atrás da barreira recebe Grau 2 a menos de dano, independentemente do tipo.
+**Sucesso**: a Criatura recebe metade do dano.
 
-- **Barreira Absoluta** (Custo de Mana adicional: 9 PMs): a barreira bloqueia qualquer projétil, independentemente da origem.
+**Sucesso Crítico**: igual ao Sucesso.
 
-### Relâmpago
+## Muralha de Vento
 
-**Requisitos de Atributos**: 3 de Arcano | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em uma Linha de 12 metros a partir de você | **Duração**: Instantânea
+**Requisitos de Atributos**: 3 de Inteligência | **Tipo de Ação**: Reação | **Gatilho**: um projétil ser disparado contra você ou alguém atrás de você | **Conjuração**: 2 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: 3 metros
 
-Descrição: você conjura um relâmpago que acerta todos os alvos em uma linha reta, atravessando todas as criaturas. O relâmpago é parado por superfícies sólidas, como paredes. As criaturas atingidas fazem uma Salvaguarda de Destreza. Em caso de falha, recebem Grau 4 de Dano Elétrico. Em caso de sucesso, recebem metade do dano.
+Você traça no chão uma linha horizontal de 3 metros à sua frente e faz surgir uma barreira de vento que bloqueia o projétil, anulando completamente o Dano Físico dele. A barreira desaparece logo após bloqueá-lo. Caso o projétil cause algum tipo de Dano Mágico, ele ainda passa pela barreira, mas a potência dele é diminuída: o dano recebido por quem estiver atrás dela, independentemente do tipo, é reduzido em 2d6.
 
-### Lâmina Corrosiva
+- **Barreira Absoluta** (Custo de Mana adicional: 9): a barreira bloqueia qualquer projétil, independentemente do tipo de dano.
 
-**Requisitos de Atributos**: 3 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+## Relâmpago
 
-Descrição: você faz energia mágica correr pelo corpo do alvo e passar para a Arma dele. A Arma é imbuída com ácido e causa Grau 4 de Dano Ácido adicional em cada Ataque. O primeiro Ataque bem-sucedido diminui em 1 ponto a CA do alvo desse Ataque até o fim da duração.
+**Requisitos de Atributos**: 3 de Inteligência | **Conjuração**: 6 de Vigor | **Custo de Mana**: 2 PMs | **Área**: Linha 12 x 1,5
+
+Você conjura um relâmpago que segue em linha reta, atravessando todas as Criaturas. Ele é parado por superfícies sólidas, como paredes. As Criaturas atingidas fazem uma Salvaguarda de Reflexos. Esta Magia não é um Ataque.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: a Criatura recebe uma instância de Dano Elétrico.
+
+**Sucesso**: a Criatura recebe metade do dano.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Lâmina Corrosiva
+
+**Requisitos de Atributos**: 3 de Inteligência | **Conjuração**: 2 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura | **Duração**: 1 Encontro
+
+Você faz energia mágica correr pelo corpo do alvo e passar para a Arma dele. A Arma é imbuída com ácido e causa uma instância de Dano Ácido adicional em cada Ataque. O primeiro Ataque bem-sucedido diminui em 2 a Defesa Física do alvo desse Ataque até o fim da duração.
