@@ -1,30 +1,30 @@
 O Arquétipo do Bárbaro contém Habilidades que governam a ferocidade em batalha. Normalmente, os bárbaros não utilizam Armadura e são extremamente resilientes.
 
-|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Mente Simples|1|–|–|estar no Nível 1|
-|Arremessar Criaturas|1|3 de Força|–|–|
-|Força Intimidadora|1|3 de Força|–|–|
-|Devorador de Pânico|1|–|"Força Intimidadora" de Custo 1|–|
-|Rachadura Celestial|1|3 de Força|–|–|
-|Marcas de Guerra|1|0 de Instinto|–|–|
-|Fúria|1|2 de Força ou Destreza|–|–|
-|Descuidado|1|–|–|–|
-|Canhão de Vidro|1|máximo de 5 de Força|–|não ter adquirido a Habilidade "Defesa sem Armadura" de Custo 1|
-|Defesa sem Armadura|1|–|–|não ter adquirido a Habilidade "Canhão de Vidro" de Custo 1|
-|À Moda Antiga|1|3 de Destreza ou Força|–|–|
-|Berserk|1|3 de Força|–|–|
-|Ataque Descontrolado|2|6 de Força|–|–|
-|Marcas de Guerra Melhorada|2|–|"Marcas de Guerra" de Custo 1|–|
-|Sem Controle|2|6 de Força|–|–|
-|Força Salvadora|3|10 de Força|"Força Intimidadora" de Custo 1|–|
-|Fúria Aprimorada|3|9 de Força|"Fúria" de Custo 1|–|
-|Engodo da Ira|3|–|"Fúria" de Custo 1|–|
-|Crítico Garantido|3|10 de Força ou Destreza|–|–|
-|Violência|3|10 de Força|–|–|
-|Potência Pura|3|8 de Força|–|–|
-|Diamante|3|10 de Força|–|–|
-|Guiado por Ódio|3|10 de Força|–|–|
+| Habilidade                 | Custo de Pontos de Habilidade | Requisitos de Atributos | Requisitos de Habilidades       | Outros Requisitos                                               |
+| -------------------------- | ----------------------------- | ----------------------- | ------------------------------- | --------------------------------------------------------------- |
+| Mente Simples              | 1                             | –                       | –                               | estar no Nível 1                                                |
+| Arremessar Criaturas       | 1                             | 3 de Força              | –                               | –                                                               |
+| Força Intimidadora         | 1                             | 3 de Força              | –                               | –                                                               |
+| Devorador de Pânico        | 1                             | –                       | "Força Intimidadora" de Custo 1 | –                                                               |
+| Rachadura Celestial        | 1                             | 3 de Força              | –                               | –                                                               |
+| Marcas de Guerra           | 1                             | 0 de Instinto           | –                               | –                                                               |
+| Fúria                      | 1                             | 2 de Força ou Destreza  | –                               | –                                                               |
+| Descuidado                 | 1                             | –                       | –                               | –                                                               |
+| Canhão de Vidro            | 1                             | máximo de 5 de Força    | –                               | não ter adquirido a Habilidade "Defesa sem Armadura" de Custo 1 |
+| Defesa sem Armadura        | 1                             | –                       | –                               | não ter adquirido a Habilidade "Canhão de Vidro" de Custo 1     |
+| À Moda Antiga              | 1                             | 3 de Destreza ou Força  | –                               | –                                                               |
+| Berserk                    | 1                             | 3 de Força              | –                               | –                                                               |
+| Ataque Descontrolado       | 2                             | 6 de Força              | –                               | –                                                               |
+| Marcas de Guerra Melhorada | 2                             | –                       | "Marcas de Guerra" de Custo 1   | –                                                               |
+| Sem Controle               | 2                             | 6 de Força              | –                               | –                                                               |
+| Força Salvadora            | 3                             | 10 de Força             | "Força Intimidadora" de Custo 1 | –                                                               |
+| Fúria Aprimorada           | 3                             | 9 de Força              | "Fúria" de Custo 1              | –                                                               |
+| Engodo da Ira              | 3                             | –                       | "Fúria" de Custo 1              | –                                                               |
+| Crítico Garantido          | 3                             | 10 de Força ou Destreza | –                               | –                                                               |
+| Violência                  | 3                             | 10 de Força             | –                               | –                                                               |
+| Potência Pura              | 3                             | 8 de Força              | –                               | –                                                               |
+| Diamante                   | 3                             | 10 de Força             | –                               | –                                                               |
+| Guiado por Ódio            | 3                             | 10 de Força             | –                               | –                                                               |
 
 ## Mente Simples
 

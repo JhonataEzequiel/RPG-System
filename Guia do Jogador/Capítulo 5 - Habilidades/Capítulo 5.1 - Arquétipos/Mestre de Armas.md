@@ -1,0 +1,1 @@
+O Arquétipo do Mestre de Armas contém Habilidades relacionas ao manuseio dos mais diversos tipos de Armas Corpo a Corpo.

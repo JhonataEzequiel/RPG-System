@@ -1,4 +1,4 @@
-O Arquétipo do Caçador representa o patrulheiro das florestas, especialista em observar os seus arredores. Normalmente, ele se utiliza de Ataques à distância para abater os seus alvos, portanto as Habilidades que beneficiam exclusivamente esse tipo de ofensiva estão aqui.
+O Arquétipo do Patrulheiro representa o andarilho das florestas, especialista em observar os seus arredores. Normalmente, ele se utiliza de Ataques à distância para abater os seus alvos, portanto as Habilidades que beneficiam exclusivamente esse tipo de ofensiva estão aqui.
 
 |Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
 |---|---|---|---|---|

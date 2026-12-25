@@ -16,12 +16,11 @@ O Arquétipo do Artífice contém Habilidades relacionadas à criação de bugig
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Inteligência
 
-- **Autômatos Menores** (Passiva): você consegue criar pequenos autômatos a partir de materiais encontrados pelo caminho, compostos de metais, minerais e outros materiais necessários. Você escolhe a aparência deles na hora da confecção. Você gasta 5 PO e 1 hora para confeccionar cada autômato. Há um limite de autômatos ativos ao mesmo tempo, que vale para todos os tipos de autômato que você cria e é aumentado por outras Habilidades. Com esta Habilidade, o limite é 1.
+- **Autômatos Menores** (Passiva): você consegue criar pequenos autômatos a partir de Materiais encontrados pelo caminho, compostos de metais, minerais e outros Materiais necessários. Você escolhe a aparência deles na hora da confecção. Você gasta 5 PO e 1 hora para confeccionar cada autômato. Há um limite de autômatos ativos ao mesmo tempo, que vale para todos os tipos de autômato que você cria e é aumentado por outras Habilidades. Com esta Habilidade, o limite é 1.
     
-    Eles são de Tamanho Pequeno e podem andar, com um Deslocamento de 9 metros. Além disso, podem realizar qualquer Ação Livre possível. Alguns exemplos de atividades que um Autômato Menor pode fazer são: pegar um item, levar um item até um local, puxar uma alavanca, limpar um local e cozinhar receitas simples. A Evasão deles é 4 + metade do seu Nível, e eles possuem 10 PVs. Todos os Atributos deles são -1. Esses autômatos conseguem seguir um único comando antes de descarregarem.
+    Eles são de Tamanho Pequeno e podem andar, com um Deslocamento de 9 metros. Além disso, podem realizar qualquer Ação Livre possível. Alguns exemplos de atividades que um Autômato Menor pode fazer são: pegar um item, levar um item até um local, puxar uma alavanca, limpar um local e cozinhar receitas simples. A Evasão deles é 4 + metade do seu Nível, e eles possuem 10 PVs. Todos os Atributos deles são -1. Esses autômatos conseguem seguir um único comando antes de descarregarem. O Vigor Máximo deles é 3.
     
-    Todos os seus autômatos precisam de energia para funcionar. Para isso, eles devem ter passado 10 minutos sob a luz do sol nas últimas 24 horas ou ter sido energizados com Mana, o que custa 1d4 PMs e os energiza por 24 horas. Sem energia, eles não funcionam, e um autômato descarregado precisa ser energizado novamente. Em combate, os seus autômatos agem imediatamente após o seu Turno.
-    
+    Todos os seus autômatos precisam de energia para funcionar. Para isso, eles devem ter passado 10 minutos sob a luz do sol nas últimas 24 horas ou ter sido energizados com Mana, o que custa 1d4 PMs e os energiza por 24 horas. Sem energia, eles não funcionam, e um autômato descarregado precisa ser energizado novamente. Em combate, os seus autômatos agem no seu Turno.
 
 ## Mecânico
 
@@ -78,18 +77,16 @@ Qualquer coisa que seja considerada um Objeto pode ser guardada na gaiola. O tem
 - **Autômatos Maiores** (Passiva): você agora cria Autômatos Medianos na metade do tempo normal e também consegue criar autômatos mais capazes. Esses Autômatos Maiores possuem as mesmas capacidades e seguem as mesmas regras dos Autômatos Medianos (comandos, energia, Deslocamento, Vigor e descarga), com as seguintes diferenças: eles são de Tamanho Grande, todos os seus Atributos são iguais a 4, a Evasão deles é 8, e seus PVs são 6d10 + seu Nível.
     
     O seu limite de autômatos ativos passa a ser 3. Você gasta o equivalente a 35 PO em materiais e 8 horas para criar um Autômato Maior.
-    
 
 ## Engenharia Reversa
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 7 de Inteligência
 
-- **Engenharia Reversa** (Passiva): você consegue analisar e recriar invenções mecânicas que encontrar pelo caminho, como autômatos, armadilhas, dispositivos e mecanismos complexos. Você não pode analisar nem recriar autômatos e itens advindos de Magias, como golens invocados.
+- **Engenharia Reversa** (Passiva): você consegue analisar e recriar invenções mecânicas que encontrar pelo caminho, como autômatos, armadilhas, dispositivos e mecanismos complexos. Você não pode analisar nem recriar autômatos e itens advindos de Magias, como golems invocados.
     
     O tempo para analisar uma invenção é de 4 horas, e você precisa ter acesso físico a ela durante esse tempo. Você consegue memorizar uma quantidade de invenções igual à soma de metade da sua Inteligência e metade do seu Instinto. Caso tenha Papel e tinta, pode registrar esquemas de invenções adicionais, gastando uma folha por invenção. As invenções registradas não contam para o limite de memória, mas você precisa ter o esquema em mãos para recriá-las.
     
     Para recriar uma invenção, você precisa de materiais e tempo definidos pelo Mestre de acordo com a complexidade dela. Como referência, uma invenção simples não deveria custar mais do que 10 PO nem demorar mais do que 1 hora. Invenções mais complexas, como autômatos, usam como parâmetro os custos e tempos das Habilidades de Artífice.
-    
 
 ## Baterias
 

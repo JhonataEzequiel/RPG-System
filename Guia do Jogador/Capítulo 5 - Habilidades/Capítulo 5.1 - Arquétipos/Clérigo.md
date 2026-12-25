@@ -1,22 +1,22 @@
 O Arquétipo do Clérigo contém Habilidades relacionadas a poderes e deveres sacerdotais.
 
-|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Agente Divino|1|2 de Instinto|–|–|
-|Devoção|1|1 de Instinto|–|seguir uma divindade ou um ideal|
-|Porteiro do Divino|1|3 de Instinto|"Devoção" de Custo 1|–|
-|Barreira Celestial|1|2 de Instinto|–|–|
-|Salvação Maravilhosa|1|4 de Instinto|–|–|
-|Luz da Madrugada|2|5 de Instinto ou Presença|–|–|
-|Ciclo Cármico|2|3 de Instinto|–|–|
-|Transpor Energia|2|5 de Instinto ou Presença|–|–|
-|Talento Divino|2|3 de Instinto ou Presença|–|–|
-|Inatingível|2|10 de Instinto|–|–|
-|Guardar Milagres|3|3 de Instinto ou Presença|–|–|
-|Pacto Derradeiro|3|3 de Força e 3 de Instinto|–|ter estado com a Condição Morrendo ao menos uma vez|
-|Querido Deus|3|10 de Força e 8 de Instinto|–|–|
-|Santidade|3|10 de Instinto|"Devoção" de Custo 1|ter permanecido por 24 horas com Exausto 5|
-|Apocatástase|3|–|"Santidade" de Custo 3|–|
+| Habilidade           | Custo de Pontos de Habilidade | Requisitos de Atributos     | Requisitos de Habilidades | Outros Requisitos                                   |
+| -------------------- | ----------------------------- | --------------------------- | ------------------------- | --------------------------------------------------- |
+| Agente Divino        | 1                             | 2 de Instinto               | –                         | –                                                   |
+| Devoção              | 1                             | 1 de Instinto               | –                         | seguir uma divindade ou um ideal                    |
+| Porteiro do Divino   | 1                             | 3 de Instinto               | "Devoção" de Custo 1      | –                                                   |
+| Barreira Celestial   | 1                             | 2 de Instinto               | –                         | –                                                   |
+| Salvação Maravilhosa | 1                             | 4 de Instinto               | –                         | –                                                   |
+| Luz da Madrugada     | 2                             | 5 de Instinto ou Presença   | –                         | –                                                   |
+| Ciclo Cármico        | 2                             | 3 de Instinto               | –                         | –                                                   |
+| Transpor Energia     | 2                             | 5 de Instinto ou Presença   | –                         | –                                                   |
+| Talento Divino       | 2                             | 3 de Instinto ou Presença   | –                         | –                                                   |
+| Inatingível          | 2                             | 10 de Instinto              | –                         | –                                                   |
+| Guardar Milagres     | 3                             | 3 de Instinto ou Presença   | –                         | –                                                   |
+| Pacto Derradeiro     | 3                             | 3 de Força e 3 de Instinto  | –                         | ter estado com a Condição Morrendo ao menos uma vez |
+| Querido Deus         | 3                             | 10 de Força e 8 de Instinto | –                         | –                                                   |
+| Santidade            | 3                             | 10 de Instinto              | "Devoção" de Custo 1      | ter permanecido por 24 horas com Exausto 5          |
+| Apocatástase         | 3                             | –                           | "Santidade" de Custo 3    | –                                                   |
 
 ## Agente Divino
 

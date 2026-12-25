@@ -65,7 +65,6 @@ Você tem acesso a um baralho de cartas que, a princípio, estão em branco. A o
     Ao puxar as 4 cartas, você pode puxar uma quinta, a carta coringa, sem Custo de Mana nem de Vigor. Ela concede os efeitos de todas as outras ao mesmo tempo. Você recebe os efeitos positivos e escolhe um alvo para os efeitos negativos.
     
     O alvo da carta de Paus pode repetir a Salvaguarda no início de cada um dos Turnos dele, ao custo de 2 de Vigor, com os mesmos resultados.
-    
     - **Falha Crítica**: igual à Falha.
     - **Falha**: o Deslocamento do alvo é reduzido pela metade, e ele não pode usar nenhuma Ação de Movimento além de Andar.
     - **Sucesso**: o Deslocamento do alvo diminui em apenas 1,5 metro, e ele pode usar outras Ações de Movimento normalmente.
