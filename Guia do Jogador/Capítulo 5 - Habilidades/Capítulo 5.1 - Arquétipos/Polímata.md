@@ -1,117 +1,123 @@
-O Arquétipo do Polímata diz respeito a Habilidades que não necessariamente pertencem a outros Arquétipos ou que têm usos diversos.
+O Arquétipo do Polímata contém Habilidades que não necessariamente pertencem a outros Arquétipos ou que têm usos diversos.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
 |---|---|---|---|---|
-|Riqueza Inicial|1|-|-|estar no Nível 1|
-|Bom Início|1|-|-|estar no Nível 1|
-|Engrenagem|1|3 de Arcano|-|-|
-|Contrário|1|-|-|-|
-|Habitante das Cavernas|1|-|-|-|
-|Cópia Amistosa|1|2 de Carisma|-|-|
-|Esquecimento|1|4 de Sabedoria|-|-|
-|Pacifista|1|-|-|-|
-|Amostra Grátis|2|-|-|-|
-|Reserva Extra|2|-|-|estar no Nível 10 ou superior|
-|Canivete|2|-|-|-|
-|Eremita|3|7 de Constituição ou Sabedoria|-|-|
-|Transcender a Matéria|3|10 de Sabedoria, Arcano e Vínculo|-|-|
-|Trocar de Lado|3|10 de Arcano|-|-|
+|Riqueza Inicial|1|–|–|estar no Nível 1|
+|Bom Início|1|–|–|estar no Nível 1|
+|Engrenagem|1|3 de Inteligência|–|–|
+|Contrário|1|–|–|–|
+|Habitante das Cavernas|1|–|–|–|
+|Cópia Amistosa|1|2 de Presença|–|–|
+|Esquecimento|1|4 de Instinto|–|–|
+|Pacifista|1|–|–|–|
+|Amostra Grátis|2|–|–|–|
+|Reserva Extra|2|–|–|estar no Nível 10 ou superior|
+|Canivete|2|–|–|–|
+|Eremita|3|7 de Força ou Instinto|–|–|
+|Transcender a Matéria|3|10 de Instinto e 10 de Inteligência|–|–|
+|Trocar de Lado|3|10 de Inteligência|–|–|
 
-### Riqueza Inicial
+## Riqueza Inicial
 
-**Custo de PHs**: 1 | **Outros Requisitos**: estar no Nível 1
+**Custo de Pontos de Habilidade**: 1 | **Outros Requisitos**: estar no Nível 1
 
-- **Riqueza Inicial** (Passiva): você tem +150 PO disponíveis para adquirir o seu Equipamento Inicial. Você pode adquirir esta Habilidade múltiplas vezes.
+- **Riqueza Inicial** (Passiva): você tem +150 PO disponíveis para adquirir o seu equipamento inicial. Você pode adquirir esta Habilidade múltiplas vezes.
 
-### Bom Início
+## Bom Início
 
-**Custo de PHs**: 1 | **Outros Requisitos**: estar no Nível 1
+**Custo de Pontos de Habilidade**: 1 | **Outros Requisitos**: estar no Nível 1
 
-- **Bom Início** (Passiva): você recebe mais 1 Ponto de Atributo para alocar como quiser, respeitando o Limite de Atributo, além de Grau 2 de PVs Máximos.
+- **Bom Início** (Passiva): você recebe mais 1 Ponto de Atributo para alocar como quiser, respeitando o Limite de Atributo, além de 1d6 PVs Máximos.
 
-### Engrenagem
+## Engrenagem
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 3 de Arcano
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Inteligência
 
-- **Engrenagem** (Passiva): você aprende rapidamente os movimentos dos seus inimigos, agindo como uma máquina em combate. No terceiro Encontro após um Descanso Longo, você adiciona o seu Modificador de Arcano à Iniciativa. Do quarto Encontro em diante, adiciona o valor inteiro do Atributo, em vez do Modificador.
+- **Engrenagem** (Passiva): você aprende rapidamente os movimentos dos seus inimigos, agindo como uma máquina em combate. No terceiro Encontro após um Descanso, você recebe 1 de Vigor Temporário no seu primeiro Turno. Do quarto Encontro em diante, recebe 2 em vez de 1. Esse Vigor Temporário acaba ao final desse Turno.
 
-### Contrário
+## Contrário
 
-**Custo de PHs**: 1
+**Custo de Pontos de Habilidade**: 1
 
-- **Contrário** (Passiva): você prefere situações em que o desafio é maior e, por isso, se dá bem nelas. No entanto, quanto mais fácil um desafio, mais difícil ele é para você. Sempre que receber um bônus positivo em Testes, como +1 ou Vantagem, ele se torna negativo, passando a ser -1 ou Desvantagem. Analogamente, sempre que receber um bônus negativo, ele se torna positivo.
+- **Contrário** (Passiva): você prefere situações em que o desafio é maior e, por isso, se dá bem nelas. No entanto, quanto mais fácil um desafio, mais difícil ele é para você. Sempre que receber um bônus em um Teste, como uma Bênção ou +1, ele se torna uma penalidade, passando a ser uma Maldição ou -1. Analogamente, sempre que receber uma penalidade, ela se torna um bônus.
     
-    O BP, as Escalas e os demais bônus de itens não entram no cálculo desta Habilidade. No entanto, bônus concedidos por Condições, outras Habilidades, Magias e quaisquer efeitos situacionais estão sujeitos a ela.
+    Os Atributos, as Bênçãos e Maldições que eles concedem e os bônus de itens não entram no cálculo desta Habilidade. No entanto, bônus e penalidades concedidos por Condições, outras Habilidades, Magias e quaisquer efeitos situacionais estão sujeitos a ela.
+    
 
-### Habitante das Cavernas
+## Habitante das Cavernas
 
-**Custo de PHs**: 1
+**Custo de Pontos de Habilidade**: 1
 
-- **Habitante das Cavernas** (Passiva | Alcance: Deslocamento): você se guia bem em locais escuros e cavernosos, adquirindo Visão na Penumbra. Você pode adquirir esta Habilidade uma segunda vez para ter Visão no Escuro no lugar da Visão na Penumbra, e o alcance também é dobrado.
+- **Habitante das Cavernas** (Passiva | Alcance: Deslocamento): você se guia bem em locais escuros e cavernosos, adquirindo Visão no Escuro. Você pode adquirir esta Habilidade uma segunda vez para que o alcance dela passe a ser 2 x Deslocamento.
 
-### Cópia Amistosa
+## Cópia Amistosa
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 2 de Carisma
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Presença
 
 Você aprendeu uma maneira de transferir conhecimento apenas por ter uma aliança com alguém, criando um laço de amizade e aprendendo como aquela pessoa pensa.
 
-- **Cópia Amistosa** (Passiva | Alvo: uma Habilidade de um aliado | Duração: até o fim do próximo Encontro): você pode copiar uma Habilidade de um aliado com o qual tenha compartilhado ao menos três Descansos Longos. Esse requisito é necessário para realizar qualquer cópia. Você copia uma Habilidade por vez, e Habilidades de Raça não podem ser copiadas. Ao ter um Descanso Longo, você recebe uma cópia dessa Habilidade até o fim do próximo Encontro. Você ignora os requisitos de Atributos dela, mas ainda precisa cumprir quaisquer outros. A cópia não custa PHs, por ser temporária, mas você ainda gasta Mana para utilizá-la, se necessário.
+- **Cópia Amistosa** (Passiva | Alvo: uma Habilidade de um aliado | Duração: até o fim do próximo Encontro): você pode copiar uma Habilidade de um aliado com o qual tenha compartilhado ao menos 3 Descansos. Esse requisito é necessário para realizar qualquer cópia. Você copia uma Habilidade por vez, e Habilidades de Raça não podem ser copiadas. Ao ter um Descanso, você recebe uma cópia dessa Habilidade até o fim do próximo Encontro. Você ignora os Requisitos de Atributos dela, mas ainda precisa cumprir quaisquer outros. A cópia não custa Pontos de Habilidade, por ser temporária, mas você ainda gasta Mana para utilizá-la, se necessário.
 
-### Esquecimento
+## Esquecimento
 
-**Custo de PHs**: 1 | **Requisitos de Atributos**: 4 de Sabedoria
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 4 de Instinto
 
-- **Esquecimento** (Ativa | Custo de Ações: Reação | Limite de Usos: uma vez por Descanso Longo): fora de combate, você escolhe uma Habilidade ativa ou uma Magia que custe uma Ação Bônus ou uma Ação e a esquece temporariamente. Ao fazer isso, você pode utilizá-la como uma Reação ao final do Turno de qualquer participante de um Encontro, com exceção do seu. Você ainda paga o custo de Mana normalmente, se houver, e não pode utilizar a Habilidade ou Magia escolhida até usar essa Reação.
+- **Esquecimento** (Ativa | Limite de Usos: uma vez por Descanso | Requisitos de Uso: estar fora de combate): você escolhe uma Habilidade Ativa ou uma Magia que custe Vigor e não seja uma Reação e a esquece temporariamente. Você não pode utilizá-la até usar o efeito "Lembrança".
+- **Lembrança** (Ativa | Reação | Gatilho: outro participante do Encontro terminar uma Ação | Requisitos de Uso: ter uma Habilidade ou Magia esquecida por "Esquecimento"): você utiliza a Habilidade ou Magia esquecida como parte desta Reação, pagando os custos normais de Vigor e de Mana dela.
 
-### Pacifista
+## Pacifista
 
-**Custo de PHs**: 1
+**Custo de Pontos de Habilidade**: 1
 
-- **Pacifista** (Passiva): você é fisicamente incapaz de causar dano a outras criaturas, direta ou indiretamente, seja por um voto pessoal, seja por alguma característica específica sua. Isso significa que qualquer dano que você causar a uma criatura, seja por um Ataque, uma Magia ou meios diretos similares, ou por meios indiretos, como controlar autômatos, é completamente anulado. Você hesita no último segundo, incapaz de ferir qualquer ser.
+- **Pacifista** (Passiva): você é fisicamente incapaz de causar dano a outras Criaturas, direta ou indiretamente, seja por um voto pessoal, seja por alguma característica específica sua. Isso significa que qualquer dano que você causar a uma Criatura, seja por um Ataque, uma Magia ou meios diretos similares, ou por meios indiretos, como controlar autômatos, é completamente anulado. Você hesita no último segundo, incapaz de ferir qualquer ser.
     
-    Em troca, você tem +4 no BA de todas as Salvaguardas e tem uma quantidade de Vantagens, igual à metade do seu BP, nas primeiras Salvaguardas que realizar após um Descanso Longo. Por fim, você tem Grau 4 de PMs Máximos adicionais.
+    Em troca, você tem 1 Bênção em todas as Salvaguardas. Ao fazer um Descanso, você também recebe uma quantidade de Bênçãos reservadas igual à metade do seu Nível, com um mínimo de 1. Cada uma pode ser gasta para receber 1 Bênção adicional em uma Salvaguarda, e as que sobrarem são perdidas no próximo Descanso. Por fim, você tem 1d10 PMs Máximos adicionais.
     
-- **Conceder Vantagens** (Ativa | Custo de Ações: Ação Livre | Alvo: um aliado): você concede uma ou mais das suas Vantagens ao alvo, fazendo com que ele possa utilizá-las em qualquer Salvaguarda.
+- **Conceder Bênçãos** (Ativa | Ação Livre | Alvo: um aliado): você concede uma ou mais das suas Bênçãos reservadas ao alvo, que pode utilizá-las em qualquer Salvaguarda.
+
+## Amostra Grátis
+
+**Custo de Pontos de Habilidade**: 2
+
+- **Amostra Grátis** (Passiva | Duração: até o próximo Descanso): ao ter um Descanso, escolha uma das opções a seguir:
+    
+    - 1 Bênção em uma Arte da Caçada;
+    - 1 Bênção em uma Salvaguarda;
+    - redução de 2 pontos nos Requisitos de um tipo de Arma.
+    
+    Você não pode repetir uma escolha até ter escolhido outras 3 coisas diferentes. Por exemplo, caso opte por receber 1 Bênção em Salvaguardas de Vontade, você não pode optar por isso novamente até escolher outras 3 coisas diferentes, o que inclui outras Salvaguardas.
     
 
-### Amostra Grátis
+## Reserva Extra
 
-**Custo de PHs**: 2
+**Custo de Pontos de Habilidade**: 2 | **Outros Requisitos**: estar no Nível 10 ou superior
 
-- **Amostra Grátis** (Passiva | Duração: até o próximo Descanso Longo): todas as vezes que tiver um Descanso Longo, escolha uma das opções a seguir até o próximo Descanso Longo: tornar-se Proficiente em uma Perícia ou em um tipo de Arma em que não é, ou receber +3 no BA de uma Salvaguarda. Você não pode repetir a sua escolha até escolher outras três coisas diferentes.
+- **Reserva Extra** (Passiva): escolha Inteligência, Instinto ou Presença. Para cada 2 pontos no Atributo escolhido, você aumenta os seus PMs Máximos em 5. Esse ganho não cessa: sempre que aumentar o Atributo escolhido, você recebe mais PMs Máximos.
+
+## Canivete
+
+**Custo de Pontos de Habilidade**: 2
+
+- **Canivete** (Passiva): você pode trocar 1 Ponto de Atributo por +1 no resultado de todos os Testes. Você pode fazer isso até 3 vezes, sem precisar adquirir esta Habilidade novamente. As trocas só podem ser feitas ao subir de Nível, e os Pontos de Atributo trocados não podem estar alocados.
+
+## Eremita
+
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 7 de Força ou Instinto
+
+- **Eremita** (Passiva | Requisitos de Uso: não estar em uma zona urbana; estar com todos os seus PVs): você pode adicionar metade do seu valor de Força ou de Instinto ao resultado de qualquer Salvaguarda ou Teste de Arte.
+
+## Transcender a Matéria
+
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Instinto e 10 de Inteligência
+
+- **Transcender a Matéria** (Passiva): o seu corpo material perde boa parte da sua influência, enfraquecendo-se e removendo as limitações da sua mente e alma. Os seus PMs Máximos são dobrados. Você tem -10 de Defesa Física. Contra Dano Contínuo, essa penalidade é de apenas -5.
+
+## Trocar de Lado
+
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Inteligência
+
+- **Trocar de Lado** (Ativa | Custo de Vigor: 2 | Duração: 1 Encontro): você troca temporariamente o seu valor de Inteligência com o de qualquer outro Atributo, à sua escolha. Você também recebe 30 PVs Temporários, que se encerram ao fim do Encontro.
     
-    Por exemplo, caso opte por receber +3 no BA de Salvaguardas de Arcano, você não pode optar por isso novamente até escolher outras três coisas diferentes, o que inclui outras Salvaguardas.
-
-### Reserva Extra
-
-**Custo de PHs**: 2 | **Outros Requisitos**: estar no Nível 10 ou superior
-
-- **Reserva Extra** (Passiva): escolha um Modificador entre Arc, Vin ou Car. Para cada ponto nesse Modificador, você aumenta os seus PMs Máximos em 5. Esse ganho não cessa: sempre que aumentar o Modificador escolhido ao evoluir seus Atributos, você recebe +5 de PMs Máximos.
-
-### Canivete
-
-**Custo de PHs**: 2
-
-- **Canivete** (Passiva): você pode trocar 1 Ponto de Atributo por +1 no BA de todos os Testes. Você pode fazer isso até 3 vezes, sem precisar adquirir esta Habilidade novamente. As trocas só podem ser feitas ao subir de Nível, e os PAs trocados não podem estar alocados.
-
-### Eremita
-
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 7 de Constituição ou Sabedoria
-
-- **Eremita** (Passiva | Requisitos de Uso: não estar em uma zona urbana e estar com todos os seus PVs): você pode adicionar o seu valor de Sabedoria ou de Constituição ao BA de qualquer Salvaguarda ou Teste de Perícia.
-
-### Transcender a Matéria
-
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Sabedoria, Arcano e Vínculo
-
-- **Transcender a Matéria** (Passiva): o seu corpo material perde boa parte da sua influência, enfraquecendo-se e removendo as limitações da sua mente e alma. Seus PMs Máximos são dobrados. Você tem Fraqueza 10 a Dano Físico, Dano Venenoso e Dano Ácido. Essa Fraqueza é diminuída em 5 em caso de Dano Contínuo.
-
-### Trocar de Lado
-
-**Custo de PHs**: 3 | **Requisitos de Atributos**: 10 de Arcano
-
-- **Trocar de Lado** (Ativa | Custo de Ações: Ação Bônus | Alvo: você | Duração: 1 Encontro): você troca temporariamente o seu valor de Arcano com o de qualquer outro Atributo, à sua escolha. Você também recebe 30 PVs Temporários, que se encerram ao fim do Encontro.
+    A troca em si não impacta aspectos narrativos do seu personagem, como torná-lo menos capaz de exercer atividades básicas relacionadas à Inteligência. Por exemplo, um personagem com Inteligência especialmente baixa, como -7, teria problemas até para formar frases coerentes. Nesse caso, você não passa por esse tipo de problema. É como se, temporariamente, você se focasse apenas em ser um combatente corpo a corpo e esquecesse as suas outras características.
     
-    A troca em si não impacta aspectos narrativos do seu personagem, como torná-lo menos capaz de exercer atividades básicas relacionadas ao Arcano. Por exemplo, um personagem com Arcano especialmente baixo, como -7, teria problemas até para formar frases coerentes. Neste caso, você não passa por esse tipo de problema. É como se, temporariamente, você se focasse em apenas ser um combatente corpo a corpo e esquecesse as suas outras características.
-    
-- **Reverter Trocar de Lado** (Ativa | Custo de Ações: Ação Bônus | Alvo: você): você reverte a troca, mas perde os PVs Temporários. Uma vez revertida, você não recebe mais PVs Temporários por esta Habilidade até o fim do Encontro.
+- **Reverter Trocar de Lado** (Ativa | Custo de Vigor: 1): você reverte a troca, mas perde os PVs Temporários. Uma vez revertida, você não recebe mais PVs Temporários por esta Habilidade até o fim do Encontro.

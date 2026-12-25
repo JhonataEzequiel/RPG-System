@@ -281,3 +281,123 @@
 - Aura Final: conferir se +50 de dano ainda faz sentido.
 - Postura Defensiva: não está claro se o Ataque ainda acerta quando você desarma o alvo.
 - Retribuição: Ataques de Oportunidade com Sucesso Crítico são muito fortes.
+
+## Parágono
+
+**Mudanças relevantes**
+
+- Visão Melhorada: "primeiro na Iniciativa" virou o grupo abrir o combate; mantive os 3 de Vigor Temporário do Olheiro.
+- Onipresença: o Teletransporte Curto passa a não custar Mana; a Margem de Ameaça virou Sucesso Crítico com 5.
+- Pequeno Prodígio: virou 2 Bênçãos em Testes de Arte sem outras Bênçãos; Prodígio Dobrado soma os valores dos Atributos.
+- Potencial Infinito: Perícia e BP viraram 1 Bênção em uma Arte, 2 Bênçãos em uma Salvaguarda e 1 Ponto de Atributo.
+- Aurora Aprimorada: o requisito virou apenas Siderium.
+- Absorver Trevas: os Graus viraram +1d6 na cura, até 5d6.
+
+**Pendências para decidir**
+
+- Crepúsculo: mantido sem adaptação. A Raça não tem mais a divisão Diurno/Noturno nem a Habilidade "Brilho Estelar".
+- Atestado de Vida: as regras atuais não impedem curas em Mortos-Vivos; conferir se a Magia "Cura Menor" ainda existe e se o efeito faz sentido.
+- Aurora Aprimorada: como cada Descanso concede 1 carga, a segunda só se acumula se a primeira não for gasta.
+- Barriga de Sapo: a Criatura engolida fica com Vigor Máximo 0; conferir o balanceamento.
+
+## Piromante
+
+**Mudanças relevantes**
+
+- Chama Intensificada e Incinerar: ganharam Gatilho e 1 de Vigor.
+- Fogo Aplicado: a Fraqueza virou -1 de Defesa a Dano Ígneo.
+- Canalização Frenética: agora usa Salvaguarda de Vontade, com quatro resultados.
+
+**Pendências para decidir**
+
+- Fogo Aplicado: o acúmulo não tem limite.
+- Fênix: não tem Limite de Usos; conferir o balanceamento.
+
+## Polímata
+
+**Mudanças relevantes**
+
+- Engrenagem: o bônus na Iniciativa virou Vigor Temporário.
+- Habitante das Cavernas: Visão na Penumbra não existe mais; agora é Visão no Escuro, com o dobro do alcance na segunda aquisição.
+- Esquecimento: foi dividido em 2 efeitos (nome novo: Lembrança).
+- Pacifista: virou 1 Bênção em Salvaguardas e Bênçãos reservadas.
+- Amostra Grátis: as Proficiências viraram Bênção em Arte, Bênção em Salvaguarda ou redução de Requisitos de Arma.
+- Eremita: agora soma apenas metade do Atributo.
+- Transcender a Matéria: as Fraquezas viraram -10 de Defesa Física.
+
+**Pendências para decidir**
+
+- Canivete: +1 em todos os Testes por Ponto de Atributo pode ser forte.
+- Contrário: conferir a interação com Condições que subtraem valores, como Amedrontado.
+
+## Pugilista (Batedor)
+
+**Mudanças relevantes**
+
+- Força Natural: as Escalas viraram aumentos no dado dos Ataques Desarmados (até 2d8) e a escolha do Atributo associado; o requisito de Proficiência saiu.
+- Segundo Treino: agora adiciona um segundo Atributo associado.
+- Pontos de Pressão: as CDs viraram Evasão, Evasão + 2 e Evasão + 4.
+- Gatilho Contínuo: não há mais penalidade por múltiplos Ataques; agora cada Ataque no Turno dá Bênção aos seguintes. A interação com "Provação" saiu.
+- Assassino Instantâneo do Inferno: Incapacitado virou Vigor Máximo 0; a CD virou 6 + Força.
+- Poder Absurdo: Exaustão virou Exausto 4; a perda de PVs por Exaustão saiu.
+
+**Pendências para decidir**
+
+- Assassino Instantâneo do Inferno: 2 Rodadas com Vigor Máximo 0 pode ser forte demais.
+- Poder Absurdo: quem já tiver Exausto 2 ou mais morre ao usar o efeito; confirmar.
+- Segundo Treino: conferir o custo do treinamento.
+
+## Pugilista (Constritor)
+
+**Mudanças relevantes**
+
+- Debilitado (audição) virou Surdo; Debilitado (não pode falar) virou apenas não poder falar.
+- Mata-Leão: Incapacitado virou Vigor Máximo 0.
+
+**Pendências para decidir**
+
+- Mata-Leão: com Vigor Máximo 0, o alvo não consegue tentar se soltar, e o efeito pode ser reaplicado sem limite.
+
+## Pugilista (Monge)
+
+**Mudanças relevantes**
+
+- Fusão: o BP virou o maior Nível; o Teste virou CD 9 para cada participante.
+- Fusão: a CA virou Evasão e Defesas; o dobro dos Atributos virou o maior valor +4; as Ações extras viraram a soma do Vigor Máximo.
+
+**Pendências para decidir**
+
+- Kata Armado: não está claro se o acerto de um dos 3 Ataques causa o dano de 1 ou dos 3.
+- Fusão: continua extremamente forte; conferir o balanceamento.
+
+## Suporte
+
+**Mudanças relevantes**
+
+- "Armadura Anti-Magia" virou "Armadura Antimagia", e "Arqui-mãe" virou "Arquimãe" (ortografia).
+- Alvo Preferencial e Armadura Antimagia: Resistência virou aumento de Defesa.
+- Insone: a Imunidade a Incapacitado virou Imunidade a Vigor Máximo 0.
+- Puro Suporte: dobrar o Atributo virou +4.
+- Arquimãe: usar o valor do Atributo virou 2 Bênçãos em todos os Testes.
+- Descanso Rápido: como o Descanso já restaura tudo, agora ele dura 12 horas.
+- Vazio: as Proficiências viraram ignorar Requisitos e Bênçãos.
+
+**Pendências para decidir**
+
+- Arquimãe: PVs Temporários iguais aos seus PVs Atuais para todos os aliados é muito forte.
+- Vazio: ignorar os Requisitos de Magias pode ser forte demais.
+- Pontífice: a aura usa o Deslocamento como alcance, mas o dano em Mortos-Vivos vai até 18 metros.
+- Vigor Mágico: o nome pode ser confundido com o recurso Vigor.
+- Rei Oculto: Sucesso automático em Furtividade é muito forte.
+
+## Velocista
+
+**Mudanças relevantes**
+
+- Leve como uma Pena: os dados extras do Descanso Curto viraram recuperação extra no Tratamento.
+- Escalador: os bônus viraram 3 e 2 Bênçãos.
+- Distorção Veloz: o custo de Mana caiu de 10 para 5.
+
+**Pendências para decidir**
+
+- Relâmpago de Plasma: conferir se 48 metros de Deslocamento ainda é um requisito adequado.

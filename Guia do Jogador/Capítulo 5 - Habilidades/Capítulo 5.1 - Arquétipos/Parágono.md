@@ -1,127 +1,137 @@
 O Arquétipo do Parágono diz respeito ao indivíduo que atingiu o ápice de suas capacidades naturais, servindo como modelo para a sua espécie.
 
-|Habilidade|Custo de PHs|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
+|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
 |---|---|---|---|---|
-|Artesão de Runas|3|-|-|ser Anão; estar no Nível 10 ou superior|
-|Adaptação Élfica Superior|3|-|-|ser Alto Elfo; estar no Nível 10 ou superior|
-|Visão Melhorada|3|-|-|ser Elfo da Floresta; estar no Nível 10 ou superior|
-|Onipresença|3|-|-|ser Elfo Negro; estar no Nível 10 ou superior|
-|Muralha de Cristal|3|-|-|ser Gnomo Feérico; estar no Nível 10 ou superior|
-|Floresta Interior|3|-|-|ser Gnomo da Natureza; estar no Nível 10 ou superior|
-|Pequeno Prodígio|3|-|-|ser Halfling; estar no Nível 10 ou superior|
-|Potencial Infinito|3|-|-|ser Humano; estar no Nível 10 ou superior|
-|Aurora Aprimorada|3|-|-|ser Siderium Diurno; estar no Nível 10 ou superior|
-|Crepúsculo|3|-|-|ser Siderium Noturno; estar no Nível 10 ou superior|
-|Resiliência de Tartaruga|3|-|-|ser Tártaro; estar no Nível 10 ou superior|
-|Transmutar Essência|3|-|-|ser Cait-Sith; estar no Nível 10 ou superior|
-|Barriga de Sapo|3|-|-|ser Gama; estar no Nível 10 ou superior|
-|Espectro Final|3|-|-|ser Okuri; estar no Nível 10 ou superior|
-|Atestado de Vida|3|-|-|ser Revenã Zumbi; estar no Nível 10 ou superior|
-|Esqueleto Assustador e Amedrontador|3|-|-|ser Revenã Esqueleto; estar no Nível 10 ou superior|
+|Artesão de Runas|3|–|–|ser Anão; estar no Nível 10 ou superior|
+|Adaptação Élfica Superior|3|–|–|ser Alto Elfo; estar no Nível 10 ou superior|
+|Visão Melhorada|3|–|–|ser Elfo da Floresta; estar no Nível 10 ou superior|
+|Onipresença|3|–|–|ser Elfo Negro; estar no Nível 10 ou superior|
+|Muralha de Cristal|3|–|–|ser Gnomo Feérico; estar no Nível 10 ou superior|
+|Floresta Interior|3|–|–|ser Gnomo da Natureza; estar no Nível 10 ou superior|
+|Pequeno Prodígio|3|–|–|ser Halfling; estar no Nível 10 ou superior|
+|Potencial Infinito|3|–|–|ser Humano; estar no Nível 10 ou superior|
+|Aurora Aprimorada|3|–|–|ser Siderium; estar no Nível 10 ou superior|
+|Crepúsculo|3|–|–|ser Siderium Noturno; estar no Nível 10 ou superior|
+|Resiliência de Tartaruga|3|–|–|ser Tártaro; estar no Nível 10 ou superior|
+|Transmutar Essência|3|–|–|ser Cait-Sith; estar no Nível 10 ou superior|
+|Barriga de Sapo|3|–|–|ser Gama; estar no Nível 10 ou superior|
+|Espectro Final|3|–|–|ser Okuri; estar no Nível 10 ou superior|
+|Atestado de Vida|3|–|–|ser Revenã Zumbi; estar no Nível 10 ou superior|
+|Esqueleto Assustador e Amedrontador|3|–|–|ser Revenã Esqueleto; estar no Nível 10 ou superior|
 
-### Artesão de Runas
+## Artesão de Runas
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Anão; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Anão; estar no Nível 10 ou superior
 
-- **Artesão de Runas** (Passiva): você ganha uma segunda cópia de cada uma das suas Runas Mágicas. As cópias só podem ser colocadas em equipamentos diferentes dos das Runas originais e seguem as mesmas regras delas.
+- **Artesão de Runas** (Passiva): você ganha uma segunda cópia de cada uma das suas Runas. As cópias só podem ser colocadas em equipamentos diferentes dos das Runas originais e seguem as mesmas regras delas.
 
-### Adaptação Élfica Superior
+## Adaptação Élfica Superior
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Alto Elfo; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Alto Elfo; estar no Nível 10 ou superior
 
-- **Adaptação Élfica Superior** (Passiva): ao falhar em um Teste, você recebe +2 de BA no seu próximo Teste, em vez de +1. As demais regras da Adaptação Élfica permanecem.
+- **Adaptação Élfica Superior** (Passiva): ao falhar em um Teste, você recebe 2 Bênçãos no seu próximo Teste, em vez de 1. As demais regras da Adaptação Élfica permanecem.
 
-### Visão Melhorada
+## Visão Melhorada
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Elfo da Floresta; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Elfo da Floresta; estar no Nível 10 ou superior
 
-- **Visão Melhorada** (Passiva): essa Habilidade substitui a sua Habilidade Olheiro. Você é sempre o primeiro na Iniciativa.
+- **Visão Melhorada** (Passiva): esta Habilidade substitui a sua Habilidade "Olheiro". No início de um Encontro, o seu grupo sempre abre o combate. Além disso, você recebe 3 de Vigor Temporário no início do seu primeiro Turno, que acaba ao final desse Turno.
 
-### Onipresença
+## Onipresença
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Elfo Negro; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Elfo Negro; estar no Nível 10 ou superior
 
-- **Onipresença** (Passiva): o custo de Mana do Teletransporte Curto é reduzido em 3 PMs. Além disso, a sua Margem de Ameaça aumenta em 1 no próximo Ataque que você realizar após se teletransportar, caso Ataque no mesmo Turno em que se teletransportou.
+- **Onipresença** (Passiva): o seu "Teletransporte Curto" não custa mais Mana. Além disso, caso você Ataque no mesmo Turno em que se teletransportou, o primeiro Teste de Ataque após o teletransporte também obtém Sucesso Crítico quando os 2 dados mostram 5.
 
-### Muralha de Cristal
+## Muralha de Cristal
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Gnomo Feérico; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Gnomo Feérico; estar no Nível 10 ou superior
 
-- **Muralha de Cristal** (Passiva): ao receber dano e ter a sua Proteção das Fadas desfeita, você reflete esse dano totalmente à criatura que o causou, até um máximo igual a três vezes o seu Nível.
+- **Muralha de Cristal** (Passiva): ao ter a sua "Proteção das Fadas" desfeita, você reflete o dano da instância que a desfez, calculado antes das suas Defesas, na Criatura que o causou, até um máximo igual ao triplo do seu Nível. O dano refletido é do mesmo tipo do dano recebido.
 
-### Floresta Interior
+## Floresta Interior
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Gnomo da Natureza; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Gnomo da Natureza; estar no Nível 10 ou superior
 
-- **Floresta Interior** (Passiva | Limite de Usos: uma vez por Encontro): na primeira vez que alternar entre as formas em um Encontro, você se cura em um valor igual à metade do seu BP. Isso conta como uma instância de cura.
-- **Alternância Ágil** (Passiva): Alternar Forma passa a custar uma Ação Livre, em vez de uma Ação Bônus.
+- **Floresta Interior** (Passiva | Limite de Usos: uma vez por Encontro): na primeira vez que alternar entre as formas em um Encontro, você recupera PVs iguais à metade do seu Nível. Essa recuperação conta como uma instância de cura.
+- **Alternância Ágil** (Passiva): o efeito "Alternar Forma" passa a ser uma Ação Livre.
 
-### Pequeno Prodígio
+## Pequeno Prodígio
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Halfling; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Halfling; estar no Nível 10 ou superior
 
-- **Pequeno Prodígio** (Passiva): você tem +5 no BA de Testes de Perícias nas quais não é Perito.
-- **Prodígio Dobrado** (Passiva | Limite de Usos: uma vez por Descanso Longo): você dobra o seu BA em um Teste de Perícia, o que inclui todos os bônus que o compõem. Você pode escolher fazer isso depois de rolar o Teste.
+- **Pequeno Prodígio** (Passiva): você tem 2 Bênçãos em Testes de Arte nos quais não receba Bênçãos de nenhuma outra fonte.
+- **Prodígio Dobrado** (Passiva | Limite de Usos: uma vez por Descanso): em um Teste de Arte, você adiciona ao resultado os valores dos Atributos utilizados. Você pode escolher fazer isso depois de rolar o Teste.
 
-### Potencial Infinito
+## Potencial Infinito
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Humano; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Humano; estar no Nível 10 ou superior
 
-- **Potencial Infinito** (Passiva): você se torna Perito em uma Perícia adicional, à sua escolha, e recebe +4 no BA de uma Salvaguarda, também à sua escolha. O seu BP também aumenta em 2 pontos.
+- **Potencial Infinito** (Passiva): escolha uma Arte da Caçada e uma Salvaguarda. Você tem 1 Bênção em Testes dessa Arte e 2 Bênçãos nessa Salvaguarda. Você também recebe 1 Ponto de Atributo.
 
-### Aurora Aprimorada
+## Aurora Aprimorada
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Siderium Diurno; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Siderium; estar no Nível 10 ou superior
 
 - **Aurora Aprimorada** (Passiva): o limite de cargas de Aurora que você pode ter ao mesmo tempo aumenta em 1.
 
-### Crepúsculo
+## Crepúsculo
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Siderium Noturno; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Siderium Noturno; estar no Nível 10 ou superior
 
-- **Crepúsculo** (Passiva): o Limite de Usos de Brilho Estelar passa a ser uma vez por Encontro, em vez de uma vez por Descanso.
+- **Crepúsculo** (Passiva): o Limite de Usos de "Brilho Estelar" passa a ser de uma vez por Encontro, em vez de uma vez por Descanso.
 
-### Resiliência de Tartaruga
+## Resiliência de Tartaruga
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Tártaro; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Tártaro; estar no Nível 10 ou superior
 
-- **Resiliência de Tartaruga** (Passiva): o seu Deslocamento aumenta em 3 metros, esteja você com o Casco ou sem ele. Você também tem +5 no BA de Testes de Atletismo e ignora os efeitos de Terreno Difícil causados por água ou lama.
+- **Resiliência de Tartaruga** (Passiva): o seu Deslocamento aumenta em 3 metros, esteja você com o Casco ou sem ele. Você também tem 2 Bênçãos em Testes de Atletismo e ignora os efeitos de Terreno Difícil causados por água ou lama.
 
-### Transmutar Essência
+## Transmutar Essência
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Cait-Sith; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Cait-Sith; estar no Nível 10 ou superior
 
-- **Transmutar Essência** (Passiva): a recuperação de PVs do seu Roubo de Vida é dobrada.
+- **Transmutar Essência** (Passiva): a recuperação de PVs do seu "Roubo de Vida" é dobrada.
 
-### Barriga de Sapo
+## Barriga de Sapo
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Gama; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Gama; estar no Nível 10 ou superior
 
-Você só pode engolir uma criatura por vez.
+Você só pode engolir uma Criatura por vez.
 
-- **Engolir** (Ativa | Custo de Ações: duas Ações | Alvo: uma criatura | Requisitos de Uso: estar agarrando uma criatura de Tamanho igual ou inferior ao seu): você tenta engolir o alvo, que precisa passar por uma Salvaguarda de Força. Em caso de sucesso, ele tem Vantagem para se soltar da sua língua. Em caso de falha, você o engole.
+- **Engolir** (Ativa | Custo de Vigor: 4 | Alvo: uma Criatura | Requisitos de Uso: ter uma Criatura de Tamanho igual ou inferior ao seu Agarrada por "Esticar Língua"): você tenta engolir o alvo, que faz uma Salvaguarda de Fortitude.
     
-    Uma criatura engolida continua com a Condição Agarrado, tem a Condição Incapacitado e sofre Grau 9 de Dano Ácido Contínuo. Ela pode repetir a Salvaguarda no início de cada um dos Turnos dela e, em caso de sucesso, você é forçado a cuspi-la. Caso seja Imune a Dano Ácido, ela não fica Incapacitada e tem Vantagem em Ataques contra você enquanto estiver engolida.
+    - **Falha Crítica**: igual à Falha.
+    - **Falha**: você engole o alvo.
+    - **Sucesso**: você não o engole, e ele tem 1 Bênção na próxima Salvaguarda para se soltar da sua língua.
+    - **Sucesso Crítico**: igual ao Sucesso.
     
-    Se você engolir uma criatura do seu Tamanho, a sua barriga cresce para acomodá-la, e você passa a ser considerado de um Tamanho acima do seu atual enquanto ela estiver engolida.
+    Uma Criatura engolida continua com a Condição Agarrado, tem o Vigor Máximo reduzido a 0 e sofre 2d12 de Dano Ácido Contínuo. No início de cada um dos Turnos dela, ela pode repetir a Salvaguarda sem gastar Vigor.
     
-- **Cuspir Criatura** (Ativa | Custo de Ações: Ação Bônus | Alvo: uma criatura engolida): você cospe o alvo em um local adjacente a você.
+    - **Falha Crítica**: igual à Falha.
+    - **Falha**: a Criatura continua engolida.
+    - **Sucesso**: você é forçado a cuspi-la.
+    - **Sucesso Crítico**: igual ao Sucesso.
+    
+    Caso a Criatura engolida seja Imune a Dano Ácido, o Vigor Máximo dela não é reduzido, e ela tem 1 Bênção em Testes de Ataque contra você. Se você engolir uma Criatura do seu Tamanho, a sua barriga cresce para acomodá-la, e o seu Tamanho aumenta em uma categoria enquanto ela estiver engolida.
+    
+- **Cuspir Criatura** (Ativa | Custo de Vigor: 1 | Alvo: uma Criatura engolida): você cospe o alvo em um local Adjacente a você.
 
-### Espectro Final
+## Espectro Final
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Okuri; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Okuri; estar no Nível 10 ou superior
 
-- **Espectro Final** (Ativa | Custo de Ações: Reação | Custo de Mana: 7 PMs | Alvo: você): ao receber uma instância de Dano Físico ou de Dano Sanguíneo, você se torna completamente espectral, ficando Imune a essa instância de dano, e volta ao normal logo em seguida. A primeira vez que usar este efeito após um Descanso Longo não custa Mana.
+- **Espectro Final** (Ativa | Reação | Gatilho: estar prestes a receber uma instância de Dano Físico ou de Dano Sanguíneo | Custo de Vigor: 2 | Custo de Mana: 7): você se torna completamente espectral, ficando Imune a essa instância de dano, e volta ao normal logo em seguida. A primeira vez que usar este efeito após um Descanso não custa Mana.
 
-### Atestado de Vida
+## Atestado de Vida
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Revenã Zumbi; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Revenã Zumbi; estar no Nível 10 ou superior
 
-- **Atestado de Vida** (Passiva): curas que antes não funcionavam em você, como a Magia Cura Menor, de custo 1, passam a funcionar. Você também deixa de ser afetado negativamente por Magias e outros efeitos, causados por você ou por aliados, que normalmente prejudicariam mortos-vivos.
-- **Absorver Trevas** (Passiva): a cada instância de Dano Sombrio que receber, a cura da Regeneração dos Mortos aumenta em 2 Graus, respeitando o limite de Grau 10. O Dano Sombrio não pode ter sido causado por você nem por aliados.
+- **Atestado de Vida** (Passiva): curas que antes não funcionavam em você, como a Magia "Cura Menor", de custo base 1, passam a funcionar. Você também deixa de ser afetado negativamente por Magias e outros efeitos, causados por você ou por aliados, que normalmente prejudicariam Mortos-Vivos.
+- **Absorver Trevas** (Passiva): a cada instância de Dano Sombrio que receber, a cura da sua próxima "Regeneração dos Mortos" aumenta em 1d6, até um máximo de 5d6. O Dano Sombrio não pode ter sido causado por você nem por aliados.
 
-### Esqueleto Assustador e Amedrontador
+## Esqueleto Assustador e Amedrontador
 
-**Custo de PHs**: 3 | **Outros Requisitos**: ser Revenã Esqueleto; estar no Nível 10 ou superior
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Revenã Esqueleto; estar no Nível 10 ou superior
 
-- **Esqueleto Assustador e Amedrontador** (Passiva): você tem +5 no BA de Testes de Intimidação. Além disso, o Limite de Usos de Se Juntar aumenta em um, passando a ser duas vezes por Descanso Longo.
+- **Esqueleto Assustador e Amedrontador** (Passiva): você tem 2 Bênçãos em Testes de Social para intimidar. Além disso, o Limite de Usos de "Se Juntar" passa a ser de duas vezes por Descanso.
