@@ -232,7 +232,7 @@
 - Arremessar Criaturas: o Capítulo 7.1 não está no projeto; "Sobrecarregado" também não aparece nos capítulos que consultei.
 - Guiado por Ódio: a Magia "Cura Suprema" precisa ser conferida no capítulo de Magias.
 
-## Guerreiro (Arcano)
+## Mago de Batalha
 
 **Mudanças relevantes**
 
@@ -246,7 +246,7 @@
 - Cor Neutra: conferir o valor de +15 de Capacidade de Carga.
 - Sol e Lua: conferir a exceção de custo 6 no Capítulo 5; Lua Complementar não diz por quanto tempo vale.
 
-## Guerreiro (Marcial)
+## Guerreiro
 
 **Mudanças relevantes**
 
@@ -256,18 +256,6 @@
 - Risco e Recompensa: o gatilho virou acertar 3 Ataques no Turno.
 - Nove Vidas: dá 6 de Vigor Temporário e ganhou limite de uma vez por Rodada.
 - Mente Calma: ganhou limite de 2 acúmulos.
-
-**Pendências para decidir**
-
-- Impulso Frontal: "se acumula indefinidamente" não diz por quanto tempo nem a cada quantos metros.
-- Golpe Duplo, Nove Vidas, Risco e Recompensa e A Lâmina Sou Eu (Defesas sem limite): conferir o balanceamento.
-- Sangrar (8 PMs para Sangrando 1) ficou fraco perto de Dilacerar.
-- Segunda Provação: "Patamar" de Item Especial ainda não existe.
-
-## Guerreiro (Tanque)
-
-**Mudanças relevantes**
-
 - Reinhardt: Armaduras não têm mais penalidade de Deslocamento; agora reduz o Requisito de Força delas.
 - Pele Dura: +2 por vez, máximo 10 (antes, 4 e 20).
 - Gordura Grossa: soma a Força à Defesa (antes, o dobro).
@@ -277,6 +265,10 @@
 
 **Pendências para decidir**
 
+- Impulso Frontal: "se acumula indefinidamente" não diz por quanto tempo nem a cada quantos metros.
+- Golpe Duplo, Nove Vidas, Risco e Recompensa e A Lâmina Sou Eu (Defesas sem limite): conferir o balanceamento.
+- Sangrar (8 PMs para Sangrando 1) ficou fraco perto de Dilacerar.
+- Segunda Provação: "Patamar" de Item Especial ainda não existe.
 - Tribulação: não se rola mais dado de PVs; ficou parecida com Indestrutível.
 - Aura Final: conferir se +50 de dano ainda faz sentido.
 - Postura Defensiva: não está claro se o Ataque ainda acerta quando você desarma o alvo.
@@ -330,7 +322,7 @@
 - Canivete: +1 em todos os Testes por Ponto de Atributo pode ser forte.
 - Contrário: conferir a interação com Condições que subtraem valores, como Amedrontado.
 
-## Pugilista (Batedor)
+## Pugilista
 
 **Mudanças relevantes**
 
@@ -340,25 +332,17 @@
 - Gatilho Contínuo: não há mais penalidade por múltiplos Ataques; agora cada Ataque no Turno dá Bênção aos seguintes. A interação com "Provação" saiu.
 - Assassino Instantâneo do Inferno: Incapacitado virou Vigor Máximo 0; a CD virou 6 + Força.
 - Poder Absurdo: Exaustão virou Exausto 4; a perda de PVs por Exaustão saiu.
+- Debilitado (audição) virou Surdo; Debilitado (não pode falar) virou apenas não poder falar.
+- Mata-Leão: Incapacitado virou Vigor Máximo 0.
 
 **Pendências para decidir**
 
 - Assassino Instantâneo do Inferno: 2 Rodadas com Vigor Máximo 0 pode ser forte demais.
 - Poder Absurdo: quem já tiver Exausto 2 ou mais morre ao usar o efeito; confirmar.
 - Segundo Treino: conferir o custo do treinamento.
-
-## Pugilista (Constritor)
-
-**Mudanças relevantes**
-
-- Debilitado (audição) virou Surdo; Debilitado (não pode falar) virou apenas não poder falar.
-- Mata-Leão: Incapacitado virou Vigor Máximo 0.
-
-**Pendências para decidir**
-
 - Mata-Leão: com Vigor Máximo 0, o alvo não consegue tentar se soltar, e o efeito pode ser reaplicado sem limite.
 
-## Pugilista (Monge)
+## Monge
 
 **Mudanças relevantes**
 

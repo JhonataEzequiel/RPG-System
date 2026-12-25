@@ -1,4 +1,4 @@
-O Arquétipo do Pugilista Monge contém Habilidades relacionadas à luta desarmada, especialmente direcionadas à manipulação da energia vital (Ki).
+O Arquétipo do Monge contém Habilidades relacionadas à luta desarmada, especialmente direcionadas à manipulação da energia vital (Ki).
 
 |Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
 |---|---|---|---|---|
@@ -7,7 +7,7 @@ O Arquétipo do Pugilista Monge contém Habilidades relacionadas à luta desarma
 |Postura de Monge|1|2 de Força ou Destreza|–|–|
 |Selamento|1|3 de Instinto|"Ki" de Custo 1|–|
 |Fluxo do Rio|1|5 de Destreza|"Ki" de Custo 1|–|
-|Canalizar Energia|2|–|"Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo do Pugilista (Batedor)|–|
+|Canalizar Energia|2|–|"Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo do Pugilista|–|
 |Kata Armado|2|4 de Força ou Destreza e 3 de Instinto|–|–|
 |Explosão de Ki|2|2 de Instinto|"Ki" de Custo 1|–|
 |Punho do Sol|2|3 de Instinto|"Ki" de Custo 1|–|
@@ -49,7 +49,7 @@ O Arquétipo do Pugilista Monge contém Habilidades relacionadas à luta desarma
 
 ## Canalizar Energia
 
-**Custo de Pontos de Habilidade**: 2 | **Requisitos de Habilidades**: "Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo do Pugilista (Batedor)
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Habilidades**: "Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo do Pugilista
 
 - **Canalizar Energia** (Ativa | Ação Livre | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso | Requisitos de Uso: estar no início do seu primeiro Turno em um Encontro): você escolhe o tipo do dano concedido pelos Atributos nos seus Ataques Desarmados. Você pode escolher entre o tipo que ele já teria naturalmente ou um dos tipos de Dano Mágico, com exceção de Dano Sanguíneo.
 

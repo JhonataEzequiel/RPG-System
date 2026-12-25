@@ -1,9 +1,9 @@
-O Arquétipo do Guerreiro Arcano contém Habilidades que misturam estratégias marciais com efeitos mágicos.
+O Arquétipo do Mago de Batalha contém Habilidades que misturam estratégias marciais com efeitos mágicos.
 
 |Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
 |---|---|---|---|---|
 |Energia Confiscada|1|3 de Força e 1 de Instinto|–|–|
-|Ataque Mágico Extra|1|–|"Provação" de Custo 1 do Arquétipo do Guerreiro (Marcial)|–|
+|Ataque Mágico Extra|1|–|"Provação" de Custo 1 do Arquétipo do Guerreiro|–|
 |Foco Menor|1|2 de Destreza ou Força|–|–|
 |Vínculo Bélico|1|3 de Instinto e 3 de Inteligência ou Presença|–|–|
 |Memória Perfeita|1|3 de Inteligência ou Presença|–|–|
@@ -28,7 +28,7 @@ O Arquétipo do Guerreiro Arcano contém Habilidades que misturam estratégias m
 
 ## Ataque Mágico Extra
 
-**Custo de Pontos de Habilidade**: 1 | **Requisitos de Habilidades**: "Provação" de Custo 1 do Arquétipo do Guerreiro (Marcial)
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Habilidades**: "Provação" de Custo 1 do Arquétipo do Guerreiro
 
 - **Ataque Mágico Extra** (Passiva | Requisitos de Uso: ter passado pelo menos pela Primeira Provação): em vez de usar o desconto de Vigor concedido por "Provação", você pode optar por conjurar uma Magia de custo base 0 como uma Ação Livre. Isso gasta um dos usos do desconto no Turno. Caso você tenha passado por ambas as Provações, ainda terá o outro uso disponível.
 
