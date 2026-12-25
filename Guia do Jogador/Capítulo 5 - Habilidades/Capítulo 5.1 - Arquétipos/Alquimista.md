@@ -57,8 +57,8 @@ O Arquétipo do Alquimista engloba o domínio sobre a criação de Itens Consum�
 
 Você pode arremessar as Poções que cria.
 
-- **Bomba de Restauração** (Ativa | Custo de Vigor: 2 | Alcance: alcance de arremesso | Área: Esfera 1,5 | Requisitos de Uso: estar com uma Poção de Restauração em mãos): você arremessa a Poção. Role os dados dela uma única vez. Cada Criatura na área recupera metade do resultado em PVs ou PMs, de acordo com a Poção.
-- **Bomba de Efeito** (Ativa | Custo de Vigor: 2 | Alcance: alcance de arremesso | Alvo: uma Criatura | Requisitos de Uso: estar com uma Poção em mãos que não seja de Restauração): você arremessa a Poção no alvo, que recebe o efeito dela por 1 Rodada, mesmo que a descrição do item indique uma duração maior.
+- **Bomba de Restauração** (Ativa | Custo de Vigor: 2 | Alcance: alcance de arremesso | Área: Esfera 1,5 | Requisitos de Uso: estar com uma Poção de Restauração): você arremessa a Poção. Role os dados dela uma única vez. Cada Criatura na área recupera metade do resultado em PVs ou PMs, de acordo com a Poção.
+- **Bomba de Efeito** (Ativa | Custo de Vigor: 2 | Alcance: alcance de arremesso | Alvo: uma Criatura | Requisitos de Uso: estar com uma Poção que não seja de Restauração): você arremessa a Poção no alvo, que recebe o efeito dela por 1 Rodada, mesmo que a descrição do item indique uma duração maior.
 
 ## Calcinação
 
@@ -108,7 +108,7 @@ Você pode arremessar as Poções que cria.
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 5 de Inteligência | **Requisitos de Habilidades**: "Artesão de Consumíveis" de Custo 1
 
-- **Alquimista Supremo** (Passiva): você gasta apenas 1 de Vigor para beber uma Poção ou para aplicar um Veneno. As Poções de Restauração que você consome sempre restauram o máximo possível. Além disso, o tempo para você criar uma Poção ou um Veneno passa a ser de 1 Rodada, ao custo de 6 de Vigor.
+- **Alquimista Supremo** (Passiva): você gasta apenas 1 de Vigor para beber uma Poção ou para aplicar um Veneno. As Poções de Restauração que você consome sempre restauram o máximo possível. Além disso, o tempo para você criar uma Poção ou um Veneno passa a ser de 1 Rodada, ao custo de 6 de Vigor. Você não pode mais agir de nenhuma maneira durante a Rodada.
 
 ## Alquimista Mágico
 
@@ -130,7 +130,7 @@ Caso você tenha a Habilidade "Bomba Benéfica" de custo 3, os efeitos de cura s
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Habilidades**: "Bomba Benéfica" de Custo 1
 
 - **Chuva de Bênçãos** (Passiva): ao usar "Bomba de Restauração", cada Criatura na área recupera o resultado integral da Poção, sem a redução pela metade, mas ainda deve-se rolar os dados.
-- **Arremesso Maximizado** (Ativa | Custo de Vigor: 4 | Alcance: alcance de arremesso | Área: Esfera 1,5 | Requisitos de Uso: estar com uma Poção de Restauração em mãos): você arremessa a Poção, e cada Criatura na área recupera o valor máximo dela.
+- **Arremesso Maximizado** (Ativa | Custo de Vigor: 4 | Alcance: alcance de arremesso | Área: Esfera 1,5 | Requisitos de Uso: estar com uma Poção de Restauração): você arremessa a Poção, e cada Criatura na área recupera o valor máximo dela.
 
 ## Podridão
 
