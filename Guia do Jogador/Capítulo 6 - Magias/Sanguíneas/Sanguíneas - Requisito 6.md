@@ -1,25 +1,25 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Cicatrizar|11 PMs|5 de Arcano e 6 de Vínculo|
-|Esfera Vampírica|3 PMs|6 de Arcano e 6 de Vínculo|
-|Hiposfagma|11 PMs|6 de Arcano e 6 de Vínculo|
+|Cicatrizar|11 PMs|5 de Inteligência e 6 de Instinto|
+|Esfera Vampírica|3 PMs|6 de Inteligência e 6 de Instinto|
+|Hiposfagma|11 PMs|6 de Inteligência e 6 de Instinto|
 
-### Cicatrizar
+## Cicatrizar
 
-**Requisitos de Atributos**: 5 de Arcano e 6 de Vínculo | **Custo de Mana**: 11 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 5 de Inteligência e 6 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 11 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura | **Duração**: 1 Encontro
 
-Descrição: você comanda as células cicatrizantes do sangue do alvo a cicatrizarem todo e qualquer ferimento que ele tenha, curando completamente a Condição Sangramento e restaurando Grau 5 de PVs. A criatura fica Imune à Condição Sangramento até o fim da Magia.
+Você comanda as células do sangue do alvo a cicatrizarem todo e qualquer ferimento que ele tenha. O alvo deixa de estar Sangrando, recebe uma instância de cura e fica Imune à Condição Sangrando até o fim da Magia.
 
-### Esfera Vampírica
+## Esfera Vampírica
 
-**Requisitos de Atributos**: 6 de Arcano e 6 de Vínculo | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em uma Esfera de 6 metros de raio com origem em você | **Duração**: Instantânea
+**Requisitos de Atributos**: 6 de Inteligência e 6 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 3 PMs | **Área**: Esfera 6
 
-Descrição: você sacrifica Grau 10 de PVs como sangue para criar uma esfera de sangue com o raio do alcance da Magia. As criaturas dentro da área recebem Grau 5 de Dano Sanguíneo, tendo o sangue sugado. Você se cura com a quantidade de sangue roubado. Aliados também são afetados por esta Magia.
+Você sacrifica 3d10 PVs como sangue para criar uma esfera centrada em você. As Criaturas dentro da área, inclusive os aliados, recebem uma instância de Dano Sanguíneo, tendo o sangue sugado. Você recupera PVs iguais à quantidade de sangue roubado.
 
-### Hiposfagma
+## Hiposfagma
 
-**Requisitos de Atributos**: 6 de Arcano e 6 de Vínculo | **Custo de Mana**: 11 PMs | **Tempo de Conjuração**: Ação Bônus | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 6 de Inteligência e 6 de Instinto | **Conjuração**: 1 de Vigor | **Custo de Mana**: 11 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura | **Duração**: 1 Encontro
 
-Descrição: você redireciona o sangue do alvo para os olhos dele, aumentando a concentração. A esclera dele fica completamente vermelha, e a pupila assume uma cor levemente mais avermelhada do que a cor natural.
+Você redireciona o sangue do alvo para os olhos dele, aumentando a concentração. A esclera dele fica completamente vermelha, e a pupila assume uma cor um pouco mais avermelhada do que a natural.
 
-Enquanto a Magia durar, o alvo tem +6 no BA de Salvaguardas contra efeitos negativos de Magias e sempre acerta o primeiro Ataque que realizar em cada Turno. Ao final da duração, o alvo tem -2 no valor de Constituição até ter um Descanso, Curto ou Longo.
+Enquanto a Magia durar, o alvo tem 2 Bênçãos em Salvaguardas contra efeitos negativos de Magias e sempre acerta o primeiro Ataque que realizar em cada Turno. Ao final da duração, o alvo tem -2 no valor de Força até ter um Descanso.

@@ -1,32 +1,48 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Corrupção do Sangue|44 PMs|5 de Arcano e 5 de Vínculo|
-|Chuva de Morcegos|6 PMs|5 de Arcano e 5 de Vínculo|
-|Sobrevida|6 PMs|5 de Arcano e 5 de Vínculo|
+|Corrupção do Sangue|44 PMs|5 de Inteligência e 5 de Instinto|
+|Chuva de Morcegos|6 PMs|5 de Inteligência e 5 de Instinto|
+|Sobrevida|6 PMs|5 de Inteligência e 5 de Instinto|
 
-### Corrupção do Sangue
+## Corrupção do Sangue
 
-**Requisitos de Atributos**: 5 de Arcano e 5 de Vínculo | **Custo de Mana**: 44 PMs | **Tempo de Conjuração**: Ação Bônus | **Alcance**: Toque | **Alvo**: uma criatura viva, com sangue correndo por ela, que aceite ser afetada | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 5 de Inteligência e 5 de Instinto | **Conjuração**: 1 de Vigor | **Custo de Mana**: 44 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura viva, com sangue correndo por ela, que aceite ser afetada | **Duração**: 1 Encontro
 
-Descrição: o alvo recebe os bônus a seguir:
+O alvo recebe os bônus a seguir:
 
 - +9 metros de Deslocamento;
-- +3 no BA de qualquer Ataque;
-- -1 no custo de Mana de Magias de custo base 4 ou inferior;
-- +4 nos valores de Destreza e Força.
+- 1 Bênção em Testes de Ataque;
+- -1 PM no custo de Magias de custo base 4 ou inferior;
+- +4 nos valores de Destreza e de Força.
 
-Em troca, o alvo recebe Grau 3 de Dano Sanguíneo Contínuo. Você pode encerrar a Magia quando quiser com uma Ação Livre.
+Em troca, o alvo recebe uma instância de Dano Sanguíneo Contínuo. Você pode encerrar a Magia quando quiser, como uma Ação Livre.
 
-### Chuva de Morcegos
+## Chuva de Morcegos
 
-**Requisitos de Atributos**: 5 de Arcano e 5 de Vínculo | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 5 de Inteligência e 5 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 6 PMs | **Alcance**: 36 metros | **Alvo**: uma Criatura | **Duração**: 3 Rodadas
 
-Descrição: você sacrifica Grau 8 de PVs para extrair um pouco do seu sangue e jogá-lo na criatura alvo. Após um tempo esse sangue se materializa em pequenos morcegos carmesins ao redor do alvo, que sugam o sangue dele e ficam maiores. O alvo faz uma Salvaguarda de Constituição. Em caso de falha, recebe Grau 10 de Dano Sanguíneo Contínuo. Em caso de sucesso, recebe o dano uma única vez.
+Você sacrifica 2d10 PVs para extrair um pouco do seu sangue e jogá-lo no alvo. Após um tempo, o sangue se materializa em pequenos morcegos carmesins ao redor dele, que sugam o sangue do alvo e ficam maiores. O alvo faz uma Salvaguarda de Fortitude. Esta Magia não é um Ataque.
 
-O dano diminui a cada Rodada: ele cai para Grau 9 e depois para Grau 3. Quando isso acontece, os morcegos explodem em uma Esfera de 4,5 metros de raio com origem no alvo. As criaturas na área fazem uma Salvaguarda de Destreza e, em caso de falha, recebem Grau 5 de Dano de Impacto. Em caso de sucesso, o dano é negado.
+**Falha Crítica**: igual à Falha.
 
-### Sobrevida
+**Falha**: o alvo recebe 3 instâncias de Dano Sanguíneo Contínuo. O dano diminui a cada Rodada, para 2 instâncias e depois para uma. Quando chega a uma instância, os morcegos explodem.
 
-**Requisitos de Atributos**: 5 de Arcano e 5 de Vínculo | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: Reação | **Alvo**: você | **Duração**: Instantânea
+**Sucesso**: o alvo recebe as 3 instâncias de Dano Sanguíneo uma única vez.
 
-Descrição: você endurece o seu sangue e a sua pele, tornando-os extremamente resistentes. Você fica com 1 PV e nega completamente um Ataque que cause Dano de Impacto, Cortante ou Perfurante. Ao final da Reação, você libera o sangue para que flua normalmente, curando-se em Grau 3 + Arc + Vin de PVs. A cura recebida não pode ultrapassar a quantidade de PVs que você tinha antes de conjurar essa Magia.
+**Sucesso Crítico**: igual ao Sucesso.
+
+A explosão dos morcegos abrange uma Esfera 4,5 centrada no alvo, e as Criaturas na área fazem uma Salvaguarda de Reflexos.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: a Criatura recebe uma instância de Dano de Impacto.
+
+**Sucesso**: a Criatura não recebe dano.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Sobrevida
+
+**Requisitos de Atributos**: 5 de Inteligência e 5 de Instinto | **Tipo de Ação**: Reação | **Gatilho**: ser alvo de um Ataque que cause Dano de Impacto, Cortante ou Perfurante | **Conjuração**: 1 de Vigor | **Custo de Mana**: 6 PMs
+
+Você endurece o seu sangue e a sua pele, tornando-os extremamente resistentes. Você fica com 1 PV e nega completamente o Ataque. Ao final da Reação, você libera o sangue para que flua normalmente e recebe uma instância de cura. A cura não pode ultrapassar a quantidade de PVs que você tinha antes de conjurar a Magia.

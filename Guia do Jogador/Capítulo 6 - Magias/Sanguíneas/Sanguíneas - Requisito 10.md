@@ -1,34 +1,48 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Lua de Sangue|108 PMs|10 de Arcano e 10 de Vínculo|
-|Explodir Coração|10 PMs|10 de Arcano e 10 de Vínculo|
-|Magia Carmesim|5 PMs|10 de Arcano e 10 de Vínculo|
-|Realidade Sangrenta|142 PMs|10 de Arcano e 10 de Vínculo|
+|Lua de Sangue|108 PMs|10 de Inteligência e 10 de Instinto|
+|Explodir Coração|10 PMs|10 de Inteligência e 10 de Instinto|
+|Magia Carmesim|5 PMs|10 de Inteligência e 10 de Instinto|
+|Realidade Sangrenta|142 PMs|10 de Inteligência e 10 de Instinto|
 
-### Lua de Sangue
+## Lua de Sangue
 
-**Requisitos de Atributos**: 10 de Arcano e 10 de Vínculo | **Custo de Mana**: 108 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em uma Esfera de 270 metros de raio com origem em você | **Duração**: 1 hora | **Requisitos de Uso**: ser capaz de enxergar uma lua no local onde você está
+**Requisitos de Atributos**: 10 de Inteligência e 10 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 108 PMs | **Área**: Esfera 270 | **Duração**: 1 hora | **Requisitos de Uso**: ser capaz de enxergar uma lua no local onde você está
 
-Descrição: a lua assume uma coloração vermelho-carmesim, tornando toda a matiz de cor do ambiente avermelhada. Todos no planeta em que a lua orbita podem ver esse fenômeno.
+A lua assume uma coloração vermelho-carmesim, tornando avermelhada toda a matiz do ambiente. Todos no planeta em que a lua orbita podem ver esse fenômeno. Todas as Criaturas na área fazem uma Salvaguarda de Vontade. Você não é afetado por esta Magia. Esta Magia não é um Ataque.
 
-Todas as criaturas na área perdem o controle de si próprias caso falhem em uma Salvaguarda de Vínculo. As criaturas afetadas começam a atacar o alvo mais próximo no alcance delas. Além disso, recebem +10 nos valores de Força e Destreza. Você não é afetado por essa Magia.
+**Falha Crítica**: igual à Falha.
 
-- **Lua Seletiva** (Custo de Mana adicional: 2 PMs): você seleciona um alvo para não ser vítima do frenesi ocasionado por essa Magia. Ele não recebe +10 em Força e Destreza.
+**Falha**: a Criatura perde o controle de si mesma, passa a atacar o alvo mais próximo no alcance dela e recebe +4 nos valores de Força e de Destreza.
 
-### Explodir Coração
+**Sucesso**: a Criatura não é afetada.
 
-**Requisitos de Atributos**: 10 de Arcano e 10 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura viva | **Duração**: Instantânea
+**Sucesso Crítico**: igual ao Sucesso.
 
-Descrição: você realiza um Ataque Mágico contra a criatura alvo. Caso o Ataque acerte, ela faz uma Salvaguarda de Constituição. Em caso de sucesso, o sangue da criatura começa a coagular lentamente, o que a faz receber Grau 10 de Dano Sanguíneo. Em caso de falha, a criatura recebe três instâncias de Grau 10 de Dano Sanguíneo em vez de uma.
+- **Lua Seletiva** (Custo de Mana adicional: 2): você seleciona um alvo para não ser vítima do frenesi. Ele também não recebe o aumento de Força e de Destreza.
 
-### Magia Carmesim
+## Explodir Coração
 
-**Requisitos de Atributos**: 10 de Arcano e 10 de Vínculo | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: você | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 10 de Inteligência e 10 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 10 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura viva
 
-Descrição: você entra em sintonia com o seu sangue e com toda a Mana do seu corpo. Você consegue utilizar a sua Mana em vez de PVs sempre que uma Magia Sanguínea pedir por PVs para ser usada. A quantidade de Mana gasta é metade da de PVs, ou seja, você primeiro verifica quantos PVs gastaria e gasta metade desse valor em PMs. Somente você pode ser alvo desta Magia.
+Caso o Ataque acerte, o alvo faz uma Salvaguarda de Fortitude.
 
-### Realidade Sangrenta
+**Falha Crítica**: igual à Falha.
 
-**Requisitos de Atributos**: 10 de Arcano e 10 de Vínculo | **Custo de Mana**: 142 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas vivas em uma Esfera de 18 metros de raio com origem em você | **Duração**: 1 Encontro
+**Falha**: o alvo recebe 3 instâncias de Dano Sanguíneo.
 
-Descrição: a própria matéria que compõe a realidade cria vida e sangra. O cenário ao redor muda completamente. É possível enxergar olhos no chão, que choram lágrimas de sangue, ou pele cortada no ar, como se fossem pedaços de carne. Todas as criaturas vivas na área recebem Grau 3 de Dano Sanguíneo Contínuo, que aumenta em mais uma instância de Grau 3 no início de cada um dos Turnos delas, até um máximo de seis instâncias. Você pode encerrar esta Magia quando quiser com uma Ação Livre. Você sacrifica Grau 3 de PVs no início de cada um dos seus Turnos, com exceção do Turno inicial em que a Magia é conjurada. Esta Magia não diferencia aliados de inimigos. Você não pode se curar enquanto esta Magia estiver ativa.
+**Sucesso**: o sangue do alvo começa a coagular lentamente, e ele recebe uma instância de Dano Sanguíneo.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Magia Carmesim
+
+**Requisitos de Atributos**: 10 de Inteligência e 10 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 5 PMs | **Duração**: 1 Encontro
+
+Você entra em sintonia com o seu sangue e com toda a Mana do seu corpo. Sempre que uma Magia Sanguínea pedir PVs para ser usada, você pode utilizar Mana no lugar deles. A quantidade de PMs gasta é igual à metade da quantidade de PVs que você gastaria. Somente você pode ser alvo desta Magia.
+
+## Realidade Sangrenta
+
+**Requisitos de Atributos**: 10 de Inteligência e 10 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 142 PMs | **Área**: Esfera 18 | **Duração**: 1 Encontro
+
+A própria matéria que compõe a realidade cria vida e sangra. O cenário ao redor muda completamente. É possível enxergar olhos no chão, que choram lágrimas de sangue, ou pele cortada no ar, como se fossem pedaços de carne. Todas as Criaturas vivas na área, aliadas ou inimigas, recebem uma instância de Dano Sanguíneo Contínuo, que aumenta em uma instância no início de cada um dos Turnos delas, até um máximo de 6. Você sacrifica 1d8 PVs no início de cada um dos seus Turnos, com exceção daquele em que a Magia é conjurada, e não pode se curar enquanto ela estiver ativa. Você pode encerrá-la quando quiser, como uma Ação Livre. Esta Magia não é um Ataque.

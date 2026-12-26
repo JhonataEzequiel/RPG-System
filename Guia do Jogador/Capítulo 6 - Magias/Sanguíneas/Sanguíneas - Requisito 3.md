@@ -1,25 +1,39 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Barreira de Sangue Cortante|2 PMs|3 de Arcano e 3 de Vínculo|
-|Esfera de Espinhos|12 PMs|3 de Arcano e 3 de Vínculo|
-|Bombear|2 PMs|3 de Arcano e 3 de Vínculo|
+|Barreira de Sangue Cortante|2 PMs|3 de Inteligência e 3 de Instinto|
+|Esfera de Espinhos|12 PMs|3 de Inteligência e 3 de Instinto|
+|Bombear|2 PMs|3 de Inteligência e 3 de Instinto|
 
-### Barreira de Sangue Cortante
+## Barreira de Sangue Cortante
 
-**Requisitos de Atributos**: 3 de Arcano e 3 de Vínculo | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em uma Esfera de raio de 3 metros com origem em você | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 3 de Inteligência e 3 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 2 PMs | **Área**: Esfera 3 | **Duração**: 4 Rodadas
 
-Descrição: você sacrifica Grau 8 de PVs ao fazer um corte qualquer no corpo com um objeto afiado, morder um dedo ou se ferir de qualquer outra forma. Uma esfera centrada em você aparece. Cortes quase invisíveis de sangue atacam em todas as direções dentro dessa esfera, causando Grau 5 de Dano Cortante em qualquer criatura na área ao final do seu Turno, com exceção de você. Esta Magia não diferencia aliados de inimigos. Toda criatura na área faz uma Salvaguarda de Constituição e, em caso de sucesso, recebe apenas metade do dano. Em caso de falha, recebe o dano total.
+Você sacrifica 2d10 PVs ao fazer um corte no corpo com um objeto afiado, morder um dedo ou se ferir de qualquer outra forma. Uma esfera centrada em você aparece, e cortes quase invisíveis de sangue atacam em todas as direções dentro dela. Ao final de cada um dos seus Turnos, toda Criatura na área, aliada ou inimiga, faz uma Salvaguarda de Fortitude. Esta Magia não é um Ataque.
 
-### Esfera de Espinhos
+**Falha Crítica**: igual à Falha.
 
-**Requisitos de Atributos**: 3 de Arcano e 3 de Vínculo | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Alvo**: criaturas em uma Esfera de 4,5 metros de raio com origem na esfera de sangue | **Duração**: 1 Encontro
+**Falha**: a Criatura recebe uma instância de Dano Cortante.
 
-Descrição: você retira um montante considerável do seu sangue, sacrificando Grau 3 de PVs. Com esse sangue, você cria uma esfera de sangue que flutua no ar em um local desocupado dentro do alcance. As criaturas na área são afetadas por espinhos de sangue arremessados em direção a elas de dentro da esfera, sendo 1 espinho por criatura a cada Rodada. Cada espinho causa Grau 3 de Dano Perfurante.
+**Sucesso**: a Criatura recebe metade do dano.
 
-### Bombear
+**Sucesso Crítico**: igual ao Sucesso.
 
-**Requisitos de Atributos**: 3 de Arcano e 3 de Vínculo | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: Ação Bônus | **Alcance**: Toque | **Alvo**: você ou um aliado | **Duração**: 3 Rodadas
+## Esfera de Espinhos
 
-Descrição: você toca uma parte do seu corpo ou do corpo do aliado alvo, fazendo com que aquela parte bombeie mais sangue, amplificando o dano causado pelo próximo Ataque realizado com ela. Por exemplo, você pode tocar o braço de um aliado para aumentar o dano de um Ataque com uma Arma empunhada por aquele braço. Caso nenhum Ataque seja realizado dentro da duração, o efeito cessa.
+**Requisitos de Atributos**: 3 de Inteligência e 3 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 12 PMs | **Alcance**: 18 metros | **Área**: Esfera 4,5 | **Duração**: 1 Encontro
 
-O Ataque amplificado adiciona o Modificador de Força ao dano, mesmo que ele já tenha sido adicionado anteriormente. Além disso, a criatura atingida pelo Ataque faz uma Salvaguarda de Constituição. Em caso de falha, ela tem a Condição Atordoado até o início do próximo Turno dela.
+Você retira um montante considerável do seu sangue, sacrificando 1d8 PVs, e com ele cria uma esfera que flutua em um local desocupado dentro do alcance. A cada Rodada, a esfera arremessa um espinho de sangue em cada Criatura na área, centrada nela. Cada espinho é um Ataque e causa uma instância de Dano Perfurante.
+
+## Bombear
+
+**Requisitos de Atributos**: 3 de Inteligência e 3 de Instinto | **Conjuração**: 1 de Vigor | **Custo de Mana**: 2 PMs | **Alcance**: Adjacente | **Alvo**: você ou um aliado | **Duração**: 3 Rodadas
+
+Você toca uma parte do seu corpo ou do corpo de um aliado, fazendo com que ela bombeie mais sangue e amplificando o próximo Ataque realizado com ela. Por exemplo, você pode tocar o braço de um aliado para aumentar o dano de um Ataque com uma Arma empunhada por ele. Caso nenhum Ataque seja realizado dentro da duração, o efeito cessa. O Ataque amplificado adiciona metade do valor de Força ao dano, mesmo que a Força já tenha sido adicionada. Além disso, a Criatura atingida faz uma Salvaguarda de Fortitude.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: a Criatura recebe Atordoado 2 até o início do próximo Turno dela.
+
+**Sucesso**: nada acontece.
+
+**Sucesso Crítico**: igual ao Sucesso.

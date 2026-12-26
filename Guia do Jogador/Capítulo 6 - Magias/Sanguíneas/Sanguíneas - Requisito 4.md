@@ -1,41 +1,43 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Lâmina de Sangue|4 PMs|4 de Arcano e 4 de Vínculo|
-|Golem de Sangue|10 PMs|4 de Arcano e 4 de Vínculo|
-|Armadura de Sangue|5 PMs|4 de Arcano e 4 de Vínculo|
+|Lâmina de Sangue|4 PMs|4 de Inteligência e 4 de Instinto|
+|Golem de Sangue|10 PMs|4 de Inteligência e 4 de Instinto|
+|Armadura de Sangue|5 PMs|4 de Inteligência e 4 de Instinto|
 
-### Lâmina de Sangue
+## Lâmina de Sangue
 
-**Requisitos de Atributos**: 4 de Arcano e 4 de Vínculo | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: uma Ação | **Alvo**: você | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 4 de Inteligência e 4 de Instinto | **Conjuração**: 2 de Vigor | **Custo de Mana**: 4 PMs | **Duração**: 1 Encontro
 
-Descrição: você brande o próprio sangue para conjurar uma espada feita de sangue coagulado. Ela é tão afiada quanto qualquer outra espada. Você sacrifica Grau 3 de PVs para conjurar a lâmina, que é uma Arma com as características da tabela abaixo.
+Você brande o próprio sangue para conjurar uma espada de sangue coagulado, tão afiada quanto qualquer outra. Você sacrifica 1d8 PVs, e a lâmina é uma Arma com as características da tabela a seguir.
 
-|Arma|Dano|Tipo de Dano|Escalas|Traços|Aumento de Alcance|Peso|
+|Arma|Dano|Tipo de Dano|Atributos|Traço de Estilo|Aumento de Alcance|Peso|
 |---|---|---|---|---|---|---|
-|Lâmina de Sangue|Grau 5|Cortante|B em Vínculo e D em Arcano|Lâmina|-|2|
+|Lâmina de Sangue|uma instância de dano|Cortante|Inteligência e Instinto|Lâmina|–|2|
 
-- **Sangue Borbulhante** (Custo de Mana adicional: 2 PMs): você sacrifica Grau 2 de PVs adicionais para que cada Ataque seu faça o sangue do oponente borbulhar, transformando todo o dano em Dano Sanguíneo.
+- **Sangue Borbulhante** (Custo de Mana adicional: 2): você sacrifica mais 1d6 PVs para que cada Ataque com a lâmina faça o sangue do oponente borbulhar, transformando todo o dano em Dano Sanguíneo.
 
-### Golem de Sangue
+## Golem de Sangue
 
-**Requisitos de Atributos**: 4 de Arcano e 4 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Duração**: 1 Encontro | **Servo Invocado**: Golem de Sangue
+**Requisitos de Atributos**: 4 de Inteligência e 4 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 10 PMs | **Alcance**: 18 metros | **Duração**: 1 Encontro
 
-Descrição: você conjura um golem de sangue criado completamente a partir do seu sangue. Dependendo da quantidade de sangue gasta, a força do golem pode variar. Você pode gastar 0,5 litro, 1 litro ou 2 litros de sangue na conjuração. Ao fim da Magia, o golem se dissolve, e o sangue é perdido. O sangue precisa ser seu para a Magia ter efeito. As estatísticas do golem conjurado estão na tabela abaixo. O golem tem um Turno imediatamente após o seu. Os Atributos do golem são os mesmos que os seus. Algumas das Ações possíveis de se fazer com o golem são as seguintes:
+Você conjura, em um local dentro do alcance, um Golem de Sangue criado completamente a partir do seu sangue. A força dele varia conforme você gasta 0,5 litro, 1 litro ou 2 litros de sangue, que precisa ser seu. Ao fim da Magia, o golem se dissolve, e o sangue é perdido. Ele age imediatamente após o seu Turno, tem 6 de Vigor, e os Atributos dele são iguais aos seus. Ele pode usar o seguinte:
 
-**Atacar** (uma Ação): o golem molda o corpo dele na hora do Ataque, fazendo com que as mãos tenham a aparência e a funcionalidade de uma Espada Longa, uma Maça ou uma Maça-Estrela (confira o Capítulo 4.2 - Armas). O dano é de Grau 10, sem Escalas, e o tipo é igual ao da Arma escolhida.
+- **Atacar** (2 de Vigor): o golem molda o corpo na hora do Ataque, fazendo com que as mãos tenham a aparência e a funcionalidade de uma Espada Longa, uma Maça ou uma Maça-Estrela (confira o Capítulo 4.2 – Armas). O Ataque causa uma instância de dano, sem adicionar Atributos, do tipo da Arma escolhida.
+- **Defender** (Reação, 2 de Vigor): quando uma Criatura dentro do Deslocamento dele estiver prestes a ser Atacada, o golem pula à frente dela, e o Ataque recebe 1 Maldição. Caso o Ataque acerte mesmo assim, ele é direcionado ao golem.
+- **Agarrar** (6 de Vigor): o golem planta os pés em um local, e parte do sangue dele se infiltra no solo, surgindo abaixo dos pés dos inimigos. Ele seleciona até 3 Criaturas dentro do Deslocamento dele, que fazem uma Salvaguarda de Fortitude. Uma Criatura que falhar fica Agarrada e pode repetir a Salvaguarda no início de cada um dos Turnos dela, gastando 2 de Vigor.
+    - **Falha Crítica**: igual à Falha.
+    - **Falha**: a Criatura fica ou continua Agarrada.
+    - **Sucesso**: a Criatura não é agarrada ou se solta.
+    - **Sucesso Crítico**: igual ao Sucesso.
 
-**Defender** (Reação): o golem pula para a frente de uma criatura no alcance do Deslocamento dele, concedendo a ela +1 de CA. O golem só pode fazer isso quando a criatura estiver prestes a ser Atacada. Caso o Ataque acerte mesmo com o bônus na CA, ele é direcionado ao golem.
-
-**Agarrar** (três Ações): o golem planta os pés em um local, e parte do sangue na composição dele se infiltra no solo. Após um tempo, ele surge abaixo dos pés dos inimigos. O golem pode selecionar até 3 criaturas dentro do Deslocamento dele. Qualquer uma que falhar em uma Salvaguarda de Força tem a Condição Agarrado. As criaturas alvo podem repetir a Salvaguarda no início do Turno delas, ao custo de uma Ação.
-
-|Quantidade de Sangue|Penalidades Necessárias|PVs do Golem|CA do Golem|Deslocamento|
+|Sangue|PVs sacrificados|PVs do golem|Evasão|Deslocamento|
 |---|---|---|---|---|
-|0,5 litro|Grau 6 de PVs sacrificados|40|13|7,5 metros|
-|1 litro|Duas instâncias de Grau 6 de PVs sacrificados|80|15|9 metros|
-|2 litros|Quatro instâncias de Grau 6 de PVs sacrificados|160|18|12 metros|
+|0,5 litro|2d6|40|7|7,5 metros|
+|1 litro|4d6|80|8|9 metros|
+|2 litros|8d6|160|9|12 metros|
 
-### Armadura de Sangue
+## Armadura de Sangue
 
-**Requisitos de Atributos**: 4 de Arcano e 4 de Vínculo | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: Ação Bônus | **Alcance**: Toque | **Alvo**: uma criatura que aceite ser afetada voluntariamente | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 4 de Inteligência e 4 de Instinto | **Conjuração**: 1 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura que aceite ser afetada | **Duração**: 1 Encontro
 
-Descrição: uma parte do sangue do alvo é retirada do corpo dele, causando Grau 5 de Dano Sanguíneo. Uma armadura exterior de sangue endurecido se forma ao redor dele, englobando todo o corpo como uma camada fina, mas poderosa. Os Ataques Desarmados do alvo causam um adicional de Grau 3 de dano, a CA dele aumenta em 2 pontos, e os Ataques com Armas causam um adicional de Grau 3 de dano.
+Parte do sangue do alvo é retirada do corpo dele, causando uma instância de Dano Sanguíneo, e forma ao redor dele uma armadura de sangue endurecido, como uma camada fina, mas poderosa. A Defesa Física e a Defesa Mágica do alvo aumentam em 5, e os Ataques Desarmados e com Armas dele causam uma instância de dano adicional. Esta Magia não é um Ataque.

@@ -1,25 +1,57 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Sangue Pútrido|41 PMs|8 de Arcano e 7 de Vínculo|
-|Destino de Sangue|6 PMs|8 de Arcano e 8 de Vínculo|
-|Ferver Sangue|15 PMs|8 de Arcano e 8 de Vínculo|
+|Sangue Pútrido|41 PMs|8 de Inteligência e 7 de Instinto|
+|Destino de Sangue|6 PMs|8 de Inteligência e 8 de Instinto|
+|Ferver Sangue|15 PMs|8 de Inteligência e 8 de Instinto|
 
-### Sangue Pútrido
+## Sangue Pútrido
 
-**Requisitos de Atributos**: 8 de Arcano e 7 de Vínculo | **Custo de Mana**: 41 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 8 de Inteligência e 7 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 41 PMs | **Alcance**: 36 metros | **Alvo**: uma Criatura | **Duração**: 4 Rodadas
 
-Descrição: você muda as propriedades do sangue da criatura alvo, fazendo com que ele comece a agir como um agente patológico. Essencialmente, você transmuta parte do sangue dela em uma espécie de vírus ou bactéria. A criatura faz uma Salvaguarda de Constituição. Em caso de sucesso, ela se sente tonta, recebendo Grau 10 de Dano Venenoso Contínuo. Em caso de falha, ela tem a Condição Incapacitado até passar na Salvaguarda, podendo repeti-la no início de cada um dos Turnos dela. Além disso, recebe Grau 10 de Dano Venenoso Contínuo.
+Você muda as propriedades do sangue do alvo, fazendo com que ele comece a agir como um agente patológico. Essencialmente, você transmuta parte do sangue dele em uma espécie de vírus ou bactéria. O alvo faz uma Salvaguarda de Fortitude. O veneno pode ser neutralizado por uma Magia Sagrada de Cura de custo final 15 PMs ou superior. Esta Magia não é um Ataque.
 
-O veneno pode ser neutralizado por uma Magia de Cura Sagrada de custo final 15 ou superior, mas não menor que isso.
+**Falha Crítica**: igual à Falha.
 
-### Destino de Sangue
+**Falha**: o Vigor Máximo do alvo passa a ser 0, e ele recebe uma instância de Dano Venenoso Contínuo. No início de cada um dos Turnos dele, ele pode repetir a Salvaguarda, recuperando o Vigor Máximo caso seja bem-sucedido.
 
-**Requisitos de Atributos**: 8 de Arcano e 8 de Vínculo | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Sucesso**: o alvo se sente tonto e recebe uma instância de Dano Venenoso Contínuo.
 
-Descrição: você sacrifica metade dos seus PVs Atuais para conjurar uma página de papel transmutado a partir desse sangue e escreve com o dedo indicador uma ordem. A criatura alvo faz uma Salvaguarda de Vínculo. Em caso de falha, ela fica sujeita à ordem escrita. Sempre que ela realizar uma Ação, uma Ação Bônus ou uma Ação Livre que divirja do caminho que você traçou para ela, recebe Grau 5 de Dano Sanguíneo, simbolizando o próprio corpo lutando contra o destino. Em caso de sucesso, você recupera os PVs gastos, mas não os PMs, e a criatura não é afetada.
+**Sucesso Crítico**: igual ao Sucesso.
 
-### Ferver Sangue
+**Repetição da Salvaguarda**:
 
-**Requisitos de Atributos**: 8 de Arcano e 8 de Vínculo | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 3 Rodadas
+**Falha Crítica**: igual à Falha.
 
-Descrição: você realiza um Ataque Mágico contra a criatura alvo. Caso o Ataque acerte, ela faz uma Salvaguarda de Constituição. Em caso de falha, o sangue dela começa a ferver por dentro, causando Grau 5 de Dano Sanguíneo Contínuo e Grau 10 de Dano Ígneo Contínuo até o fim da duração da Magia. Em caso de sucesso, ela recebe apenas uma instância de Grau 5 de Dano Ígneo.
+**Falha**: o alvo continua com Vigor Máximo 0.
+
+**Sucesso**: o alvo recupera o Vigor Máximo.
+
+**Sucesso Crítico**: o alvo recupera o Vigor Máximo.
+
+## Destino de Sangue
+
+**Requisitos de Atributos**: 8 de Inteligência e 8 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 6 PMs | **Alcance**: 18 metros | **Alvo**: uma Criatura | **Duração**: 1 Encontro
+
+Você sacrifica metade dos seus PVs Atuais para conjurar uma página de papel transmutada a partir desse sangue e escreve nela, com o dedo indicador, uma ordem. O alvo faz uma Salvaguarda de Vontade. Esta Magia não é um Ataque.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: o alvo fica sujeito à ordem escrita. Sempre que realizar uma Ação ou uma Ação Livre que divirja do caminho traçado por você, recebe uma instância de Dano Sanguíneo, simbolizando o próprio corpo lutando contra o destino.
+
+**Sucesso**: você recupera os PVs gastos, mas não os PMs, e o alvo não é afetado.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Ferver Sangue
+
+**Requisitos de Atributos**: 8 de Inteligência e 8 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 15 PMs | **Alcance**: 18 metros | **Alvo**: uma Criatura | **Duração**: 3 Rodadas
+
+Caso o Ataque acerte, o alvo faz uma Salvaguarda de Fortitude.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: o sangue do alvo começa a ferver por dentro, causando uma instância de Dano Sanguíneo Contínuo e uma instância de Dano Ígneo Contínuo até o fim da duração.
+
+**Sucesso**: o alvo recebe apenas uma instância de Dano Ígneo.
+
+**Sucesso Crítico**: igual ao Sucesso.

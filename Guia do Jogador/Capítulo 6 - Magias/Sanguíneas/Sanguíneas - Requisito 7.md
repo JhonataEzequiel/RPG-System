@@ -1,29 +1,35 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Devorar Cérebro|12 PMs|7 de Arcano e 7 de Vínculo|
-|Pintura Perdida|1 PM|7 de Arcano e 7 de Vínculo|
-|Sangue Perfurante|2 PMs|7 de Arcano e 7 de Vínculo|
+|Devorar Cérebro|12 PMs|7 de Inteligência e 7 de Instinto|
+|Pintura Perdida|1 PM|7 de Inteligência e 7 de Instinto|
+|Sangue Perfurante|2 PMs|7 de Inteligência e 7 de Instinto|
 
-### Devorar Cérebro
+## Devorar Cérebro
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 9 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 7 de Inteligência e 7 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 12 PMs | **Alcance**: 9 metros | **Alvo**: uma Criatura | **Duração**: 2 Rodadas
 
-Descrição: internamente, você causa uma dor de cabeça intensa à criatura alvo ao comandar as células do cérebro dela. Ela faz uma Salvaguarda de Constituição. Em caso de falha, ela tem a Condição Incapacitado até receber um total de 30 de dano de qualquer fonte. Em caso de sucesso, ela não é afetada.
+Você causa uma dor de cabeça intensa no alvo ao comandar as células do cérebro dele. O alvo faz uma Salvaguarda de Fortitude. Caso falhe, ele só se liberta ao receber um total de 30 de dano, de qualquer fonte, ou quando a duração acabar. Nenhuma Magia, Poção ou Teste pode encerrar esse efeito de outra forma. Esta Magia não é um Ataque.
 
-O alvo não pode ser libertado da Incapacitação enquanto não receber o dano necessário ou até a duração da Magia acabar. Nenhuma Magia, Poção ou Teste pode quebrar essa Incapacitação além desses dois métodos.
+**Falha Crítica**: igual à Falha.
 
-- **Dor Intensificada** (Custo de Mana adicional: 1 PM): a CD da Salvaguarda aumenta em 1 ponto.
+**Falha**: o Vigor Máximo do alvo passa a ser 0.
 
-### Pintura Perdida
+**Sucesso**: o alvo não é afetado.
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Sucesso Crítico**: igual ao Sucesso.
 
-Descrição: sangue começa a sair de um dos seus dedos indicadores, e você pode desenhar no ar a imagem de alguém. Mesmo que você não seja muito bom com desenhos, ela sai perfeita. A criatura escolhida precisa estar no alcance da Magia. Você escolhe quanto sangue vai utilizar e realiza um Ataque Mágico contra ela. Caso o Ataque acerte, para cada PV gasto, a criatura recebe 1 de Dano Sombrio, até um limite de 10 PVs gastos.
+- **Dor Intensificada** (Custo de Mana adicional: 1): a CD da Salvaguarda aumenta em 1.
 
-### Sangue Perfurante
+## Pintura Perdida
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 48 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 7 de Inteligência e 7 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 1 PM | **Alcance**: 18 metros | **Alvo**: uma Criatura
 
-Descrição: você extrai sangue do seu próprio corpo, sacrificando Grau 8 de PVs, e o comprime em um jato de alta pressão capaz de perfurar alvos. Você seleciona uma criatura no alcance e dispara o jato, causando Grau 10 de Dano Perfurante.
+Sangue começa a sair de um dos seus dedos indicadores, e você desenha no ar a imagem do alvo. Mesmo que você não seja muito bom com desenhos, ela sai perfeita. Você escolhe quanto sangue vai utilizar. Caso o Ataque acerte, o alvo recebe 1 de Dano Sombrio para cada PV gasto, até um limite de 10 PVs.
 
-Caso o alvo morra com esse Ataque e exista outra criatura imediatamente atrás dele (dentro do alcance), o jato o atravessa e atinge o próximo alvo. Você precisa acertar o Ataque contra o próximo alvo também. Esse processo se repete indefinidamente enquanto houver criaturas alinhadas e cada uma delas morrer com o disparo.
+## Sangue Perfurante
+
+**Requisitos de Atributos**: 7 de Inteligência e 7 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 2 PMs | **Alcance**: 48 metros | **Alvo**: uma Criatura
+
+Você extrai sangue do próprio corpo, sacrificando 2d10 PVs, e o comprime em um jato de alta pressão capaz de perfurar os alvos. Ele causa uma instância de Dano Perfurante.
+
+Caso o alvo morra com esse Ataque e exista outra Criatura imediatamente atrás dele, dentro do alcance, o jato o atravessa e a atinge. Você precisa acertar o Ataque contra esse próximo alvo também. O processo se repete indefinidamente enquanto houver Criaturas alinhadas e cada uma delas morrer com o disparo.

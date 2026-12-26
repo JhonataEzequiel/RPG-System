@@ -1,29 +1,45 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Nihil|16 PMs|8 de Arcano e 9 de Vínculo|
-|Rosa Sangrenta|29 PMs|10 de Arcano e 8 de Vínculo|
-|Peão|15 PMs|9 de Arcano e 9 de Vínculo|
+|Nihil|16 PMs|8 de Inteligência e 9 de Instinto|
+|Rosa Sangrenta|29 PMs|10 de Inteligência e 8 de Instinto|
+|Peão|15 PMs|9 de Inteligência e 9 de Instinto|
 
-### Nihil
+## Nihil
 
-**Requisitos de Atributos**: 8 de Arcano e 9 de Vínculo | **Custo de Mana**: 16 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em uma Esfera de 9 metros de raio com origem em você | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 8 de Inteligência e 9 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 16 PMs | **Área**: Esfera 9 | **Duração**: 3 Rodadas
 
-Descrição: você clama pelo sangue de todos ao seu redor, sem discriminar se são aliados ou inimigos. Todas as criaturas na área fazem uma Salvaguarda de Constituição. Em caso de falha, parte do sangue é retirada à força do corpo da criatura, causando Grau 10 de Dano Sanguíneo. Você absorve parte desse sangue, curando-se em metade de todo o sangue absorvido. Em caso de sucesso, a criatura recebe apenas Grau 5 de Dano Sombrio, e você não se cura pelo dano causado a ela.
+Você clama pelo sangue de todos ao redor, sem discriminar entre aliados e inimigos. Todas as Criaturas na área fazem uma Salvaguarda de Fortitude. Você absorve parte do sangue retirado.
 
-Uma vez conjurada, você pode executar esta Magia até 3 vezes seguidas, enquanto não for interrompido. Ela tem efeito ao final do seu Turno. São necessárias três Ações para cada execução.
+Uma vez conjurada, você pode executar esta Magia até 3 vezes seguidas, enquanto não for interrompido, gastando 6 de Vigor a cada execução. Ela tem efeito ao final do seu Turno. Esta Magia não é um Ataque.
 
-### Rosa Sangrenta
+**Falha Crítica**: igual à Falha.
 
-**Requisitos de Atributos**: 10 de Arcano e 8 de Vínculo | **Custo de Mana**: 29 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Falha**: parte do sangue é retirada à força do corpo da Criatura, que recebe uma instância de Dano Sanguíneo. Você recupera PVs iguais à metade desse dano.
 
-Descrição: você cria uma pequena rosa a partir do seu sangue e a transmuta em uma substância venenosa que torna a cor da flor branca. Após isso, você a arremessa contra a criatura alvo, realizando um Ataque Mágico contra ela. Caso o Ataque falhe, o custo desta Magia é de apenas 2 PMs.
+**Sucesso**: a Criatura recebe apenas metade do dano, como Dano Sombrio, e você não se cura por ele.
 
-Caso o Ataque acerte, a rosa se finca no alvo e começa a sugar o sangue dele ao mesmo tempo que o envenena. A coloração dela aos poucos se torna vermelha, simbolizando a passagem do sangue venenoso para o corpo do alvo e a transferência do sangue dele para a rosa. O alvo recebe Grau 1 de Dano Sanguíneo Contínuo até o fim da duração, que aumenta em mais uma instância de Grau 1 por Rodada, até um máximo de cinco instâncias. O alvo também recebe Grau 3 de Dano Venenoso Contínuo até o fim da duração da Magia. Caso o alvo morra em combate com a rosa no peito, ela alcança uma coloração completamente vermelha, e a pele do alvo fica alva como a neve.
+**Sucesso Crítico**: igual ao Sucesso.
 
-O alvo pode escolher se livrar da rosa gastando três Ações. Fazendo isso, ele tem a Condição Sangramento com Valor de Sangramento 4.
+## Rosa Sangrenta
 
-### Peão
+**Requisitos de Atributos**: 10 de Inteligência e 8 de Instinto | **Conjuração**: 2 de Vigor | **Custo de Mana**: 29 PMs | **Alcance**: 18 metros | **Alvo**: uma Criatura | **Duração**: 1 Encontro
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Vínculo | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+Você cria uma pequena rosa a partir do seu sangue e a transmuta em uma substância venenosa, que torna a flor branca. Depois, você a arremessa contra o alvo. Caso o Ataque falhe, o custo desta Magia é de apenas 2 PMs.
 
-Descrição: o sangue da criatura alvo escuta você como se fosse seu vassalo. Ela faz uma Salvaguarda de Constituição. Em caso de falha, você controla completamente a criatura, tornando-a uma marionete. Você não pode fazê-la conjurar Magias ou realizar qualquer tipo de manipulação mental, pois controla apenas os movimentos físicos dela, mas pode Atacar com ela ou realizar outras Ações físicas.
+Caso o Ataque acerte, a rosa se finca no alvo e começa a sugar o sangue dele ao mesmo tempo que o envenena. A flor se torna vermelha aos poucos, simbolizando a passagem do sangue venenoso para o corpo do alvo e a transferência do sangue dele para ela. O alvo recebe uma instância de Dano Sanguíneo Contínuo, que aumenta em uma instância por Rodada, até um máximo de 5, e uma instância de Dano Venenoso Contínuo, ambos até o fim da duração. Caso o alvo morra em combate com a rosa no peito, ela alcança uma coloração completamente vermelha, e a pele dele fica alva como a neve.
+
+O alvo pode escolher se livrar da rosa gastando 6 de Vigor. Fazendo isso, ele recebe Sangrando 4.
+
+## Peão
+
+**Requisitos de Atributos**: 9 de Inteligência e 9 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 15 PMs | **Alcance**: 18 metros | **Alvo**: uma Criatura | **Duração**: 2 Rodadas
+
+O sangue do alvo escuta você como se fosse seu vassalo. O alvo faz uma Salvaguarda de Fortitude. Caso falhe, você controla apenas os movimentos físicos dele: não pode fazê-lo conjurar Magias nem realizar qualquer tipo de manipulação mental, mas pode Atacar com ele ou realizar outras Ações físicas. Esta Magia não é um Ataque.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: você controla completamente o corpo do alvo, tornando-o uma marionete.
+
+**Sucesso**: o alvo não é afetado.
+
+**Sucesso Crítico**: igual ao Sucesso.
