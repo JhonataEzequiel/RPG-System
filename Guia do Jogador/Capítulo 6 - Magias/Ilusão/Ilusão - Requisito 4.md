@@ -1,29 +1,59 @@
-| Magia           | Custo Base de Mana | Requisitos de Atributos    |
-| --------------- | ------------------ | -------------------------- |
-| Campo Falso     | 15 PMs             | 4 de Arcano e 4 de Carisma |
-| Mundo Invertido | 4 PMs              | 4 de Arcano e 4 de Carisma |
-| Chocolate       | 12 PMs             | 4 de Arcano ou Carisma     |
+|Magia|Custo de Mana|Requisitos de Atributos|
+|---|---|---|
+|Campo Falso|15 PMs|4 de Inteligência e 4 de Presença|
+|Mundo Invertido|4 PMs|4 de Inteligência e 4 de Presença|
+|Chocolate|12 PMs|4 de Inteligência ou Presença|
 
-### Campo Falso
+## Campo Falso
 
-**Requisitos de Atributos**: 4 de Arcano e 4 de Carisma | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em uma Esfera de 18 metros de raio com origem em você | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 4 de Inteligência e 4 de Presença | **Conjuração**: 6 de Vigor | **Custo de Mana**: 15 PMs | **Área**: Esfera 18 | **Duração**: 3 Rodadas
 
-Descrição: você altera o local ao seu redor, fazendo com que o terreno assuma uma aparência ao seu comando. Este efeito é apenas ilusório. A ilusão afeta todas as criaturas na área, que fazem uma Salvaguarda de Sabedoria. Em caso de falha, elas têm a Condição Atordoado até o fim da duração. Em caso de sucesso, elas enxergam através da ilusão, mas ainda se sentem um pouco desnorteadas, tendo -1 no BA de Ataques. Criaturas com valor de Arcano inferior a 1 falham automaticamente na Salvaguarda.
+Você altera o local ao seu redor, fazendo com que o terreno assuma uma aparência ao seu comando. Este efeito é apenas ilusório. Todas as Criaturas na área fazem uma Salvaguarda de Vontade. Criaturas com valor de Inteligência inferior a 1 falham automaticamente.
 
-- **Aliados Imunes** (Custo de Mana adicional: 4 PMs por aliado): você torna um aliado Imune aos efeitos da Magia.
+**Falha Crítica**: igual à Falha.
 
-### Mundo Invertido
+**Falha**: a Criatura recebe Atordoado 2 pela duração.
 
-**Requisitos de Atributos**: 4 de Arcano e 4 de Carisma | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 9 metros + Deslocamento | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Sucesso**: a Criatura enxerga através da ilusão, mas ainda se sente um pouco desnorteada e subtrai 1 dos seus Testes de Ataque.
 
-Descrição: você embaralha os sentidos da criatura alvo. A visão dela fica de cabeça para baixo, a audição identifica sons distantes como próximos e vice-versa, o olfato confunde cheiros, o tato não sente mais nada, e o paladar confunde todos os sabores com veneno.
+**Sucesso Crítico**: igual ao Sucesso.
 
-O alvo faz uma Salvaguarda de Arcano. Em caso de falha, ela tem Desvantagem em Ataques até o fim da duração. Ela pode repetir a Salvaguarda em troca de duas Ações no início de cada um dos Turnos dela.
+- **Aliados Imunes** (Custo de Mana adicional: 4 por aliado): você torna um aliado Imune aos efeitos da Magia.
 
-### Chocolate
+## Mundo Invertido
 
-**Requisitos de Atributos**: 4 de Arcano ou Carisma | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 15 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 4 de Inteligência e 4 de Presença | **Conjuração**: 6 de Vigor | **Custo de Mana**: 4 PMs | **Alcance**: 9 metros + Deslocamento | **Alvo**: uma Criatura | **Duração**: 1 Encontro
 
-Descrição: a criatura alvo passa por uma Salvaguarda de Arcano. Em caso de falha, a criatura acredita, sem dúvida alguma, que é um chocolate e tem a Condição Incapacitado até o fim da duração. Quando a duração acabar, você terá Vantagem em Testes de Perícias de Carisma contra ela por 10 minutos.
+Você embaralha os sentidos do alvo. A visão dele fica de cabeça para baixo, a audição identifica sons distantes como próximos e vice-versa, o olfato confunde cheiros, o tato não sente mais nada, e o paladar confunde todos os sabores com o de veneno. O alvo faz uma Salvaguarda de Vontade.
 
-Em caso de sucesso, ela vê você como um chocolate gigante, achando a visão estranha, mas sabe que você conjurou algum tipo de Magia nela. Você tem +3 no BA de Testes de Perícias de Carisma contra ela até o fim da duração.
+**Falha Crítica**: igual à Falha.
+
+**Falha**: o alvo tem 1 Maldição em Testes de Ataque até o fim da duração.
+
+**Sucesso**: nada acontece.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+**Repetição da Salvaguarda**: no início de cada um dos Turnos dele, o alvo afetado pode gastar 4 de Vigor para refazer a Salvaguarda.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: o alvo continua afetado.
+
+**Sucesso**: o efeito se encerra.
+
+**Sucesso Crítico**: o efeito se encerra.
+
+## Chocolate
+
+**Requisitos de Atributos**: 4 de Inteligência ou Presença | **Conjuração**: 6 de Vigor | **Custo de Mana**: 12 PMs | **Alcance**: 15 metros | **Alvo**: uma Criatura | **Duração**: 2 Rodadas
+
+O alvo faz uma Salvaguarda de Vontade.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: o alvo acredita, sem dúvida alguma, que é um chocolate, e o Vigor Máximo dele passa a ser 0 até o fim da duração. Quando a duração acaba, você tem 1 Bênção em Testes de Social contra ele por 10 minutos.
+
+**Sucesso**: o alvo vê você como um chocolate gigante, achando a visão estranha, mas sabe que você conjurou algum tipo de Magia nele. Você tem 1 Bênção em Testes de Social contra ele até o fim da duração.
+
+**Sucesso Crítico**: igual ao Sucesso.

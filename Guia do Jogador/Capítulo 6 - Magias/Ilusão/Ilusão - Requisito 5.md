@@ -1,27 +1,47 @@
-| Magia                    | Custo Base de Mana | Requisitos de Atributos    |
-| ------------------------ | ------------------ | -------------------------- |
-| Alucinação               | 2 PMs              | 5 de Arcano e 5 de Carisma |
-| Dragão Azul Devorador    | 18 PMs             | 5 de Arcano e 5 de Carisma |
-| Cópia Ilusória de Ataque | 3 PMs              | 5 de Arcano e 5 de Carisma |
+|Magia|Custo de Mana|Requisitos de Atributos|
+|---|---|---|
+|Alucinação|2 PMs|5 de Inteligência e 5 de Presença|
+|Dragão Azul Devorador|18 PMs|5 de Inteligência e 5 de Presença|
+|Cópia Ilusória de Ataque|3 PMs|5 de Inteligência e 5 de Presença|
 
-### Alucinação
+## Alucinação
 
-**Requisitos de Atributos**: 5 de Arcano e 5 de Carisma | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 5 de Inteligência e 5 de Presença | **Conjuração**: 2 de Vigor | **Custo de Mana**: 2 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura | **Duração**: 1 Encontro
 
-Descrição: a criatura alvo passa por uma Salvaguarda de Sabedoria.
+O alvo faz uma Salvaguarda de Vontade. Caso falhe, você escolhe outra Criatura e faz com que o alvo a veja da maneira que você desejar. Por exemplo, ao aplicar a Magia em um bandido, você pode fazê-lo enxergar um dos companheiros dele como um monstro. Esta Magia não é um Ataque.
 
-Em caso de falha, você escolhe outra criatura e faz com que a criatura alvo a veja da maneira que você desejar. Por exemplo, ao aplicar a Magia em um bandido, você pode fazê-lo enxergar um de seus companheiros como um monstro.
+**Falha Crítica**: igual à Falha.
 
-Em caso de sucesso, a criatura recebe Grau 3 de Dano Psíquico.
+**Falha**: o alvo sofre a alucinação.
 
-### Dragão Azul Devorador
+**Sucesso**: o alvo recebe uma instância de Dano Psíquico.
 
-**Requisitos de Atributos**: 5 de Arcano e 5 de Carisma | **Custo de Mana**: 18 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 27 metros | **Alvo**: até duas criaturas | **Duração**: 1 Rodada
+**Sucesso Crítico**: igual ao Sucesso.
 
-Descrição: as criaturas alvo visualizam um dragão azul emergindo do espírito delas e devorando-as. Elas sentem como se já estivessem mortas com um único ataque e fazem uma Salvaguarda de Sabedoria. Em caso de falha, ficam Incapacitadas pela duração da Magia. Em caso de sucesso, não são afetadas pela ilusão e não recebem nenhuma Condição Negativa, mas ainda recebem Grau 5 de Dano Psíquico.
+## Dragão Azul Devorador
 
-### Cópia Ilusória de Ataque
+**Requisitos de Atributos**: 5 de Inteligência e 5 de Presença | **Conjuração**: 6 de Vigor | **Custo de Mana**: 18 PMs | **Alcance**: 27 metros | **Alvo**: até 2 Criaturas | **Duração**: 1 Rodada
 
-**Requisitos de Atributos**: 5 de Arcano e 5 de Carisma | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Reação | **Alcance**: 24 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+Os alvos visualizam um dragão azul emergindo do próprio espírito e devorando-os. Eles se sentem como se já estivessem mortos com um único golpe e fazem uma Salvaguarda de Vontade. Esta Magia não é um Ataque.
 
-Descrição: você cria uma cópia de um Ataque que acabou de ser realizado por um de seus aliados contra um inimigo (pode ser um Ataque seu). O alvo do Ataque que você copiou é novamente afligido por ele caso falhe em uma Salvaguarda de Carisma. No entanto, o dano causado é sempre Dano Psíquico. O alcance diz respeito apenas ao aliado. O inimigo pode estar mais longe no momento de conjuração dessa Magia, que não tem limite de distância.
+**Falha Crítica**: igual à Falha.
+
+**Falha**: o Vigor Máximo do alvo passa a ser 0 pela duração.
+
+**Sucesso**: o alvo não é afetado pela ilusão e não recebe nenhuma Condição negativa, mas recebe uma instância de Dano Psíquico.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Cópia Ilusória de Ataque
+
+**Requisitos de Atributos**: 5 de Inteligência e 5 de Presença | **Tipo de Ação**: Reação | **Gatilho**: um aliado, ou você, realizar um Ataque contra um inimigo | **Conjuração**: 1 de Vigor | **Custo de Mana**: 3 PMs | **Alcance**: 24 metros | **Alvo**: o inimigo atacado
+
+Você cria uma cópia do Ataque contra o inimigo, que faz uma Salvaguarda de Vontade. O dano causado pela cópia é sempre Dano Psíquico. O alcance diz respeito apenas ao aliado: o inimigo pode estar a qualquer distância no momento da conjuração. Esta Magia não é um Ataque.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: o alvo é novamente afligido pelo Ataque copiado.
+
+**Sucesso**: nada acontece.
+
+**Sucesso Crítico**: igual ao Sucesso.

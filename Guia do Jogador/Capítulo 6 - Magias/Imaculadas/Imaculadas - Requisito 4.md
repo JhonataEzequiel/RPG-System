@@ -1,27 +1,27 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Pulo Suave|1 PM|4 de Arcano ou Carisma|
-|Imparável|4 PMs|4 de Carisma|
-|Voo|27 PMs|4 de Carisma|
+|Pulo Suave|1 PM|4 de Inteligência ou Presença|
+|Imparável|4 PMs|4 de Presença|
+|Voo|27 PMs|4 de Presença|
 
-### Pulo Suave
+## Pulo Suave
 
-**Requisitos de Atributos**: 4 de Arcano ou Carisma | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: duas Ações | **Alcance**: Toque | **Alvo**: até três criaturas | **Duração**: 1 Rodada
+**Requisitos de Atributos**: 4 de Inteligência ou Presença | **Conjuração**: 4 de Vigor | **Custo de Mana**: 1 PM | **Alcance**: Adjacente | **Alvo**: até 3 Criaturas | **Duração**: 1 Rodada
 
-Descrição: pequenas nuvens aparecem abaixo dos pés dos alvos. A distância de pulo deles é dobrada. Além disso, todos se tornam Imunes a dano de Queda Livre. No entanto, esta Magia não desacelera a queda.
+Pequenas nuvens aparecem abaixo dos pés dos alvos. A distância de pulo deles é dobrada, e todos se tornam Imunes a dano de Queda Livre. No entanto, esta Magia não desacelera a queda.
 
-- **Alvo Adicional** (Custo de Mana adicional: 1 PM): você adiciona um alvo a mais à Magia.
+- **Alvo Adicional** (Custo de Mana adicional: 1): você adiciona um alvo à Magia.
 
-### Imparável
+## Imparável
 
-**Requisitos de Atributos**: 4 de Carisma | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 24 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 4 de Presença | **Conjuração**: 4 de Vigor | **Custo de Mana**: 4 PMs | **Alcance**: 24 metros | **Alvo**: uma Criatura | **Duração**: 1 Encontro
 
-Descrição: quaisquer penalidades à movimentação do alvo, com exceção das ocasionadas por Condições, são anuladas. Fora de combate, você pode selecionar até quatro alvos ao mesmo tempo.
+Quaisquer penalidades à movimentação do alvo, com exceção das ocasionadas por Condições, são anuladas. Fora de combate, você pode selecionar até 4 alvos ao mesmo tempo.
 
-### Voo
+## Voo
 
-**Requisitos de Atributos**: 4 de Carisma | **Custo de Mana**: 27 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 4 de Presença | **Conjuração**: 2 de Vigor | **Custo de Mana**: 27 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura | **Duração**: 1 Encontro
 
-Descrição: o alvo recebe Deslocamento Aéreo igual ao Deslocamento padrão dele. Caso o alvo já seja capaz de voar, o Deslocamento Aéreo dele aumenta em 3 metros.
+O alvo recebe Deslocamento Aéreo igual ao Deslocamento dele. Caso já seja capaz de voar, o Deslocamento Aéreo dele aumenta em 3 metros.
 
-- **Impulso Aéreo** (Custo de Mana adicional: 9 PMs): o Deslocamento Aéreo do alvo aumenta em 3 metros.
+- **Impulso Aéreo** (Custo de Mana adicional: 9): o Deslocamento Aéreo do alvo aumenta em 3 metros.

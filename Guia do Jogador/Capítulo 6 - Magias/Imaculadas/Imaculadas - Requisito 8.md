@@ -1,27 +1,35 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Campo Anti-Magia|28 PMs|8 de Arcano|
-|Meteorito|37 PMs|8 de Arcano|
-|Devorar Matéria|10 PMs|8 de Arcano|
+|Campo Antimagia|28 PMs|8 de Inteligência|
+|Meteorito|37 PMs|8 de Inteligência|
+|Devorar Matéria|10 PMs|8 de Inteligência|
 
-### Campo Anti-Magia
+## Campo Antimagia
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 28 PMs | **Tempo de Conjuração**: uma, duas ou três Ações | **Alcance**: 18 metros + Deslocamento | **Alvo**: criaturas em uma Esfera de 3, 6 ou 12 metros de raio | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 8 de Inteligência | **Conjuração**: 2, 4 ou 6 de Vigor | **Custo de Mana**: 28 PMs | **Alcance**: 18 metros + Deslocamento | **Área**: Esfera 3, 6 ou 12 | **Duração**: 1 Encontro
 
-Descrição: você aponta para um local vazio dentro do alcance, e uma área é cercada por uma espécie de gás branco semitransparente e sem cheiro. Todas as criaturas dentro da área não podem conjurar quaisquer Magias. Qualquer criatura pode sair ou entrar na área livremente, mas, ao sair dela, tem -3 no BA de Testes de Arcano enquanto a Magia durar. Caso uma criatura saia e entre várias vezes na área, a penalidade se acumula, adicionando -3 em todas as vezes. Caso uma Magia já esteja ativa na área, como uma Magia que altere o terreno, ela é desfeita, desde que a duração dela seja menor que uma hora.
+Você aponta para um local vazio dentro do alcance, e a área é cercada por uma espécie de gás branco, semitransparente e sem cheiro. As Criaturas dentro da área não podem conjurar Magias. Qualquer Criatura pode sair ou entrar na área livremente, mas, ao sair dela, tem 1 Maldição em Testes que utilizem Inteligência enquanto a Magia durar. Caso uma Criatura saia e entre várias vezes, as Maldições se acumulam. Caso uma Magia com duração menor que 1 hora já esteja ativa na área, como uma que altere o terreno, ela é desfeita.
 
-A área é decidida pela quantidade de Ações que você gasta ao conjurar a Magia. Com uma Ação, a Esfera tem 3 metros de raio. Com duas Ações, 6 metros. Com três Ações, 12 metros.
+O raio da área depende do Vigor gasto: 3 metros com 2 de Vigor, 6 metros com 4 de Vigor e 12 metros com 6 de Vigor.
 
-Se você estiver dentro da área afetada, também não pode conjurar Magias, mas não sofre a penalidade de -3 no BA de Testes de Arcano ao sair dela. Você também pode encerrar esta Magia mais cedo, se assim desejar, com uma Ação Livre.
+Caso esteja dentro da área, você também não pode conjurar Magias, mas não recebe a Maldição ao sair dela. Você pode encerrar esta Magia mais cedo, como uma Ação Livre.
 
-### Meteorito
+## Meteorito
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 37 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 150 metros | **Alvo**: criaturas em uma Esfera de 18 metros de raio | **Duração**: Instantânea | **Requisitos de Uso**: estar em um local aberto
+**Requisitos de Atributos**: 8 de Inteligência | **Conjuração**: 2 de Vigor | **Custo de Mana**: 37 PMs | **Alcance**: 150 metros | **Área**: Esfera 18 | **Requisitos de Uso**: estar em um local aberto
 
-Descrição: você traz um meteoro da atmosfera que se quebra em pequenos meteoritos. Um deles sobrevive à resistência da atmosfera e atinge um local dentro do alcance, gerando uma explosão na área. O meteorito só cai no início do seu próximo Turno. Toda criatura na área faz uma Salvaguarda de Destreza. Em caso de falha, recebe Grau 10 de Dano Ígneo e Grau 10 de Dano de Impacto. Em caso de sucesso, recebe apenas o Dano Ígneo. Você pode convocar vários meteoritos em um único Turno, caso conjure esta Magia múltiplas vezes.
+Você traz um meteoro da atmosfera, que se quebra em pequenos meteoritos. Um deles sobrevive à resistência da atmosfera e atinge um local dentro do alcance, gerando uma explosão na área. O meteorito só cai no início do seu próximo Turno. Toda Criatura na área faz uma Salvaguarda de Reflexos. Você pode convocar vários meteoritos em um único Turno, caso conjure esta Magia múltiplas vezes. Esta Magia não é um Ataque.
 
-### Devorar Matéria
+**Falha Crítica**: igual à Falha.
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: Toque | **Alvo**: um item | **Duração**: Instantânea | **Requisitos de Uso**: possuir o item alvo, que deve estar entre o Capítulo 4.1 - Armaduras e o Capítulo 4.8 - Outros Itens
+**Falha**: a Criatura recebe uma instância de Dano Ígneo e uma instância de Dano de Impacto.
 
-Descrição: você transforma o item alvo em energia pura e a devora, recuperando Grau 10 + Arc de PVs. Caso o item transformado seja um Grimório, você recupera todos os seus PMs em vez de se curar, com exceção dos PMs gastos por esta Magia.
+**Sucesso**: a Criatura recebe apenas o Dano Ígneo.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Devorar Matéria
+
+**Requisitos de Atributos**: 8 de Inteligência | **Conjuração**: 4 de Vigor | **Custo de Mana**: 10 PMs | **Alcance**: Adjacente | **Alvo**: um item | **Requisitos de Uso**: possuir o item, que deve estar entre os listados do Capítulo 4.1 – Armaduras e Escudos ao Capítulo 4.6 – Outros Itens
+
+Você transforma o item em energia pura e a devora, recebendo uma instância de cura. Caso o item transformado seja um Grimório, em vez de se curar, você recupera todos os seus PMs, com exceção dos gastos com esta Magia.

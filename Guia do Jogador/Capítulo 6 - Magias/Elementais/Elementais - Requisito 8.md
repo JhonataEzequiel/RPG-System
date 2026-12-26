@@ -1,35 +1,49 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Lança de Raio|5 PMs|8 de Arcano|
-|Terremoto|8 PMs|8 de Arcano|
-|Domo de Gelo|13 PMs|8 de Arcano|
-|Geoforça|5 PMs|8 de Arcano|
+|Lança de Raio|5 PMs|8 de Inteligência|
+|Terremoto|8 PMs|8 de Inteligência|
+|Domo de Gelo|13 PMs|8 de Inteligência|
+|Geoforça|5 PMs|8 de Inteligência|
 
-### Lança de Raio
+## Lança de Raio
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 48 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 8 de Inteligência | **Conjuração**: 4 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: 48 metros | **Alvo**: uma Criatura
 
-Descrição: você canaliza um raio na palma da sua mão e o arremessa contra uma criatura alvo. Você realiza um Ataque Mágico contra ela. Caso o Ataque acerte, o alvo faz uma Salvaguarda de Destreza. Em caso de falha, recebe Grau 5 de Dano Elétrico e Grau 3 de Dano Perfurante. Em caso de sucesso, recebe apenas metade do Dano Elétrico e nenhuma parte do Dano Perfurante.
+Você canaliza um raio na palma da sua mão e o arremessa contra o alvo. Caso o Ataque acerte, o alvo faz uma Salvaguarda de Reflexos.
 
-- **Segundo Raio** (Custo de Mana adicional: 6 PMs): você conjura esta Magia uma segunda vez no mesmo Turno por apenas uma Ação. Neste caso, o alvo não faz a Salvaguarda e recebe o dano completo, caso o Ataque acerte.
-- **Área Energizada** (Custo de Mana adicional: 24 PMs): você energiza uma Esfera de 3 metros de raio com origem no local do impacto do raio. Qualquer criatura que terminar o Turno dentro da área recebe Grau 5 de Dano Elétrico e tem Desvantagem em Salvaguardas de Destreza por 1 Encontro.
+**Falha Crítica**: igual à Falha.
 
-### Terremoto
+**Falha**: o alvo recebe uma instância de Dano Elétrico e uma instância de Dano Perfurante.
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em contato com o solo em uma Esfera de 600 metros de raio com origem em você | **Duração**: Instantânea
+**Sucesso**: o alvo recebe apenas metade do Dano Elétrico.
 
-Descrição: um pequeno terremoto toma conta da área. Todas as criaturas afetadas fazem uma Salvaguarda de Destreza. Em caso de falha, recebem Grau 10 de Dano de Impacto e têm a Condição Caído. Em caso de sucesso, recebem apenas o dano. Esta Magia não soma o seu BD ao dano. Você é Imune aos efeitos desta Magia, mas seus aliados não são.
+**Sucesso Crítico**: igual ao Sucesso.
 
-Estruturas recebem seis instâncias de Grau 10 de Dano de Impacto.
+- **Segundo Raio** (Custo de Mana adicional: 6): você conjura esta Magia uma segunda vez no mesmo Turno por apenas 2 de Vigor. Nesse caso, caso o Ataque acerte, o alvo não faz a Salvaguarda e recebe o dano completo.
+- **Área Energizada** (Custo de Mana adicional: 24): você energiza uma Esfera 3 centrada no local do impacto do raio. Pelo resto do Encontro, qualquer Criatura que terminar o Turno dentro da área recebe uma instância de Dano Elétrico e tem 1 Maldição em Salvaguardas de Reflexos até o fim do Encontro.
 
-### Domo de Gelo
+## Terremoto
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 13 PMs | **Tempo de Conjuração**: duas Ações | **Alvo**: criaturas em uma Esfera de 9 metros de raio com origem em você | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 8 de Inteligência | **Conjuração**: 6 de Vigor | **Custo de Mana**: 8 PMs | **Área**: Círculo 600
 
-Descrição: um domo de gelo é erguido ao seu redor, cobrindo a área da Magia. Enquanto estiverem dentro do domo, as criaturas não podem sair sem quebrá-lo. O domo possui PVs Máximos iguais a 4 vezes o seu valor de Arcano, e Ataques contra ele sempre acertam. Você pode desfazê-lo quando quiser com uma Ação Livre. Criaturas maiores do que o domo o ignoram e não podem ser afetadas por quaisquer efeitos desta Magia.
+Um pequeno terremoto toma conta da área, afetando as Criaturas em contato com o solo. Elas fazem uma Salvaguarda de Reflexos. Você não adiciona Atributos ao dano desta Magia. Você é Imune aos efeitos dela, mas os seus aliados não são. Estruturas recebem 6 instâncias de Dano de Impacto. Esta Magia não é um Ataque.
 
-### Geoforça
+**Falha Crítica**: igual à Falha.
 
-**Requisitos de Atributos**: 8 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Falha**: a Criatura recebe uma instância de Dano de Impacto e fica Caída.
 
-Descrição: pequenas pedras surgem ao redor da criatura alvo e se juntam aos membros dela. Pela duração, os Ataques Desarmados do alvo causam um adicional de Grau 4 de Dano de Impacto.
+**Sucesso**: a Criatura recebe apenas o dano.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Domo de Gelo
+
+**Requisitos de Atributos**: 8 de Inteligência | **Conjuração**: 4 de Vigor | **Custo de Mana**: 13 PMs | **Área**: Esfera 9 | **Duração**: 4 Rodadas
+
+Um domo de gelo é erguido ao seu redor, cobrindo a área da Magia. As Criaturas dentro do domo não podem sair sem quebrá-lo. O domo possui PVs Máximos iguais a 4 vezes o seu valor de Inteligência, e os Ataques contra ele sempre acertam. Você pode desfazê-lo quando quiser, como uma Ação Livre. Criaturas maiores do que o domo o ignoram e não podem ser afetadas por quaisquer efeitos desta Magia.
+
+## Geoforça
+
+**Requisitos de Atributos**: 8 de Inteligência | **Conjuração**: 4 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: 36 metros | **Alvo**: uma Criatura | **Duração**: 1 Encontro
+
+Pequenas pedras surgem ao redor do alvo e se juntam aos membros dele. Pela duração, os Ataques Desarmados do alvo causam uma instância adicional de Dano de Impacto.

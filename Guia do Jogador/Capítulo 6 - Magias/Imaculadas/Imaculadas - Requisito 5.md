@@ -1,29 +1,29 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Troca|5 PMs|5 de Arcano|
-|Sala de Cirurgia|22 PMs|5 de Arcano|
-|Esticar|29 PMs|5 de Arcano ou Carisma|
+|Troca|5 PMs|5 de Inteligência|
+|Sala de Cirurgia|22 PMs|5 de Inteligência|
+|Esticar|29 PMs|5 de Inteligência ou Presença|
 
-### Troca
+## Troca
 
-**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 5 de Inteligência | **Conjuração**: 4 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: 18 metros | **Alvo**: uma Criatura de Tamanho igual ou inferior ao seu
 
-Descrição: você troca de lugar com a criatura alvo. Caso não queira ser afetada pela Magia, a criatura pode fazer uma Salvaguarda de Arcano para evitá-la. A criatura deve ser de um Tamanho igual ou inferior ao seu.
+Você troca de lugar com o alvo. Caso não queira ser afetado, ele faz uma Salvaguarda de Anulação de Vontade.
 
-- **Troca Reativa** (Custo de Mana adicional: 3 PMs): você conjura a Magia como Reação ao ser alvo de um Ataque.
+- **Troca Reativa** (Custo de Mana adicional: 3): você pode conjurar a Magia como uma Reação ao ser alvo de um Ataque.
 
-### Sala de Cirurgia
+## Sala de Cirurgia
 
-**Requisitos de Atributos**: 5 de Arcano | **Custo de Mana**: 22 PMs | **Tempo de Conjuração**: Ação Bônus | **Alcance**: 36 metros | **Alvo**: criaturas e Objetos | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 5 de Inteligência | **Conjuração**: 1 de Vigor | **Custo de Mana**: 22 PMs | **Área**: Esfera 36 | **Duração**: 4 Rodadas
 
-Descrição: você comanda o espaço ao seu redor, criando a "sala de cirurgia". Neste espaço, você pode alterar a posição de Objetos e criaturas seguindo algumas regras. Você pode realizar duas das ações a seguir por Turno, desde que não repita a mesma no mesmo Turno. Algumas delas custam Mana adicional.
+Você comanda o espaço ao seu redor, criando a "sala de cirurgia". Nele, você pode alterar a posição de Objetos e Criaturas. Em cada um dos seus Turnos, você pode usar 2 dos efeitos a seguir, como Ações Livres, sem repetir o mesmo no mesmo Turno. Alguns deles custam Mana adicional. Esta Magia não é um Ataque.
 
-- **Inverter** (Custo de Mana adicional: 0 PM): você faz uma criatura ficar de cabeça para baixo, e ela recebe Grau 1 de Dano de Impacto ao cair no chão e tem a Condição Caído. Caso o alvo esteja voando, ele tem Desvantagem em Ataques no próximo Turno dele, mas não cai nem sofre dano.
-- **Trocar** (Custo de Mana adicional: 2 PMs): você troca a posição de uma criatura com a de outra criatura. Ambos os alvos devem passar por uma Salvaguarda de Arcano. Em caso de sucesso, esse efeito é anulado.
-- **Trocar Objetos** (Custo de Mana adicional: 2 PMs): você troca um Objeto de lugar com outro, ainda que esteja sendo usado por alguém. Os Objetos devem ser de Tamanho Médio ou menor. Caso uma criatura esteja segurando o Objeto que você quer trocar, e ela não queira que ele seja trocado, ela pode realizar uma Salvaguarda de Força para impedir.
+- **Inverter** (Custo de Mana adicional: 0): você faz uma Criatura ficar de cabeça para baixo, e ela recebe uma instância de Dano de Impacto ao cair no chão e fica Caída. Caso o alvo esteja voando, ele tem 1 Maldição em Testes de Ataque no próximo Turno dele, mas não cai nem sofre dano.
+- **Trocar** (Custo de Mana adicional: 2): você troca a posição de uma Criatura com a de outra. Cada alvo faz uma Salvaguarda de Anulação de Vontade.
+- **Trocar Objetos** (Custo de Mana adicional: 2): você troca um Objeto de lugar com outro, ainda que esteja sendo usado por alguém. Os Objetos devem ser de Tamanho Médio ou menor. Caso uma Criatura esteja segurando o Objeto e não queira que ele seja trocado, ela faz uma Salvaguarda de Anulação de Fortitude.
 
-### Esticar
+## Esticar
 
-**Requisitos de Atributos**: 5 de Arcano ou Carisma | **Custo de Mana**: 29 PMs | **Tempo de Conjuração**: Ação Bônus | **Alcance**: Toque | **Alvo**: uma criatura que aceite ser afetada voluntariamente | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 5 de Inteligência ou Presença | **Conjuração**: 1 de Vigor | **Custo de Mana**: 29 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura que aceite ser afetada | **Duração**: 1 Encontro
 
-Descrição: qualquer membro do corpo do alvo utilizado para atacar ganha a capacidade de esticar como borracha, aumentando o alcance do Ataque dele em 9 metros.
+Qualquer membro do corpo do alvo utilizado para Atacar ganha a capacidade de esticar como borracha, aumentando o alcance dos Ataques dele com esse membro em 9 metros.

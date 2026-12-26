@@ -1,38 +1,44 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Chuva de Magma|18 PMs|6 de Arcano|
-|Caminho de Gelo|20 PMs|6 de Arcano|
-|Ventania|9 PMs|6 de Arcano|
-|Astros|5 PMs|6 de Arcano|
+|Chuva de Magma|18 PMs|6 de Inteligência|
+|Caminho de Gelo|20 PMs|6 de Inteligência|
+|Ventania|9 PMs|6 de Inteligência|
+|Astros|5 PMs|6 de Inteligência|
 
-### Chuva de Magma
+## Chuva de Magma
 
-**Requisitos de Atributos**: 6 de Arcano | **Custo de Mana**: 18 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Alvo**: criaturas em um Cilindro de 9 metros de raio | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 6 de Inteligência | **Conjuração**: 4 de Vigor | **Custo de Mana**: 18 PMs | **Alcance**: 18 metros | **Área**: Cilindro 9 x 18 | **Duração**: 3 Rodadas
 
-Descrição: você cria uma nuvem negra em formato circular, com 9 metros de raio, a 18 metros do chão, no alcance da Magia. Ela faz chover magma no local. Caso uma criatura termine o Turno debaixo dessa nuvem, ela recebe Grau 3 de Dano Ígneo. No início do seu próximo Turno, a área abaixo da nuvem se torna Terreno Difícil.
+Você cria uma nuvem negra circular, a 18 metros do chão, que faz chover magma no local. Uma Criatura que termine o Turno debaixo da nuvem recebe uma instância de Dano Ígneo. No início do seu próximo Turno, a área abaixo da nuvem se torna Terreno Difícil. Esta Magia não é um Ataque.
 
-### Caminho de Gelo
+## Caminho de Gelo
 
-**Requisitos de Atributos**: 6 de Arcano | **Custo de Mana**: 20 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: você | **Duração**: 4 Rodadas
+**Requisitos de Atributos**: 6 de Inteligência | **Conjuração**: 6 de Vigor | **Custo de Mana**: 20 PMs | **Duração**: 4 Rodadas
 
-Descrição: o chão abaixo dos seus pés é temporariamente congelado, o que torna possível que você pise no ar e gere um caminho de gelo. O caminho se forma à medida que você caminha. O comprimento máximo dele é o seu Deslocamento dobrado, ou seja, você pode andar o dobro do seu Deslocamento neste Turno, e a espessura é de 3 metros. Quaisquer aliados que passarem pelo caminho formado têm o Deslocamento aumentado em 3 metros pela duração. No entanto, para os inimigos o caminho é considerado Terreno Difícil. Você decide quem é aliado ou inimigo.
+O chão abaixo dos seus pés é temporariamente congelado, o que torna possível pisar no ar e gerar um caminho de gelo. O caminho se forma à medida que você Anda, e a largura dele é de 3 metros. No Turno em que conjurar esta Magia, o seu Deslocamento é dobrado ao Andar sobre ele, e o comprimento máximo do caminho é igual a esse valor. Você decide quem é aliado e quem é inimigo. Os aliados que passarem pelo caminho têm o Deslocamento aumentado em 3 metros pela duração, enquanto, para os inimigos, o caminho é considerado Terreno Difícil.
 
-Ao atingir o valor 10 de Arcano, a Magia causa Grau 2 de Dano Gélido a qualquer inimigo que terminar o Turno no caminho. Esse dano não soma o seu BD.
+Caso você tenha 10 de Inteligência, um inimigo que terminar o Turno no caminho também recebe uma instância de Dano Gélido. Você não adiciona Atributos a esse dano.
 
-- **Trilha Estendida** (Custo de Mana adicional: 0 PM): a espessura do caminho aumenta em 3 metros.
+- **Trilha Estendida** (Custo de Mana adicional: 0): a largura do caminho aumenta em 3 metros.
 
-### Ventania
+## Ventania
 
-**Requisitos de Atributos**: 6 de Arcano | **Custo de Mana**: 9 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em um Cone de 18 metros a partir de você | **Duração**: Instantânea
+**Requisitos de Atributos**: 6 de Inteligência | **Conjuração**: 6 de Vigor | **Custo de Mana**: 9 PMs | **Área**: Cone 18
 
-Descrição: você cria uma ventania à sua frente, empurrando qualquer criatura que esteja na área. Todas as criaturas fazem uma Salvaguarda de Força. Em caso de falha, elas são empurradas 9 metros em relação à posição inicial, recebem Grau 3 de Dano de Impacto ao caírem no chão e ficam com a Condição Caído. Em caso de sucesso, os efeitos dessa Magia são negados.
+Você cria uma ventania à sua frente, empurrando qualquer Criatura que esteja na área. Todas elas fazem uma Salvaguarda de Fortitude. Esta Magia não é um Ataque.
 
-### Astros
+**Falha Crítica**: igual à Falha.
 
-**Requisitos de Atributos**: 6 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura ou um local | **Duração**: 1 Encontro
+**Falha**: a Criatura é empurrada 9 metros em relação à posição inicial, recebe uma instância de Dano de Impacto ao cair no chão e fica Caída.
 
-Descrição: você toca um local, que pode ser uma criatura, marcando-o com a marca do sol. Uma pequena imagem de um sol aparece no local tocado. Inicialmente, a marca não tem efeito. Em qualquer outro Turno seu após deixar a marca do sol, você pode gastar uma Ação para tocar novamente o mesmo local, criando uma marca da lua que aparece brevemente. Ao fazer isso, o local explode, causando Grau 5 de Dano Ígneo em uma Esfera de 6 metros de raio. Você é Imune ao dano.
+**Sucesso**: nada acontece.
 
-Cada toque dessa Magia é considerado um Ataque Mágico.
+**Sucesso Crítico**: igual ao Sucesso.
 
-A marca do sol não desaparece antes do fim da duração da Magia, somente quando tocada pela marca da lua. Você não pode colocar as duas marcas no mesmo Turno.
+## Astros
+
+**Requisitos de Atributos**: 6 de Inteligência | **Conjuração**: 2 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura ou um local | **Duração**: 1 Encontro
+
+Você toca um local, que pode ser uma Criatura, marcando-o com uma pequena imagem de um sol. Inicialmente, a marca não tem efeito. Em qualquer outro Turno seu, você pode gastar 2 de Vigor para tocar novamente o mesmo local, criando uma marca da lua que aparece brevemente. Ao fazer isso, o local explode, causando uma instância de Dano Ígneo em uma Esfera 6. Você é Imune a esse dano.
+
+Cada toque desta Magia é considerado um Ataque Mágico. A marca do sol não desaparece antes do fim da duração, somente quando tocada pela marca da lua. Você não pode colocar as 2 marcas no mesmo Turno.

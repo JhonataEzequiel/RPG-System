@@ -1,110 +1,107 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Conjurar Luz|0 PM|1 de Arcano|
-|Detectar Magia|1 PM|1 de Arcano, Vínculo ou Carisma|
-|Mão Espectral|5 PMs|1 de Arcano|
-|Aposta|0 PM|1 de Arcano, Vínculo ou Carisma|
-|Marcação|0 PM|1 de Arcano|
-|Ajuda|6 PMs|1 de Vínculo ou Carisma|
-|Alarme|2 PMs|1 de Arcano|
-|Armadura Arcana|3 PMs|1 de Arcano, Vínculo, ou Carisma|
-|Leitura Dinâmica|2 PMs|1 de Arcano|
-|Emendar|1 PM|1 de Arcano|
-|Golpe Certo|6 PMs|1 de Arcano ou Carisma|
-|Mísseis Mágicos|3 PMs|1 de Arcano|
+|Conjurar Luz|0 PM|1 de Inteligência|
+|Detectar Magia|1 PM|1 de Inteligência, Instinto ou Presença|
+|Mão Espectral|5 PMs|1 de Inteligência|
+|Aposta|0 PM|1 de Inteligência, Instinto ou Presença|
+|Marcação|0 PM|1 de Inteligência|
+|Ajuda|6 PMs|1 de Instinto ou Presença|
+|Alarme|2 PMs|1 de Inteligência|
+|Armadura Arcana|3 PMs|1 de Inteligência, Instinto ou Presença|
+|Leitura Dinâmica|2 PMs|1 de Inteligência|
+|Emendar|1 PM|1 de Inteligência|
+|Golpe Certo|6 PMs|1 de Inteligência ou Presença|
+|Mísseis Mágicos|3 PMs|1 de Inteligência|
 
-### Conjurar Luz
+## Conjurar Luz
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura ou um Objeto | **Duração**: 24 horas
+**Requisitos de Atributos**: 1 de Inteligência | **Conjuração**: 2 de Vigor | **Custo de Mana**: 0 PM | **Alcance**: Adjacente | **Alvo**: uma Criatura ou um Objeto | **Duração**: 24 horas
 
-Descrição: você cria uma esfera de luz sobre o alvo, iluminando uma Esfera de 12 metros de raio ao redor dele. Você pode desfazer a Magia quando quiser com uma Ação Livre.
+Você cria uma esfera de luz sobre o alvo, iluminando uma Esfera 12 ao redor dele. Você pode desfazer a Magia quando quiser, como uma Ação Livre.
 
-### Detectar Magia
+## Detectar Magia
 
-**Requisitos de Atributos**: 1 de Arcano, Vínculo ou Carisma | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: um Objeto de Tamanho Grande ou menor | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Inteligência, Instinto ou Presença | **Conjuração**: 6 de Vigor | **Custo de Mana**: 1 PM | **Alcance**: Adjacente | **Alvo**: um Objeto de Tamanho Grande ou menor
 
-Descrição: você toca o Objeto alvo. Caso ele seja um Item Especial, você sabe disso e, se for de Patamar 1, também sabe o efeito dele. Para Itens Especiais de Patamar 2 e 3, você sabe que se trata de um Item Especial, mas só descobre o efeito com a Metamagia exclusiva Revelar Efeito do Item.
+Você toca o Objeto alvo. Caso ele seja um Item Especial, você sabe disso e, se for de Patamar 1, também sabe o efeito dele. Para Itens Especiais de Patamar 2 e 3, você só descobre o efeito com a Metamagia exclusiva "Revelar Efeito do Item".
 
-Caso o alvo seja parte do cenário e esteja sob efeito de alguma Magia em Área, como uma floresta enfeitiçada, você sabe disso.
+Caso o alvo seja parte do cenário e esteja sob o efeito de alguma Magia com Área, como uma floresta enfeitiçada, você sabe disso.
 
-- **Revelar Efeito do Item** (Custo de Mana adicional: 3 PMs por Patamar do item): você descobre o efeito de um Item Especial de Patamar 2 ou 3.
-- **Revelar Efeito do Local** (Custo de Mana adicional: 2 PMs): você descobre qual é o efeito colocado em um local sob efeito de uma Magia em Área.
+- **Revelar Efeito do Item** (Custo de Mana adicional: 3 por Patamar do item): você descobre o efeito de um Item Especial de Patamar 2 ou 3.
+- **Revelar Efeito do Local** (Custo de Mana adicional: 2): você descobre qual é o efeito colocado em um local sob efeito de uma Magia com Área.
 
-### Mão Espectral
+## Mão Espectral
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 24 metros | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 1 de Inteligência | **Conjuração**: 2 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: 24 metros | **Duração**: 1 Encontro
 
-Descrição: você conjura uma pequena mão espectral do tamanho da mão de um Humano. Ela tem uma aparência azul translúcida e é capaz de interagir fisicamente com o ambiente. A mão tem Deslocamento de 24 metros, 1 PV e 10 de CA. Ela não pode carregar você nem outras criaturas. Apenas uma Mão Espectral pode estar ativa por vez. Você pode comandá-la a realizar as seguintes Ações:
+Você conjura uma pequena mão espectral, do tamanho da mão de um Humano. Ela tem uma aparência azul translúcida e é capaz de interagir fisicamente com o ambiente. A mão tem 24 metros de Deslocamento, 1 PV e Evasão 6. Ela não pode carregar você nem outras Criaturas. Apenas uma "Mão Espectral" pode estar ativa por vez. Você pode comandá-la a realizar o seguinte, gastando o seu próprio Vigor:
 
-**Manipular** (Ação Livre): a mão pode agarrar, soltar ou transportar Objetos de até 5 quilos para qualquer local dentro do alcance. Ela também pode realizar tarefas simples, como abrir portas destrancadas, acionar alavancas, entregar itens a aliados ou segurar tochas.
+- **Manipular** (Ação Livre): a mão pode agarrar, soltar ou transportar Objetos de até 2 de Peso para qualquer local dentro do alcance. Ela também pode realizar tarefas simples, como abrir portas destrancadas, acionar alavancas, entregar itens a aliados ou segurar tochas.
+- **Atacar** (2 de Vigor): a mão realiza um Ataque Mágico contra um alvo dentro do alcance, causando uma instância de Dano de Impacto.
+- **Lançar** (2 de Vigor): a mão arremessa um Objeto que esteja carregando em um alvo, realizando um Ataque Mágico. Caso acerte, causa Dano de Impacto igual ao Peso do Objeto.
+- **Distrair** (2 de Vigor): a mão realiza um gesto ou um toque perturbador em um inimigo, que tem 1 Maldição no próximo Ataque que realizar até o início do seu próximo Turno.
 
-**Atacar** (uma Ação): a mão realiza um Ataque Mágico contra um alvo dentro do alcance, causando Grau 1 de Dano de Impacto.
+## Aposta
 
-**Lançar** (uma Ação): a mão pega um Objeto que esteja carregando e o arremessa em um alvo, realizando um Ataque Mágico. Caso acerte, causa Dano de Impacto igual ao peso do Objeto em quilos, arredondado para cima.
+**Requisitos de Atributos**: 1 de Inteligência, Instinto ou Presença | **Tipo de Ação**: Ação Livre | **Custo de Mana**: 0 PM
 
-**Distrair** (uma Ação): a mão realiza um gesto ou um toque perturbador em um inimigo, que tem Desvantagem no próximo Ataque dele até o início do seu próximo Turno.
+Ao aprender esta Magia, você escolhe 6 Magias de custo base 0 de qualquer categoria, ainda que não atenda aos Requisitos delas, e atribui a elas números de 1 a 6, sem repetir. Essa lista é permanente.
 
-### Aposta
+Ao conjurar esta Magia, você rola 1d6 e conjura a Magia correspondente ao número sorteado, com a conjuração, a duração, o alcance e o efeito normais dela. A Ação Livre serve apenas para realizar o sorteio, e o Vigor da Magia sorteada ainda deve ser gasto normalmente.
 
-**Requisitos de Atributos**: 1 de Arcano, Vínculo ou Carisma | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: Ação Livre | **Duração**: Instantânea
+Caso a Magia sorteada não tenha um alvo válido disponível no momento da conjuração, o uso é perdido, mas o Vigor dela ainda é gasto.
 
-Descrição: ao adquirir esta Magia, você escolhe 6 Magias de custo base 0 de qualquer categoria, ainda que não atenda aos requisitos delas, e atribui a elas números de 1 a 6, sem repetir. Essa lista é permanente e não pode ser alterada após a aquisição.
+## Marcação
 
-Ao conjurar esta Magia, você rola 1d6. A Magia correspondente ao número sorteado é conjurada, utilizando o tempo de conjuração, a duração, o alcance e o efeito normais dela. A Ação Livre é gasta apenas para realizar o sorteio, e o tempo de conjuração da Magia sorteada ainda deve ser gasto normalmente.
+**Requisitos de Atributos**: 1 de Inteligência | **Conjuração**: 2 de Vigor | **Custo de Mana**: 0 PM | **Alcance**: Adjacente | **Alvo**: um Objeto | **Duração**: permanente
 
-Caso a Magia sorteada não tenha um alvo válido disponível no momento da conjuração, o uso é perdido. Neste caso, o tempo de conjuração da Magia sorteada ainda é gasto normalmente.
+Você deixa no Objeto uma marca invisível, que apenas você pode ver. Você escolhe o estilo da marca, desde que ela tenha mais ou menos o tamanho da palma da sua mão. Você pode desfazer a Magia a qualquer momento.
 
-### Marcação
+## Ajuda
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: um Objeto | **Duração**: Permanente
+**Requisitos de Atributos**: 1 de Instinto ou Presença | **Conjuração**: 4 de Vigor | **Custo de Mana**: 6 PMs | **Alcance**: Deslocamento | **Alvo**: até 3 Criaturas | **Duração**: 1 Encontro
 
-Descrição: você deixa uma marca invisível, que apenas você pode ver, no Objeto alvo. Você escolhe o estilo da marca, desde que ela tenha mais ou menos o tamanho da palma da sua mão. Você pode desfazer a Magia a qualquer momento.
+Cada alvo recebe 5 PVs Temporários, que desaparecem quando a Magia termina.
 
-### Ajuda
+- **Reforço Temporário** (Custo de Mana adicional: 1): os PVs Temporários concedidos aumentam em 5.
 
-**Requisitos de Atributos**: 1 de Vínculo ou Carisma | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: Deslocamento | **Alvo**: até três criaturas | **Duração**: 1 Encontro
+## Alarme
 
-Descrição: cada alvo recebe 5 PVs Temporários, que desaparecem quando a Magia termina.
+**Requisitos de Atributos**: 1 de Inteligência | **Conjuração**: 6 de Vigor | **Custo de Mana**: 2 PMs | **Alcance**: Adjacente | **Alvo**: um Objeto de até 6 metros cúbicos | **Duração**: 8 horas
 
-- **Reforço Temporário** (Custo de Mana adicional: 1 PM): os PVs Temporários concedidos aumentam em 5.
+Você põe um alarme no Objeto alvo. Caso uma Criatura toque nele durante a duração, você é avisado telepaticamente. Você escolhe quais Criaturas não acionam o alarme. Ele se dissipa uma vez acionado.
 
-### Alarme
+## Armadura Arcana
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: um Objeto de até 6 metros cúbicos | **Duração**: 8 horas
+**Requisitos de Atributos**: 1 de Inteligência, Instinto ou Presença | **Conjuração**: 1 de Vigor | **Custo de Mana**: 3 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura | **Duração**: 1 Encontro | **Requisitos de Uso**: o alvo não estar usando Armadura
 
-Descrição: você põe um alarme no Objeto alvo. Caso uma criatura toque nele durante a duração da Magia, você é avisado telepaticamente. Você escolhe quais criaturas não acionam o alarme. O alarme se dissipa uma vez acionado.
+Você conjura uma proteção mágica em volta do alvo. A Defesa Física e a Defesa Mágica dele aumentam em 1 mais um quarto do Nível dele. Esta Magia pode ser conjurada caso o alvo esteja vestindo apenas Roupas.
 
-### Armadura Arcana
+- **Reforço Físico** (Custo de Mana adicional: 3): você também aumenta a Defesa Física concedida em um valor igual à metade da sua Inteligência, do seu Instinto ou da sua Presença.
+- **Reforço Mágico** (Custo de Mana adicional: 5): você também aumenta a Defesa Mágica concedida em um valor igual à metade da sua Inteligência, do seu Instinto ou da sua Presença.
 
-**Requisitos de Atributos**: 1 de Arcano, Vínculo, ou Carisma | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: Ação Bônus | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro | **Requisitos de Uso**: o alvo não estar usando Armadura
+## Leitura Dinâmica
 
-Descrição: você conjura uma proteção mágica em volta do alvo, adicionando o BP do alvo à CA. Essa Magia pode ser conjurada caso o alvo esteja vestindo apenas Roupas.
+**Requisitos de Atributos**: 1 de Inteligência | **Conjuração**: 60 minutos | **Custo de Mana**: 2 PMs | **Área**: Esfera 9 | **Duração**: 1 hora
 
-- **Escala Adicional** (Custo de Mana adicional: 3 PMs): você adiciona uma Escala D em qualquer Atributo que quiser entre Sabedoria, Arcano, Vínculo, e Carisma. Essa Escala extra também pode ser alvo da Metamagia Escala Aumentada.
-- **Escala Aumentada** (Custo de Mana adicional: 5 PMs): você sobe a Escala da Magia concedida por Escala Adicional ou a Escala da Roupa (se ela tiver) para uma de um grau maior.
+Você lê todos os livros e escritos que estiverem na área, acessando através da sua mente os conhecimentos contidos neles. Caso encontre uma Magia, você não a aprende, mas sabe da existência dela e em qual dos livros está.
 
-### Leitura Dinâmica
+## Emendar
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: 60 minutos | **Alcance**: 9 metros | **Alvo**: todos os livros e escritos | **Duração**: 1 hora
+**Requisitos de Atributos**: 1 de Inteligência | **Conjuração**: 2 de Vigor | **Custo de Mana**: 1 PM | **Alcance**: Adjacente | **Alvo**: um item comum
 
-Descrição: você lê todos os livros e escritos que estiverem no alcance, acessando os conhecimentos contidos neles através da sua mente. Caso encontre uma Magia, você não a aprende, mas sabe da existência dela e em qual dos livros está.
+Você restaura a durabilidade do item, que fica novo em folha. Esta Magia não se aplica a qualquer Objeto, apenas a itens comuns listados no Capítulo 4 – Equipamentos.
 
-### Emendar
+## Golpe Certo
 
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: um item comum | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Inteligência ou Presença | **Conjuração**: 2 de Vigor | **Custo de Mana**: 6 PMs | **Alcance**: 18 metros | **Alvo**: uma Criatura | **Duração**: 1 Encontro
 
-Descrição: você restaura a durabilidade do item alvo, que fica novo em folha. Esta Magia não se aplica a qualquer Objeto, apenas a itens comuns listados no Capítulo 4 - Equipamentos.
+O próximo Ataque realizado pelo alvo tem 2 Bênçãos. Você pode escolher alvos adicionais, ao custo de 2 de Vigor por alvo.
 
-### Golpe Certo
+## Mísseis Mágicos
 
-**Requisitos de Atributos**: 1 de Arcano ou Carisma | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 1 de Inteligência | **Conjuração**: 2 de Vigor | **Custo de Mana**: 3 PMs | **Alcance**: 24 metros | **Alvo**: uma Criatura por míssil
 
-Descrição: o próximo Ataque realizado pelo alvo tem +4 no BA. Você pode escolher alvos adicionais, ao custo de uma Ação adicional por alvo.
+Você dispara um pequeno foguete mágico no alvo, causando uma instância de Dano Ígneo ou de Impacto, à sua escolha.
 
-### Mísseis Mágicos
-
-**Requisitos de Atributos**: 1 de Arcano | **Custo de Mana**: 3 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 24 metros | **Alvo**: uma criatura por míssil | **Duração**: Instantânea
-
-Descrição: você dispara um pequeno foguete mágico no alvo, causando Grau 3 de Dano Ígneo ou de Impacto, à sua escolha.
-
-Você pode gastar Ações adicionais para aumentar a quantidade de mísseis disparados: a quantidade aumenta em 1 para cada Ação adicional. Caso dispare mais de um míssil, você pode selecionar múltiplos alvos. Ao custo de uma Ação Bônus, você pode disparar um quarto míssil, mas não pode conjurar esta Magia na próxima Rodada se fizer isso.
+Você pode gastar Vigor adicional para disparar mais mísseis: a quantidade aumenta em 1 para cada 2 de Vigor adicionais. Caso dispare mais de um míssil, você pode selecionar múltiplos alvos. Caso gaste 6 de Vigor nesta Magia, pode disparar um quarto míssil, mas, se fizer isso, não pode conjurá-la na próxima Rodada.

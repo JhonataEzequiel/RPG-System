@@ -1,16 +1,16 @@
-|Magia|Custo de Mana|Requisitos de Atributos|
-|---|---|---|
-|Raio de Fogo|0 PM|1 de Inteligência|
-|Relâmpago Gêmeo|0 PM|1 de Inteligência|
-|Bolha Ácida|1 PM|1 de Inteligência|
-|Toque Gélido|3 PMs|1 de Inteligência|
-|Esquentar Metal|14 PMs|1 de Inteligência|
-|Bolha de Ar|1 PM|1 de Inteligência|
-|Conjurar Golem Menor|7 PMs|1 de Inteligência|
-|Criar Água|0 PM|1 de Inteligência|
-|Jato d'Água|2 PMs|1 de Inteligência|
-|Mãos Flamejantes|3 PMs|1 de Inteligência|
-|Jato Ácido|3 PMs|1 de Inteligência|
+| Magia                | Custo de Mana | Requisitos de Atributos |
+| -------------------- | ------------- | ----------------------- |
+| Raio de Fogo         | 0 PM          | 1 de Inteligência       |
+| Relâmpago Gêmeo      | 0 PM          | 1 de Inteligência       |
+| Bolha Ácida          | 1 PM          | 1 de Inteligência       |
+| Toque Gélido         | 3 PMs         | 1 de Inteligência       |
+| Esquentar Metal      | 14 PMs        | 1 de Inteligência       |
+| Bolha de Ar          | 1 PM          | 1 de Inteligência       |
+| Conjurar Golem Menor | 7 PMs         | 1 de Inteligência       |
+| Criar Água           | 0 PM          | 1 de Inteligência       |
+| Jato d'Água          | 2 PMs         | 1 de Inteligência       |
+| Mãos Flamejantes     | 3 PMs         | 1 de Inteligência       |
+| Jato Ácido           | 3 PMs         | 1 de Inteligência       |
 
 ## Raio de Fogo
 

@@ -1,44 +1,72 @@
-| Magia             | Custo Base de Mana                        | Requisitos de Atributos |
-| ----------------- | ----------------------------------------- | ----------------------- |
-| Caos Cromático    | 28 PMs                                    | 10 de Arcano            |
-| Tsunami           | Toda a sua Mana, com um mínimo de 150 PMs | 10 de Arcano            |
-| Sol Proibido      | 55 PMs                                    | 10 de Arcano            |
-| Trovão Flamejante | 10 PMs                                    | 10 de Arcano            |
+|Magia|Custo de Mana|Requisitos de Atributos|
+|---|---|---|
+|Caos Cromático|28 PMs|10 de Inteligência|
+|Tsunami|todos os seus PMs, com um mínimo de 150|10 de Inteligência|
+|Sol Proibido|55 PMs|10 de Inteligência|
+|Trovão Flamejante|10 PMs|10 de Inteligência|
 
-### Caos Cromático
+## Caos Cromático
 
-**Requisitos de Atributos**: 10 de Arcano | **Custo de Mana**: 28 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 36 metros + Deslocamento | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 10 de Inteligência | **Conjuração**: 6 de Vigor | **Custo de Mana**: 28 PMs | **Alcance**: 36 metros + Deslocamento | **Alvo**: uma Criatura | **Duração**: 1 Encontro
 
-Descrição: você escolhe uma criatura alvo dentro do alcance da Magia. Ela é envolta por uma esfera aparentemente inofensiva, de composição desconhecida, com aspecto translúcido e coloração azulada. Após um segundo, a esfera explode de dentro para fora em uma combinação de todos os tipos de Dano Elemental. Você realiza um Ataque Mágico contra o alvo. Caso o Ataque acerte, ele recebe Grau 5 de Dano Ígneo, Grau 5 de Dano Gélido e Grau 5 de Dano Elétrico, e faz uma Salvaguarda de Constituição.
+O alvo é envolto por uma esfera aparentemente inofensiva, de composição desconhecida, com aspecto translúcido e coloração azulada. Após um segundo, a esfera explode de dentro para fora em uma combinação de todos os tipos de Dano Elemental. Caso o Ataque acerte, o alvo recebe uma instância de Dano Ígneo, uma instância de Dano Gélido e uma instância de Dano Elétrico e faz uma Salvaguarda de Fortitude.
 
-O dano de cada elemento é rolado separadamente, e as Resistências, Fraquezas e Imunidades do alvo se aplicam a cada tipo individualmente. Por exemplo, caso o alvo seja Resistente a Dano Ígneo, ele recebe menos Dano Ígneo em relação aos outros dois tipos.
+O dano de cada elemento é rolado separadamente, e as Defesas e Imunidades do alvo se aplicam a cada tipo individualmente. Por exemplo, caso o alvo tenha Defesa a Dano Ígneo, apenas o Dano Ígneo é reduzido.
 
-Em caso de falha na Salvaguarda, o alvo também tem a Condição Incapacitado até o início do próximo Turno dele. Além disso, pela duração, ele é afetado por danos residuais da Magia, como queimaduras e congelamentos parciais, recebendo Grau 2 de Dano Ígneo Contínuo, Grau 2 de Dano Gélido Contínuo e Grau 2 de Dano Elétrico Contínuo. Em caso de sucesso, ele não fica Incapacitado nem recebe o dano residual.
+**Falha Crítica**: igual à Falha.
 
-O dano residual se acumula caso a Magia seja conjurada mais de uma vez no mesmo alvo no mesmo Encontro. Ou seja, ele é somado a cada conjuração, mesmo que o alvo seja bem-sucedido em uma das Salvaguardas.
+**Falha**: o Vigor Máximo do alvo passa a ser 0 até o início do próximo Turno dele. Além disso, pela duração, ele é afetado por danos residuais da Magia, como queimaduras e congelamentos parciais, recebendo uma instância de Dano Ígneo Contínuo, uma de Dano Gélido Contínuo e uma de Dano Elétrico Contínuo.
 
-### Tsunami
+**Sucesso**: nada acontece além do dano inicial.
 
-**Requisitos de Atributos**: 10 de Arcano | **Custo de Mana**: toda a sua Mana, com um mínimo de 150 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 10200 metros | **Alvo**: criaturas na área inundada | **Duração**: Instantânea | **Requisitos de Uso**: estar a até 180 metros de um oceano
+**Sucesso Crítico**: igual ao Sucesso.
 
-Descrição: você convoca um tsunami gigantesco vindo do mar. Escolha até quatro criaturas dentro do alcance do seu Deslocamento. Você e as criaturas escolhidas podem respirar debaixo d'água e são Imunes a quaisquer efeitos negativos desta Magia.
+Os danos residuais se acumulam caso a Magia seja conjurada mais de uma vez no mesmo alvo no mesmo Encontro. Ou seja, eles são somados a cada conjuração em que o alvo não for bem-sucedido na Salvaguarda, mesmo que ele tenha sido bem-sucedido em outra.
 
-O tsunami inunda uma área de até 10200 metros de distância em relação ao mar, devastando a região. Estruturas de pedra, ou de material equivalente ou mais resistente, permanecem de pé sem sofrer danos, mas as construídas com materiais mais frágeis são destruídas. Todas as criaturas na área de impacto fazem uma Salvaguarda de Constituição. Em caso de falha, recebem Grau 10 de Dano de Impacto, têm a Condição Incapacitado e começam a se afogar, recebendo Grau 6 de Dano de Impacto Contínuo até serem resgatadas ou chegarem a terra firme. Em caso de sucesso, recebem apenas metade do dano e não são arrastadas pela correnteza.
+## Tsunami
 
-### Sol Proibido
+**Requisitos de Atributos**: 10 de Inteligência | **Conjuração**: 6 de Vigor | **Custo de Mana**: todos os seus PMs, com um mínimo de 150 | **Alcance**: 10.200 metros | **Requisitos de Uso**: estar a até 180 metros de um oceano
 
-**Requisitos de Atributos**: 10 de Arcano | **Custo de Mana**: 55 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em uma Linha de 18 metros de comprimento e 3 metros de largura a partir de você | **Duração**: 1 Encontro
+Você convoca um tsunami gigantesco vindo do mar. Escolha até 4 Criaturas a uma distância de até o seu Deslocamento. Você e as Criaturas escolhidas podem respirar debaixo d'água e são Imunes a quaisquer efeitos negativos desta Magia.
 
-Descrição: você conjura uma esfera flamejante de 1,5 metro de raio na sua frente, que se move em linha reta com velocidade absurda até o comprimento máximo da Magia. Tal é a rapidez do movimento que nenhuma criatura em seu caminho tem tempo de reagir. A esfera deixa um rastro de fogo de 3 metros de largura que não pode ser desviado, causando Grau 5 de Dano Ígneo a qualquer criatura atingida pelo rastro durante o movimento da esfera ou que termine o Turno sobre ele. Esse dano não permite Salvaguarda.
+O tsunami inunda uma área de até 10.200 metros de distância em relação ao mar, devastando a região. Estruturas de pedra, ou de material equivalente ou mais resistente, permanecem de pé sem sofrer danos, mas as construídas com materiais mais frágeis são destruídas. Todas as Criaturas na área de impacto fazem uma Salvaguarda de Fortitude. Esta Magia não é um Ataque.
 
-Ao chegar ao final do trajeto ou colidir com um obstáculo, seja parte do cenário ou uma criatura, a esfera explode, causando Grau 5 de Dano Ígneo a todas as criaturas em uma Esfera de 6 metros de raio com origem no local da explosão. Elas fazem uma Salvaguarda de Destreza e, em caso de sucesso, recebem apenas metade do dano. O chão no local da explosão também pega fogo, e qualquer criatura que termine o Turno na área recebe Grau 5 de Dano Ígneo, sem direito a Salvaguarda.
+**Falha Crítica**: igual à Falha.
+
+**Falha**: a Criatura recebe uma instância de Dano de Impacto, o Vigor Máximo dela passa a ser 0, e ela começa a se afogar, recebendo uma instância de Dano de Impacto Contínuo até ser resgatada ou chegar à terra firme, quando também recupera o Vigor Máximo.
+
+**Sucesso**: a Criatura recebe apenas metade do dano e não é arrastada pela correnteza.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Sol Proibido
+
+**Requisitos de Atributos**: 10 de Inteligência | **Conjuração**: 6 de Vigor | **Custo de Mana**: 55 PMs | **Área**: Linha 18 x 3 | **Duração**: 1 Encontro
+
+Você conjura à sua frente uma esfera flamejante de 1,5 metro de raio, que se move em linha reta, com velocidade absurda, até o comprimento máximo da área. Tal é a rapidez do movimento que nenhuma Criatura no caminho tem tempo de reagir. A esfera deixa um rastro de fogo, que não pode ser desviado e causa uma instância de Dano Ígneo a qualquer Criatura atingida por ele durante o movimento da esfera ou que termine o Turno sobre ele. Esse dano não permite Salvaguarda. Esta Magia não é um Ataque.
+
+Ao chegar ao final do trajeto ou colidir com um obstáculo, seja parte do cenário, seja uma Criatura, a esfera explode, causando uma instância de Dano Ígneo a todas as Criaturas em uma Esfera 6 centrada no local da explosão. Elas fazem uma Salvaguarda de Reflexos. O chão no local da explosão também pega fogo, e qualquer Criatura que termine o Turno na área recebe uma instância de Dano Ígneo, sem direito a Salvaguarda.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: a Criatura recebe o dano da explosão.
+
+**Sucesso**: a Criatura recebe metade do dano.
+
+**Sucesso Crítico**: igual ao Sucesso.
 
 Após o fim da duração, as chamas do rastro e do local da explosão se dissipam completamente.
 
-### Trovão Flamejante
+## Trovão Flamejante
 
-**Requisitos de Atributos**: 10 de Arcano | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 48 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 10 de Inteligência | **Conjuração**: 6 de Vigor | **Custo de Mana**: 10 PMs | **Alcance**: 48 metros | **Alvo**: uma Criatura
 
-Descrição: você conjura um raio que viaja em direção a uma criatura alvo, assumindo a forma de um dragão voador por um breve período de tempo. O dragão se desfaz no impacto, gerando uma corrente elétrica e explodindo em chamas. As chamas ficam concentradas em um único ponto, como um turbilhão, e por isso não afetam outros alvos.
+Você conjura um raio que viaja em direção ao alvo, assumindo a forma de um dragão voador por um breve período. O dragão se desfaz no impacto, gerando uma corrente elétrica e explodindo em chamas. As chamas ficam concentradas em um único ponto, como um turbilhão, e por isso não afetam outros alvos. Esta Magia sempre acerta. O alvo faz uma Salvaguarda de Fortitude.
 
-Esta Magia sempre acerta. O alvo faz uma Salvaguarda de Constituição. Em caso de falha, recebe Grau 10 de Dano Elétrico e Grau 10 de Dano Ígneo. Em caso de sucesso, recebe apenas o Dano Elétrico.
+**Falha Crítica**: igual à Falha.
+
+**Falha**: o alvo recebe uma instância de Dano Elétrico e uma instância de Dano Ígneo.
+
+**Sucesso**: o alvo recebe apenas o Dano Elétrico.
+
+**Sucesso Crítico**: igual ao Sucesso.

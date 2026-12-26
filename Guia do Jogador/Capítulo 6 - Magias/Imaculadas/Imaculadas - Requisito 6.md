@@ -1,36 +1,34 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Nuvem Voadora|36 PMs|6 de Arcano ou Carisma|
-|Batida Pesada|5 PMs|6 de Arcano ou Carisma|
-|Azul|36 PMs|6 de Arcano|
-|Estalo|33 PMs|6 de Arcano|
+|Nuvem Voadora|36 PMs|6 de Inteligência ou Presença|
+|Batida Pesada|5 PMs|6 de Inteligência ou Presença|
+|Azul|36 PMs|6 de Inteligência|
+|Estalo|33 PMs|6 de Inteligência|
 
-### Nuvem Voadora
+## Nuvem Voadora
 
-**Requisitos de Atributos**: 6 de Arcano ou Carisma | **Custo de Mana**: 36 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 6 de Inteligência ou Presença | **Conjuração**: 2 de Vigor | **Custo de Mana**: 36 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura | **Duração**: 1 Encontro
 
-Descrição: uma nuvem aparece abaixo do alvo e se adapta ao Tamanho dele, concedendo 12 metros de Deslocamento Aéreo. A cor da nuvem é dourada e, se o alvo conhecer alguma Magia Sombria, a nuvem é intangível para ele, não o deixando subir nela.
+Uma nuvem dourada aparece abaixo do alvo e se adapta ao Tamanho dele, concedendo 12 metros de Deslocamento Aéreo. Caso o alvo conheça alguma Magia Sombria, a nuvem é intangível para ele, não o deixando subir nela.
 
-A nuvem tem vontade própria, mas segue as ordens de quem estiver em cima dela ou de quem a conjurou, dando prioridade às ordens do conjurador. Ela também consegue apanhar alguém que tenha caído da nuvem, impedindo-o de sofrer dano de Queda Livre. Caso o alvo seja de Tamanho Médio, outra criatura de Tamanho Médio pode subir na nuvem ao mesmo tempo.
+A nuvem tem vontade própria, mas segue as ordens de quem estiver em cima dela ou de quem a conjurou, dando prioridade às ordens do conjurador. Ela também consegue apanhar alguém que tenha caído dela, impedindo-o de sofrer dano de Queda Livre. Caso o alvo seja de Tamanho Médio, outra Criatura de Tamanho Médio pode subir na nuvem ao mesmo tempo.
 
-### Batida Pesada
+## Batida Pesada
 
-**Requisitos de Atributos**: 6 de Arcano ou Carisma | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: Ação Bônus | **Alcance**: Toque | **Alvo**: uma criatura viva | **Duração**: Instantânea
+**Requisitos de Atributos**: 6 de Inteligência ou Presença | **Conjuração**: 1 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura viva
 
-Descrição: você aumenta o peso do alvo em até cinco vezes. O alvo se torna Imune a dano de Queda Livre e, em vez disso, ao cair, causa Dano de Impacto em uma Esfera de 6 metros de raio abaixo dele. Esse dano é igual ao dano de Queda Livre normal multiplicado pelo mesmo fator pelo qual o peso foi aumentado. Por exemplo, dobrar o peso resulta no dobro do dano de Queda Livre causado. As criaturas na área podem realizar uma Salvaguarda de Destreza para desviar do impacto, anulando completamente o dano.
+Você aumenta o peso do alvo em até 5 vezes. Caso ele não queira ser afetado, faz uma Salvaguarda de Anulação de Vontade. O alvo se torna Imune a dano de Queda Livre e, em vez de sofrê-lo, ao cair, causa Dano de Impacto em uma Esfera 6 centrada no local da queda. Esse dano é igual ao dano normal de Queda Livre multiplicado pelo mesmo fator pelo qual o peso foi aumentado. Por exemplo, dobrar o peso resulta no dobro do dano. As Criaturas na área podem fazer uma Salvaguarda de Anulação de Reflexos para desviar do impacto. Esta Magia não é um Ataque.
 
-Caso o alvo não queira ser afetado, ele faz uma Salvaguarda de Arcano ou de Carisma, à escolha dele. Em caso de sucesso, a Magia é anulada.
+## Azul
 
-### Azul
+**Requisitos de Atributos**: 6 de Inteligência | **Conjuração**: 6 de Vigor | **Custo de Mana**: 36 PMs | **Alcance**: Adjacente | **Alvo**: uma Magia escrita em um Grimório | **Duração**: permanente | **Limite de Usos**: cinco vezes por Grimório | **Requisitos de Uso**: ter um Grimório
 
-**Requisitos de Atributos**: 6 de Arcano | **Custo de Mana**: 36 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma Magia escrita em um Grimório | **Duração**: Permanente | **Limite de Usos**: cinco vezes por Grimório | **Requisitos de Uso**: ter um Grimório
+Você escolhe uma Magia escrita no seu Grimório e a pinta de azul com uma tinta mágica. Até que a tinta seque, o que ocorre no próximo Descanso, todas as Magias contidas naquele Grimório ficam inacessíveis, independentemente de como ele esteja sendo carregado.
 
-Descrição: você escolhe uma Magia escrita no seu Grimório e a pinta de azul com uma tinta mágica. Até que a tinta seque, o que ocorre no próximo Descanso Longo, todas as Magias contidas naquele Grimório ficam inacessíveis, independentemente de como ele esteja sendo carregado.
+O Grimório deve permanecer aberto durante esse período. Uma vez seca, a tinta se funde com a Magia, e as letras escritas ali ficam azuis. A Magia escolhida não conta mais para a capacidade daquele Grimório, fazendo com que novas páginas surjam magicamente para que se possa anotar uma nova Magia.
 
-O Grimório deve permanecer aberto durante esse período. Uma vez seca, a tinta se funde com a Magia, e as letras escritas ali ficam na cor azul. A Magia escolhida não conta mais para o número máximo de Magias que você pode ter naquele Grimório, fazendo com que novas páginas surjam magicamente para que se possa anotar uma nova Magia.
+## Estalo
 
-### Estalo
+**Requisitos de Atributos**: 6 de Inteligência | **Conjuração**: 2 de Vigor | **Custo de Mana**: 33 PMs | **Alcance**: 18 metros | **Alvo**: uma Criatura | **Duração**: 4 Rodadas
 
-**Requisitos de Atributos**: 6 de Arcano | **Custo de Mana**: 33 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 4 Rodadas
-
-Descrição: o Deslocamento do alvo aumenta em 18 metros.
+O Deslocamento do alvo aumenta em 18 metros.

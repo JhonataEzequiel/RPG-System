@@ -1,29 +1,37 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Doppelganger|20 PMs|7 de Arcano ou Carisma|
-|Horrípilo|9 PMs|7 de Arcano e 7 de Carisma|
-|Mente Conectada|15 PMs|7 de Arcano e 7 de Carisma|
+|Doppelganger|20 PMs|7 de Inteligência ou Presença|
+|Horrípilo|9 PMs|7 de Inteligência e 7 de Presença|
+|Mente Conectada|15 PMs|7 de Inteligência e 7 de Presença|
 
-### Doppelganger
+## Doppelganger
 
-**Requisitos de Atributos**: 7 de Arcano ou Carisma | **Custo de Mana**: 20 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 9 metros | **Duração**: 1 Encontro | **Servo Invocado**: Doppelganger
+**Requisitos de Atributos**: 7 de Inteligência ou Presença | **Conjuração**: 4 de Vigor | **Custo de Mana**: 20 PMs | **Alcance**: 9 metros | **Duração**: 1 Encontro
 
-Descrição: você escolhe um local desocupado dentro do alcance, e uma criatura idêntica a você surge nele. Ela não pode interagir fisicamente com o mundo, mas é capaz de conjurar qualquer Magia que você conheça. Magias de Toque funcionam normalmente. Ela realiza três Ações no Turno dela. As demais características estão na tabela abaixo.
+Você escolhe um local desocupado dentro do alcance, e um Doppelganger, uma Criatura idêntica a você, surge nele. Ele não pode interagir fisicamente com o mundo, mas é capaz de conjurar qualquer Magia que você conheça. Magias com alcance Adjacente funcionam normalmente. Ele tem 6 de Vigor. As demais características estão na tabela a seguir.
 
 |Estatística|Valor|
 |---|---|
-|Pontos de Vida|1|
-|Classe de Armadura|10|
-|Pontos de Mana|Iguais aos seus PMs Máximos|
+|PVs|1|
+|Evasão|6|
+|PMs|iguais aos seus PMs Máximos|
 
-### Horrípilo
+## Horrípilo
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Carisma | **Custo de Mana**: 9 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 7 de Inteligência e 7 de Presença | **Conjuração**: 2 de Vigor | **Custo de Mana**: 9 PMs | **Alcance**: 18 metros | **Alvo**: uma Criatura | **Duração**: 3 Rodadas
 
-Descrição: você adentra a mente da criatura alvo e a faz enxergar tudo e todos ao redor dela como versões distorcidas e horripilantes. Ela passa por uma Salvaguarda de Sabedoria. Em caso de falha, ela tem a Condição Amedrontado pela duração da Magia e recebe Grau 5 de Dano Psíquico. Em caso de sucesso, ela recebe metade do dano e não fica Amedrontada. O Amedrontamento tem como fonte quaisquer criaturas presentes no Encontro, ou seja, os efeitos são válidos para todos ali presentes.
+Você adentra a mente do alvo e o faz enxergar tudo e todos ao redor dele como versões distorcidas e horripilantes. O alvo faz uma Salvaguarda de Vontade. Esta Magia não é um Ataque.
 
-### Mente Conectada
+**Falha Crítica**: igual à Falha.
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Carisma | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 72 horas
+**Falha**: o alvo recebe Amedrontado 2, cujo valor não diminui pela duração, e uma instância de Dano Psíquico.
 
-Descrição: o alvo pode se comunicar com você telepaticamente pela duração. Além disso, todas as vezes que vocês se ajudarem em Testes de Perícia (confira o Capítulo 7.1 - Trabalho em equipe), vocês são sempre bem-sucedidos. Vocês devem estar a até 27 metros um do outro para receber o sucesso no Teste, mas podem se comunicar independentemente de onde estejam, desde que no mesmo Plano.
+**Sucesso**: o alvo recebe apenas metade do dano.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Mente Conectada
+
+**Requisitos de Atributos**: 7 de Inteligência e 7 de Presença | **Conjuração**: 6 de Vigor | **Custo de Mana**: 15 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura | **Duração**: 72 horas
+
+O alvo pode se comunicar com você telepaticamente pela duração. Além disso, sempre que vocês se ajudarem em Testes de Arte (confira o Capítulo 7.1 – Trabalho em equipe), são bem-sucedidos. Vocês devem estar a até 27 metros um do outro para receber o Sucesso no Teste, mas podem se comunicar independentemente de onde estejam, desde que no mesmo plano de existência.

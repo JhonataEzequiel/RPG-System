@@ -1,31 +1,31 @@
 O Arquétipo do Bardo engloba Habilidades relacionadas à música e ao charme.
 
-|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Especialização Carismática|1|1 de Presença|–|–|
-|Hino da Coragem|1|–|–|–|
-|Charme|1|1 de Presença|–|–|
-|Versatilidade Musical|1|–|–|–|
-|Canção Heroica|1|3 de Presença|–|–|
-|Consonância|1|3 de Presença|–|–|
-|Dissonância|1|3 de Presença|–|–|
-|Amado Coiote|2|5 de Presença|–|–|
-|Pas de Deux|2|5 de Presença|–|–|
-|Dinâmica Musical|2|4 de Presença|–|–|
-|Diligente|3|5 de Presença|–|–|
-|Indolente|3|5 de Presença|–|–|
-|Charme Salvador|3|10 de Presença|"Diligente" de Custo 3|–|
-|Mil Anos de Compaixão|3|10 de Presença|–|–|
-|Espinho Raro|3|8 de Presença|–|–|
+| Habilidade                 | Custo de Pontos de Habilidade | Requisitos de Atributos | Requisitos de Habilidades | Outros Requisitos |
+| -------------------------- | ----------------------------- | ----------------------- | ------------------------- | ----------------- |
+| Especialização Carismática | 1                             | 1 de Presença           | –                         | –                 |
+| Hino da Coragem            | 1                             | –                       | –                         | –                 |
+| Charme                     | 1                             | 1 de Presença           | –                         | –                 |
+| Versatilidade Musical      | 1                             | –                       | –                         | –                 |
+| Canção Heroica             | 1                             | 3 de Presença           | –                         | –                 |
+| Consonância                | 1                             | 3 de Presença           | –                         | –                 |
+| Dissonância                | 1                             | 3 de Presença           | –                         | –                 |
+| Amado Coiote               | 2                             | 5 de Presença           | –                         | –                 |
+| Passo a Dois               | 2                             | 5 de Presença           | –                         | –                 |
+| Dinâmica Musical           | 2                             | 4 de Presença           | –                         | –                 |
+| Diligente                  | 3                             | 5 de Presença           | –                         | –                 |
+| Indolente                  | 3                             | 5 de Presença           | –                         | –                 |
+| Charme Salvador            | 3                             | 10 de Presença          | "Diligente" de Custo 3    | –                 |
+| Mil Anos de Compaixão      | 3                             | 10 de Presença          | –                         | –                 |
+| Espinho Raro               | 3                             | 8 de Presença           | –                         | –                 |
 
 ## Especialização Carismática
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 1 de Presença
 
-Você pode optar por uma das especializações disponíveis. Cada uma concede características diferentes ao seu personagem. Essa escolha é permanente, e você só pode adquirir esta Habilidade uma vez.
+Você pode optar por uma das especializações disponíveis. Cada uma concede características diferentes ao seu personagem. Essa escolha é permanente.
 
 - **Músico** (Passiva | Requisitos de Uso: estar tocando um Instrumento Musical): o dado de cura das suas Magias de Cura aumenta em 1 passo. Caso o dado já seja o maior possível, você adiciona 5 à cura.
-- **Diplomata** (Passiva | Limite de Usos: uma vez por Descanso): a sua capacidade de resolver disputas no diálogo e em negociações é maior do que a da maioria das pessoas. Você possui um dado de Diplomacia de 1d4. Ao usá-lo, adicione o resultado a um Teste de Arte que utilize Presença. O dado deve ser declarado antes de rolar o Teste. Ao atingir o valor 7 de Presença, ele passa a ser 1d6.
+- **Diplomata** (Passiva | Limite de Usos: uma vez por Descanso): a sua capacidade de resolver disputas no diálogo e em negociações é maior do que a da maioria das pessoas. Você possui um dado de diplomacia de 1d4. Ao usá-lo, adicione o resultado a um Teste de Arte que utilize Presença. O dado deve ser declarado antes de rolar o Teste. Ao atingir o valor 7 de Presença, ele passa a ser 1d6.
 - **Comerciante** (Passiva): você tem 1 Bênção em Testes de Social para barganhar. O seu instinto de negócios entende itens raros com mais facilidade, e você tem 1 Bênção em Testes de Investigação relacionados a itens.
 
 ## Hino da Coragem
@@ -38,14 +38,14 @@ Você pode optar por uma das especializações disponíveis. Cada uma concede ca
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 1 de Presença
 
-- **Charme** (Ativa | Reação | Gatilho: ser alvo de um Ataque | Custo de Vigor: 1 | Custo de Mana: 2 | Alvo: a Criatura atacante): a Criatura recua por um momento, abrindo uma brecha no Ataque. Ela tem 1 Maldição nesse Teste de Ataque. Você deve usar esta Reação antes de saber o resultado do Teste.
+- **Charme** (Ativa | Reação | Gatilho: ser alvo de um Ataque | Custo de Vigor: 1 | Custo de Mana: 2 | Alvo: a Criatura atacante): a Criatura recua por um momento, abrindo uma brecha no Ataque. Ela tem 1 Maldição nesse Teste de Ataque. Você deve usar esta Reação antes de saber o resultado do Teste. Mortos-Vivos são Imunes a essa Habilidade.
 
 ## Versatilidade Musical
 
 **Custo de Pontos de Habilidade**: 1
 
 - **Versatilidade Musical** (Ativa | Ação Livre | Custo de Mana: 3 | Duração: até o fim do seu próximo Encontro | Requisitos de Uso: estar com um Instrumento Musical; tocar uma música fora de combate durante um Descanso): você reflete sobre a melodia e extrai um ensinamento adicional. Os PMs gastos com este efeito não são recuperados pelo Descanso em que você o usar. Escolha um dos seguintes bônus:
-    - os Requisitos de um tipo de Arma, à sua escolha, diminuem em 2 pontos para você;
+    - os Requisitos de todas as Armas diminuem em 2 pontos para você. Se ela tiver Requisitos em múltiplos Atributos, você pode diminuir 2 pontos em qualquer combinação entre eles. Cada ponto conta individualmente;
     - você tem 1 Bênção em uma Arte da Caçada, à sua escolha;
     - você tem 1 Bênção em uma Salvaguarda, à sua escolha.
 
@@ -62,7 +62,6 @@ Você pode optar por uma das especializações disponíveis. Cada uma concede ca
     - **Resultado maior**: se o resultado for maior, a canção continua por mais uma Rodada.
     
     Este efeito consome Vigor e Mana apenas na primeira vez que você o executa, e não há custo nas Rodadas posteriores. Você pode realizar outras Ações mesmo com a música tocando, caso ela se mantenha além da primeira Rodada.
-    
 
 ## Consonância
 
@@ -82,11 +81,11 @@ Você pode optar por uma das especializações disponíveis. Cada uma concede ca
 
 - **Amado Coiote** (Passiva | Requisitos de Uso: ter intenções maléficas em relação ao alvo do Teste ou egoístas, visando ao seu ganho pessoal): você tem 2 Bênçãos em Testes de Social para enganar. Caso o alvo tenha alguma Condição negativa, você tem 3 Bênçãos, em vez de 2.
 
-## Pas de Deux
+## Passo a Dois
 
 **Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 5 de Presença
 
-- **Pas de Deux** (Ativa | Custo de Vigor: 4 | Custo de Mana: 5 | Alcance: Deslocamento | Alvo: um aliado | Duração: 1 Encontro | Requisitos de Uso: estar com um Instrumento Musical): você toca uma valsa serena, unindo a sua frequência de vida à do alvo. Os PVs atuais de vocês são somados, assim como os PVs Máximos. Ou seja, você e o alvo passam a ter uma única fonte de vida. Quando o efeito se encerra, cada um fica com o menor valor entre os PVs atuais de antes da ativação e os PVs atuais do momento do encerramento.
+- **Passo a Dois** (Ativa | Custo de Vigor: 4 | Custo de Mana: 5 | Alcance: Deslocamento | Alvo: um aliado | Duração: 1 Encontro | Requisitos de Uso: estar com um Instrumento Musical): você toca uma valsa serena, unindo a sua frequência de vida à do alvo. Os PVs atuais de vocês são somados, assim como os PVs Máximos. Ou seja, você e o alvo passam a ter uma única fonte de vida. Quando o efeito se encerra, cada um fica com o menor valor entre os PVs atuais de antes da ativação e os PVs atuais do momento do encerramento.
     
     As Defesas e as Imunidades são aplicadas individualmente. Ou seja, se um de vocês tiver alguma dessas características em relação a um tipo de dano e o outro não, o cálculo do dano deve levar em conta quem foi o alvo.
     
