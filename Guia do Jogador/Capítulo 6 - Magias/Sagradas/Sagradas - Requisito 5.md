@@ -1,29 +1,35 @@
-| Magia           | Custo Base de Mana | Requisitos de Atributos |
-| --------------- | ------------------ | ----------------------- |
-| Curar Condições | 8 PMs              | 5 de Vínculo ou Carisma |
-| Abençoado       | 122 PMs            | 5 de Vínculo            |
-| Amaldiçoado     | 6 PMs              | 5 de Vínculo            |
+|Magia|Custo de Mana|Requisitos de Atributos|
+|---|---|---|
+|Curar Condições|8 PMs|5 de Instinto ou Presença|
+|Abençoado|122 PMs|5 de Instinto|
+|Amaldiçoado|6 PMs|5 de Instinto|
 
-### Curar Condições
+## Curar Condições
 
-**Requisitos de Atributos**: 5 de Vínculo ou Carisma | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 5 de Instinto ou Presença | **Conjuração**: 6 de Vigor | **Custo de Mana**: 8 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura
 
-Descrição: você cura uma das seguintes Condições que o alvo possua: Amedrontado, Atordoado, Debilitado, Encantado e Exausto.
+Você cura uma das seguintes Condições que o alvo possua: Amedrontado, Atordoado, Cego, Encantado, Exausto ou Surdo.
 
-- **Alvo Adicional** (Custo de Mana adicional: 6 PMs): você seleciona mais um alvo, que tem apenas uma Condição curada, caso esteja sob o efeito de múltiplas das opções que possam ser curadas por essa Magia.
+- **Alvo Adicional** (Custo de Mana adicional: 6): você seleciona mais um alvo, que tem apenas uma Condição curada, caso esteja sob o efeito de várias das que podem ser curadas por esta Magia.
 
-### Abençoado
+## Abençoado
 
-**Requisitos de Atributos**: 5 de Vínculo | **Custo de Mana**: 122 PMs | **Tempo de Conjuração**: duas Ações | **Alvo**: você | **Duração**: 4 Rodadas | **Requisitos de Uso**: ter um Símbolo Sagrado
+**Requisitos de Atributos**: 5 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 122 PMs | **Duração**: 4 Rodadas | **Requisitos de Uso**: ter um Símbolo Sagrado
 
-Descrição: você clama à sua divindade para que o ilumine e é afetado por uma nova Condição, chamada "Abençoado". Essa Condição não pode ser desfeita por nada além do fim da duração. Você se torna Imune às Condições Atordoado, Amedrontado, Encantado, Debilitado, Exausto e Petrificado.
+Você clama à sua divindade para que o ilumine e recebe uma nova Condição, chamada Abençoado. Essa Condição não pode ser desfeita por nada além do fim da duração. Enquanto a tiver, você é Imune às Condições Amedrontado, Atordoado, Cego, Encantado, Exausto e Surdo, além de não poder ser petrificado.
 
-Se você estava com qualquer uma dessas Condições, elas são curadas quando você conjura esta Magia. Quando a Magia acaba, você fica Exausto com Valor de Exaustão 2.
+Se você tiver qualquer uma dessas Condições ao conjurar a Magia, ela é curada. Quando a Magia acaba, você recebe Exausto 2.
 
-### Amaldiçoado
+## Amaldiçoado
 
-**Requisitos de Atributos**: 5 de Vínculo | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 Encontro | **Requisitos de Uso**: ter um Símbolo Sagrado
+**Requisitos de Atributos**: 5 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 6 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura | **Duração**: 1 Encontro | **Requisitos de Uso**: ter um Símbolo Sagrado
 
-Descrição: a criatura alvo passa por uma Salvaguarda de Vínculo. Em caso de falha, ela tem uma nova Condição, chamada "Amaldiçoado". O BA de quaisquer Testes que a criatura realizar passa a ser o menor entre 10 e quaisquer outros bônus que ela possa possuir no BA do Teste em questão, sejam eles de Atributos e seus Modificadores, Escalas, Perícias ou qualquer outra fonte.
+O alvo faz uma Salvaguarda de Vontade. Caso falhe, ele recebe uma nova Condição, chamada Amaldiçoado: os Dados de Atributo dele passam a ser, no máximo, 1d8, e ele não pode receber Bênçãos. O alvo pode se livrar dessa Condição caso fique uma Rodada sem fazer nada.
 
-O alvo pode se livrar dessa Condição caso fique uma Rodada sem fazer nada. Nesse caso, a maldição é desfeita.
+**Falha Crítica**: igual à Falha.
+
+**Falha**: o alvo recebe a Condição Amaldiçoado.
+
+**Sucesso**: nada acontece.
+
+**Sucesso Crítico**: igual ao Sucesso.

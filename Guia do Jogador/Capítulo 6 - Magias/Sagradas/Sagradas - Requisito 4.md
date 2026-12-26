@@ -1,27 +1,53 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Bola de Fogo Sagrada|10 PMs|4 de Vínculo|
-|Golpe Divino|1 PM|4 de Vínculo|
-|Palma da Mão|11 PMs|4 de Vínculo|
+|Bola de Fogo Sagrada|10 PMs|4 de Instinto|
+|Golpe Divino|1 PM|4 de Instinto|
+|Palma da Mão|11 PMs|4 de Instinto|
 
-### Bola de Fogo Sagrada
+## Bola de Fogo Sagrada
 
-**Requisitos de Atributos**: 4 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 45 metros | **Alvo**: criaturas em uma Esfera de 6 metros de raio | **Duração**: Instantânea
+**Requisitos de Atributos**: 4 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 10 PMs | **Alcance**: 45 metros | **Área**: Esfera 6
 
-Descrição: você concentra uma quantidade grande de energia sagrada e forma uma espécie de bola de fogo com ela, que cai em um local dentro do alcance. Você escolhe se vai curar aliados ou causar dano a inimigos.
+Você concentra uma grande quantidade de energia sagrada e forma com ela uma espécie de bola de fogo, que cai em um local dentro do alcance. Você escolhe se ela vai curar ou causar dano.
 
-Caso deseje curar, todas as criaturas na área que não sejam Mortos-Vivos são curadas em Grau 5 + Vin.
+Caso escolha curar, todas as Criaturas na área que não sejam Mortos-Vivos recebem uma instância de cura.
 
-Caso deseje causar dano, a Magia causa Grau 5 de Dano Luminoso a todas as criaturas na área. Aliados também são afetados pelo dano, assim como você, caso esteja na área de impacto. As criaturas na área fazem uma Salvaguarda de Vínculo e, em caso de sucesso, recebem metade do dano.
+Caso escolha causar dano, todas as Criaturas na área, inclusive os aliados e você, fazem uma Salvaguarda de Vontade. Esta Magia não é um Ataque.
 
-### Golpe Divino
+**Falha Crítica**: igual à Falha.
 
-**Requisitos de Atributos**: 4 de Vínculo | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: Ação Bônus | **Alvo**: você | **Duração**: Instantânea
+**Falha**: a Criatura recebe uma instância de Dano Luminoso.
 
-Descrição: o seu próximo Ataque causa um adicional de Dano Luminoso que aumenta conforme o seu valor de Vínculo. Inicialmente, o dano adicional é de Grau 1 + Vin. Com 6 de Vínculo, o dano adicional passa a ser de Grau 2 + Vin. Com 10 de Vínculo, passa a ser de Grau 5 + Vin.
+**Sucesso**: a Criatura recebe metade do dano.
 
-### Palma da Mão
+**Sucesso Crítico**: igual ao Sucesso.
 
-**Requisitos de Atributos**: 4 de Vínculo | **Custo de Mana**: 11 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Deslocamento | **Alvo**: uma criatura | **Duração**: 4 Rodadas
+## Golpe Divino
 
-Descrição: apenas na mente da criatura alvo, uma palma dourada gigante a segura. Ela passa por uma Salvaguarda de Vínculo. Em caso de falha, tem a Condição Agarrado. No início de cada Turno dela, a criatura pode repetir a Salvaguarda ao custo de três Ações, até se libertar. Esta Magia ignora Imunidade à Condição Agarrado, assim como Vantagens contra essa Condição.
+**Requisitos de Atributos**: 4 de Instinto | **Conjuração**: 1 de Vigor | **Custo de Mana**: 1 PM
+
+O seu próximo Ataque causa uma instância adicional de Dano Luminoso. Com 6 de Instinto, são 2 instâncias adicionais. Com 10 de Instinto, são 3.
+
+## Palma da Mão
+
+**Requisitos de Atributos**: 4 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 11 PMs | **Alcance**: Deslocamento | **Alvo**: uma Criatura | **Duração**: 4 Rodadas
+
+Apenas na mente do alvo, uma palma dourada gigante o segura. Ele faz uma Salvaguarda de Vontade. Esta Magia ignora a Imunidade à Condição Agarrado, assim como Bênçãos contra essa Condição.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: o alvo fica Agarrado.
+
+**Sucesso**: nada acontece.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+**Repetição da Salvaguarda**: no início de cada um dos Turnos dele, o alvo Agarrado pode gastar 6 de Vigor para refazer a Salvaguarda.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: o alvo continua Agarrado.
+
+**Sucesso**: o alvo se liberta.
+
+**Sucesso Crítico**: o alvo se liberta.

@@ -127,7 +127,7 @@ Você só pode engolir uma Criatura por vez.
 
 **Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Revenã Zumbi; estar no Nível 10 ou superior
 
-- **Atestado de Vida** (Passiva): curas que antes não funcionavam em você, como a Magia "Cura Menor", de custo base 1, passam a funcionar. Você também deixa de ser afetado negativamente por Magias e outros efeitos, causados por você ou por aliados, que normalmente prejudicariam Mortos-Vivos.
+- **Atestado de Vida** (Passiva): curas que antes não funcionavam em você, como a Magia "Cura Menor", passam a funcionar. Você também deixa de ser afetado negativamente por Magias e outros efeitos, causados por você ou por aliados, que normalmente prejudicariam Mortos-Vivos.
 - **Absorver Trevas** (Passiva): a cada instância de Dano Sombrio que receber, a cura da sua próxima "Regeneração dos Mortos" aumenta em 1d6, até um máximo de 5d6. O Dano Sombrio não pode ter sido causado por você nem por aliados.
 
 ## Esqueleto Assustador e Amedrontador

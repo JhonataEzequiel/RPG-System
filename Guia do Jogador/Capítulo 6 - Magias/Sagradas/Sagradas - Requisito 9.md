@@ -1,29 +1,37 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Revelação|17 PMs|9 de Vínculo|
-|Discernimento|30 PMs|9 de Carisma|
-|Cura Suprema|39 PMs|9 de Vínculo ou Carisma|
+|Revelação|17 PMs|9 de Instinto|
+|Discernimento|30 PMs|9 de Presença|
+|Cura Suprema|39 PMs|9 de Instinto ou Presença|
 
-### Revelação
+## Revelação
 
-**Requisitos de Atributos**: 9 de Vínculo | **Custo de Mana**: 17 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 9 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 17 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura | **Duração**: 2 Rodadas
 
-Descrição: a criatura alvo recebe uma visão divina que ultrapassa a capacidade mental dela e tem que passar por uma Salvaguarda de Vínculo. Em caso de falha, ela desmaia automaticamente, tendo a Condição Incapacitado pela duração. Em caso de sucesso, ela tem a Condição Atordoado. Caso o alvo seja um Morto-Vivo, ele também recebe Grau 5 de Dano Luminoso.
+O alvo recebe uma visão divina que ultrapassa a capacidade mental dele e faz uma Salvaguarda de Vontade. Caso seja um Morto-Vivo, ele também recebe uma instância de Dano Luminoso. Esta Magia não é um Ataque.
 
-### Discernimento
+**Falha Crítica**: igual à Falha.
 
-**Requisitos de Atributos**: 9 de Carisma | **Custo de Mana**: 30 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 45 metros | **Alvo**: uma criatura viva | **Duração**: 1 Encontro
+**Falha**: o alvo desmaia, e o Vigor Máximo dele passa a ser 0 pela duração.
 
-Descrição: os Atributos de Arcano e de Vínculo do alvo são unidos em um único Atributo, chamado Discernimento, cujo valor é a soma dos dois.
+**Sucesso**: o alvo recebe Atordoado 2 pela duração.
 
-Discernimento tem valor mínimo de 10. Quaisquer Testes, Salvaguardas, Modificadores e qualquer outra situação que originalmente utilizaria Arcano ou Vínculo passam a utilizar Discernimento e o Modificador dele, cuja sigla é Dis. Por exemplo, uma Magia que cure Grau 3 + Arc passa a curar Grau 3 + Dis.
+**Sucesso Crítico**: igual ao Sucesso.
 
-Discernimento não altera custos de Mana, requisitos de Magias ou qualquer outro aspecto que não seja Testes, Salvaguardas e Modificadores. Como este é um bônus temporário, ele não permite aprender novas Magias ou Habilidades, nem satisfaz requisitos para adquiri-las permanentemente. Ele satisfaz os Requisitos de Atributos para o uso durante a duração do efeito. Por exemplo, Discernimento 8 satisfaz simultaneamente os Requisitos de Atributos de "8 de Arcano e 8 de Vínculo" para conjurar uma Magia já conhecida.
+## Discernimento
 
-Você também consegue ver quaisquer criaturas Invisíveis.
+**Requisitos de Atributos**: 9 de Presença | **Conjuração**: 6 de Vigor | **Custo de Mana**: 30 PMs | **Alcance**: 45 metros | **Alvo**: uma Criatura viva | **Duração**: 1 Encontro
 
-### Cura Suprema
+A Inteligência e o Instinto do alvo são unidos em um único Atributo, chamado Discernimento, cujo valor é a soma dos dois, com um mínimo de 10 e um máximo de 14, podendo ultrapassar o Limite de Atributo.
 
-**Requisitos de Atributos**: 9 de Vínculo ou Carisma | **Custo de Mana**: 39 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros + Deslocamento | **Alvo**: uma criatura | **Duração**: 1 Encontro
+Quaisquer Testes, Salvaguardas e efeitos que utilizariam Inteligência ou Instinto passam a utilizar Discernimento. Por exemplo, uma Magia que some a Inteligência à cura passa a somar o Discernimento.
 
-Descrição: o alvo recebe imediatamente Grau 10 + Vin + Car de cura, além de Regeneração de Grau 3 até o fim da duração. Você escolhe se quer usar Vin, Car ou ambos na cura.
+Discernimento não altera custos de Mana nem permite aprender novas Magias ou Habilidades. No entanto, ele satisfaz os Requisitos de Uso de Atributos durante a duração. Por exemplo, Discernimento 10 satisfaz simultaneamente os Requisitos de "8 de Inteligência e 8 de Instinto" para conjurar uma Magia já conhecida.
+
+O alvo também consegue ver quaisquer Criaturas Invisíveis.
+
+## Cura Suprema
+
+**Requisitos de Atributos**: 9 de Instinto ou Presença | **Conjuração**: 2 de Vigor | **Custo de Mana**: 39 PMs | **Alcance**: 18 metros + Deslocamento | **Alvo**: uma Criatura | **Duração**: 1 Encontro
+
+O alvo recebe imediatamente uma instância de cura, além de uma instância de Regeneração até o fim da duração. Você escolhe se adiciona o seu Instinto, a sua Presença ou ambos à cura.

@@ -1,9 +1,9 @@
-|Magia|Custo de Mana|Requisitos de Atributos|
-|---|---|---|
-|Dimensão de Bolso|18 PMs|10 de Inteligência|
-|Alterar Realidade|todos os seus PMs, com um mínimo de 150|10 de Inteligência e 10 de Instinto|
-|Apaziguar|20 PMs|10 de Inteligência e 10 de Presença|
-|Pura Sorte|20 PMs|10 de Presença|
+| Magia             | Custo de Mana                           | Requisitos de Atributos             |
+| ----------------- | --------------------------------------- | ----------------------------------- |
+| Dimensão de Bolso | 18 PMs                                  | 10 de Inteligência                  |
+| Alterar Realidade | todos os seus PMs, com um mínimo de 150 | 10 de Inteligência e 10 de Instinto |
+| Apaziguar         | 20 PMs                                  | 10 de Inteligência e 10 de Presença |
+| Pura Sorte        | 20 PMs                                  | 10 de Presença                      |
 
 ## Dimensão de Bolso
 

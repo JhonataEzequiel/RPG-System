@@ -230,7 +230,6 @@
 - Resiliência e Diamante: 2 Bênçãos permanentes podem ser fortes.
 - Marcas de Guerra Melhorada (+20 de dano) e Violência (6 instâncias): conferir o balanceamento.
 - Arremessar Criaturas: o Capítulo 7.1 não está no projeto; "Sobrecarregado" também não aparece nos capítulos que consultei.
-- Guiado por Ódio: a Magia "Cura Suprema" precisa ser conferida no capítulo de Magias.
 
 ## Mago de Batalha
 
@@ -288,7 +287,6 @@
 **Pendências para decidir**
 
 - Crepúsculo: mantido sem adaptação. A Raça não tem mais a divisão Diurno/Noturno nem a Habilidade "Brilho Estelar".
-- Atestado de Vida: as regras atuais não impedem curas em Mortos-Vivos; conferir se a Magia "Cura Menor" ainda existe e se o efeito faz sentido.
 - Aurora Aprimorada: como cada Descanso concede 1 carga, a segunda só se acumula se a primeira não for gasta.
 - Barriga de Sapo: a Criatura engolida fica com Vigor Máximo 0; conferir o balanceamento.
 

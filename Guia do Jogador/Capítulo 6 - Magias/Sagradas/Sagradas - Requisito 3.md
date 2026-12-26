@@ -1,35 +1,51 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Canalizar Energia|7 PMs|3 de Vínculo ou Carisma|
-|Neutralizar Veneno|6 PMs|3 de Vínculo ou Carisma|
-|Zona da Verdade|6 PMs|3 de Vínculo|
-|Barulho de Inseto|5 PMs|3 de Carisma|
+|Canalizar Energia|7 PMs|3 de Instinto ou Presença|
+|Neutralizar Veneno|6 PMs|3 de Instinto ou Presença|
+|Zona da Verdade|6 PMs|3 de Instinto|
+|Barulho de Inseto|5 PMs|3 de Presença|
 
-### Canalizar Energia
+## Canalizar Energia
 
-**Requisitos de Atributos**: 3 de Vínculo ou Carisma | **Custo de Mana**: 7 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: 1 hora
+**Requisitos de Atributos**: 3 de Instinto ou Presença | **Conjuração**: 2 de Vigor | **Custo de Mana**: 7 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura | **Duração**: 1 hora
 
-Descrição: o valor de um Atributo do alvo, à sua escolha, aumenta em 2.
+O valor de um Atributo do alvo, à sua escolha, aumenta em 2.
 
-- **Alvo Adicional** (Custo de Mana adicional: 5 PMs): você escolhe uma criatura adicional para receber o efeito.
-- **Bônus Ampliado** (Custo de Mana adicional: 3 PMs): o aumento no Atributo escolhido de uma criatura é de +1 adicional.
+- **Alvo Adicional** (Custo de Mana adicional: 5): você escolhe uma Criatura adicional para receber o efeito.
+- **Bônus Ampliado** (Custo de Mana adicional: 3): o Atributo escolhido de uma Criatura aumenta em 1 adicional.
 
-### Neutralizar Veneno
+## Neutralizar Veneno
 
-**Requisitos de Atributos**: 3 de Vínculo ou Carisma | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: Ação Bônus | **Alcance**: Toque | **Alvo**: uma criatura | **Duração**: Instantânea
+**Requisitos de Atributos**: 3 de Instinto ou Presença | **Conjuração**: 1 de Vigor | **Custo de Mana**: 6 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura
 
-Descrição: qualquer Dano Venenoso Contínuo da criatura alvo é anulado instantaneamente.
+Qualquer Dano Venenoso Contínuo do alvo é encerrado instantaneamente.
 
-- **Antídoto Completo** (Custo de Mana adicional: 5 PMs): você também cura qualquer outro efeito advindo de um Veneno.
+- **Antídoto Completo** (Custo de Mana adicional: 5): você também cura qualquer outro efeito advindo de um Veneno.
 
-### Zona da Verdade
+## Zona da Verdade
 
-**Requisitos de Atributos**: 3 de Vínculo | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em uma Esfera de 4,5 metros de raio com origem em você | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 3 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 6 PMs | **Área**: Esfera 4,5 | **Duração**: 1 Encontro
 
-Descrição: a área começa a emanar um brilho dourado. Todas as criaturas nela fazem uma Salvaguarda de Vínculo. Em caso de falha, são obrigadas a dizer a verdade para qualquer pergunta feita a elas. Em caso de sucesso, a criatura só pode sair da área caso diga alguma curiosidade sobre qualquer coisa de que tenha conhecimento.
+A área começa a emanar um brilho dourado. Todas as Criaturas nela fazem uma Salvaguarda de Vontade.
 
-### Barulho de Inseto
+**Falha Crítica**: igual à Falha.
 
-**Requisitos de Atributos**: 3 de Carisma | **Custo de Mana**: 5 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: 3 Rodadas
+**Falha**: a Criatura é obrigada a dizer a verdade em resposta a qualquer pergunta feita a ela.
 
-Descrição: você produz um som com a boca similar ao barulho de centenas de insetos e o direciona à criatura alvo. Ela passa por uma Salvaguarda de Constituição. Em caso de falha, ela tem a Condição Debilitado (audição) pela duração e recebe Grau 1 de Dano Psíquico. Em caso de sucesso, ela recebe apenas Grau 1 de Dano Psíquico. Outras criaturas ao redor para as quais o som não foi direcionado só conseguem ouvir um chiado baixo.
+**Sucesso**: a Criatura não é obrigada a dizer a verdade, mas só pode sair da área caso conte alguma curiosidade sobre qualquer coisa de que tenha conhecimento.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Barulho de Inseto
+
+**Requisitos de Atributos**: 3 de Presença | **Conjuração**: 6 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: 36 metros | **Alvo**: uma Criatura | **Duração**: 3 Rodadas
+
+Você produz com a boca um som similar ao de centenas de insetos e o direciona ao alvo, que faz uma Salvaguarda de Fortitude. As outras Criaturas ao redor só conseguem ouvir um chiado baixo. Esta Magia não é um Ataque.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: o alvo recebe Surdo 2 pela duração e uma instância de Dano Psíquico.
+
+**Sucesso**: o alvo recebe apenas o Dano Psíquico.
+
+**Sucesso Crítico**: igual ao Sucesso.
