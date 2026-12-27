@@ -1,29 +1,45 @@
-|Magia|Custo Base de Mana|Requisitos de Atributos|
+|Magia|Custo de Mana|Requisitos de Atributos|
 |---|---|---|
-|Perseguidores|15 PMs|8 de Arcano e 8 de Vínculo|
-|Ruína|10 PMs|8 de Arcano e 8 de Vínculo|
-|Espada de Ossos|6 PMs|8 de Arcano e 8 de Vínculo|
+|Perseguidores|15 PMs|8 de Inteligência e 8 de Instinto|
+|Ruína|10 PMs|8 de Inteligência e 8 de Instinto|
+|Espada de Ossos|6 PMs|8 de Inteligência e 8 de Instinto|
 
-### Perseguidores
+## Perseguidores
 
-**Requisitos de Atributos**: 8 de Arcano e 8 de Vínculo | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: duas Ações | **Alvo**: inimigos em uma Esfera de 9 metros de raio com origem em você | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 8 de Inteligência e 8 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 15 PMs | **Área**: Esfera 9 | **Duração**: 1 Encontro
 
-Descrição: você conjura cinco esferas negras acima da sua cabeça. Quando um inimigo terminar o Turno dele na área, uma dessas esferas o acerta. O alvo faz uma Salvaguarda de Destreza para desviar. Em caso de falha, recebe Grau 7 de Dano Sombrio. Em caso de sucesso, não recebe dano. Apenas uma esfera pode atacar um mesmo inimigo por vez.
+Você conjura 5 esferas negras acima da sua cabeça. Quando um inimigo terminar o Turno dele na área, uma dessas esferas o acerta, e ele faz uma Salvaguarda de Reflexos para desviar. Apenas uma esfera pode atacar um mesmo inimigo por vez. Esta Magia não é um Ataque.
 
-- **Esferas Dobradas** (Custo de Mana adicional: 8 PMs): você dobra a quantidade de esferas conjuradas, passando a ter dez. Esta Metamagia só pode ser aplicada uma vez na mesma conjuração.
+**Falha Crítica**: igual à Falha.
 
-### Ruína
+**Falha**: o alvo recebe uma instância de Dano Sombrio.
 
-**Requisitos de Atributos**: 8 de Arcano e 8 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 24 metros | **Alvo**: uma criatura | **Duração**: 1 Rodada
+**Sucesso**: o alvo não recebe dano.
 
-Descrição: você dispara um raio capaz de corroer equipamentos contra a criatura alvo. Ela faz uma Salvaguarda de Destreza. Em caso de falha, qualquer Armadura que o alvo esteja vestindo é inutilizada pela duração, assim como qualquer Arma, e ele recebe Grau 8 de Dano Ácido. Em caso de sucesso, recebe apenas metade do dano e nenhum outro efeito negativo.
+**Sucesso Crítico**: igual ao Sucesso.
 
-### Espada de Ossos
+- **Esferas Dobradas** (Custo de Mana adicional: 8): você dobra a quantidade de esferas conjuradas, passando a ter 10. Esta Metamagia só pode ser aplicada uma vez na mesma conjuração.
 
-**Requisitos de Atributos**: 8 de Arcano e 8 de Vínculo | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: Ação Bônus | **Alvo**: você | **Duração**: 1 Encontro
+## Ruína
 
-Descrição: você conjura uma espada feita de ossos, que é uma Arma. Você pode entregá-la a uma criatura, se desejar. Cada Ataque feito com ela causa Grau 5 de Dano Sombrio e Grau 5 de Dano Cortante, e as demais características dela estão na tabela abaixo.
+**Requisitos de Atributos**: 8 de Inteligência e 8 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 10 PMs | **Alcance**: 24 metros | **Alvo**: uma Criatura | **Duração**: 1 Rodada
 
-| Arma            | Dano            | Tipo de Dano       | Escalas                    | Traços | Aumento de Alcance | Peso |
-| --------------- | --------------- | ------------------ | -------------------------- | ------ | ------------------ | ---- |
-| Espada de Ossos | Grau 5 e Grau 5 | Sombrio e Cortante | B em Arcano e C em Vínculo | Lâmina | -                  | 3    |
+Você dispara contra o alvo um raio capaz de corroer equipamentos. O alvo faz uma Salvaguarda de Reflexos. Esta Magia não é um Ataque.
+
+**Falha Crítica**: igual à Falha.
+
+**Falha**: qualquer Armadura e qualquer Arma que o alvo esteja usando são inutilizadas pela duração, e ele recebe uma instância de Dano Ácido.
+
+**Sucesso**: o alvo recebe apenas metade do dano e nenhum outro efeito negativo.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Espada de Ossos
+
+**Requisitos de Atributos**: 8 de Inteligência e 8 de Instinto | **Conjuração**: 1 de Vigor | **Custo de Mana**: 6 PMs | **Duração**: 1 Encontro
+
+Você conjura uma espada feita de ossos, que é uma Arma. Você pode entregá-la a uma Criatura, se desejar. As características dela estão na tabela a seguir.
+
+| Arma            | Dano                          | Tipo de Dano       | Atributos               | Traço de Estilo | Aumento de Alcance | Peso |
+| --------------- | ----------------------------- | ------------------ | ----------------------- | --------------- | ------------------ | ---- |
+| Espada de Ossos | uma instância e uma instância | Sombrio e Cortante | Inteligência e Instinto | Lâmina          | –                  | 3    |

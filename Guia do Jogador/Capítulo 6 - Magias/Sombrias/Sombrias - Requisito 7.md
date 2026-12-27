@@ -1,39 +1,56 @@
-| Magia                    | Custo Base de Mana | Requisitos de Atributos    |
-| ------------------------ | ------------------ | -------------------------- |
-| Tempestade Negra         | 10 PMs             | 7 de Arcano e 7 de Vínculo |
-| Floresta de Ossos        | 12 PMs             | 7 de Arcano e 7 de Vínculo |
-| Singularidade Imperfeita | 8 PMs              | 7 de Arcano e 7 de Vínculo |
-| Zumbi Conjurador         | 25 PMs             | 7 de Arcano e 7 de Vínculo |
+|Magia|Custo de Mana|Requisitos de Atributos|
+|---|---|---|
+|Tempestade Negra|10 PMs|7 de Inteligência e 7 de Instinto|
+|Floresta de Ossos|12 PMs|7 de Inteligência e 7 de Instinto|
+|Singularidade Imperfeita|8 PMs|7 de Inteligência e 7 de Instinto|
+|Zumbi Conjurador|25 PMs|7 de Inteligência e 7 de Instinto|
 
-### Tempestade Negra
+## Tempestade Negra
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: criaturas em um Cilindro de 3 metros de raio e 9 metros de altura com origem em você | **Duração**: 3 Rodadas
+**Requisitos de Atributos**: 7 de Inteligência e 7 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 10 PMs | **Área**: Cilindro 3 x 9 | **Duração**: 3 Rodadas
 
-Descrição: uma tempestade de fogo negro circula ao seu redor, queimando as criaturas que se aproximarem de você. Caso uma criatura termine o Turno dela na área ou faça contato físico com você, ela faz uma Salvaguarda de Destreza. Em caso de falha, recebe Grau 7 de Dano Sombrio. Em caso de sucesso, recebe metade do dano.
+Uma tempestade de fogo negro circula ao seu redor, queimando as Criaturas que se aproximarem de você. Uma Criatura que termine o Turno na área ou faça contato físico com você faz uma Salvaguarda de Reflexos. Esta Magia não é um Ataque.
 
-### Floresta de Ossos
+**Falha Crítica**: igual à Falha.
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 48 metros | **Alvo**: criaturas em um Cubo de 9 metros | **Duração**: Instantânea
+**Falha**: a Criatura recebe uma instância de Dano Sombrio.
 
-Descrição: a área é tomada por diversas árvores finas de ossos que se estendem a uma altura de 60 metros. Cada criatura na área tem a energia vital sugada, além de ser perfurada pelas árvores que surgem do chão, e faz uma Salvaguarda de Constituição. Em caso de falha, recebe Grau 4 de Dano Perfurante e Grau 7 de Dano Sombrio pela energia vital sugada, e você se cura em metade do Dano Sombrio causado.
+**Sucesso**: a Criatura recebe metade do dano.
 
-### Singularidade Imperfeita
+**Sucesso Crítico**: igual ao Sucesso.
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: Reação | **Alvo**: você | **Duração**: Instantânea | **Requisitos de Uso**: ser alvo de um Ataque Físico ou de uma instância de Dano Físico
+## Floresta de Ossos
 
-Descrição: você cria um pequeno buraco negro nas suas mãos, capaz de absorver o impacto de qualquer Ataque. Você bloqueia completamente o dano do Ataque Físico ou da instância de Dano Físico.
+**Requisitos de Atributos**: 7 de Inteligência e 7 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 12 PMs | **Alcance**: 48 metros | **Área**: Cubo 9
 
-### Zumbi Conjurador
+A área é tomada por diversas árvores finas de ossos, que se estendem até uma altura de 60 metros. Cada Criatura na área tem a energia vital sugada, além de ser perfurada pelas árvores que surgem do chão, e faz uma Salvaguarda de Fortitude. Esta Magia não é um Ataque.
 
-**Requisitos de Atributos**: 7 de Arcano e 7 de Vínculo | **Custo de Mana**: 25 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 18 metros | **Duração**: 1 Encontro | **Servo Invocado**: Zumbi Conjurador
+**Falha Crítica**: igual à Falha.
 
-Descrição: você conjura um Golem Zumbi capaz de conjurar Magias. Ele tem as mesmas estatísticas do Golem Zumbi, com exceção dos PVs, e pode realizar duas Ações no Turno dele. Você escolhe quatro Magias Sombrias de custo base 12 ou inferior para que o Zumbi Conjurador possa utilizar. Ele ainda pode Atacar normalmente. As demais características estão na tabela abaixo.
+**Falha**: a Criatura recebe uma instância de Dano Perfurante e uma instância de Dano Sombrio, pela energia vital sugada. Você recupera PVs iguais à metade do Dano Sombrio causado.
 
-| Estatística        | Valor                                   |
-| ------------------ | --------------------------------------- |
-| Tamanho            | Grande                                  |
-| Pontos de Vida     | 120                                     |
-| Classe de Armadura | 15                                      |
-| Deslocamento       | 15 metros                               |
-| Atributos          | Todos 2                                 |
-| Dano               | Grau 4 + For de Dano Sombrio por Ataque |
+**Sucesso**: a Criatura recebe metade do dano, e você não recupera PVs por ele.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Singularidade Imperfeita
+
+**Requisitos de Atributos**: 7 de Inteligência e 7 de Instinto | **Tipo de Ação**: Reação | **Gatilho**: ser alvo de um Ataque Físico ou de uma instância de Dano Físico | **Conjuração**: 1 de Vigor | **Custo de Mana**: 8 PMs
+
+Você cria nas mãos um pequeno buraco negro, capaz de absorver o impacto de qualquer Ataque. Você bloqueia completamente o dano do Ataque Físico ou da instância de Dano Físico.
+
+## Zumbi Conjurador
+
+**Requisitos de Atributos**: 7 de Inteligência e 7 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 25 PMs | **Alcance**: 18 metros | **Duração**: 1 Encontro
+
+Você conjura, em um local dentro do alcance, um Zumbi Conjurador, um Golem Zumbi capaz de conjurar Magias. Ele tem 4 de Vigor. Você escolhe 4 Magias Sombrias de custo base 12 PMs ou inferior para que ele possa utilizar. Ele ainda pode Atacar normalmente. As demais características estão na tabela a seguir.
+
+| Estatística            | Valor                                            |
+| ---------------------- | ------------------------------------------------ |
+| Tamanho                | Grande                                           |
+| PVs                    | 120                                              |
+| Evasão                 | 6                                                |
+| Defesa Física e Mágica | 5                                                |
+| Deslocamento           | 15 metros                                        |
+| Atributos              | todos 2                                          |
+| Dano                   | uma instância de Dano Sombrio + Força por Ataque |

@@ -1,8 +1,8 @@
-|Magia|Custo de Mana|Requisitos de Atributos|
-|---|---|---|
-|Nihil|16 PMs|8 de Inteligência e 9 de Instinto|
-|Rosa Sangrenta|29 PMs|10 de Inteligência e 8 de Instinto|
-|Peão|15 PMs|9 de Inteligência e 9 de Instinto|
+| Magia          | Custo de Mana | Requisitos de Atributos            |
+| -------------- | ------------- | ---------------------------------- |
+| Nihil          | 16 PMs        | 8 de Inteligência e 9 de Instinto  |
+| Rosa Sangrenta | 29 PMs        | 10 de Inteligência e 8 de Instinto |
+| Peão           | 15 PMs        | 9 de Inteligência e 9 de Instinto  |
 
 ## Nihil
 

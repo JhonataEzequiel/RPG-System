@@ -1,41 +1,56 @@
-| Magia           | Custo Base de Mana | Requisitos de Atributos    |
-| --------------- | ------------------ | -------------------------- |
-| Escuridão       | 7 PMs              | 3 de Arcano e 3 de Vínculo |
-| Frio Noturno    | 4 PMs              | 3 de Arcano e 3 de Vínculo |
-| Morto Novamente | 8 PMs              | 3 de Arcano e 3 de Vínculo |
-| Golem Zumbi     | 12 PMs             | 3 de Arcano e 3 de Vínculo |
+|Magia|Custo de Mana|Requisitos de Atributos|
+|---|---|---|
+|Escuridão|7 PMs|3 de Inteligência e 3 de Instinto|
+|Frio Noturno|4 PMs|3 de Inteligência e 3 de Instinto|
+|Morto Novamente|8 PMs|3 de Inteligência e 3 de Instinto|
+|Golem Zumbi|12 PMs|3 de Inteligência e 3 de Instinto|
 
-### Escuridão
+## Escuridão
 
-**Requisitos de Atributos**: 3 de Arcano e 3 de Vínculo | **Custo de Mana**: 7 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: 2 Rodadas
+**Requisitos de Atributos**: 3 de Inteligência e 3 de Instinto | **Conjuração**: 2 de Vigor | **Custo de Mana**: 7 PMs | **Alcance**: 36 metros | **Alvo**: uma Criatura | **Duração**: 2 Rodadas
 
-Descrição: uma nuvem pequenina cobre a retina da criatura alvo. Ela faz uma Salvaguarda de Sabedoria. Em caso de falha, ela tem a Condição Debilitado (visão) pela duração. Em caso de sucesso, ela se sente um pouco desnorteada, tendo a Condição Atordoado no lugar até o fim da duração.
+Uma pequena nuvem cobre a retina do alvo, que faz uma Salvaguarda de Vontade.
 
-### Frio Noturno
+**Falha Crítica**: o alvo recebe Cego 4 pela duração.
 
-**Requisitos de Atributos**: 3 de Arcano e 3 de Vínculo | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: 36 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+**Falha**: o alvo recebe Cego 2 pela duração.
 
-Descrição: você conjura uma frente fria de aspecto sombrio próxima da criatura alvo, que rapidamente a engloba. Causa Grau 3 de Dano Gélido e Grau 3 de Dano Sombrio.
+**Sucesso**: o alvo se sente um pouco desnorteado e recebe Atordoado 1 pela duração.
 
-### Morto Novamente
+**Sucesso Crítico**: igual ao Sucesso.
 
-**Requisitos de Atributos**: 3 de Arcano e 3 de Vínculo | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 24 metros | **Alvo**: criaturas em uma Esfera de 3 metros de raio com origem em cada cadáver | **Duração**: Instantânea
+## Frio Noturno
 
-Descrição: você faz todos os cadáveres no alcance explodirem. Cada criatura na área de uma explosão faz uma Salvaguarda de Constituição. Em caso de falha, recebe Grau 3 de Dano Ígneo. Em caso de sucesso, recebe metade do dano. Um cadáver com algum membro do corpo faltando causa apenas Grau 1 de Dano Ígneo. Uma criatura pode ser alvo de múltiplas explosões.
+**Requisitos de Atributos**: 3 de Inteligência e 3 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 4 PMs | **Alcance**: 36 metros | **Alvo**: uma Criatura
 
-O máximo de cadáveres explodidos ao mesmo tempo é 10. Mortos-Vivos ativos não são considerados cadáveres.
+Você conjura próximo do alvo uma frente fria de aspecto sombrio, que rapidamente o engloba, causando uma instância de Dano Gélido e uma instância de Dano Sombrio.
 
-### Golem Zumbi
+## Morto Novamente
 
-**Requisitos de Atributos**: 3 de Arcano e 3 de Vínculo | **Custo de Mana**: 12 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Duração**: 1 Encontro | **Servo Invocado**: Golem Zumbi
+**Requisitos de Atributos**: 3 de Inteligência e 3 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 8 PMs | **Alcance**: 24 metros | **Área**: Esfera 3 centrada em cada cadáver
 
-Descrição: você conjura um Golem apodrecido em um local desocupado dentro do alcance. Ele pode realizar uma Ação no Turno dele. As demais características estão na tabela abaixo.
+Você faz os cadáveres no alcance explodirem, até um máximo de 10 ao mesmo tempo. Mortos-Vivos ativos não são considerados cadáveres. Cada Criatura na área de uma explosão faz uma Salvaguarda de Fortitude. Um cadáver com algum membro do corpo faltando causa apenas metade do dano. Uma Criatura pode ser alvo de múltiplas explosões. Esta Magia não é um Ataque.
 
-| Estatística        | Valor                             |
-| ------------------ | --------------------------------- |
-| Tamanho            | Grande                            |
-| Pontos de Vida     | 50                                |
-| Classe de Armadura | 15                                |
-| Deslocamento       | 15 metros                         |
-| Atributos          | Todos 2                           |
-| Dano               | Grau 4 de Dano Sombrio por Ataque |
+**Falha Crítica**: igual à Falha.
+
+**Falha**: a Criatura recebe uma instância de Dano Ígneo.
+
+**Sucesso**: a Criatura recebe metade do dano.
+
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Golem Zumbi
+
+**Requisitos de Atributos**: 3 de Inteligência e 3 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 12 PMs | **Alcance**: 18 metros | **Duração**: 1 Encontro
+
+Você conjura um Golem Zumbi apodrecido em um local desocupado dentro do alcance. Ele tem 2 de Vigor. As demais características estão na tabela a seguir.
+
+| Estatística            | Valor                                    |
+| ---------------------- | ---------------------------------------- |
+| Tamanho                | Grande                                   |
+| PVs                    | 50                                       |
+| Evasão                 | 6                                        |
+| Defesa Física e Mágica | 5                                        |
+| Deslocamento           | 15 metros                                |
+| Atributos              | todos 2                                  |
+| Dano                   | uma instância de Dano Sombrio por Ataque |

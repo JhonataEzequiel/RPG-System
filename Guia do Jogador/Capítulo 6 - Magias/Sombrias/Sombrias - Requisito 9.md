@@ -1,27 +1,33 @@
-| Magia              | Custo Base de Mana | Requisitos de Atributos    |
-| ------------------ | ------------------ | -------------------------- |
-| Contaminação       | 10 PMs             | 9 de Arcano e 9 de Vínculo |
-| Quebra Ossos       | 15 PMs             | 9 de Arcano e 9 de Vínculo |
-| Melancolia Sombria | 18 PMs             | 9 de Arcano e 9 de Vínculo |
+|Magia|Custo de Mana|Requisitos de Atributos|
+|---|---|---|
+|Contaminação|10 PMs|9 de Inteligência e 9 de Instinto|
+|Quebra Ossos|15 PMs|9 de Inteligência e 9 de Instinto|
+|Melancolia Sombria|18 PMs|9 de Inteligência e 9 de Instinto|
 
-### Contaminação
+## Contaminação
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Vínculo | **Custo de Mana**: 10 PMs | **Tempo de Conjuração**: três Ações | **Alcance**: Toque | **Alvo**: criaturas em um Cubo de 30 metros | **Duração**: 1 Encontro
+**Requisitos de Atributos**: 9 de Inteligência e 9 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 10 PMs | **Alcance**: Adjacente | **Área**: Cubo 30 | **Duração**: 1 Encontro
 
-Descrição: você toca um local, e a área ao redor dele começa a emanar um ar tóxico para todos que estiverem na região. As criaturas na área tem -1 para acertar Ataques, e -1 em todos os Testes de Perícia.
+Você toca um local, e a área ao redor dele começa a emanar um ar tóxico. As Criaturas na área subtraem 1 dos seus Testes de Ataque e dos seus Testes de Arte. Você e até 3 Criaturas ou plantas, à sua escolha, são Imunes ao ar tóxico.
 
-Você e até três criaturas ou plantas, à sua escolha, são Imunes ao ar tóxico.
+- **Contaminação Anual** (Custo de Mana adicional: 40): a duração da Magia passa a ser de 1 ano, a área aumenta para um Cubo 150, e o local se torna inóspito. A água dos rios próximos se torna tóxica, possivelmente afetando toda a fauna e a flora, não só da região determinada, mas também das regiões próximas, com o veneno perdendo o efeito quanto mais longe da área inicial. A duração exata fica a critério do Mestre, a depender da situação. As plantas ao redor murcham e morrem, e os animais apodrecem em pouco tempo.
 
-- **Contaminação Anual** (Custo de Mana adicional: 40 PMs): a duração da Magia passa a ser de 1 ano, e o local se torna inóspito. A água de rios próximos se torna tóxica, possivelmente afetando toda a fauna e a flora, não só da região determinada, mas também de regiões próximas, com o veneno perdendo o efeito quanto mais longe da área inicial. A duração exata fica a critério do Mestre, a depender da situação. As plantas ao redor murcham e morrem, e os animais apodrecem em pouco tempo. A área de efeito da Magia também aumenta para 150 metros.
+## Quebra Ossos
 
-### Quebra Ossos
+**Requisitos de Atributos**: 9 de Inteligência e 9 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 15 PMs | **Alcance**: 18 metros | **Alvo**: uma Criatura | **Requisitos de Uso**: o alvo ter um esqueleto
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Vínculo | **Custo de Mana**: 15 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: Instantânea | **Requisitos de Uso**: a criatura alvo ter um esqueleto
+Você controla os ossos do alvo, quebrando-os. O alvo faz uma Salvaguarda de Fortitude. Esta Magia não é um Ataque.
 
-Descrição: você controla os ossos da criatura alvo, quebrando-os. Ela faz uma Salvaguarda de Constituição. Em caso de falha, recebe Grau 8 de Dano Sombrio e tem a Condição Atordoado enquanto não se curar completamente, estando com os PVs totalmente recuperados. Em caso de sucesso, não recebe dano e fica Imune a esta Magia pelo resto do Encontro.
+**Falha Crítica**: igual à Falha.
 
-### Melancolia Sombria
+**Falha**: o alvo recebe uma instância de Dano Sombrio e Atordoado 2, que dura até ele recuperar todos os PVs.
 
-**Requisitos de Atributos**: 9 de Arcano e 9 de Vínculo | **Custo de Mana**: 18 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros | **Alvo**: até três criaturas | **Duração**: 4 Rodadas
+**Sucesso**: o alvo não recebe dano e fica Imune a esta Magia pelo resto do Encontro.
 
-Descrição: pequenas caveiras flutuantes aparecem e começam a sobrevoar os alvos. Elas são intangíveis, mas sussurram maldições que somente os alvos conseguem ouvir. Pela duração, cada alvo tem -2 de CA e -2 no BA de Ataques, e toda a cura recebida por ele é reduzida pela metade.
+**Sucesso Crítico**: igual ao Sucesso.
+
+## Melancolia Sombria
+
+**Requisitos de Atributos**: 9 de Inteligência e 9 de Instinto | **Conjuração**: 2 de Vigor | **Custo de Mana**: 18 PMs | **Alcance**: 18 metros | **Alvo**: até 3 Criaturas | **Duração**: 4 Rodadas
+
+Pequenas caveiras flutuantes aparecem e começam a sobrevoar os alvos. Elas são intangíveis, mas sussurram maldições que somente os alvos conseguem ouvir. Pela duração, cada alvo tem -2 de Evasão e 1 Maldição em Testes de Ataque, e toda cura recebida por ele é reduzida pela metade.

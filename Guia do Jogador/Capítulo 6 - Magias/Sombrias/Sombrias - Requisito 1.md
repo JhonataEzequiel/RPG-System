@@ -1,55 +1,61 @@
-| Magia                   | Custo Base de Mana | Requisitos de Atributos    |
-| ----------------------- | ------------------ | -------------------------- |
-| Dispensar Servos        | 1 PM               | 1 de Arcano e 1 de Vínculo |
-| Sombra Agente           | 8 PMs              | 1 de Arcano e 1 de Vínculo |
-| Orbe Negro              | 0 PM              | 1 de Arcano e 1 de Vínculo |
-| Raio de Enfraquecimento | 4 PMs              | 1 de Arcano e 1 de Vínculo |
-| Dose Letal              | 2 PMs              | 1 de Arcano e 1 de Vínculo |
-| Cria das Trevas         | 6 PMs              | 1 de Arcano e 1 de Vínculo |
+|Magia|Custo de Mana|Requisitos de Atributos|
+|---|---|---|
+|Dispensar Servos|1 PM|1 de Inteligência e 1 de Instinto|
+|Sombra Agente|8 PMs|1 de Inteligência e 1 de Instinto|
+|Orbe Negro|0 PM|1 de Inteligência e 1 de Instinto|
+|Raio de Enfraquecimento|4 PMs|1 de Inteligência e 1 de Instinto|
+|Dose Letal|2 PMs|1 de Inteligência e 1 de Instinto|
+|Cria das Trevas|6 PMs|1 de Inteligência e 1 de Instinto|
 
-### Dispensar Servos
+## Dispensar Servos
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Vínculo | **Custo de Mana**: 1 PM | **Tempo de Conjuração**: Ação Bônus | **Alcance**: 9 metros | **Alvo**: um Morto-Vivo | **Duração**: Instantânea
+**Requisitos de Atributos**: 1 de Inteligência e 1 de Instinto | **Conjuração**: 1 de Vigor | **Custo de Mana**: 1 PM | **Alcance**: 9 metros | **Alvo**: um Morto-Vivo
 
-Descrição: uma energia que comanda um Morto-Vivo a desaparecer. Caso o alvo tenha menos de 10 PVs, ele morre novamente e, se tiver um corpo físico, vira pó. Caso tenha 10 PVs ou mais, ele recebe Grau 2 de Dano Sombrio.
+Você dispara uma energia que comanda um Morto-Vivo a desaparecer. Caso o alvo tenha menos de 10 PVs, ele morre novamente e, se tiver um corpo físico, vira pó. Caso tenha 10 PVs ou mais, recebe uma instância de Dano Sombrio. Esta Magia não é um Ataque.
 
-### Sombra Agente
+## Sombra Agente
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Vínculo | **Custo de Mana**: 8 PMs | **Tempo de Conjuração**: três Ações | **Alvo**: você | **Duração**: 1 Encontro | **Limite de Usos**: uma vez por Descanso
+**Requisitos de Atributos**: 1 de Inteligência e 1 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 8 PMs | **Duração**: 1 Encontro | **Limite de Usos**: uma vez por Descanso
 
-Descrição: a sua sombra passa a agir de maneira própria, se movendo e se contorcendo independentemente da luz ao seu redor, ainda que permaneça no lugar. É ela quem conjura as Magias que precisariam de uma Ação Bônus sua, fazendo com que você não a consuma.
+A sua sombra passa a agir de maneira própria, movendo-se e contorcendo-se independentemente da luz ao seu redor, ainda que permaneça no lugar. É ela quem conjura parte das suas Magias: uma vez em cada um dos seus Turnos, você pode conjurar uma Magia com Conjuração de 1 de Vigor sem gastar Vigor.
 
-Isso permite que, no mesmo Turno, você use duas Ações Bônus sem gastar uma Ação: a primeira é conjurada pela sombra, e a segunda é o que você desejar fazer normalmente com a sua Ação Bônus.
+## Orbe Negro
 
-### Orbe Negro
+**Requisitos de Atributos**: 1 de Inteligência e 1 de Instinto | **Conjuração**: 2 de Vigor | **Custo de Mana**: 0 PM | **Alcance**: 9 metros | **Alvo**: uma Criatura
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Vínculo | **Custo de Mana**: 0 PM | **Tempo de Conjuração**: uma Ação | **Alcance**: 9 metros | **Alvo**: uma criatura | **Duração**: Instantânea
+Uma esfera de energia sombria persegue o alvo, causando uma instância de Dano Sombrio.
 
-Descrição: uma esfera de energia sombria persegue a criatura alvo. Causa Grau 2 de Dano Sombrio.
+## Raio de Enfraquecimento
 
-### Raio de Enfraquecimento
+**Requisitos de Atributos**: 1 de Inteligência e 1 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 4 PMs | **Alcance**: 18 metros | **Alvo**: uma Criatura | **Duração**: 4 Rodadas
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Vínculo | **Custo de Mana**: 4 PMs | **Tempo de Conjuração**: duas Ações | **Alcance**: 18 metros | **Alvo**: uma criatura | **Duração**: 4 Rodadas
+Você dispara um raio enfraquecedor contra o alvo, que faz uma Salvaguarda de Vontade. Esta Magia não é um Ataque.
 
-Descrição: você dispara um raio enfraquecedor contra a criatura alvo. Ela faz uma Salvaguarda de Arcano. Em caso de falha, todo o dano proveniente de Ataques que ela causar é reduzido em Grau 3, com um mínimo de 1 de dano causado.
+**Falha Crítica**: igual à Falha.
 
-### Dose Letal
+**Falha**: o dano de todos os Ataques do alvo é reduzido em 1d8 pela duração, com um mínimo de 1 de dano causado.
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Vínculo | **Custo de Mana**: 2 PMs | **Tempo de Conjuração**: Ação Bônus | **Alvo**: você | **Duração**: 1 hora
+**Sucesso**: nada acontece.
 
-Descrição: você junta energia sombria no seu interior, fazendo com que uma aura sombria surja ao seu redor. Sempre que você deixar uma criatura Envenenada, de qualquer maneira, ela recebe Grau 2 de Dano Sombrio adicional no momento em que você a envenenar. Essa instância de dano adicional ignora resistências, mas não possui nenhum BD.
+**Sucesso Crítico**: igual ao Sucesso.
 
-### Cria das Trevas
+## Dose Letal
 
-**Requisitos de Atributos**: 1 de Arcano e 1 de Vínculo | **Custo de Mana**: 6 PMs | **Tempo de Conjuração**: uma Ação | **Alcance**: 18 metros | **Duração**: 1 Encontro | **Servo Invocado**: Cria das Trevas
+**Requisitos de Atributos**: 1 de Inteligência e 1 de Instinto | **Conjuração**: 1 de Vigor | **Custo de Mana**: 2 PMs | **Duração**: 1 hora
 
-Descrição: você conjura uma criatura considerada um Morto-Vivo. Você escolhe a aparência dela, desde que seja humanoide. Ela pode realizar uma Ação no Turno dela. As demais características estão na tabela abaixo.
+Você junta energia sombria no seu interior, fazendo com que uma aura sombria surja ao seu redor. Sempre que deixar uma Criatura Envenenada, de qualquer maneira, ela recebe, no mesmo momento, uma instância adicional de Dano Sombrio. Essa instância ignora Defesas positivas, e você não adiciona Atributos a ela.
 
-| Estatística        | Valor                                    |
-| ------------------ | ---------------------------------------- |
-| Tamanho            | Médio                                    |
-| Pontos de Vida     | 12                                       |
-| Classe de Armadura | 10                                       |
-| Deslocamento       | 9 metros                                 |
-| Atributos          | Todos 0, com exceção de Arcano, que é -4 |
-| Dano               | Grau 2 de Dano Sombrio por Ataque        |
+## Cria das Trevas
+
+**Requisitos de Atributos**: 1 de Inteligência e 1 de Instinto | **Conjuração**: 2 de Vigor | **Custo de Mana**: 6 PMs | **Alcance**: 18 metros | **Duração**: 1 Encontro
+
+Você conjura, em um local dentro do alcance, uma Cria das Trevas, uma Criatura considerada um Morto-Vivo. Você escolhe a aparência dela, desde que seja humanoide. Ela tem 2 de Vigor. As demais características estão na tabela a seguir.
+
+| Estatística  | Valor                                          |
+| ------------ | ---------------------------------------------- |
+| Tamanho      | Médio                                          |
+| PVs          | 12                                             |
+| Evasão       | 4                                              |
+| Deslocamento | 9 metros                                       |
+| Atributos    | todos 0, com exceção de Inteligência, que é -4 |
+| Dano         | uma instância de Dano Sombrio por Ataque       |
