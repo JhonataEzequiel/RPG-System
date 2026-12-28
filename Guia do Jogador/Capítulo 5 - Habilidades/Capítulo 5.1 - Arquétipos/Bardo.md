@@ -130,7 +130,7 @@ Caso 2 das condições listadas a seguir sejam cumpridas dentro de uma hora, voc
 
 - **Carisma Supremo** (Passiva): você tem 1 Bênção em todos os Testes de Social para enganar ou persuadir. Você não pode receber Maldições nem penalidade alguma nesses Testes.
 - **Rendição** (Ativa | Custo de Vigor: 1 | Custo de Mana: 5 | Alvo: uma Criatura | Duração: 1 hora | Requisitos de Uso: ter cumprido 2 condições na última hora): você força o alvo a se render. Ele recebe Encantado 2 e segue as suas ordens pela duração.
-- **Atuar** (Ativa | Custo de Vigor: 1 | Alvo: uma Criatura | Requisitos de Uso: o alvo ser capaz de ouvir, ver ou se comunicar com você de alguma forma): você realiza uma performance para tentar convencer o alvo de algo, fazendo um Teste de Social (CD 4 + Instinto do alvo + metade do Nível dele).
+- **Atuar** (Ativa | Custo de Vigor: 1 | Alvo: uma Criatura | Requisitos de Uso: o alvo ser capaz de ouvir, ver ou se comunicar com você de alguma forma): você realiza uma performance para tentar convencer o alvo de algo, fazendo um Teste de Social (CD 6 + Instinto do alvo).
     - **Falha Crítica**: o alvo não pode mais cumprir esta condição até o próximo Descanso.
     - **Falha**: nada acontece.
     - **Sucesso**: a condição é cumprida.

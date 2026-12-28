@@ -18,18 +18,17 @@ O Arquétipo do Bucaneiro domina as Armas de Fogo e as Bestas, criando modifica�
 
 **Custo de Pontos de Habilidade**: 1
 
-- **Evolução Gradual com Armas de Fogo** (Passiva): ainda que você não atenda aos Requisitos de uma Arma de Fogo ou Besta, pode utilizá-la sem as penalidades usuais. Enquanto não atender aos Requisitos, o Ataque com ela custa 4 de Vigor, e o alcance da Arma é reduzido pela metade. Caso a Arma de Fogo exija 3 ou mais de Força, uma vez que você atenda ao Requisito, adicione 4,5 metros ao alcance dela. Os efeitos negativos desta Habilidade deixam de valer quando você atende aos Requisitos da Arma.
+- **Evolução Gradual com Armas de Fogo** (Passiva): ainda que você não atenda aos Requisitos de uma Arma de Fogo, pode utilizá-la sem as penalidades usuais. Enquanto não atender aos Requisitos, o Ataque com ela custa 4 de Vigor, e o alcance da Arma é reduzido pela metade. Caso a Arma de Fogo exija 3 ou mais de Força, uma vez que você atenda ao Requisito, adicione 4,5 metros ao alcance dela. Os efeitos negativos desta Habilidade deixam de valer quando você atende aos Requisitos da Arma.
 
 ## Alterar Armamentos
 
 **Custo de Pontos de Habilidade**: 1
 
-- **Alterar Armamentos** (Passiva): as suas Armas de Fogo e Bestas agora podem ter os Atributos modificados. Você gasta 10 PO em materiais e 3 horas para adicionar Força ou Destreza como Atributo associado à Arma, à sua escolha, ou, caso ela já tenha 2, para trocar um deles. A melhoria aumenta o recuo ou o refinamento da Arma, exigindo mais Força ou Destreza, respectivamente. Ela não conta como um aprimoramento.
+- **Alterar Armamentos** (Passiva): as suas Armas de Fogo e Bestas agora podem ter os Atributos modificados. Você gasta 10 PO em materiais e 3 horas para adicionar Instinto, Inteligência ou Presença como Atributo associado à Arma, à sua escolha, ou, caso ela já tenha 2, para trocar um deles. Esse Atributo transfere uma pequena quantidade de Mana todas as vezes que você atira. Ela é insignificante, mas permite adicionar o seu valor de um desses Atributos ao dano. Você pode fazer uma segunda melhoria para adicionar mais um Atributo que ainda não esteja adicionado, sendo uma das três opções disponíveis. Você não pode repetir um Atributo. A melhoria aumenta o recuo ou o refinamento da Arma, não contando como um aprimoramento.
     
     Caso você adquira esta Habilidade no Nível 1 e escolha uma Besta ou Arma de Fogo como equipamento inicial, ela já começa modificada. Apenas uma Arma é melhorada no Nível 1, e você gasta os 10 PO normalmente.
     
     Você também pode modificar o visual das suas Armas de Fogo e Bestas. Essa mudança leva 5 minutos, é gratuita e não tem efeito mecânico.
-    
 
 ## Mira Acoplada
 
@@ -37,14 +36,15 @@ O Arquétipo do Bucaneiro domina as Armas de Fogo e as Bestas, criando modifica�
 
 Você cria miras para acoplar às suas Armas de Fogo e Bestas. A mira simples custa 30 PO em materiais e leva 30 minutos para ser criada. Você pode fazer miras melhores conforme avança de Nível, listadas na tabela ao fim desta Habilidade. Elas levam o mesmo tempo para serem fabricadas e acopladas, e apenas uma mira pode estar ativa por vez.
 
-- **Mira Acoplada** (Ativa | Custo de Vigor: 2 | Requisitos de Uso: ter uma mira): você acopla a mira a uma Arma de Fogo ou Besta. Enquanto ela estiver acoplada, você recebe o efeito dela nos Testes de Ataque com essa Arma. A mira simples anula 1 Maldição.
+- **Mira Acoplada** (Ativa | Custo de Vigor: 2 | Requisitos de Uso: ter uma mira): você acopla a mira a uma Arma de Fogo ou Besta. Enquanto ela estiver acoplada, você recebe o efeito dela nos Testes de Ataque com essa Arma. 
 
-|Mira|Nível|Custo|Efeito|
-|---|---|---|---|
-|Mira Holográfica|5|250 PO|Você tem 1 Bênção.|
-|Mira Telescópica|10|400 PO|Você tem 2 Bênçãos, mas 1 Maldição contra alvos a até 4,5 metros de distância.|
-|Mira Híbrida|15|1.000 PO|Contém a Mira Holográfica e a Mira Telescópica em um só lugar, e você pode alternar entre ambas com 1 de Vigor.|
-|Mira Termal|17|1.000 PO|Você tem 1 Bênção e passa a enxergar alvos Invisíveis ou através de paredes, com um limite de uma parede entre você e o alvo. O alvo deve ser uma Criatura viva.|
+| Mira             | Nível | Custo    | Efeito                                                                                                                                                           |
+| ---------------- | ----- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Mira Simples     | 1     | 30 PO    | Você anula 1 Maldição.                                                                                                                                           |
+| Mira Holográfica | 5     | 250 PO   | Você tem 1 Bênção.                                                                                                                                               |
+| Mira Telescópica | 10    | 400 PO   | Você tem 2 Bênçãos, mas 1 Maldição contra alvos a até 4,5 metros de distância.                                                                                   |
+| Mira Híbrida     | 15    | 1.000 PO | Contém a Mira Holográfica e a Mira Telescópica em um só lugar, e você pode alternar entre ambas com 1 de Vigor.                                                  |
+| Mira Termal      | 17    | 1.000 PO | Você tem 1 Bênção e passa a enxergar alvos Invisíveis ou através de paredes, com um limite de uma parede entre você e o alvo. O alvo deve ser uma Criatura viva. |
 
 ## Supressor
 
@@ -89,7 +89,7 @@ O pente estendido custa 100 PO em materiais e leva 2 horas para ser criado.
 
 Você pode criar uma empunhadura para as suas Bestas ou Armas de Fogo. Ela custa 100 PO em materiais, leva 2 horas para ser criada e 20 minutos para ser encaixada.
 
-- **Empunhaduras** (Passiva): se você não se mover no seu Turno enquanto houver uma empunhadura na sua Arma, você tem 1 Bênção em Testes de Ataque com ela.
+- **Empunhaduras** (Passiva): se você não tiver executado nenhuma Ação de Movimento no seu Turno enquanto houver uma empunhadura na sua Arma, você tem 1 Bênção em Testes de Ataque com ela.
 
 ## Coronha
 
