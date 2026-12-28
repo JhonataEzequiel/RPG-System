@@ -1,20 +1,20 @@
 O Arquétipo do Mago de Batalha contém Habilidades que misturam estratégias marciais com efeitos mágicos.
 
-|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Energia Confiscada|1|3 de Força e 1 de Instinto|–|–|
-|Ataque Mágico Extra|1|–|"Provação" de Custo 1 do Arquétipo do Guerreiro|–|
-|Foco Menor|1|2 de Destreza ou Força|–|–|
-|Vínculo Bélico|1|3 de Instinto e 3 de Inteligência ou Presença|–|–|
-|Memória Perfeita|1|3 de Inteligência ou Presença|–|–|
-|Forma Mágica|2|4 de Força, 2 de Inteligência e 1 de Instinto|–|–|
-|Um com os Céus|2|5 de Destreza e 5 de Instinto|–|–|
-|Mãos Espectrais|2|3 de Força ou Destreza e 3 de Inteligência|–|–|
-|Um com a Terra|3|10 de Destreza e 10 de Instinto|"Um com os Céus" de Custo 2|–|
-|Respiração|3|8 de Destreza e 1 de Instinto|–|–|
-|Sol|3|10 de Instinto e 10 de Presença|"Respiração" de Custo 3|–|
-|Lua|3|10 de Instinto e 10 de Presença|"Respiração" de Custo 3|–|
-|Dor Permanente|3|10 de Inteligência|–|–|
+| Habilidade          | Custo de Pontos de Habilidade | Requisitos de Atributos                       | Requisitos de Habilidades                       | Outros Requisitos |
+| ------------------- | ----------------------------- | --------------------------------------------- | ----------------------------------------------- | ----------------- |
+| Energia Confiscada  | 1                             | 3 de Força e 1 de Instinto                    | –                                               | –                 |
+| Ataque Mágico Extra | 1                             | –                                             | "Provação" de Custo 1 do Arquétipo do Guerreiro | –                 |
+| Foco Menor          | 1                             | 3 de Destreza ou Força                        | –                                               | –                 |
+| Vínculo Bélico      | 1                             | 3 de Instinto e 3 de Inteligência ou Presença | –                                               | –                 |
+| Memória Perfeita    | 1                             | 3 de Inteligência ou Presença                 | –                                               | –                 |
+| Forma Mágica        | 2                             | 4 de Força, 2 de Inteligência e 1 de Instinto | –                                               | –                 |
+| Um com os Céus      | 2                             | 5 de Destreza e 5 de Instinto                 | –                                               | –                 |
+| Mãos Espectrais     | 2                             | 3 de Força ou Destreza e 3 de Inteligência    | –                                               | –                 |
+| Um com a Terra      | 3                             | 10 de Destreza e 10 de Instinto               | "Um com os Céus" de Custo 2                     | –                 |
+| Respiração          | 3                             | 8 de Destreza e 1 de Instinto                 | –                                               | –                 |
+| Sol                 | 3                             | 10 de Instinto e 10 de Presença               | "Respiração" de Custo 3                         | –                 |
+| Lua                 | 3                             | 10 de Instinto e 10 de Presença               | "Respiração" de Custo 3                         | –                 |
+| Dor Permanente      | 3                             | 10 de Inteligência                            | –                                               | –                 |
 
 ## Energia Confiscada
 
@@ -34,7 +34,7 @@ O Arquétipo do Mago de Batalha contém Habilidades que misturam estratégias ma
 
 ## Foco Menor
 
-**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Destreza ou Força
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Destreza ou Força
 
 - **Foco Menor** (Passiva): Magias de custo base 0 não têm mais Requisitos de Atributos.
 

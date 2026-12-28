@@ -1,75 +1,75 @@
 O Arquétipo do Guerreiro contém Habilidades relacionadas ao combate físico em geral, à proteção, à durabilidade e à estabilidade.
 
-|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Provação|1|–|–|–|
-|Puxar Alvo|1|–|–|–|
-|Riposta|1|2 de Destreza|–|–|
-|Cortar Passagem|1|2 de Força ou Destreza|–|–|
-|Dor Pontiaguda|1|2 de Destreza|–|–|
-|Impulso Frontal|1|3 de Força|–|–|
-|Golpe Giratório|1|3 de Força|–|–|
-|Ataque Carregado|1|1 de Força ou Destreza|–|–|
-|Dualidade Militar|1|4 de Força e 4 de Destreza|–|–|
-|Dança Combatente|1|2 de Força ou Destreza|–|–|
-|Guarda Longa|1|3 de Força|–|–|
-|Controle de Espaço|1|2 de Força|–|–|
-|Pressa de Batalha|1|2 de Força ou Destreza|–|–|
-|Mente Calma|1|3 de Instinto|–|–|
-|Ataque Afortunado|1|3 de Força ou Destreza|"Teste Sorteado" de Custo 1 do Arquétipo do Afortunado|–|
-|Inércia|1|5 de Força ou Destreza|–|–|
-|Chicotada Ágil|1|4 de Destreza|–|–|
-|Laçar|1|6 de Destreza|–|–|
-|Finta|1|3 de Destreza|–|–|
-|Foco de Ataque|1|2 de Força ou Destreza|–|–|
-|Infiltrador|1|4 de Força ou Destreza|–|–|
-|Provocar|1|1 de Força|–|–|
-|Respirar Fundo|1|1 de Força|–|–|
-|Motor em Chamas|1|3 de Força|–|–|
-|Motor Aprimorado|1|5 de Força ou Destreza e 4 de Força|"Motor em Chamas" de Custo 1|–|
-|Escudo de Carvalho|1|–|–|–|
-|Ombro Direto|1|3 de Força|–|–|
-|Pele Dura|1|–|–|–|
-|Postura Defensiva|1|–|–|–|
-|Linha de Frente|1|2 de Força|–|–|
-|Reinhardt|1|3 de Força|–|–|
-|Colosso|1|5 de Força|–|–|
-|Aura|1|2 de Força|–|–|
-|Indestrutível|1|4 de Força|–|–|
-|Tribulação|1|4 de Força|–|–|
-|Tamanho não é Documento|1|–|–|–|
-|Fortitude Corporal|1|1 de Força|–|–|
-|Golpe Duplo|2|4 de Força ou Destreza|–|–|
-|Despedaçar Proteção|2|3 de Força|–|–|
-|Dilacerar|2|4 de Força|–|–|
-|Nove Vidas|2|5 de Destreza|–|–|
-|Risco e Recompensa|2|–|–|–|
-|Rajada de Estocadas|2|3 de Força ou Destreza|–|–|
-|Sangrar|2|7 de Destreza|–|–|
-|Estilo de Luta|2|3 de Força ou Destreza|–|–|
-|Golpe Triplo|2|–|"Golpe Duplo" de Custo 2|–|
-|Temperança|2|7 de Força|–|–|
-|Comandante|2|1 de Presença e 1 de Força|–|–|
-|Retribuição|2|7 de Força|"Provocar" de Custo 1|–|
-|Quem com Ferro Fere|2|4 de Força|–|–|
-|Aura Aprimorada|2|5 de Força|"Aura" de Custo 1|–|
-|Tamanho é Documento|2|–|–|–|
-|Amigo|2|1 de Presença e 4 de Força|–|–|
-|Além da Morte|2|3 de Força|–|–|
-|Defesa de Ferro|2|–|–|–|
-|Flanco Tático|3|5 de Força ou Destreza|–|–|
-|Show do Imperador|3|–|–|–|
-|A Lâmina Sou Eu|3|10 de Força ou Destreza|–|–|
-|General|3|6 de Presença e 4 de Força|"Comandante" de Custo 2|–|
-|Com Ferro Será Ferido|3|8 de Força|"Quem com Ferro Fere" de Custo 2|–|
-|Gordura Grossa|3|6 de Força|–|–|
-|Atrasar Dano|3|10 de Força|–|–|
-|Aura Final|3|10 de Força|"Aura Aprimorada" de Custo 2|–|
-|Supremo Protetor|3|7 de Força|–|estar no Nível 12 ou superior|
-|Forjado no Fogo|3|10 de Força e 10 de outro Atributo|–|–|
-|Último Suspiro|3|6 de Força|–|–|
-|Honra e Glória|3|1 de Presença|"Último Suspiro" de Custo 3|–|
-|Impenetrável|3|10 de Força|–|–|
+| Habilidade              | Custo de Pontos de Habilidade | Requisitos de Atributos             | Requisitos de Habilidades                              | Outros Requisitos             |
+| ----------------------- | ----------------------------- | ----------------------------------- | ------------------------------------------------------ | ----------------------------- |
+| Provação                | 1                             | –                                   | –                                                      | –                             |
+| Puxar Alvo              | 1                             | –                                   | –                                                      | –                             |
+| Riposta                 | 1                             | 2 de Destreza                       | –                                                      | –                             |
+| Cortar Passagem         | 1                             | 2 de Força ou Destreza              | –                                                      | –                             |
+| Dor Pontiaguda          | 1                             | 2 de Destreza                       | –                                                      | –                             |
+| Impulso Frontal         | 1                             | 3 de Força                          | –                                                      | –                             |
+| Golpe Giratório         | 1                             | 3 de Força                          | –                                                      | –                             |
+| Ataque Carregado        | 1                             | 1 de Força ou Destreza              | –                                                      | –                             |
+| Dualidade Militar       | 1                             | 4 de Força e 4 de Destreza          | –                                                      | –                             |
+| Dança Combatente        | 1                             | 2 de Força ou Destreza              | –                                                      | –                             |
+| Guarda Longa            | 1                             | 3 de Força                          | –                                                      | –                             |
+| Controle de Espaço      | 1                             | 2 de Força                          | –                                                      | –                             |
+| Pressa de Batalha       | 1                             | 2 de Força ou Destreza              | –                                                      | –                             |
+| Mente Calma             | 1                             | 3 de Instinto                       | –                                                      | –                             |
+| Ataque Afortunado       | 1                             | 3 de Força ou Destreza              | "Teste Sorteado" de Custo 1 do Arquétipo do Afortunado | –                             |
+| Inércia                 | 1                             | 5 de Força ou Destreza              | –                                                      | –                             |
+| Chicotada Ágil          | 1                             | 4 de Destreza                       | –                                                      | –                             |
+| Laçar                   | 1                             | 6 de Destreza                       | –                                                      | –                             |
+| Finta                   | 1                             | 3 de Destreza                       | –                                                      | –                             |
+| Foco de Ataque          | 1                             | 2 de Força ou Destreza              | –                                                      | –                             |
+| Infiltrador             | 1                             | 4 de Força ou Destreza              | –                                                      | –                             |
+| Provocar                | 1                             | 1 de Força                          | –                                                      | –                             |
+| Respirar Fundo          | 1                             | 1 de Força                          | –                                                      | –                             |
+| Motor em Chamas         | 1                             | 3 de Força                          | –                                                      | –                             |
+| Motor Aprimorado        | 1                             | 5 de Força ou Destreza e 4 de Força | "Motor em Chamas" de Custo 1                           | –                             |
+| Escudo de Carvalho      | 1                             | –                                   | –                                                      | –                             |
+| Ombro Direto            | 1                             | 3 de Força                          | –                                                      | –                             |
+| Pele Dura               | 1                             | –                                   | –                                                      | –                             |
+| Postura Defensiva       | 1                             | –                                   | –                                                      | –                             |
+| Linha de Frente         | 1                             | 2 de Força                          | –                                                      | –                             |
+| Reinhardt               | 1                             | 3 de Força                          | –                                                      | –                             |
+| Colosso                 | 1                             | 5 de Força                          | –                                                      | –                             |
+| Aura                    | 1                             | 2 de Força                          | –                                                      | –                             |
+| Indestrutível           | 1                             | 4 de Força                          | –                                                      | –                             |
+| Tribulação              | 1                             | 4 de Força                          | –                                                      | –                             |
+| Tamanho não é Documento | 1                             | –                                   | –                                                      | –                             |
+| Fortitude Corporal      | 1                             | 1 de Força                          | –                                                      | –                             |
+| Golpe Duplo             | 2                             | 4 de Força ou Destreza              | –                                                      | –                             |
+| Despedaçar Proteção     | 2                             | 3 de Força                          | –                                                      | –                             |
+| Dilacerar               | 2                             | 4 de Força                          | –                                                      | –                             |
+| Nove Vidas              | 2                             | 5 de Destreza                       | –                                                      | –                             |
+| Risco e Recompensa      | 2                             | –                                   | –                                                      | –                             |
+| Rajada de Estocadas     | 2                             | 3 de Força ou Destreza              | –                                                      | –                             |
+| Sangrar                 | 2                             | 7 de Destreza                       | –                                                      | –                             |
+| Estilo de Luta          | 2                             | 3 de Força ou Destreza              | –                                                      | –                             |
+| Golpe Triplo            | 2                             | –                                   | "Golpe Duplo" de Custo 2                               | –                             |
+| Temperança              | 2                             | 7 de Força                          | –                                                      | –                             |
+| Comandante              | 2                             | 1 de Presença e 1 de Força          | –                                                      | –                             |
+| Retribuição             | 2                             | 7 de Força                          | "Provocar" de Custo 1                                  | –                             |
+| Quem com Ferro Fere     | 2                             | 4 de Força                          | –                                                      | –                             |
+| Aura Aprimorada         | 2                             | 5 de Força                          | "Aura" de Custo 1                                      | –                             |
+| Tamanho é Documento     | 2                             | –                                   | –                                                      | –                             |
+| Amigo                   | 2                             | 1 de Presença e 4 de Força          | –                                                      | –                             |
+| Além da Morte           | 2                             | 3 de Força                          | –                                                      | –                             |
+| Defesa de Ferro         | 2                             | –                                   | –                                                      | –                             |
+| Flanco Tático           | 3                             | 5 de Força ou Destreza              | –                                                      | –                             |
+| Show do Imperador       | 3                             | –                                   | –                                                      | –                             |
+| A Lâmina Sou Eu         | 3                             | 10 de Força ou Destreza             | –                                                      | –                             |
+| General                 | 3                             | 6 de Presença e 4 de Força          | "Comandante" de Custo 2                                | –                             |
+| Com Ferro Será Ferido   | 3                             | 8 de Força                          | "Quem com Ferro Fere" de Custo 2                       | –                             |
+| Gordura Grossa          | 3                             | 6 de Força                          | –                                                      | –                             |
+| Atrasar Dano            | 3                             | 10 de Força                         | –                                                      | –                             |
+| Aura Final              | 3                             | 10 de Força                         | "Aura Aprimorada" de Custo 2                           | –                             |
+| Supremo Protetor        | 3                             | 7 de Força                          | –                                                      | estar no Nível 12 ou superior |
+| Forjado no Fogo         | 3                             | 10 de Força e 10 de outro Atributo  | –                                                      | –                             |
+| Último Suspiro          | 3                             | 6 de Força                          | –                                                      | –                             |
+| Honra e Glória          | 3                             | 1 de Presença                       | "Último Suspiro" de Custo 3                            | –                             |
+| Impenetrável            | 3                             | 10 de Força                         | –                                                      | –                             |
 
 ## Provação
 

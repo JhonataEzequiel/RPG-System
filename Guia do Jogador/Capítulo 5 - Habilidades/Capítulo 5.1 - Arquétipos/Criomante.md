@@ -74,12 +74,12 @@ O seu corpo se adapta o suficiente para sobreviver um pouco melhor do que a maio
     Assim como a Condição Exausto, Friagem possui valores, com efeitos distintos e cumulativos. O valor aumenta em 1 a cada Turno do alvo, até o máximo de 4. Ao receber Dano Ígneo, o valor diminui em 1. Ao atingir o valor máximo, o alvo passa a perder 1 de Friagem ao fim de cada Turno dele. A tabela a seguir mostra os efeitos de cada valor.
     
 
-|Valor|Efeito|
-|---|---|
-|1|Todo Dano Ígneo causado pelo alvo por meio de Magias é anulado, a não ser que o alvo desse dano seja ele próprio. Outras fontes de Dano Ígneo não são anuladas.|
-|2|Sempre que o alvo Atacar, o Deslocamento dele diminui em 3 metros, até um mínimo de 0.|
-|3|O alvo tem 1 Maldição em Testes de Ataque.|
-|4|O alvo é completamente congelado, e o Vigor Máximo dele passa a ser 0 até o fim do próximo Turno dele.|
+| Valor | Efeito                                                                                                                                                          |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1     | Todo Dano Ígneo causado pelo alvo por meio de Magias é anulado, a não ser que o alvo desse dano seja ele próprio. Outras fontes de Dano Ígneo não são anuladas. |
+| 2     | Sempre que o alvo Atacar, o Deslocamento dele diminui em 3 metros, até um mínimo de 0.                                                                          |
+| 3     | O alvo tem 1 Maldição em Testes de Ataque.                                                                                                                      |
+| 4     | O alvo é completamente congelado, e o Vigor Máximo dele passa a ser 0 até o fim do próximo Turno dele.                                                          |
 
 ## Sono Criogênico
 

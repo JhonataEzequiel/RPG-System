@@ -1,30 +1,30 @@
 O Arquétipo do Mago contém Habilidades que beneficiam usuários de Magias de forma geral.
 
-|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Historiador Curioso|1|3 de Inteligência|–|–|
-|Recuperação Arcana|1|3 de Inteligência e 2 de Instinto|–|–|
-|Oportunista Mágico|1|–|–|–|
-|Magia Simples|1|3 de Inteligência e 3 de Instinto|–|–|
-|Experiência Metamágica|1|4 de Inteligência|–|–|
-|Companheiro Grimório|1|3 de Inteligência|–|–|
-|Assinatura de Mana|1|1 de Presença, Inteligência ou Instinto|–|–|
-|Fluir da Mana|1|1 de Instinto|–|–|
-|Conhecedor Arcano|1|4 de Inteligência|–|ter um Grimório|
-|Transferência Arcana|1|2 de Instinto|–|–|
-|Base Três|1|2 de Instinto|–|–|
-|Truque de Mágica|1|10 de Inteligência|"Base Três" de Custo 1|–|
-|Arcano Aprimorado|2|6 de Instinto|–|–|
-|Troca Equivalente|2|5 de Instinto|–|–|
-|Visão Além do Alcance|2|7 de Instinto|–|–|
-|Mente Focada|2|1 de Instinto e 4 de Inteligência|–|–|
-|Preparação Arcana|2|5 de Instinto|–|–|
-|Canção da Mana|2|9 de Instinto|"Fluir da Mana" de Custo 1|–|
-|Bibliotecário|3|10 de Inteligência|–|–|
-|Mente Incansável|3|6 de Instinto|–|–|
-|Foco Vocal|3|8 de Inteligência e 2 de Instinto|–|–|
-|Mestre das Magias|3|7 de Instinto e 7 de Inteligência ou Presença|–|–|
-|Noite Estrelada|3|10 de Inteligência e 10 de Instinto|–|–|
+| Habilidade             | Custo de Pontos de Habilidade | Requisitos de Atributos                       | Requisitos de Habilidades  | Outros Requisitos |
+| ---------------------- | ----------------------------- | --------------------------------------------- | -------------------------- | ----------------- |
+| Historiador Curioso    | 1                             | 3 de Inteligência                             | –                          | –                 |
+| Recuperação Arcana     | 1                             | 3 de Inteligência e 2 de Instinto             | –                          | –                 |
+| Oportunista Mágico     | 1                             | –                                             | –                          | –                 |
+| Magia Simples          | 1                             | 3 de Inteligência e 3 de Instinto             | –                          | –                 |
+| Experiência Metamágica | 1                             | 4 de Inteligência                             | –                          | –                 |
+| Companheiro Grimório   | 1                             | 3 de Inteligência                             | –                          | –                 |
+| Assinatura de Mana     | 1                             | 1 de Presença, Inteligência ou Instinto       | –                          | –                 |
+| Fluir da Mana          | 1                             | 1 de Instinto                                 | –                          | –                 |
+| Conhecedor Arcano      | 1                             | 4 de Inteligência                             | –                          | ter um Grimório   |
+| Transferência Arcana   | 1                             | 2 de Instinto                                 | –                          | –                 |
+| Base Três              | 1                             | 2 de Instinto                                 | –                          | –                 |
+| Truque de Mágica       | 1                             | 10 de Inteligência                            | "Base Três" de Custo 1     | –                 |
+| Arcano Aprimorado      | 2                             | 6 de Instinto                                 | –                          | –                 |
+| Troca Equivalente      | 2                             | 5 de Instinto                                 | –                          | –                 |
+| Visão Além do Alcance  | 2                             | 7 de Instinto                                 | –                          | –                 |
+| Mente Focada           | 2                             | 1 de Instinto e 4 de Inteligência             | –                          | –                 |
+| Preparação Arcana      | 2                             | 5 de Instinto                                 | –                          | –                 |
+| Canção da Mana         | 2                             | 9 de Instinto                                 | "Fluir da Mana" de Custo 1 | –                 |
+| Bibliotecário          | 3                             | 10 de Inteligência                            | –                          | –                 |
+| Mente Incansável       | 3                             | 6 de Instinto                                 | –                          | –                 |
+| Foco Vocal             | 3                             | 8 de Inteligência e 2 de Instinto             | –                          | –                 |
+| Mestre das Magias      | 3                             | 7 de Instinto e 7 de Inteligência ou Presença | –                          | –                 |
+| Noite Estrelada        | 3                             | 10 de Inteligência e 10 de Instinto           | –                          | –                 |
 
 ## Historiador Curioso
 
