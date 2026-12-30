@@ -41,7 +41,7 @@ O seu corpo se adapta o suficiente para sobreviver um pouco melhor do que a maio
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 1 de Inteligência
 
-- **Prisão Gélida** (Ativa | Reação | Gatilho: conjurar uma Magia que cause Dano Gélido, ou utilizar uma Habilidade Ativa que cause Dano Gélido | Custo de Vigor: 1 | Limite de Usos: uma vez por Tratamento): você soma à CD para evitar um efeito negativo da Magia metade do valor de um Atributo que ainda não tenha sido somado, à sua escolha. Em suma, fica mais difícil para um inimigo resistir à sua Magia.
+- **Prisão Gélida** (Ativa | Reação | Gatilho: conjurar uma Magia que cause Dano Gélido, ou utilizar uma Habilidade Ativa que cause Dano Gélido. O efeito deve pedir por uma Salvaguarda | Custo de Vigor: 1 | Limite de Usos: uma vez por Tratamento): você soma à CD para evitar um efeito negativo da Magia ou Habilidade metade do valor de um Atributo que ainda não tenha sido somado, à sua escolha.
 
 ## Sangue Frio
 

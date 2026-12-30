@@ -114,7 +114,6 @@ Você começa o seu Turno ditando o ritmo do restante da Rodada ao tocar uma mel
 - **Indolente** (Ativa | Reação | Gatilho: uma Criatura realizar um Teste | Custo de Vigor: 1 | Alvo: a Criatura | Limite de Usos: uma vez por Descanso): caso o alvo fosse ser bem-sucedido no Teste, você pode diminuir o resultado dele em um valor igual à metade da sua Presença. Por exemplo, se a CD fosse 11 e o alvo tirasse 13, você, com 10 de Presença, poderia diminuir esse resultado para 8.
     
     Caso o alvo falhe no Teste, você pode usar este efeito mais uma vez no mesmo Descanso, mas em outro Teste, diminuindo o resultado em 2.
-    
 
 ## Charme Salvador
 

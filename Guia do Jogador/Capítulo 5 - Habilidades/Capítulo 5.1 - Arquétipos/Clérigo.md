@@ -1,22 +1,22 @@
 O Arquétipo do Clérigo contém Habilidades relacionadas a poderes e deveres sacerdotais. Confira o Capítulo 7.7 – Religião e Planos para saber mais sobre divindades.
 
-| Habilidade           | Custo de Pontos de Habilidade | Requisitos de Atributos     | Requisitos de Habilidades | Outros Requisitos                                   |
-| -------------------- | ----------------------------- | --------------------------- | ------------------------- | --------------------------------------------------- |
-| Agente Divino        | 1                             | 2 de Instinto               | –                         | –                                                   |
-| Devoção              | 1                             | 1 de Instinto               | –                         | seguir uma divindade                                |
-| Porteiro do Divino   | 1                             | 3 de Instinto               | "Devoção" de Custo 1      | –                                                   |
-| Barreira Celestial   | 1                             | 2 de Instinto               | –                         | –                                                   |
-| Salvação Maravilhosa | 1                             | 4 de Instinto               | –                         | –                                                   |
-| Luz da Madrugada     | 2                             | 5 de Instinto ou Presença   | –                         | –                                                   |
-| Ciclo Cármico        | 2                             | 3 de Instinto               | –                         | –                                                   |
-| Transpor Energia     | 2                             | 5 de Instinto ou Presença   | –                         | –                                                   |
-| Talento Divino       | 2                             | 3 de Instinto ou Presença   | –                         | –                                                   |
-| Inatingível          | 2                             | 10 de Instinto              | –                         | –                                                   |
-| Guardar Milagres     | 3                             | 3 de Instinto ou Presença   | –                         | –                                                   |
-| Pacto Derradeiro     | 3                             | 3 de Força e 3 de Instinto  | –                         | ter estado com a Condição Morrendo ao menos uma vez |
-| Querido Deus         | 3                             | 10 de Força e 8 de Instinto | –                         | –                                                   |
-| Santidade            | 3                             | 10 de Instinto              | "Devoção" de Custo 1      | ter permanecido por 24 horas com Exausto 5          |
-| Apocatástase         | 3                             | –                           | "Santidade" de Custo 3    | –                                                   |
+| Habilidade           | Custo de Pontos de Habilidade | Requisitos de Atributos    | Requisitos de Habilidades | Outros Requisitos                                   |
+| -------------------- | ----------------------------- | -------------------------- | ------------------------- | --------------------------------------------------- |
+| Agente Divino        | 1                             | 2 de Instinto              | –                         | –                                                   |
+| Devoção              | 1                             | 1 de Instinto              | –                         | seguir uma divindade                                |
+| Porteiro do Divino   | 1                             | 3 de Instinto              | "Devoção" de Custo 1      | –                                                   |
+| Barreira Celestial   | 1                             | 2 de Instinto              | –                         | –                                                   |
+| Salvação Maravilhosa | 1                             | 4 de Instinto              | –                         | –                                                   |
+| Luz da Madrugada     | 2                             | 5 de Instinto              | –                         | –                                                   |
+| Ciclo Cármico        | 2                             | 3 de Instinto              | –                         | –                                                   |
+| Transpor Energia     | 2                             | 5 de Instinto ou Presença  | –                         | –                                                   |
+| Talento Divino       | 2                             | 3 de Instinto ou Presença  | –                         | –                                                   |
+| Inatingível          | 2                             | 10 de Instinto             | –                         | –                                                   |
+| Guardar Milagres     | 3                             | 3 de Instinto ou Presença  | –                         | –                                                   |
+| Pacto Derradeiro     | 3                             | 3 de Força e 3 de Instinto | –                         | ter estado com a Condição Morrendo ao menos uma vez |
+| Querido Deus         | 3                             | 10 de Instinto             | –                         | –                                                   |
+| Santidade            | 3                             | 10 de Instinto             | "Devoção" de Custo 1      | ter permanecido por 24 horas com Exausto 5          |
+| Apocatástase         | 3                             | –                          | "Santidade" de Custo 3    | –                                                   |
 
 ## Agente Divino
 
@@ -62,7 +62,7 @@ Você coloca a sua divindade como prioridade, abrindo o caminho para que a sua c
 
 ## Luz da Madrugada
 
-**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 5 de Instinto ou Presença
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 5 de Instinto
 
 - **Luz da Madrugada** (Ativa | Reação | Gatilho: uma Criatura estar prestes a Atacar outra | Custo de Vigor: 1 | Custo de Mana: 5 | Alvo: a Criatura atacante | Duração: 1 Encontro | Requisitos de Uso: estar com uma das mãos desocupada ou segurando apenas um Símbolo Sagrado nela): você ergue a mão, e uma luz emana de você. O alvo tem 1 Maldição nesse Ataque. Você recebe PVs Temporários iguais à metade do seu Instinto ou da sua Presença, à sua escolha, até o fim do Encontro. Eles se acumulam caso você use este efeito novamente no mesmo Encontro.
 
@@ -98,11 +98,11 @@ Ao adquirir esta Habilidade, você escolhe um dos efeitos a seguir, e essa escol
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 3 de Instinto ou Presença
 
-Você só pode guardar a cura de uma única fonte, seja uma Magia, uma Habilidade, uma Poção de Restauração ou qualquer outra. O estoque desaparece após um Descanso.
-
 - **Estocar Cura** (Passiva | Requisitos de Uso: estar fora de combate e com os PVs cheios): você pode usar curas em si mesmo para mantê-las em estoque. A cura guardada é o resultado obtido depois de conjurar a Magia, tomar a Poção, ou qualquer fonte similar; rolar os dados e somar os bônus cabíveis.
 - **Usar Cura Guardada** (Ativa | Ação Livre | Alvo: uma Criatura): você utiliza a cura em estoque para curar o alvo em metade do total. A outra metade é perdida, a não ser que você use o efeito "Usar Cura Restante".
 - **Usar Cura Restante** (Ativa | Custo de Vigor: 2 | Custo de Mana: 3 | Alvo: uma Criatura | Requisitos de Uso: ter usado "Usar Cura Guardada" em outro alvo): você utiliza a outra metade da cura guardada em um alvo diferente. Caso opte por não utilizar a outra metade imediatamente após a utilização da primeira, a segunda metade é perdida.
+
+Você só pode guardar a cura de uma única fonte, seja uma Magia, uma Habilidade, uma Poção de Restauração ou qualquer outra. O estoque desaparece após um Descanso.
 
 ## Pacto Derradeiro
 
@@ -114,19 +114,19 @@ Você só pode guardar a cura de uma única fonte, seja uma Magia, uma Habilidad
 
 ## Querido Deus
 
-**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Força e 8 de Instinto
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Instinto
 
-Os bônus de Querido Deus seguem a tabela a seguir.
-
-| Resultado | Bônus                                                                                      |
-| --------- | ------------------------------------------------------------------------------------------ |
-| 1         | A sua Evasão aumenta em 3.                                                                 |
-| 2         | O seu Deslocamento dobra.                                                                  |
-| 3         | Você tem 1 Bênção em qualquer Salvaguarda.                                                 |
-| 4         | Você tem 1 Bênção em Testes de Ataque e causa 1d10 de Dano Luminoso adicional caso acerte. |
-
-- **Querido Deus** (Ativa | Custo de Vigor: 2 | Duração: 3 Rodadas | Requisitos de Uso: estar com um Símbolo Sagrado): você se ajoelha por um momento no combate, rezando e pedindo auxílio. Role 1d4 e receba o bônus correspondente na tabela. Você pode ter vários desses bônus ao mesmo tempo.
+- **Querido Deus** (Ativa | Custo de Vigor: 2 | Duração: 3 Rodadas | Requisitos de Uso: estar com um Símbolo Sagrado): você se ajoelha por um momento no combate, rezando e pedindo auxílio. Role 1d4 e receba o bônus correspondente na tabela abaixo. Você pode ter vários desses bônus ao mesmo tempo.
     - **Rolar Novamente** (Custo de Mana adicional: 3): você rola novamente o dado e obtém um novo bônus. Um bônus já obtido pode sair novamente, sendo adicionado de novo. Você pode repetir esta Intensificação, e o custo dela dobra a cada nova rolagem.
+
+Os bônus de Querido Deus são:
+
+| Resultado | Bônus                                                                                     |
+| --------- | ----------------------------------------------------------------------------------------- |
+| 1         | A sua Evasão aumenta em 2.                                                                |
+| 2         | O seu Deslocamento dobra.                                                                 |
+| 3         | Você tem 1 Bênção em qualquer Salvaguarda.                                                |
+| 4         | Você tem 1 Bênção em Testes de Ataque e causa 1d8 de Dano Luminoso adicional caso acerte. |
 
 ## Santidade
 

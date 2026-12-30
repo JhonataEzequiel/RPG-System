@@ -1,18 +1,21 @@
 O Arquétipo do Ferreiro governa todas as Habilidades relacionadas à confecção de Armas, Armaduras e itens de metal não mecânicos.
 
-|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Ferraria|1|3 de Força, Destreza, Inteligência ou Presença|–|–|
-|Afiação|1|–|–|–|
-|Aprendiz do Erro|1|–|"Ferraria" de Custo 1|–|
-|Magnata do Ferro|1|–|"Aprendiz do Erro" de Custo 1|–|
-|Ferraria Intermediária|2|–|"Ferraria" de Custo 1|–|
-|Ferraria Avançada|3|–|"Ferraria Intermediária" de Custo 2|–|
-|Ferraria Mágica|3|3 de Inteligência|"Ferraria Avançada" de Custo 3|–|
+| Habilidade             | Custo de Pontos de Habilidade | Requisitos de Atributos | Requisitos de Habilidades           | Outros Requisitos |
+| ---------------------- | ----------------------------- | ----------------------- | ----------------------------------- | ----------------- |
+| Ferraria               | 1                             | 3 de Força e 1 de Sorte | –                                   | –                 |
+| Afiação                | 1                             | –                       | –                                   | –                 |
+| Aprendiz do Erro       | 1                             | –                       | "Ferraria" de Custo 1               | –                 |
+| Magnata do Ferro       | 1                             | –                       | "Aprendiz do Erro" de Custo 1       | –                 |
+| Ferraria Intermediária | 2                             | –                       | "Ferraria" de Custo 1               | –                 |
+| Ferraria Avançada      | 3                             | –                       | "Ferraria Intermediária" de Custo 2 | –                 |
+| Ferraria Mágica        | 3                             | 3 de Inteligência       | "Ferraria Avançada" de Custo 3      | –                 |
 
 ## Ferraria
 
-**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Força, Destreza, Inteligência ou Presença
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Força e 1 de Sorte
+
+- **Ferraria** (Passiva | Requisitos de Uso: ter uma Bigorna e um Martelo de Forja; ter acesso a fogo durante o processo de forja): você pode forjar qualquer Arma, Armadura ou Escudo comum do Capítulo 4.1 – Armaduras e Escudos e do Capítulo 4.2 – Armas, desde que tenha o dinheiro necessário. O custo para forjar um item é igual à metade do preço sugerido na tabela de itens e reflete o custo dos materiais. O tempo para forjar o item segue a tabela de Peso.
+- **Bigorna Leve** (Passiva): a sua Bigorna pesa metade do normal.
 
 O tempo para forjar um item aumenta conforme o Peso dele, como mostra a tabela a seguir.
 
@@ -22,9 +25,6 @@ O tempo para forjar um item aumenta conforme o Peso dele, como mostra a tabela a
 |maior que 1 e menor que 5|8 horas|
 |maior ou igual a 5 e menor que 10|24 horas|
 |maior ou igual a 10|3 dias|
-
-- **Ferraria** (Passiva | Requisitos de Uso: ter uma Bigorna e um Martelo de Forja; ter acesso a fogo durante o processo de forja): você pode forjar qualquer Arma, Armadura ou Escudo comum do Capítulo 4.1 – Armaduras e Escudos e do Capítulo 4.2 – Armas, desde que tenha o dinheiro necessário. O custo para forjar um item é igual à metade do preço sugerido na tabela de itens e reflete o custo dos materiais. O tempo para forjar o item segue a tabela de Peso.
-- **Bigorna Leve** (Passiva): a sua Bigorna pesa metade do normal.
 
 ## Afiação
 
