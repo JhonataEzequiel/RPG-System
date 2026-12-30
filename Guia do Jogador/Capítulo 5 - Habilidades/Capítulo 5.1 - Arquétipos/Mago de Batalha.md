@@ -5,6 +5,7 @@ O Arquétipo do Mago de Batalha contém Habilidades que misturam estratégias ma
 | Energia Confiscada  | 1                             | 3 de Força e 1 de Instinto                    | –                                               | –                 |
 | Ataque Mágico Extra | 1                             | –                                             | "Provação" de Custo 1 do Arquétipo do Guerreiro | –                 |
 | Foco Menor          | 1                             | 3 de Destreza ou Força                        | –                                               | –                 |
+| Magia Corpo a Corpo | 1                             | 1 de Inteligência                             |                                                 |                   |
 | Vínculo Bélico      | 1                             | 3 de Instinto e 3 de Inteligência ou Presença | –                                               | –                 |
 | Memória Perfeita    | 1                             | 3 de Inteligência ou Presença                 | –                                               | –                 |
 | Forma Mágica        | 2                             | 4 de Força, 2 de Inteligência e 1 de Instinto | –                                               | –                 |
@@ -37,6 +38,12 @@ O Arquétipo do Mago de Batalha contém Habilidades que misturam estratégias ma
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Destreza ou Força
 
 - **Foco Menor** (Passiva): Magias de custo base 0 não têm mais Requisitos de Atributos.
+
+## Magia Corpo a Corpo
+
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 1 de Inteligência
+
+- **Magia Corpo a Corpo** (Passiva): ao invés de receber 1 Maldição quando fizer um Ataque à Distância com Magias, você agora recebe metade do dano causado por ela.
 
 ## Vínculo Bélico
 

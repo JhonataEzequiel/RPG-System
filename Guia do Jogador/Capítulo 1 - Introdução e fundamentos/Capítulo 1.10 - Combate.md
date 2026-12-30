@@ -30,7 +30,7 @@ Uma Criatura é considerada Adjacente a outra caso esteja em até 1,5 metro de d
 
 ## Alcance de Ataques
 
-O alcance de um Ataque varia de acordo com o tipo. No caso de um Ataque Corpo a Corpo, o padrão é de 1,5 metro, ou seja, Adjacente. Algumas Armas e efeitos podem aumentar esse alcance. Para um Ataque à Distância, isso depende da fonte do Ataque.
+O alcance de um Ataque varia de acordo com o tipo. No caso de um Ataque Corpo a Corpo, o padrão é de 1,5 metro, ou seja, Adjacente. Algumas Armas e efeitos podem aumentar esse alcance. Para um Ataque à Distância, isso depende da fonte do Ataque. Num geral, efetuar um Ataque à Distância quando o alvo estiver Adjacente a você fará com que você receba 1 Maldição no Ataque.
 
 ## Desviar
 

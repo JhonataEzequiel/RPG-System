@@ -44,7 +44,7 @@ Você convoca os espíritos da natureza, que o fortalecem com a força de divers
 
 - **Grande Sábio** (Passiva | Duração: até o próximo Descanso): ao ter um Descanso, você escolhe uma das opções a seguir. A escolha dura até o próximo Descanso, quando pode ser refeita.
     - Os seus Ataques causam 1d8 de Dano Elemental adicional, do tipo à sua escolha.
-    - As suas Magias de custo base 0 que causem dano aplicam -5 de Defesa Física ao alvo até o fim do Encontro, uma vez por alvo.
+    - Os seus Arcanos Menores que causem dano aplicam -5 de Defesa Física ao alvo até o fim do Encontro, uma vez por alvo.
 
 ## Instrumento de Agência
 

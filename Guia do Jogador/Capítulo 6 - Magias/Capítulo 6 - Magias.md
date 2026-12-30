@@ -61,7 +61,7 @@ A Conjuração Pessoal acontece quando você utiliza apenas as suas mãos para c
 
 Uma vez que você atenda aos Requisitos necessários para conjurar uma Magia específica, poderá alterá-la de diversas formas. Existem 2 tipos de modificação: as gerais e as exclusivas. O custo de Mana de ambas varia. As gerais podem ser utilizadas em qualquer Magia compatível. As exclusivas só podem ser utilizadas na Magia a que pertencem e estão detalhadas abaixo da descrição dela.
 
-O custo base de uma Magia é o custo que ela tem sem nenhuma Metamagia aplicada, seja ela geral ou exclusiva. O custo final de uma Magia é o valor final de PMs a ser gasto depois que todas as Metamagias desejadas forem aplicadas. Magias de custo base 0 são chamadas de Truques.
+O custo base de uma Magia é o custo que ela tem sem nenhuma Metamagia aplicada, seja ela geral ou exclusiva. O custo final de uma Magia é o valor final de PMs a ser gasto depois que todas as Metamagias desejadas forem aplicadas. Magias de custo base 0 são chamadas de Arcanos Menores.
 
 A Metamagia é uma alteração direta nas características básicas da Mana necessária para conjurar uma Magia. Algumas Criaturas conseguem impedir modificações em demasia devido ao poder massivo que possuem e à maneira como interagem com a Mana. Em Encontros com Criaturas Lendárias (confira o Capítulo 7.3 – Detalhando as Criaturas), você só poderá aplicar até 5 efeitos metamágicos (Metamagias) em uma mesma Magia. Cada aplicação conta como 1 efeito, mesmo que seja de uma Metamagia repetida. Por exemplo, aplicar a mesma Metamagia 3 vezes conta como 3 efeitos. Em outros Encontros, não há limite para a quantidade de efeitos.
 
