@@ -1,9 +1,9 @@
-O Arquétipo do Clérigo contém Habilidades relacionadas a poderes e deveres sacerdotais.
+O Arquétipo do Clérigo contém Habilidades relacionadas a poderes e deveres sacerdotais. Confira o Capítulo 7.7 – Religião e Planos para saber mais sobre divindades.
 
 | Habilidade           | Custo de Pontos de Habilidade | Requisitos de Atributos     | Requisitos de Habilidades | Outros Requisitos                                   |
 | -------------------- | ----------------------------- | --------------------------- | ------------------------- | --------------------------------------------------- |
 | Agente Divino        | 1                             | 2 de Instinto               | –                         | –                                                   |
-| Devoção              | 1                             | 1 de Instinto               | –                         | seguir uma divindade ou um ideal                    |
+| Devoção              | 1                             | 1 de Instinto               | –                         | seguir uma divindade                                |
 | Porteiro do Divino   | 1                             | 3 de Instinto               | "Devoção" de Custo 1      | –                                                   |
 | Barreira Celestial   | 1                             | 2 de Instinto               | –                         | –                                                   |
 | Salvação Maravilhosa | 1                             | 4 de Instinto               | –                         | –                                                   |
@@ -27,9 +27,7 @@ O Arquétipo do Clérigo contém Habilidades relacionadas a poderes e deveres sa
 
 ## Devoção
 
-**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 1 de Instinto | **Outros Requisitos**: seguir uma divindade ou um ideal
-
-Confira o Capítulo 7.7 – Religião e planos para saber mais sobre divindades.
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 1 de Instinto | **Outros Requisitos**: seguir uma divindade
 
 - **Devoção** (Passiva | Limite de Usos: uma vez por Descanso): ao ter um Descanso, você pode fazer uma oração. Role 1d8, e o resultado define o efeito:
     
@@ -38,13 +36,12 @@ Confira o Capítulo 7.7 – Religião e planos para saber mais sobre divindades.
     - com um resultado 8, você recebe 10 PVs Temporários, além dos bônus anteriores, até o próximo Descanso.
     
     Se você tiver um Símbolo Sagrado, pode rolar o dado 2 vezes e escolher o resultado que preferir.
-    
 
 ## Porteiro do Divino
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Instinto | **Requisitos de Habilidades**: "Devoção" de Custo 1
 
-Você coloca a sua divindade ou o seu ideal como prioridade, abrindo o caminho para que a sua crença vá à sua frente, guiando-o.
+Você coloca a sua divindade como prioridade, abrindo o caminho para que a sua crença vá à sua frente, guiando-o.
 
 - **Passo Divino** (Passiva): você recebe 1 de Vigor Temporário no primeiro Turno de cada Encontro.
 - **Ação Antecipada** (Ativa | Reação | Gatilho: um aliado começar a agir | Custo de Vigor: 1 | Limite de Usos: uma vez por Encontro): você realiza uma Ação que custe 1 de Vigor. O custo deste efeito já paga essa Ação.
@@ -73,9 +70,9 @@ Você coloca a sua divindade ou o seu ideal como prioridade, abrindo o caminho p
 
 **Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Instinto
 
-Ao adquirir esta Habilidade, você escolhe um dos efeitos a seguir.
+Ao adquirir esta Habilidade, você escolhe um dos efeitos a seguir, e essa escolha não pode ser refeita.
 
-- **Atributo Cármico** (Passiva): você escolhe um Atributo, cujo valor aumenta permanentemente em 5. Todas as vezes que causar dano a uma Criatura, o dano é refletido em você como Dano Luminoso.
+- **Atributo Cármico** (Passiva): você escolhe um Atributo, cujo valor aumenta permanentemente em 5, podendo ultrapassar quaisquer limites. Todas as vezes que causar dano a uma Criatura, o dano é refletido em você como Dano Luminoso.
 - **Dano Cármico** (Passiva): você adiciona 2d10 a qualquer instância de dano que causar, sendo o tipo do dano adicional um dos tipos causados pela fonte. Em troca, precisa gastar 1 Ponto de Atributo ao adquirir esta Habilidade.
 
 ## Transpor Energia
@@ -103,18 +100,17 @@ Ao adquirir esta Habilidade, você escolhe um dos efeitos a seguir.
 
 Você só pode guardar a cura de uma única fonte, seja uma Magia, uma Habilidade, uma Poção de Restauração ou qualquer outra. O estoque desaparece após um Descanso.
 
-- **Estocar Cura** (Passiva | Requisitos de Uso: estar fora de combate e com os PVs cheios): você pode usar curas em si mesmo para mantê-las em estoque. A cura guardada é o resultado obtido depois de conjurar a Magia, rolar os dados e somar os bônus cabíveis.
+- **Estocar Cura** (Passiva | Requisitos de Uso: estar fora de combate e com os PVs cheios): você pode usar curas em si mesmo para mantê-las em estoque. A cura guardada é o resultado obtido depois de conjurar a Magia, tomar a Poção, ou qualquer fonte similar; rolar os dados e somar os bônus cabíveis.
 - **Usar Cura Guardada** (Ativa | Ação Livre | Alvo: uma Criatura): você utiliza a cura em estoque para curar o alvo em metade do total. A outra metade é perdida, a não ser que você use o efeito "Usar Cura Restante".
-- **Usar Cura Restante** (Ativa | Custo de Vigor: 2 | Custo de Mana: 5 | Alvo: uma Criatura | Requisitos de Uso: ter usado "Usar Cura Guardada" em outro alvo): você utiliza a outra metade da cura guardada em um alvo diferente.
+- **Usar Cura Restante** (Ativa | Custo de Vigor: 2 | Custo de Mana: 3 | Alvo: uma Criatura | Requisitos de Uso: ter usado "Usar Cura Guardada" em outro alvo): você utiliza a outra metade da cura guardada em um alvo diferente. Caso opte por não utilizar a outra metade imediatamente após a utilização da primeira, a segunda metade é perdida.
 
 ## Pacto Derradeiro
 
-**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 3 de Força e 3 de Instinto | **Outros Requisitos**: ter estado com a Condição Morrendo ao menos uma vez
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 3 de Força e 3 de Instinto | **Outros Requisitos**: ter estado com a Condição Morrendo ao menos uma vez. Seguir uma divindade
 
 - **Pacto Derradeiro** (Passiva): ao adquirir esta Habilidade, você abdica da capacidade de recuperar PVs e PMs com Descansos. Em troca, você se torna Imune à Condição Morrendo. Todo dano que você recebe enquanto está com 0 PVs é considerado Dano Negativo. Ao atingir uma quantidade de Dano Negativo igual aos seus PVs Máximos, você morre. Os Descansos curam o Dano Negativo acumulado, mas não restauram PVs normais.
     
-    A única forma de curar Dano Negativo é por meio de Descansos. Isso é representado por uma comunicação externa com a entidade ou divindade com a qual você fez o pacto. Se o pacto for feito como uma espécie de promessa a si mesmo de não tombar mais em combate, o Descanso será como uma meditação.
-    
+    A única forma de curar Dano Negativo é por meio de Descansos. Isso é representado por uma comunicação externa com a divindade com a qual você fez o pacto. Você não pode curar PVs normais enquanto todo o Dano Negativo não for curado.
 
 ## Querido Deus
 
@@ -122,12 +118,12 @@ Você só pode guardar a cura de uma única fonte, seja uma Magia, uma Habilidad
 
 Os bônus de Querido Deus seguem a tabela a seguir.
 
-|Resultado|Bônus|
-|---|---|
-|1|A sua Evasão aumenta em 3.|
-|2|O seu Deslocamento dobra.|
-|3|Você tem 1 Bênção em qualquer Salvaguarda.|
-|4|Você tem 1 Bênção em Testes de Ataque e causa 1d10 de Dano Luminoso adicional caso acerte.|
+| Resultado | Bônus                                                                                      |
+| --------- | ------------------------------------------------------------------------------------------ |
+| 1         | A sua Evasão aumenta em 3.                                                                 |
+| 2         | O seu Deslocamento dobra.                                                                  |
+| 3         | Você tem 1 Bênção em qualquer Salvaguarda.                                                 |
+| 4         | Você tem 1 Bênção em Testes de Ataque e causa 1d10 de Dano Luminoso adicional caso acerte. |
 
 - **Querido Deus** (Ativa | Custo de Vigor: 2 | Duração: 3 Rodadas | Requisitos de Uso: estar com um Símbolo Sagrado): você se ajoelha por um momento no combate, rezando e pedindo auxílio. Role 1d4 e receba o bônus correspondente na tabela. Você pode ter vários desses bônus ao mesmo tempo.
     - **Rolar Novamente** (Custo de Mana adicional: 3): você rola novamente o dado e obtém um novo bônus. Um bônus já obtido pode sair novamente, sendo adicionado de novo. Você pode repetir esta Intensificação, e o custo dela dobra a cada nova rolagem.
