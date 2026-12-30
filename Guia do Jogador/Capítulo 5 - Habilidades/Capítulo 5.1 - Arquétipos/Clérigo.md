@@ -134,7 +134,7 @@ Os bônus de Querido Deus são:
 
 Você atingiu um patamar superior de devoção. Um último teste à sua fé é necessário: você precisa chegar a Exausto 5 e permanecer nesse estado por um dia (24 horas). Durante esse período, o valor de Exausto não aumenta de forma natural, ou seja, você não chega a Exausto 6 por ficar sem ter um Descanso. Após isso, faça uma reza pedindo bênçãos e oferecendo a sua penitência. Ao finalizá-la, você é curado da Condição Exausto.
 
-- **Fé Provada** (Passiva): você tem 2 Bênçãos em Testes de Percepção para intuir intenções.
+- **Fé Provada** (Passiva): você tem 2 Bênçãos em Testes de Intuição.
 - **Passagem Divina** (Ativa | Reação | Gatilho: falhar em uma Salvaguarda | Custo de Vigor: 1 | Limite de Usos: uma vez por Descanso): você é bem-sucedido na Salvaguarda.
 
 ## Apocatástase

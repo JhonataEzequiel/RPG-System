@@ -37,16 +37,16 @@ Por padrão, os Traços não alteram nada na Arma: eles servem apenas como Requi
 
 Os Traços de Estilo são:
 
-|Traço|Descrição|
-|---|---|
-|Lâmina|Armas com gume feito para cortar, como espadas, adagas e machados.|
-|Contundente|Armas contundentes, feitas para golpear com a cabeça de um cabo.|
-|Haste|Armas de cabo longo.|
-|Punho|Armas presas ou empunhadas na mão fechada, que estendem o golpe dos punhos.|
-|Monge|Armas comumente utilizadas por monges em seus treinamentos e em combate.|
-|Flexível|Armas que se movem como uma corda ou uma corrente.|
-|Estocada|Armas capazes de estocar o inimigo a distância ou com grande força, como lanças e rapieiras.|
-|Ágil|Armas pensadas para precisão e rapidez.|
+| Traço       | Descrição                                                                                    |
+| ----------- | -------------------------------------------------------------------------------------------- |
+| Lâmina      | Armas com gume feito para cortar, como espadas, adagas e machados.                           |
+| Contundente | Armas contundentes, feitas para golpear com a cabeça de um cabo.                             |
+| Haste       | Armas de cabo longo.                                                                         |
+| Punho       | Armas presas ou empunhadas na mão fechada, que estendem o golpe dos punhos.                  |
+| Monge       | Armas comumente utilizadas por monges em seus treinamentos e em combate.                     |
+| Flexível    | Armas que se movem como uma corda ou uma corrente.                                           |
+| Estocada    | Armas capazes de estocar o inimigo a distância ou com grande força, como lanças e rapieiras. |
+| Ágil        | Armas pensadas para precisão e rapidez.                                                      |
 
 Os Traços de Classe são:
 
