@@ -1,9 +1,9 @@
-|Magia|Custo de Mana|Requisitos de Atributos|
-|---|---|---|
-|Lança de Raio|5 PMs|8 de Inteligência|
-|Terremoto|8 PMs|8 de Inteligência|
-|Domo de Gelo|13 PMs|8 de Inteligência|
-|Geoforça|5 PMs|8 de Inteligência|
+| Magia         | Custo de Mana | Requisitos de Atributos |
+| ------------- | ------------- | ----------------------- |
+| Lança de Raio | 5 PMs         | 8 de Inteligência       |
+| Terremoto     | 8 PMs         | 8 de Inteligência       |
+| Domo de Gelo  | 13 PMs        | 8 de Inteligência       |
+| Geoforça      | 5 PMs         | 8 de Inteligência       |
 
 ## Lança de Raio
 

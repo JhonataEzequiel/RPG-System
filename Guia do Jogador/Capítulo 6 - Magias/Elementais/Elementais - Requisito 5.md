@@ -1,9 +1,9 @@
-|Magia|Custo de Mana|Requisitos de Atributos|
-|---|---|---|
-|Munição Elemental|3 PMs|5 de Inteligência|
-|Esmagamento de Rochas|3 PMs|5 de Inteligência|
-|Águas Dançantes|14 PMs|5 de Inteligência|
-|Corpo Elemental|2 PMs|5 de Inteligência|
+| Magia                 | Custo de Mana | Requisitos de Atributos |
+| --------------------- | ------------- | ----------------------- |
+| Munição Elemental     | 3 PMs         | 5 de Inteligência       |
+| Esmagamento de Rochas | 3 PMs         | 5 de Inteligência       |
+| Águas Dançantes       | 14 PMs        | 5 de Inteligência       |
+| Corpo Elemental       | 2 PMs         | 5 de Inteligência       |
 
 ## Munição Elemental
 

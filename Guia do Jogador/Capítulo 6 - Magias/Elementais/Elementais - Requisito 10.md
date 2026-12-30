@@ -1,9 +1,9 @@
-|Magia|Custo de Mana|Requisitos de Atributos|
-|---|---|---|
-|Caos Cromático|28 PMs|10 de Inteligência|
-|Tsunami|todos os seus PMs, com um mínimo de 150|10 de Inteligência|
-|Sol Proibido|55 PMs|10 de Inteligência|
-|Trovão Flamejante|10 PMs|10 de Inteligência|
+| Magia             | Custo de Mana                           | Requisitos de Atributos |
+| ----------------- | --------------------------------------- | ----------------------- |
+| Caos Cromático    | 28 PMs                                  | 10 de Inteligência      |
+| Tsunami           | todos os seus PMs, com um mínimo de 150 | 10 de Inteligência      |
+| Sol Proibido      | 55 PMs                                  | 10 de Inteligência      |
+| Trovão Flamejante | 10 PMs                                  | 10 de Inteligência      |
 
 ## Caos Cromático
 

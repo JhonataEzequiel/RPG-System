@@ -1,8 +1,8 @@
-|Magia|Custo de Mana|Requisitos de Atributos|
-|---|---|---|
-|Equilibrar Opostos|0 PM|2 de Inteligência e 2 de Instinto|
-|Tornado das Pestes|14 PMs|1 de Inteligência e 2 de Instinto|
-|Quebra Crânios|10 PMs|2 de Inteligência e 2 de Instinto|
+| Magia              | Custo de Mana | Requisitos de Atributos           |
+| ------------------ | ------------- | --------------------------------- |
+| Equilibrar Opostos | 0 PM          | 2 de Inteligência e 2 de Instinto |
+| Tornado das Pestes | 14 PMs        | 1 de Inteligência e 2 de Instinto |
+| Quebra Crânios     | 10 PMs        | 2 de Inteligência e 2 de Instinto |
 
 ## Equilibrar Opostos
 
