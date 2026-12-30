@@ -29,13 +29,9 @@ O Arquétipo do Guerreiro contém Habilidades relacionadas ao combate físico em
 | Tamanho não é Documento | 1                             | –                                   | –                                                      | –                             |
 | Fortitude Corporal      | 1                             | 1 de Força                          | –                                                      | –                             |
 | Golpe Duplo             | 2                             | 4 de Força ou Destreza              | –                                                      | –                             |
-| Despedaçar Proteção     | 2                             | 3 de Força                          | –                                                      | –                             |
 | Dilacerar               | 2                             | 4 de Força                          | –                                                      | –                             |
 | Nove Vidas              | 2                             | 5 de Destreza                       | –                                                      | –                             |
 | Risco e Recompensa      | 2                             | –                                   | –                                                      | –                             |
-| Rajada de Estocadas     | 2                             | 3 de Força ou Destreza              | –                                                      | –                             |
-| Sangrar                 | 2                             | 7 de Destreza                       | –                                                      | –                             |
-| Estilo de Luta          | 2                             | 3 de Força ou Destreza              | –                                                      | –                             |
 | Golpe Triplo            | 2                             | –                                   | "Golpe Duplo" de Custo 2                               | –                             |
 | Temperança              | 2                             | 7 de Força                          | –                                                      | –                             |
 | Comandante              | 2                             | 1 de Presença e 1 de Força          | –                                                      | –                             |
@@ -45,10 +41,8 @@ O Arquétipo do Guerreiro contém Habilidades relacionadas ao combate físico em
 | Tamanho é Documento     | 2                             | –                                   | –                                                      | –                             |
 | Amigo                   | 2                             | 1 de Presença e 4 de Força          | –                                                      | –                             |
 | Além da Morte           | 2                             | 3 de Força                          | –                                                      | –                             |
-| Defesa de Ferro         | 2                             | –                                   | –                                                      | –                             |
 | Flanco Tático           | 3                             | 5 de Força ou Destreza              | –                                                      | –                             |
 | Show do Imperador       | 3                             | –                                   | –                                                      | –                             |
-| A Lâmina Sou Eu         | 3                             | 10 de Força ou Destreza             | –                                                      | –                             |
 | General                 | 3                             | 6 de Presença e 4 de Força          | "Comandante" de Custo 2                                | –                             |
 | Com Ferro Será Ferido   | 3                             | 8 de Força                          | "Quem com Ferro Fere" de Custo 2                       | –                             |
 | Gordura Grossa          | 3                             | 6 de Força                          | –                                                      | –                             |
@@ -206,103 +200,66 @@ A sua resiliência acima do normal é notória.
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 5 de Força
 
-- **Colosso** (Passiva): ao receber Dano Mágico, você ganha +5 de Defesa Mágica até o início do seu próximo Turno. Esse efeito não se acumula, mas, quando o seu próximo Turno chegar após receber Dano Mágico, você tem +3 metros de Deslocamento para se mover em direção a quem lhe causou o dano.
+- **Colosso** (Passiva): ao receber Dano Mágico, você ganha +5 de Defesa Mágica até o início do seu próximo Turno. Esse efeito não se acumula, mas, quando o seu próximo Turno chegar após receber Dano Mágico, você tem +3 metros de Deslocamento para se mover em direção a quem lhe causou o dano. Esse bônus no Deslocamento dura o Encontro inteiro, e não se acumula.
 
 ## Aura
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Força
 
 - **Aura** (Passiva | Limite de Usos: uma vez por Descanso): você recebe 1 Bênção em uma Salvaguarda que não seja de Fortitude.
-- **Primeiros Cuidados** (Passiva): ao finalizar um Encontro com menos da metade dos seus PVs, você cuida rapidamente de alguns de seus ferimentos, recuperando 1d10 PVs.
+- **Primeiros Cuidados** (Passiva): ao finalizar um Encontro com menos da metade dos seus PVs Máximos, você cuida rapidamente de alguns de seus ferimentos, recuperando 1d10 PVs.
 
 ## Indestrutível
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 4 de Força
 
-- **Indestrutível** (Passiva): adicione permanentemente +1 PV Máximo por Nível, tanto para os Níveis anteriores à aquisição desta Habilidade quanto para os futuros. Alternativamente, você pode optar por receber +1 de Evasão.
+- **Indestrutível** (Passiva): adicione permanentemente +1 PV Máximo por Nível, tanto para os Níveis anteriores à aquisição desta Habilidade quanto para os futuros. Alternativamente, você pode optar por aumentar sua Defesa Física em +2 permanentemente.
 
 ## Tribulação
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 4 de Força
 
-- **Tribulação** (Passiva): sempre que subir de Nível, você ganha PVs Máximos adicionais iguais ao seu Nível dividido por 4, com um mínimo de 1. Nos Níveis 5, 10, 15 e 20, adicione o seu Nível dividido por 2, em vez de por 4.
+- **Tribulação** (Passiva): sempre que subir de Nível, você rola 1d4. Se o resultado for 3 ou 4, você adiciona 4 aos seus PVs Máximos. Se o resultado for inferior a 3, você perde 2 PVs Máximos, até um mínimo de 1.
 
 ## Tamanho não é Documento
 
 **Custo de Pontos de Habilidade**: 1
 
-- **Tamanho não é Documento** (Passiva | Duração: até o fim do Encontro): sempre que estiver enfrentando ao menos um oponente de Tamanho Grande ou superior, você recebe +1 de Evasão pelo resto do Encontro. Caso enfrente ao menos 4 oponentes de Tamanho Grande ou superior, o bônus passa a ser de +3. Além disso, caso você seja de Tamanho Minúsculo, seu Deslocamento aumenta em 4,5 metros, independentemente da situação.
+- **Tamanho não é Documento** (Passiva | Duração: até o fim do Encontro): sempre que estiver enfrentando ao menos um oponente de Tamanho Grande ou superior, você recebe +1 de Evasão pelo resto do Encontro. Caso enfrente ao menos 4 oponentes de Tamanho Grande ou superior, o bônus passa a ser de +3. Além disso, caso você seja de Tamanho Minúsculo, seu Deslocamento aumenta em 3 metros, independentemente da situação.
 
 ## Fortitude Corporal
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 1 de Força
 
-- **Fortitude Corporal** (Passiva): para cada ponto de Força, os seus PVs Máximos aumentam em 2. Esse ganho não cessa: sempre que aumentar a sua Força ao evoluir seus Atributos, você recebe mais PVs Máximos.
+- **Fortitude Corporal** (Passiva): ao invés de aumentar tanto sua Defesa Mágica quanto Física ao entrar em Guarda, você pode optar por aumentar apenas uma delas. Ao fazer isso, a Defesa escolhida recebe um aumento adicional igual ao seu valor de Força, enquanto a outra não sofre nenhum aumento.
 
 ## Golpe Duplo
 
 **Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 4 de Força ou Destreza
 
-- **Golpe Duplo** (Ativa | Ação Livre): você ataca novamente logo após realizar um Ataque, causando 1d4 de dano, sem precisar acertar e sem gastar Vigor. Esse segundo golpe conta como um Ataque normal, sendo afetado por efeitos que afetem os Ataques, assim como por quaisquer bônus disponíveis, mas não soma o Atributo nem os dados de aprimoramento da Arma. Ele não ativa este efeito novamente.
-
-## Despedaçar Proteção
-
-**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Força
-
-- **Despedaçar Proteção** (Passiva | Duração: 2 Rodadas | Requisitos de Uso: uma Arma com o Traço Contundente): ao acertar um Ataque em um alvo, você diminui a Evasão dele em 1. Caso o alvo esteja utilizando um Escudo, ele também recebe -1 de Defesa Física. Esses efeitos não se acumulam.
+- **Golpe Duplo** (Ativa | Ação Livre): você ataca novamente logo após realizar um Ataque, causando 1 de dano, sem precisar acertar e sem gastar Vigor. Esse segundo golpe conta como um Ataque normal, sendo afetado por efeitos que afetem os Ataques, assim como por quaisquer bônus disponíveis, mas não soma o Atributo nem os dados de aprimoramento da Arma.
 
 ## Dilacerar
 
 **Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 4 de Força
 
-- **Dilacerar** (Ativa | Ação Livre | Custo de Mana: 3 | Alvo: uma Criatura | Requisitos de Uso: ter acertado 3 Ataques no alvo no mesmo Turno): os ferimentos acumulados vão debilitando o alvo até que ele comece a sangrar. Ele faz uma Salvaguarda de Fortitude.
-    - **Falha Crítica**: o alvo recebe Sangrando 2.
-    - **Falha**: o alvo recebe Sangrando 1.
-    - **Sucesso**: nada acontece.
+- **Dilacerar** (Ativa | Reação | Gatilho: ter acertado 2 Ataques no mesmo alvo no mesmo Turno, e estar prestes a efetuar um terceiro ainda no mesmo alvo e no mesmo Turno | Custo de Vigor: 1 | Custo de Mana: 4 | Alvo: uma Criatura): os ferimentos acumulados vão debilitando o alvo até que ele comece a sangrar. Caso o terceiro Ataque acerte, ele faz uma Salvaguarda de Fortitude.
+    - **Falha Crítica**: o alvo recebe Sangrando 3.
+    - **Falha**: o alvo recebe Sangrando 2.
+    - **Sucesso**: o alvo recebe Sangrando 1.
     - **Sucesso Crítico**: nada acontece.
 
 ## Nove Vidas
 
 **Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 5 de Destreza
 
-- **Nove Vidas** (Ativa | Custo de Vigor: 1 | Alvo: você | Duração: até o fim do seu próximo Turno | Limite de Usos: uma vez por Rodada): até o fim do seu próximo Turno, você não pode utilizar Reações, Ações de Movimento nem Ações Livres, e os Ataques contra você têm 1 Bênção. Em troca, você recebe 6 de Vigor Temporário neste Turno. Você também se concentra e recupera o fôlego durante o combate, curando-se em 1d8 + Força.
+- **Nove Vidas** (Ativa | Ação Livre | Custo de Mana: 10 | Alvo: você | Duração: até o fim do seu próximo Turno | Limite de Usos: uma vez por Rodada): até o fim do seu próximo Turno, você não pode utilizar Reações, Ações de Movimento nem Ações Livres, e os Ataques contra você têm 1 Bênção. Em troca, você recebe 6 de Vigor Temporário neste Turno. Você também se concentra e recupera o fôlego durante o combate, curando-se em 1d8 + Força.
 
 ## Risco e Recompensa
 
 **Custo de Pontos de Habilidade**: 2
 
-- **Risco e Recompensa** (Passiva): caso você acerte 3 Ataques em um mesmo Turno, o seu próximo Ataque contra qualquer alvo no mesmo Encontro tem 3 Maldições. Se você acertar esse Ataque, adicione +3 de dano a todos os seus Ataques permanentemente. Esse bônus se acumula a cada vez, com um limite de +9. Após atingir o limite, em vez disso, você passa a ter 1 Bênção permanente em Testes de Ataque.
-
-## Rajada de Estocadas
-
-**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Força ou Destreza
-
-- **Rajada de Estocadas** (Ativa | Custo de Vigor: 4 | Custo de Mana: 3 | Alvo: uma Criatura | Requisitos de Uso: uma Arma com o Traço Estocada): você ataca várias vezes em estocada, causando o dano de um Ataque normal, sempre como Dano Perfurante, e adicionando o seu Nível ao dano. Este Ataque sempre acerta. O alvo faz uma Salvaguarda de Fortitude.
-    - **Falha Crítica**: igual à Falha.
-    - **Falha**: o alvo fica Caído.
-    - **Sucesso**: nada acontece.
-    - **Sucesso Crítico**: nada acontece.
-
-## Sangrar
-
-**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 7 de Destreza
-
-- **Sangrar** (Ativa | Custo de Vigor: 4 | Custo de Mana: 8 | Alvo: uma Criatura | Requisitos de Uso: uma Arma com o Traço Lâmina): você realiza um Teste de Ataque contra o alvo.
-    - **Falha Crítica**: igual à Falha, mas você também sofre os efeitos normais de uma Falha Crítica em um Ataque.
-    - **Falha**: você erra o Ataque.
-    - **Sucesso**: você causa o dano do Ataque, e o alvo recebe Sangrando 1.
-    - **Sucesso Crítico**: mesmo efeito de Sucesso, mas o dano é dobrado.
-
-## Estilo de Luta
-
-**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Força ou Destreza
-
-Escolha um dos estilos de luta a seguir. Essa escolha é permanente.
-
-- **Duelista de Escudo** (Passiva | Requisitos de Uso: estar com uma Arma em uma mão e um Escudo na outra): você recebe +1 de Evasão.
-- **Leveza** (Passiva | Requisitos de Uso: estar utilizando duas Armas com o Traço Leve): você adiciona +5 ao dano ao Atacar com as duas.
-- **Empunhadura Única** (Passiva | Requisitos de Uso: estar empunhando uma Arma com as duas mãos): seus Testes de Ataque em Ataques de Oportunidade também obtêm Sucesso Crítico quando os 2 dados mostram o mesmo número, 4 ou superior.
-- **Posição de Poder** (Passiva | Requisitos de Uso: estar utilizando duas Armas, ao menos uma delas com o Traço Pesada): você adiciona metade do Peso total das duas Armas ao dano.
+- **Risco e Recompensa** (Passiva): caso você acerte 3 Ataques em um mesmo Turno, o seu próximo Ataque contra qualquer alvo no mesmo Encontro tem 3 Maldições. Se você acertar esse Ataque, adicione +3 de dano a todos os seus Ataques permanentemente. Esse bônus se acumula a cada vez, com um limite de +12. Após atingir o limite, a penalidade das 3 Maldições não mais é aplicada.
 
 ## Golpe Triplo
 
@@ -314,7 +271,7 @@ Escolha um dos estilos de luta a seguir. Essa escolha é permanente.
 
 **Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 7 de Força
 
-- **Temperança** (Passiva): você tem +3 de Defesa contra todos os tipos de dano. Além disso, você tem 1 Bênção em Salvaguardas para evitar Magias, e suas Falhas Críticas em Salvaguardas são consideradas Falhas.
+- **Temperança** (Passiva): você tem +3 de Defesa contra todos os tipos de dano. Além disso, você tem 1 Bênção em Salvaguardas para evitar Magias, e suas Falhas Críticas em Salvaguardas contra Magias são consideradas Falhas.
 
 ## Comandante
 
@@ -327,7 +284,7 @@ Escolha um dos estilos de luta a seguir. Essa escolha é permanente.
 
 **Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 7 de Força | **Requisitos de Habilidades**: "Provocar" de Custo 1
 
-- **Retribuição** (Ativa | Ação Livre | Alcance: o maior valor entre 4,5 metros e o alcance da sua Arma | Alvo: uma Criatura | Duração: 1 Encontro): no final do seu Turno, escolha uma Criatura que você tenha acertado com um Ataque Físico naquele Turno e avise-a para se afastar de seus aliados. Sempre que essa Criatura Atacar um aliado seu, contrariando sua ordem, você pode realizar um Ataque de Oportunidade contra ela. Esse Ataque de Oportunidade é considerado um Sucesso Crítico. Você pode trocar a Criatura escolhida ao final de qualquer um dos seus Turnos. Caso um aliado seu também tenha esta Habilidade, ele não pode escolher como alvo a mesma Criatura que você ao mesmo tempo.
+- **Retribuição** (Ativa | Ação Livre | Alcance: o maior valor entre 4,5 metros e o alcance da sua Arma | Alvo: uma Criatura | Duração: 1 Encontro): no final do seu Turno, escolha uma Criatura que você tenha acertado com um Ataque Físico naquele Turno e avise-a para se afastar de seus aliados. Sempre que essa Criatura Atacar um aliado seu, contrariando sua ordem, você pode realizar um Ataque de Oportunidade contra ela. Esse Ataque de Oportunidade é considerado um Sucesso Crítico. Você pode trocar a Criatura escolhida ao final de qualquer um dos seus Turnos. Caso um aliado seu também tenha esta Habilidade, ele não pode escolher como alvo a mesma Criatura que você ao mesmo tempo. Você se movimenta gratuitamente até ficar Adjacente ao alvo quando realizar um Ataque de Oportunidade com essa Habilidade.
 - **Retribuição Aprimorada** (Passiva | Requisitos de Uso: ter 10 de Força): o alcance mínimo de "Retribuição" aumenta em 1,5 metro a cada 2 pontos de Força.
 
 ## Quem com Ferro Fere
@@ -340,7 +297,7 @@ Escolha um dos estilos de luta a seguir. Essa escolha é permanente.
 
 **Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 5 de Força | **Requisitos de Habilidades**: "Aura" de Custo 1
 
-- **Aura Aprimorada** (Passiva | Limite de Usos: uma vez por Descanso): você tem 1 Bênção em uma Salvaguarda, à sua escolha.
+- **Aura Aprimorada** (Passiva | Limite de Usos: uma vez por Descanso): você tem 1 Bênção em Salvaguardas de Fortitude.
 - **Cuidados Aprimorados** (Passiva): a cura concedida por "Primeiros Cuidados" passa a ser de 1d12 + Força.
 
 ## Tamanho é Documento
@@ -349,14 +306,14 @@ Escolha um dos estilos de luta a seguir. Essa escolha é permanente.
 
 - **Tamanho é Documento** (Passiva): dependendo do seu Tamanho, você ganha os bônus indicados na tabela a seguir.
 
-|Tamanho|Bônus|
-|---|---|
-|Minúsculo|Seu Deslocamento dobra, e você tem +2 de Evasão.|
-|Pequeno|Você tem 1 de Vigor Temporário no primeiro Turno do Encontro e +1 de Evasão.|
-|Médio|Você tem +1 de Evasão.|
-|Grande|Você tem 1 Bênção em Salvaguardas de Fortitude.|
-|Enorme|Você tem 2 Bênçãos em Salvaguardas de Fortitude.|
-|Colossal|Três vezes por Descanso, você pode escolher ser bem-sucedido em uma Salvaguarda na qual falhou.|
+| Tamanho   | Bônus                                                                                           |
+| --------- | ----------------------------------------------------------------------------------------------- |
+| Minúsculo | Seu Deslocamento dobra, e você tem +2 de Evasão.                                                |
+| Pequeno   | Você tem 1 de Vigor Temporário no primeiro Turno do Encontro e +1 de Evasão.                    |
+| Médio     | Você tem +1 em todas as suas Defesas.                                                           |
+| Grande    | Você tem 1 Bênção em Salvaguardas de Fortitude.                                                 |
+| Enorme    | Você tem 2 Bênçãos em Salvaguardas de Fortitude.                                                |
+| Colossal  | Três vezes por Descanso, você pode escolher ser bem-sucedido em uma Salvaguarda na qual falhou. |
 
 ## Amigo
 
@@ -374,12 +331,6 @@ Escolha um dos estilos de luta a seguir. Essa escolha é permanente.
 
 - **Além da Morte** (Passiva | Limite de Usos: uma vez por Descanso): você nega metade do dano de um Ataque que o deixaria Morrendo. Caso tenha 10 de Força, você nega o dano completamente. Este efeito é automático e se ativa na primeira instância de dano que cumprir esse requisito.
 
-## Defesa de Ferro
-
-**Custo de Pontos de Habilidade**: 2
-
-- **Defesa de Ferro** (Ativa | Custo de Vigor: 2 | Custo de Mana: 3 | Alvo: você | Duração: até o início do seu próximo Turno | Requisitos de Uso: estar com um Escudo equipado): você encerra o seu Turno, levantando o Escudo à sua frente e entrando em uma posição defensiva. Você não pode se mover até o início do seu próximo Turno. Você tem 1 Maldição em Salvaguardas de Reflexos e 1 Bênção nas de Fortitude, e recebe +3 de Defesa Física e de Defesa Mágica. Além disso, a primeira vez que entrar em Guarda durante a duração não custa Vigor.
-
 ## Flanco Tático
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 5 de Força ou Destreza
@@ -390,30 +341,22 @@ Escolha um dos estilos de luta a seguir. Essa escolha é permanente.
 
 **Custo de Pontos de Habilidade**: 3
 
-- **Show do Imperador** (Passiva): para cada Encontro a que você sobreviver com mais de 1 PV e sem ser vítima de nenhuma Condição negativa, você ganha 1 Ponto do Imperador. Cada Ponto do Imperador é convertido em 1 de dano adicional.
-    
-    Ao ser vítima de uma Condição negativa, você perde metade dos seus Pontos do Imperador. Ao ficar Morrendo, você perde todos os pontos. Se você derrotar, ainda no mesmo Encontro, a Criatura que o deixou com 0 PVs ou que lhe causou a Condição negativa, recupera todos os pontos perdidos. Você deve causar o golpe final para recuperá-los. O limite de Pontos do Imperador é 20.
-    
-
-## A Lâmina Sou Eu
-
-**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Força ou Destreza
-
-- **A Lâmina Sou Eu** (Passiva | Duração: 1 Encontro | Requisitos de Uso: uma Arma com o Traço Lâmina): sempre que acertar um Ataque, você ganha +3 metros de Deslocamento. Ao ter +9 metros de Deslocamento concedidos ao mesmo tempo por esta Habilidade, você começa a acumular Defesas no lugar. Você ganha +3 de Defesa contra um tipo de dano, à sua escolha. A cada Ataque acertado, você pode escolher outro tipo de dano, se assim desejar.
+- **Show do Imperador** (Passiva): para cada Encontro que você sobreviver com mais de 1 PV e sem ser vítima de nenhuma Condição negativa, você ganha 1 Ponto do Imperador. Cada Ponto do Imperador é convertido em 1 de dano adicional. Ao ser vítima de uma Condição negativa, você perde metade dos seus Pontos do Imperador. Ao ficar Morrendo, você perde todos os pontos. O limite de Pontos do Imperador é 20.
+- **Impactar** (Passiva): Se você derrotar, ainda no mesmo Encontro, a Criatura que o deixou com 0 PVs ou que lhe causou a Condição negativa, recupera todos os pontos perdidos. Você deve causar o golpe final para recuperá-los.
 
 ## General
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 6 de Presença e 4 de Força | **Requisitos de Habilidades**: "Comandante" de Custo 2
 
 - **General** (Passiva): você abdica de metade dos seus PMs Máximos e os converte em PVs Máximos.
-- **Determinação** (Passiva | Limite de Usos: duas vezes por Descanso): você pode escolher ter sucesso em um Teste que utilize Força ou Presença no qual tenha falhado.
-- **Ordem** (Ativa | Custo de Vigor: 6 | Alvo: um aliado Morrendo | Limite de Usos: uma vez por aliado por Descanso | Requisitos de Uso: estar em um Encontro): você dá um comando com a sua voz, que estabiliza o aliado automaticamente, como se ele tivesse recebido uma instância de cura. No entanto, nem você nem ele podem ficar Furtivos pelo resto do dia.
+- **Determinação Militar** (Passiva | Limite de Usos: duas vezes por Descanso): você pode escolher ter sucesso em um Teste que utilize Força ou Presença no qual tenha falhado.
+- **Ordem** (Ativa | Custo de Vigor: 6 | Alvo: um aliado Morrendo | Limite de Usos: uma vez por aliado por Descanso | Requisitos de Uso: estar em um Encontro): você dá um comando com a sua voz, que estabiliza o aliado automaticamente, como se ele tivesse recebido uma instância de cura, fazendo com que ele recupere também 1d10 de PVs. No entanto, nem você nem ele podem ficar Furtivos pelo resto do dia.
 
 ## Com Ferro Será Ferido
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 8 de Força | **Requisitos de Habilidades**: "Quem com Ferro Fere" de Custo 2
 
-- **Com Ferro Será Ferido** (Passiva | Duração: 1 Encontro): em vez de receber Evasão com "Quem com Ferro Fere", você pode optar por acumular dano conforme é ferido. Para cada instância de dano recebida, você acumula 1d6, até um máximo de 12 instâncias. Ao acertar um Ataque, você pode utilizar todo o dano acumulado de uma vez, somando-o ao dano total.
+- **Com Ferro Será Ferido** (Passiva | Duração: 1 Encontro): em vez de receber Evasão com "Quem com Ferro Fere", você pode optar por acumular dano conforme é ferido. Para cada instância de dano recebida, você acumula 1d6, até um máximo de 12 instâncias. Ao acertar um Ataque, você pode utilizar todo o dano acumulado de uma vez, somando-o ao dano total. Você escolhe quando utilizar o dano acumulado, podendo utilizá-lo antes de completar as 12 instâncias, se desejar.
 
 ## Gordura Grossa
 
@@ -432,10 +375,9 @@ Escolha um dos estilos de luta a seguir. Essa escolha é permanente.
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Força | **Requisitos de Habilidades**: "Aura Aprimorada" de Custo 2
 
-- **Aura Final** (Passiva): toda vez que você receber dano, ganhe 1d4 PVs Temporários. Esse ganho ocorre após receber a instância de dano. Você não os recebe caso a instância o deixe com 0 PVs.
+- **Aura Final** (Passiva): toda vez que você receber dano, ganhe 1d8 PVs Temporários. Esse ganho ocorre após receber a instância de dano. Você não os recebe caso a instância o deixe com 0 PVs.
     
-    Se, por qualquer razão, você somar pelo menos 50 PVs Temporários ao mesmo tempo, pode escolher gastar todos eles para adicionar +50 de dano ao próximo Ataque que acertar. O bônus permanece até você acertar o Ataque, mas você perde os PVs Temporários no momento em que decidir utilizá-los.
-    
+    Se, por qualquer razão, você somar pelo menos 50 PVs Temporários ao mesmo tempo, pode escolher gastar todos eles para adicionar +50 de dano ao próximo Ataque que acertar. O bônus permanece até você acertar o Ataque, mas você perde os PVs Temporários no momento em que decidir utilizá-los. Caso você tenha mais de 50 PVs Temporários ao utilizar essa Habilidade, você perderá todos eles.
 
 ## Supremo Protetor
 
@@ -449,7 +391,7 @@ Após muitas batalhas e desafios, você sente que está se aproximando do seu au
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Força e 10 de outro Atributo
 
-- **Forjado no Fogo** (Passiva): enquanto estiver sob o efeito de uma Condição negativa, toda Maldição que você receberia se torna uma Bênção, mesmo que venha de outras fontes que não a Condição em si. No entanto, você sofre 1d6 de Dano Ígneo ao final de cada um dos seus Turnos enquanto a Condição durar.
+- **Forjado no Fogo** (Passiva): enquanto estiver sob o efeito de uma Condição negativa, toda Maldição que você receberia se torna uma Bênção, mesmo que venha de outras fontes que não a Condição em si. No entanto, você sofre 1d6 de Dano Ígneo ao final de cada um dos seus Turnos enquanto a Condição durar. A exceção é a Condição Morrendo, que não sofre nenhuma alteração dessa Habilidade.
 
 ## Último Suspiro
 
@@ -461,7 +403,7 @@ Após muitas batalhas e desafios, você sente que está se aproximando do seu au
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 1 de Presença | **Requisitos de Habilidades**: "Último Suspiro" de Custo 3
 
-- **Honra e Glória** (Ativa | Ação Livre | Requisitos de Uso: "Último Suspiro" estar ativo): você escolhe se sacrificar pelos seus aliados. Antes disso, você tem direito a fazer uma última coisa: uma Habilidade, uma Magia, um Ataque ou outra Ação qualquer, sem gastar Vigor. Seus aliados que estiverem Morrendo são estabilizados e recuperam metade dos PVs Máximos deles, e você morre.
+- **Honra e Glória** (Ativa | Ação Livre | Requisitos de Uso: "Último Suspiro" estar ativo): você escolhe se sacrificar pelos seus aliados. Antes disso, você tem direito a fazer uma última coisa: uma Habilidade, uma Magia, um Ataque ou outra Ação qualquer, sem gastar Vigor. Seus aliados que estiverem Morrendo são estabilizados e recuperam metade dos PVs Máximos deles, abrasados pela sua coragem, e você morre.
 
 ## Impenetrável
 

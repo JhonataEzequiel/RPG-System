@@ -1,18 +1,24 @@
 O Arquétipo do Mestre de Armas contém Habilidades relacionas ao manuseio dos mais diversos tipos de Armas Corpo a Corpo e Escudos.
 
-| Habilidade         | Custo de Pontos de Habilidade | Requisitos de Atributos | Requisitos de Habilidades | Outros Requisitos |
-| ------------------ | ----------------------------- | ----------------------- | ------------------------- | ----------------- |
-| Puxar Alvo         | 1                             | –                       | –                         | –                 |
-| Dor Pontiaguda     | 1                             | 2 de Destreza           | –                         | –                 |
-| Impulso Frontal    | 1                             | 3 de Força              | –                         | –                 |
-| Golpe Giratório    | 1                             | 3 de Força              | –                         | –                 |
-| Dança Combatente   | 1                             | 2 de Força ou Destreza  | –                         | –                 |
-| Guarda Longa       | 1                             | 3 de Força              | –                         | –                 |
-| Controle de Espaço | 1                             | 2 de Força              | –                         | –                 |
-| Chicotada Ágil     | 1                             | 4 de Destreza           | –                         | –                 |
-| Laçar              | 1                             | 6 de Destreza           | –                         | –                 |
-| Finta              | 1                             | 3 de Destreza           | –                         | –                 |
-| Escudo de Carvalho | 1                             | –                       | –                         | –                 |
+| Habilidade          | Custo de Pontos de Habilidade | Requisitos de Atributos | Requisitos de Habilidades | Outros Requisitos |
+| ------------------- | ----------------------------- | ----------------------- | ------------------------- | ----------------- |
+| Puxar Alvo          | 1                             | –                       | –                         | –                 |
+| Dor Pontiaguda      | 1                             | 2 de Destreza           | –                         | –                 |
+| Impulso Frontal     | 1                             | 3 de Força              | –                         | –                 |
+| Golpe Giratório     | 1                             | 3 de Força              | –                         | –                 |
+| Dança Combatente    | 1                             | 2 de Força ou Destreza  | –                         | –                 |
+| Guarda Longa        | 1                             | 3 de Força              | –                         | –                 |
+| Controle de Espaço  | 1                             | 2 de Força              | –                         | –                 |
+| Chicotada Ágil      | 1                             | 4 de Destreza           | –                         | –                 |
+| Laçar               | 1                             | 6 de Destreza           | –                         | –                 |
+| Finta               | 1                             | 3 de Destreza           | –                         | –                 |
+| Escudo de Carvalho  | 1                             | –                       | –                         | –                 |
+| Rajada de Estocadas | 2                             | 3 de Força ou Destreza  | –                         | –                 |
+| Sangrar             | 2                             | 7 de Destreza           | –                         | –                 |
+| Estilo de Luta      | 2                             | 3 de Força ou Destreza  | –                         | –                 |
+| Despedaçar Proteção | 2                             | 3 de Força              | –                         | –                 |
+| Defesa de Ferro     | 2                             | –                       | –                         | –                 |
+| A Lâmina Sou Eu     | 3                             | 10 de Força ou Destreza | –                         | –                 |
 
 ## Puxar Alvo
 
@@ -110,3 +116,52 @@ O Arquétipo do Mestre de Armas contém Habilidades relacionas ao manuseio dos m
 **Custo de Pontos de Habilidade**: 1
 
 - **Escudo de Carvalho** (Passiva | Requisitos de Uso: estar com um Escudo equipado e atender aos Requisitos dele): você tem 1 Bênção em Salvaguardas de Fortitude.
+
+## Rajada de Estocadas
+
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Força ou Destreza
+
+- **Rajada de Estocadas** (Ativa | Custo de Vigor: 4 | Custo de Mana: 3 | Alvo: uma Criatura | Requisitos de Uso: uma Arma com o Traço Estocada): você ataca várias vezes em estocada, causando o dano de um Ataque normal, sempre como Dano Perfurante, e adicionando o seu Nível ao dano. Este Ataque sempre acerta. O alvo faz uma Salvaguarda de Fortitude.
+    - **Falha Crítica**: igual à Falha.
+    - **Falha**: o alvo fica Caído.
+    - **Sucesso**: nada acontece.
+    - **Sucesso Crítico**: nada acontece.
+
+## Sangrar
+
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 7 de Destreza
+
+- **Sangrar** (Ativa | Custo de Vigor: 4 | Custo de Mana: 8 | Alvo: uma Criatura | Requisitos de Uso: uma Arma com o Traço Lâmina): você realiza um Teste de Ataque contra o alvo.
+    - **Falha Crítica**: igual à Falha, mas você também sofre os efeitos normais de uma Falha Crítica em um Ataque.
+    - **Falha**: você erra o Ataque.
+    - **Sucesso**: você causa o dano do Ataque, e o alvo recebe Sangrando 1.
+    - **Sucesso Crítico**: mesmo efeito de Sucesso, mas o dano é dobrado.
+
+## Estilo de Luta
+
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Força ou Destreza
+
+Escolha um dos estilos de luta a seguir. Essa escolha é permanente.
+
+- **Duelista de Escudo** (Passiva | Requisitos de Uso: estar com uma Arma em uma mão e um Escudo na outra): você recebe +1 de Evasão.
+- **Leveza** (Passiva | Requisitos de Uso: estar utilizando duas Armas com o Traço Leve): você adiciona +5 ao dano ao Atacar com as duas.
+- **Empunhadura Única** (Passiva | Requisitos de Uso: estar empunhando uma Arma com as duas mãos): seus Testes de Ataque em Ataques de Oportunidade também obtêm Sucesso Crítico quando os 2 dados mostram o mesmo número, 4 ou superior.
+- **Posição de Poder** (Passiva | Requisitos de Uso: estar utilizando duas Armas, ao menos uma delas com o Traço Pesada): você adiciona metade do Peso total das duas Armas ao dano.
+
+## Despedaçar Proteção
+
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Força
+
+- **Despedaçar Proteção** (Passiva | Duração: 1 Encontro | Requisitos de Uso: uma Arma com o Traço Contundente): ao acertar um Ataque em um alvo, você diminui as Defesas dele em 1. Caso o alvo esteja utilizando um Escudo, as Defesas são reduzidas em 2 ao invés de 1. Esses efeitos não se acumulam.
+
+## Defesa de Ferro
+
+**Custo de Pontos de Habilidade**: 2
+
+- **Defesa de Ferro** (Ativa | Custo de Vigor: 2 | Custo de Mana: 3 | Alvo: você | Duração: até o início do seu próximo Turno | Requisitos de Uso: estar com um Escudo equipado): você encerra o seu Turno, levantando o Escudo à sua frente e entrando em uma posição defensiva. Você não pode se mover até o início do seu próximo Turno. Você tem 1 Maldição em Salvaguardas de Reflexos e 1 Bênção nas de Fortitude, e recebe +3 de Defesa Física e de Defesa Mágica. Além disso, a primeira vez que entrar em Guarda durante a duração não custa Vigor.
+
+## A Lâmina Sou Eu
+
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Força ou Destreza
+
+- **A Lâmina Sou Eu** (Passiva | Duração: 1 Encontro | Requisitos de Uso: uma Arma com o Traço Lâmina): sempre que acertar um Ataque, você ganha +3 metros de Deslocamento. Ao ter +9 metros de Deslocamento concedidos ao mesmo tempo por esta Habilidade, você começa a acumular Defesas no lugar. Você ganha +3 de Defesa contra um tipo de dano, à sua escolha. A cada Ataque acertado, você pode escolher outro tipo de dano. Cada tipo de dano só pode ter suas Defesas aumentadas uma vez.
