@@ -1,23 +1,23 @@
 O Arquétipo do Monge contém Habilidades relacionadas à luta desarmada, especialmente direcionadas à manipulação da energia vital (Ki).
 
-|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Ki|1|1 de Instinto|–|–|
-|Extensão do Corpo|1|–|–|–|
-|Postura de Monge|1|2 de Força ou Destreza|–|–|
-|Selamento|1|3 de Instinto|"Ki" de Custo 1|–|
-|Fluxo do Rio|1|5 de Destreza|"Ki" de Custo 1|–|
-|Canalizar Energia|2|–|"Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo do Pugilista|–|
-|Kata Armado|2|4 de Força ou Destreza e 3 de Instinto|–|–|
-|Explosão de Ki|2|2 de Instinto|"Ki" de Custo 1|–|
-|Punho do Sol|2|3 de Instinto|"Ki" de Custo 1|–|
-|Fusão|3|3 de Destreza e 1 de Instinto|"Ki" de Custo 1|–|
+| Habilidade        | Custo de Pontos de Habilidade | Requisitos de Atributos                | Requisitos de Habilidades                                             | Outros Requisitos |
+| ----------------- | ----------------------------- | -------------------------------------- | --------------------------------------------------------------------- | ----------------- |
+| Ki                | 1                             | 3 de Instinto                          | –                                                                     | –                 |
+| Extensão do Corpo | 1                             | –                                      | –                                                                     | –                 |
+| Postura de Monge  | 1                             | 2 de Força ou Destreza                 | –                                                                     | –                 |
+| Selamento         | 1                             | 3 de Instinto                          | "Ki" de Custo 1                                                       | –                 |
+| Fluxo do Rio      | 1                             | 5 de Instinto                          | "Ki" de Custo 1                                                       | –                 |
+| Canalizar Energia | 2                             | –                                      | "Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo do Pugilista | –                 |
+| Kata Armado       | 2                             | 4 de Força ou Destreza e 3 de Instinto | –                                                                     | –                 |
+| Explosão de Ki    | 2                             | 2 de Instinto                          | "Ki" de Custo 1                                                       | –                 |
+| Punho do Sol      | 2                             | 3 de Instinto                          | "Ki" de Custo 1                                                       | –                 |
+| Fusão             | 3                             | 3 de Destreza e 1 de Instinto          | "Ki" de Custo 1                                                       | –                 |
 
 ## Ki
 
-**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 1 de Instinto
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Instinto
 
-- **Ki** (Passiva | Limite de Usos: três vezes por Tratamento): você sente e aprende a ter um controle básico sobre a energia vital do seu corpo. Antes de realizar uma Salvaguarda, você pode adicionar metade do seu Instinto ao resultado.
+- **Ki** (Passiva | Limite de Usos: três vezes por Tratamento): você sente e aprende a ter um controle básico sobre a energia vital do seu corpo. Antes de realizar uma Salvaguarda, você pode adicionar metade do seu Instinto ao resultado, até um máximo de 3.
 
 ## Extensão do Corpo
 
@@ -29,7 +29,7 @@ O Arquétipo do Monge contém Habilidades relacionadas à luta desarmada, especi
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Força ou Destreza
 
-- **Postura de Monge** (Ativa | Reação | Gatilho: estar prestes a receber um Ataque | Custo de Vigor: 1 | Custo de Mana: 1 | Requisitos de Uso: uma Arma com o Traço Monge): você entra em uma postura defensiva. O dano do Ataque é reduzido em 1d4, e, caso a Criatura atacante esteja Adjacente a você, você pode realizar um Ataque de Oportunidade contra ela, pagando o custo normal dele.
+- **Postura de Monge** (Ativa | Reação | Gatilho: estar prestes a receber um Ataque | Custo de Vigor: 1 | Custo de Mana: 1 | Requisitos de Uso: uma Arma com o Traço Monge): você entra em uma postura defensiva. O dano do Ataque é reduzido em 1d4, e, caso a Criatura atacante esteja Adjacente a você, você pode realizar um Ataque de Oportunidade contra ela, pagando o custo normal dele, se assim desejar.
 
 ## Selamento
 
@@ -38,14 +38,14 @@ O Arquétipo do Monge contém Habilidades relacionadas à luta desarmada, especi
 - **Selamento** (Ativa | Reação | Gatilho: acertar um Ataque Desarmado | Custo de Vigor: 1 | Custo de Mana: 1 | Alvo: a Criatura atingida | Duração: até o alvo sofrer dano de qualquer fonte): o alvo faz uma Salvaguarda de Vontade. O dano do Ataque que ativou este efeito não o encerra.
     - **Falha Crítica**: o alvo recebe Atordoado 3 pela duração.
     - **Falha**: o alvo recebe Atordoado 2 pela duração.
-    - **Sucesso**: nada acontece.
+    - **Sucesso**: o alvo recebe Atordoado 1 pela duração.
     - **Sucesso Crítico**: nada acontece.
 
 ## Fluxo do Rio
 
-**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 5 de Destreza | **Requisitos de Habilidades**: "Ki" de Custo 1
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 5 de Instinto | **Requisitos de Habilidades**: "Ki" de Custo 1
 
-- **Fluxo do Rio** (Ativa | Custo de Vigor: 1 | Custo de Mana: 2 | Duração: 2 Rodadas): o seu próximo Ataque Desarmado manipula o Ki do alvo, tornando-o mais condutor caso você o acerte. Pela duração, toda instância de Dano Ígneo ou Elétrico que o alvo receber, de qualquer fonte, causa 1d12 de dano adicional do mesmo tipo.
+- **Fluxo do Rio** (Ativa | Custo de Vigor: 1 | Custo de Mana: 1 | Duração: 2 Rodadas): o seu próximo Ataque Desarmado que acertar manipula o Ki do alvo, tornando-o mais condutor caso você o acerte. Pela duração, toda instância de Dano Elétrico que o alvo receber, de qualquer fonte, causa 1d12 de dano adicional do mesmo tipo.
 
 ## Canalizar Energia
 
@@ -96,7 +96,7 @@ Caso você e um aliado possuam esta Habilidade, vocês podem unir os seus corpos
     - O Deslocamento é a soma dos Deslocamentos dos dois.
     - A Evasão é a maior entre as dos dois, mais 3, e não é recalculada pela nova Destreza. As Defesas dos dois são somadas.
     - Cada Atributo é igual ao maior valor entre os dois, com +4, podendo ultrapassar o Limite de Atributo. Por exemplo, se um de vocês tiver 10 de Força e o outro tiver 5, a Força resultante é 14. Caso ambos tenham valores negativos em um mesmo Atributo, ele é 0.
-    - É Imune a qualquer Condição negativa.
+    - É Imune a qualquer Condição negativa, com exceção de Morrendo.
     - O Vigor Máximo é a soma do Vigor Máximo dos dois.
     - Tem todas as Habilidades e Magias de ambos, além das Habilidades de Raça de cada um.
     - Os PVs Atuais e os PVs Máximos são somados, assim como os PMs Atuais e os PMs Máximos.
