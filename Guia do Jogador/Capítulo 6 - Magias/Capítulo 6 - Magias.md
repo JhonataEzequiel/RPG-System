@@ -12,14 +12,14 @@ Existem 6 categorias diferentes de Magias: Elementais, Ilusórias, Imaculadas, S
 
 Você também adiciona os Atributos requisitados ao dano de Magias de Dano e à cura de Magias de Cura. Caso uma mesma Magia tenha como Requisitos 3 Atributos diferentes, você escolhe 2 deles para os Testes, mas adiciona todos os 3 ao dano ou à cura.
 
-|Categoria|Atributos|
-|---|---|
-|Elementais|Inteligência|
-|Ilusórias|Inteligência ou Presença|
-|Imaculadas|Inteligência, Instinto ou Presença|
-|Sagradas|Instinto ou Presença|
-|Sanguíneas|Inteligência e Instinto|
-|Sombrias|Inteligência e Instinto|
+| Categoria  | Atributos                          |
+| ---------- | ---------------------------------- |
+| Elementais | Inteligência                       |
+| Ilusórias  | Inteligência ou Presença           |
+| Imaculadas | Inteligência, Instinto ou Presença |
+| Sagradas   | Instinto ou Presença               |
+| Sanguíneas | Inteligência e Instinto            |
+| Sombrias   | Inteligência e Instinto            |
 
 Todas as Magias de Dano causam instâncias de dano. Uma instância de dano é, por padrão, 1d6, independentemente da Magia. Analogamente, uma instância de cura é, por padrão, 1d6. O tipo do dano é especificado em cada Magia.
 
