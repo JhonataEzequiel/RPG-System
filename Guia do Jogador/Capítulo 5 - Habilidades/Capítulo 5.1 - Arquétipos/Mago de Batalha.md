@@ -1,21 +1,21 @@
 O Arquétipo do Mago de Batalha contém Habilidades que misturam estratégias marciais com efeitos mágicos.
 
-| Habilidade          | Custo de Pontos de Habilidade | Requisitos de Atributos                       | Requisitos de Habilidades                       | Outros Requisitos |
-| ------------------- | ----------------------------- | --------------------------------------------- | ----------------------------------------------- | ----------------- |
-| Energia Confiscada  | 1                             | 3 de Força e 1 de Instinto                    | –                                               | –                 |
-| Ataque Mágico Extra | 1                             | –                                             | "Provação" de Custo 1 do Arquétipo do Guerreiro | –                 |
-| Foco Menor          | 1                             | 3 de Destreza ou Força                        | –                                               | –                 |
-| Magia Corpo a Corpo | 1                             | 1 de Inteligência                             |                                                 |                   |
-| Vínculo Bélico      | 1                             | 3 de Instinto e 3 de Inteligência ou Presença | –                                               | –                 |
-| Memória Perfeita    | 1                             | 3 de Inteligência ou Presença                 | –                                               | –                 |
-| Forma Mágica        | 2                             | 4 de Força, 2 de Inteligência e 1 de Instinto | –                                               | –                 |
-| Um com os Céus      | 2                             | 5 de Destreza e 5 de Instinto                 | –                                               | –                 |
-| Mãos Espectrais     | 2                             | 3 de Força ou Destreza e 3 de Inteligência    | –                                               | –                 |
-| Um com a Terra      | 3                             | 10 de Destreza e 10 de Instinto               | "Um com os Céus" de Custo 2                     | –                 |
-| Respiração          | 3                             | 8 de Destreza e 1 de Instinto                 | –                                               | –                 |
-| Sol                 | 3                             | 10 de Instinto e 10 de Presença               | "Respiração" de Custo 3                         | –                 |
-| Lua                 | 3                             | 10 de Instinto e 10 de Presença               | "Respiração" de Custo 3                         | –                 |
-| Dor Permanente      | 3                             | 10 de Inteligência                            | –                                               | –                 |
+| Habilidade          | Custo de Pontos de Habilidade | Requisitos de Atributos                    | Requisitos de Habilidades                       | Outros Requisitos |
+| ------------------- | ----------------------------- | ------------------------------------------ | ----------------------------------------------- | ----------------- |
+| Energia Confiscada  | 1                             | 3 de Força e 1 de Instinto                 | –                                               | –                 |
+| Ataque Mágico Extra | 1                             | –                                          | "Provação" de Custo 1 do Arquétipo do Guerreiro | –                 |
+| Foco Menor          | 1                             | 3 de Destreza ou Força                     | –                                               | –                 |
+| Magia Corpo a Corpo | 1                             | 1 de Inteligência                          |                                                 |                   |
+| Vínculo Bélico      | 1                             | 3 de Instinto, Inteligência ou Presença    | –                                               | –                 |
+| Memória Perfeita    | 1                             | 3 de Inteligência ou Presença              | –                                               | –                 |
+| Forma Mágica        | 2                             | 4 de Força e 2 de Inteligência             | –                                               | –                 |
+| Um com os Céus      | 2                             | 5 de Destreza e 5 de Instinto              | –                                               | –                 |
+| Mãos Espectrais     | 2                             | 3 de Força ou Destreza e 3 de Inteligência | –                                               | –                 |
+| Um com a Terra      | 3                             | 10 de Destreza e 10 de Instinto            | "Um com os Céus" de Custo 2                     | –                 |
+| Respiração          | 3                             | 8 de Destreza e 1 de Instinto              | –                                               | –                 |
+| Sol                 | 3                             | 10 de Instinto e 10 de Presença            | "Respiração" de Custo 3                         | –                 |
+| Lua                 | 3                             | 10 de Instinto e 10 de Presença            | "Respiração" de Custo 3                         | –                 |
+| Dor Permanente      | 3                             | 10 de Inteligência                         | –                                               | –                 |
 
 ## Energia Confiscada
 
@@ -31,13 +31,13 @@ O Arquétipo do Mago de Batalha contém Habilidades que misturam estratégias ma
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Habilidades**: "Provação" de Custo 1 do Arquétipo do Guerreiro
 
-- **Ataque Mágico Extra** (Passiva | Requisitos de Uso: ter passado pelo menos pela Primeira Provação): em vez de usar o desconto de Vigor concedido por "Provação", você pode optar por conjurar uma Magia de custo base 0 como uma Ação Livre. Isso gasta um dos usos do desconto no Turno. Caso você tenha passado por ambas as Provações, ainda terá o outro uso disponível.
+- **Ataque Mágico Extra** (Passiva | Requisitos de Uso: ter passado pelo menos pela Primeira Provação): o desconto de Vigor concedido por "Provação" agora também vale para Ataques Mágicos, contanto que eles sejam feitos por meio de Arcanos Menores. Isso gasta um dos usos do desconto no Turno. Caso você tenha passado por ambas as Provações, ainda terá o outro uso disponível.
 
 ## Foco Menor
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Destreza ou Força
 
-- **Foco Menor** (Passiva): Magias de custo base 0 não têm mais Requisitos de Atributos.
+- **Foco Menor** (Passiva): Arcanos Menores não têm mais Requisitos de Atributos.
 
 ## Magia Corpo a Corpo
 
@@ -47,11 +47,11 @@ O Arquétipo do Mago de Batalha contém Habilidades que misturam estratégias ma
 
 ## Vínculo Bélico
 
-**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Instinto e 3 de Inteligência ou Presença
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Instinto, Inteligência ou Presença
 
-- **Vincular Arma** (Ativa | Alvo: uma Arma): você faz um ritual segurando uma Arma durante um Tratamento. Essa Arma fica vinculada a você, caso ela já não esteja vinculada a outra pessoa.
-- **Chamar Arma** (Ativa | Ação Livre | Alcance: ilimitado | Alvo: a Arma vinculada | Requisitos de Uso: você e a Arma estarem no mesmo plano de existência): você faz a Arma voltar às suas mãos apenas estendendo a mão, não importando a distância em que ela esteja.
-- **Teletransporte Bélico** (Ativa | Custo de Vigor: 6 | Custo de Mana: 2 | Alcance: ilimitado | Alvo: você | Limite de Usos: uma vez por Descanso | Requisitos de Uso: você e a Arma estarem no mesmo plano de existência; ter mãos desocupadas o suficiente para equipar a Arma): você se teletransporta para a localização da Arma vinculada. Você aparece no local onde ela estiver, já com ela equipada.
+- **Vincular Arma** (Ativa | Alvo: uma Arma): você faz um ritual segurando uma Arma durante um Tratamento. Você ou quem estiver aplicando o Tratamento em você deve ser bem-sucedido no Teste para iniciar o ritual, e você ainda ganha todos os benefícios do Tratamento. Essa Arma fica vinculada a você, caso ela já não esteja vinculada a outra pessoa.
+- **Chamar Arma** (Ativa | Ação Livre | Alcance: ilimitado | Alvo: a Arma vinculada | Requisitos de Uso: você e a Arma estarem no mesmo plano de existência): você faz a Arma voltar às suas mãos apenas estendendo a mão, não importando a distância em que ela esteja. Ela desvia de obstáculos ao longo do caminho, sempre achando o jeito mais rápido de chegar até você. Sua Arma não ataca alvos ao voltar para você.
+- **Teletransporte Bélico** (Ativa | Custo de Vigor: 6 | Custo de Mana: 10 | Alcance: ilimitado | Alvo: você | Limite de Usos: uma vez por Descanso | Requisitos de Uso: você e a Arma estarem no mesmo plano de existência; ter mãos desocupadas o suficiente para equipar a Arma): você se teletransporta para a localização da Arma vinculada. Você aparece no local onde ela estiver, já com ela equipada.
 
 ## Memória Perfeita
 
@@ -61,15 +61,29 @@ Você consegue se lembrar de qualquer acontecimento com perfeição e é particu
 
 - **Memória Perfeita** (Ativa | Ação Livre | Alcance: Deslocamento | Alvo: um inimigo | Limite de Usos: três vezes por Tratamento | Requisitos de Uso: estar no início de um Encontro): você escolhe um inimigo e, ao final do primeiro Turno do seu grupo no Encontro, descobre se ele possui alguma Defesa negativa. Ao final do segundo, você descobre as Defesas positivas dele. Ao final do terceiro, as Imunidades. Este efeito é limitado a um único alvo.
 
+## Cor Espectral
+
+**Custo de Pontos de Habilidade**: 1 | **Requisitos de Habilidades**: "Mãos Espectrais" de Custo 2
+
+- **Cor Espectral** (Ativa | Ação Livre | Requisitos de Uso: estar ativando as Mãos Espectrais): sempre que ativar as Mãos Espectrais, você define a cor delas, podendo ser Vermelhas ou Azuis. Existe também uma cor neutra, o Branco, que representa um estado em que as mãos não estão em foco de combate. Cada cor tem efeitos únicos, servindo como uma forma de expressar o estilo de luta do seu personagem.
+- **Cor Neutra** (Passiva | Requisitos de Uso: estar com as Mãos Espectrais Neutras): a cor neutra é a cor padrão das mãos, um branco um pouco acinzentado. Nela, as Mãos Espectrais podem carregar itens, como se fossem braços que ajudam com a carga extra, e você tem +15 de Capacidade de Carga. Caso qualquer uma das Mãos Espectrais esteja carregando algo, você ainda pode Atacar, mas sempre causa metade do dano.
+- **Cor Vermelha** (Passiva | Requisitos de Uso: estar com as Mãos Espectrais Vermelhas): as mãos possuem garras grandes, e a velocidade delas gera calor, o que causa um adicional de 1d12 de Dano Ígneo. Caso você obtenha um Sucesso Crítico no Teste de Ataque, o dano afeta todos em uma Esfera 1,5 com origem no local do impacto. Você escolhe se vai afetar aliados ou não.
+- **Cor Azul** (Passiva | Requisitos de Uso: estar com as Mãos Espectrais Azuis): as mãos azuis são capazes de conjurar uma esfera de energia mágica, por meio de "Esfera Azul".
+- **Esfera Azul** (Ativa | Custo de Vigor: 4 | Custo de Mana: 3 | Alcance: 4,5 metros | Alvo: uma Criatura | Duração: 1 Encontro | Requisitos de Uso: estar com as Mãos Espectrais Azuis): você conjura uma esfera de energia mágica que causa 2d8 + Inteligência de Dano Elétrico. O alvo faz uma Salvaguarda de Reflexos. O Dano Contínuo causado por este efeito não é cumulativo.
+    - **Falha Crítica**: igual à Falha, mas o Dano Elétrico Contínuo agora é de 1d6.
+    - **Falha**: o alvo também recebe 1d4 de Dano Elétrico Contínuo até o fim do Encontro.
+    - **Sucesso**: o alvo recebe apenas o dano inicial.
+    - **Sucesso Crítico**: o alvo anula o dano.
+
 ## Forma Mágica
 
-**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 4 de Força, 2 de Inteligência e 1 de Instinto
+**Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 4 de Força e 2 de Inteligência
 
 Seu corpo é particularmente ligado às propriedades da sua Mana que dizem respeito aos diferentes elementos. Você emana uma pequena aura em volta do corpo, quase como uma camada protetora. Ela surge naturalmente e é parte de quem você é.
 
 - **Forma Mágica** (Passiva): ao ser atingido por um Ataque Desarmado ou por um Ataque de uma Criatura que entre em contato direto com você, ou seja, que o toque (Armas não são afetadas), você causa 1d6 de Dano Elétrico, Ígneo ou Gélido, à sua escolha, à Criatura que o acertou.
     
-    Ao ser atingido, você também rola 1d6 e adiciona o resultado à sua Defesa contra o tipo de dano que o atingiu até o fim do Encontro. Esse bônus é cumulativo.
+    Ao ser atingido, você também rola 1d4 e adiciona o resultado à sua Defesa contra o tipo de dano que o atingiu até o fim do Encontro. Esse bônus é cumulativo.
     
 - **Alternar Aura** (Ativa | Ação Livre | Alvo: você): você desativa a aura de "Forma Mágica" ou a reativa.
 
@@ -80,33 +94,19 @@ Seu corpo é particularmente ligado às propriedades da sua Mana que dizem respe
 Seguindo um caminho de fé, você compreende aspectos metafísicos da vida e percebe que há milagres nas pequenas coisas. Seus cortes se tornam divinizados, e você aprende a seguir o caminho da espada.
 
 - **Um com os Céus** (Passiva | Requisitos de Uso: uma Arma com o Traço Lâmina): você causa um adicional de 1d8 de Dano Luminoso em cada Ataque com ela que cause Dano Cortante.
-- **Bênção dos Céus** (Passiva): você tem 2 Bênçãos em Salvaguardas de Vontade.
+- **Bênção dos Céus** (Passiva): você tem 1 Bênção em Salvaguardas de Vontade.
 
 ## Mãos Espectrais
 
 **Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Força ou Destreza e 3 de Inteligência
 
-Você só pode usar os efeitos desta Habilidade com ambas as mãos desocupadas, sem nada equipado, nem mesmo Armas de Punho.
+Você só pode usar os efeitos desta Habilidade com ambas as mãos desocupadas.
 
 - **Ativar Mãos Espectrais** (Ativa | Custo de Vigor: 1 | Requisitos de Uso: ter as mãos totalmente desocupadas): você cria mãos espectrais flutuantes que repetem os movimentos das suas. Elas são maiores do que braços normais, aumentando o alcance dos seus Ataques Desarmados em 3 metros. Você pode escolher entre causar Dano Cortante ou de Impacto com as mãos sempre que Atacar com elas.
 - **Desativar Mãos Espectrais** (Ativa | Custo de Vigor: 1): você desativa as Mãos Espectrais.
 - **Poder das Mãos** (Passiva | Requisitos de Uso: ter as mãos totalmente desocupadas): seus Ataques Desarmados feitos com as Mãos Espectrais somam a sua Inteligência ao dano. Caso conheça ao menos uma Magia, você tem 1 Bênção nos Testes desses Ataques.
     - Sempre que você enfrentar e derrotar uma Criatura Lendária (confira o Capítulo 7.3 – Criaturas), esses Ataques causam um adicional de 1d4 de dano, até um máximo de 4d4.
     - Ao atingir 10 de Inteligência, você também soma a sua Força ou a sua Destreza, à sua escolha, ao dano desses Ataques.
-- **Golpes Múltiplos** (Ativa | Custo de Vigor: 4 | Custo de Mana: 20 | Alvo: uma Criatura | Requisitos de Uso: ter as Mãos Espectrais ativas): você ataca o alvo uma vez pela esquerda e outra pela direita e finaliza com um golpe conjunto das duas mãos, na vertical. Você faz um único Teste de Ataque.
-    - **Falha Crítica**: igual à Falha, mas você também sofre os efeitos normais de uma Falha Crítica em um Ataque.
-    - **Falha**: você erra o golpe.
-    - **Sucesso**: você causa o dano de 3 Ataques Desarmados, como Dano de Impacto.
-    - **Sucesso Crítico**: o dano é dobrado.
-- **Cor** (Ativa | Ação Livre | Requisitos de Uso: estar ativando as Mãos Espectrais): sempre que ativar as Mãos Espectrais, você define a cor delas, podendo ser Vermelhas ou Azuis. Existe também uma cor neutra, o Branco, que representa um estado em que as mãos não estão em foco de combate. Cada cor tem efeitos únicos, servindo como uma forma de expressar o estilo de luta do seu personagem.
-- **Cor Neutra** (Passiva | Requisitos de Uso: estar com as Mãos Espectrais Neutras): a cor neutra é a cor padrão das mãos, um branco um pouco acinzentado. Nela, as Mãos Espectrais podem carregar itens, como se fossem braços que ajudam com a carga extra, e você tem +15 de Capacidade de Carga. Caso qualquer uma das Mãos Espectrais esteja carregando algo, você ainda pode Atacar, mas não pode usar "Golpes Múltiplos" e sempre causa metade do dano.
-- **Cor Vermelha** (Passiva | Requisitos de Uso: estar com as Mãos Espectrais Vermelhas): as mãos possuem garras grandes, e a velocidade delas gera calor, o que causa um adicional de 2d6 de Dano Ígneo. Caso você obtenha um Sucesso Crítico no Teste de Ataque, o dano afeta todos em uma Esfera 4,5 com origem no local do impacto. Você escolhe se vai afetar aliados ou não.
-- **Cor Azul** (Passiva | Requisitos de Uso: estar com as Mãos Espectrais Azuis): as mãos azuis são capazes de conjurar uma esfera de energia mágica, por meio de "Esfera Azul".
-- **Esfera Azul** (Ativa | Custo de Vigor: 4 | Custo de Mana: 3 | Alcance: 4,5 metros | Alvo: uma Criatura | Duração: 1 Encontro | Requisitos de Uso: estar com as Mãos Espectrais Azuis): você conjura uma esfera de energia mágica que causa 2d8 + seu Nível de Dano Elétrico. O alvo faz uma Salvaguarda de Reflexos. O Dano Contínuo causado por este efeito não é cumulativo.
-    - **Falha Crítica**: igual à Falha.
-    - **Falha**: o alvo também recebe 1d4 de Dano Elétrico Contínuo até o fim do Encontro.
-    - **Sucesso**: o alvo recebe apenas o dano inicial.
-    - **Sucesso Crítico**: igual ao Sucesso.
 
 ## Um com a Terra
 
@@ -114,8 +114,8 @@ Você só pode usar os efeitos desta Habilidade com ambas as mãos desocupadas, 
 
 Você agora se conecta com a natureza. Percebe o ciclo interminável de vida e morte e que há uma harmonia entre as coisas. Ainda que esteja sob influência de forças externas, seu espírito percebe que é completamente livre. Você chegou ao auge do caminho da espada.
 
-- **Um com a Terra** (Passiva): o dano adicional concedido por "Um com os Céus" passa a ser de 2d10. Você se torna Imune à Condição Encantado e, sempre que receber uma cura, recupera PVs adicionais iguais à metade da sua Destreza.
-- **Rejuvenescer** (Ativa | Custo de Vigor: 1 | Alvo: você | Limite de Usos: uma vez por Descanso): você recupera 2d8 + seu Nível PVs.
+- **Um com a Terra** (Passiva): o dano adicional concedido por "Um com os Céus" passa a ser de 1d12. Você se torna Imune à Condição Encantado e, sempre que receber uma cura, recupera PVs adicionais iguais à metade da sua Destreza.
+- **Rejuvenescer** (Ativa | Custo de Vigor: 1 | Alvo: você | Limite de Usos: uma vez por Descanso): você recupera 3d8 + seu Nível PVs.
 
 ## Respiração
 

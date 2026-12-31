@@ -1,27 +1,27 @@
 O Arquétipo do Pugilista contém Habilidades relacionadas à luta desarmada, especialmente direcionadas a golpes físicos diretos e ao controle de grupo.
 
-|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Força Natural|1|2 de Força ou Destreza|–|–|
-|Pontos de Pressão|1|3 de Força ou Destreza|"Força Natural" de Custo 1|–|
-|Mãos Versáteis|1|–|–|–|
-|Contra-Ataque em Cruz|1|3 de Força ou Destreza|–|–|
-|Gatilho Contínuo|1|5 de Força ou Destreza|–|–|
-|Revés Inesperado|1|3 de Força ou Destreza|–|–|
-|Submissão|1|–|"Agarrar" de Custo 2|–|
-|Danificar Tímpanos|1|3 de Força|–|–|
-|Resina Corporal|2|–|–|–|
-|Estremecer|2|6 de Força|–|–|
-|Agarrar|2|3 de Força|–|–|
-|Luta Agarrada|2|3 de Destreza|"Agarrar" de Custo 2|–|
-|Mata-Leão|2|5 de Força|"Submissão" de Custo 1|–|
-|Corte Ilusório|3|–|"Mãos Versáteis" de Custo 1|–|
-|Cérebro do Demônio|3|10 de Instinto|–|–|
-|Costas do Demônio|3|10 de Força|–|–|
-|Mandíbula do Demônio|3|10 de Força|–|–|
-|Assassino Instantâneo do Inferno|3|–|"Cérebro do Demônio" de Custo 3, "Costas do Demônio" de Custo 3, "Mandíbula do Demônio" de Custo 3|–|
-|Poder Absurdo|3|10 de Força|–|–|
-|Corta-Fôlego|3|10 de Força|–|–|
+| Habilidade                       | Custo de Pontos de Habilidade | Requisitos de Atributos | Requisitos de Habilidades                                                                          | Outros Requisitos |
+| -------------------------------- | ----------------------------- | ----------------------- | -------------------------------------------------------------------------------------------------- | ----------------- |
+| Força Natural                    | 1                             | 2 de Força ou Destreza  | –                                                                                                  | –                 |
+| Pontos de Pressão                | 1                             | 3 de Força ou Destreza  | "Força Natural" de Custo 1                                                                         | –                 |
+| Mãos Versáteis                   | 1                             | –                       | –                                                                                                  | –                 |
+| Contra-Ataque em Cruz            | 1                             | 3 de Força ou Destreza  | –                                                                                                  | –                 |
+| Gatilho Contínuo                 | 1                             | 5 de Força ou Destreza  | –                                                                                                  | –                 |
+| Revés Inesperado                 | 1                             | 3 de Força ou Destreza  | –                                                                                                  | –                 |
+| Submissão                        | 1                             | –                       | "Agarrar" de Custo 2                                                                               | –                 |
+| Danificar Tímpanos               | 1                             | 3 de Força              | –                                                                                                  | –                 |
+| Resina Corporal                  | 2                             | –                       | –                                                                                                  | –                 |
+| Estremecer                       | 2                             | 6 de Força              | –                                                                                                  | –                 |
+| Agarrar                          | 2                             | 3 de Força              | –                                                                                                  | –                 |
+| Luta Agarrada                    | 2                             | 3 de Destreza           | "Agarrar" de Custo 2                                                                               | –                 |
+| Mata-Leão                        | 2                             | 5 de Força              | "Submissão" de Custo 1                                                                             | –                 |
+| Corte Ilusório                   | 3                             | –                       | "Mãos Versáteis" de Custo 1                                                                        | –                 |
+| Cérebro do Demônio               | 3                             | 10 de Instinto          | –                                                                                                  | –                 |
+| Costas do Demônio                | 3                             | 10 de Força             | –                                                                                                  | –                 |
+| Mandíbula do Demônio             | 3                             | 10 de Força             | –                                                                                                  | –                 |
+| Assassino Instantâneo do Inferno | 3                             | –                       | "Cérebro do Demônio" de Custo 3, "Costas do Demônio" de Custo 3, "Mandíbula do Demônio" de Custo 3 | –                 |
+| Poder Absurdo                    | 3                             | 10 de Força             | –                                                                                                  | –                 |
+| Corta-Fôlego                     | 3                             | 10 de Força             | –                                                                                                  | –                 |
 
 ## Força Natural
 
