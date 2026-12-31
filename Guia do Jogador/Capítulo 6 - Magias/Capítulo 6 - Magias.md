@@ -63,6 +63,8 @@ Uma vez que você atenda aos Requisitos necessários para conjurar uma Magia esp
 
 O custo base de uma Magia é o custo que ela tem sem nenhuma Metamagia aplicada, seja ela geral ou exclusiva. O custo final de uma Magia é o valor final de PMs a ser gasto depois que todas as Metamagias desejadas forem aplicadas. Magias de custo base 0 são chamadas de Arcanos Menores.
 
+Caso um efeito afete todas as Magias, os Arcanos Menores também serão afetados. Caso esteja especificado que apenas os Arcanos Menores são afetados, então as outras Magias não serão. O mesmo é válido para efeitos que afetam Magias somente a partir de um certo custo de PMs, seja o base ou o final.
+
 A Metamagia é uma alteração direta nas características básicas da Mana necessária para conjurar uma Magia. Algumas Criaturas conseguem impedir modificações em demasia devido ao poder massivo que possuem e à maneira como interagem com a Mana. Em Encontros com Criaturas Lendárias (confira o Capítulo 7.3 – Detalhando as Criaturas), você só poderá aplicar até 5 efeitos metamágicos (Metamagias) em uma mesma Magia. Cada aplicação conta como 1 efeito, mesmo que seja de uma Metamagia repetida. Por exemplo, aplicar a mesma Metamagia 3 vezes conta como 3 efeitos. Em outros Encontros, não há limite para a quantidade de efeitos.
 
 Sem PMs suficientes, é impossível aplicar qualquer efeito metamágico. Você pode aplicar várias Metamagias antes de conjurar uma Magia e pode repeti-las, desde que respeite o limite de PMs. Aplicar uma Metamagia não tem custo adicional de Vigor.
