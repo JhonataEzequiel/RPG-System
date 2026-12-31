@@ -26,13 +26,13 @@ O Arquétipo do Velocista contém Habilidades relacionadas ao uso e ao aumento d
 
 Explorar o mundo com pouca bagagem é algo que você preza.
 
-- **Leve como uma Pena** (Passiva | Requisitos de Uso: carregar menos da metade da sua Capacidade de Carga): sempre que for bem-sucedido em um Tratamento ou for alvo de um Tratamento bem-sucedido, você recupera PVs e PMs adicionais iguais ao seu Nível. Você também tem +3 metros de Deslocamento.
+- **Leve como uma Pena** (Passiva | Requisitos de Uso: carregar até 7 de Peso): sempre que for bem-sucedido em um Tratamento ou for alvo de um Tratamento bem-sucedido, você recupera PVs e PMs adicionais iguais ao seu Nível. Você também tem +1,5 metros de Deslocamento.
 
 ## Escalador
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 5 de Destreza ou Força
 
-- **Escalador** (Passiva): você tem 3 Bênçãos em Testes de Atletismo para escalar algo fora de combate e 2 Bênçãos em combate.
+- **Escalador** (Passiva): você tem 2 Bênçãos em Testes de Atletismo para escalar algo fora de combate e 1 Bênção em combate.
 
 ## Coração Forte
 
@@ -45,19 +45,19 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 4 de Destreza
 
 - **Sonido** (Passiva): ao Correr, o seu Deslocamento aumenta em 9 metros. Os 9 metros são somados apenas após o Deslocamento ser dobrado por Correr.
-- **Distorção Veloz** (Ativa | Ação de Movimento | Custo de Vigor: 1 | Custo de Mana: 5): você realiza a Ação Correr.
+- **Distorção Veloz** (Ativa | Ação de Movimento | Custo de Vigor: 1 | Custo de Mana: 4): você realiza a Ação Correr.
 
 ## Pulo Duplo
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Destreza e 1 de Inteligência
 
-- **Pulo Duplo** (Passiva): você pode executar um segundo pulo enquanto estiver no ar. Uma pequena quantidade de Mana se concentra na ponta dos seus pés, impulsionando você para cima. Você não gasta PMs para isso, mas o segundo pulo custa 1 de Vigor, como qualquer pulo. Ele não conta para o seu Deslocamento.
+- **Pulo Duplo** (Passiva): você pode executar um segundo pulo enquanto estiver no ar. Uma pequena quantidade de Mana se concentra na ponta dos seus pés, impulsionando você para cima. Você não gasta PMs para isso, semelhante a um Arcano Menor, mas o segundo pulo custa 1 de Vigor, como qualquer pulo.
 
 ## Adrenalina
 
 **Custo de Pontos de Habilidade**: 1
 
-- **Adrenalina** (Passiva | Duração: 1 Encontro): sempre que tomar uma Poção ou receber os efeitos de uma de alguma forma, o seu Deslocamento aumenta em 3 metros. Esse efeito é cumulativo.
+- **Adrenalina** (Passiva | Duração: 1 Encontro): sempre que tomar uma Poção ou receber os efeitos de uma de alguma forma, o seu Deslocamento aumenta em 1,5 metros. Esse efeito é cumulativo.
 
 ## Folha na Água
 
@@ -71,8 +71,7 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 
 - **Investida** (Ativa | Ação de Movimento | Custo de Vigor: 4 | Alcance: 2 x Deslocamento | Alvo: um inimigo que você possa ver | Duração: até o início do seu próximo Turno): você avança contra o alvo e o Ataca com 1 Bênção. Pela duração, Ataques à Distância contra você têm 1 Maldição. Você ainda pode ser alvo de Ataques de Oportunidade.
     
-    Caso esteja Furtivo, em vez de 1 Bênção, você recebe 2 Bênçãos desta Habilidade, além da concedida por estar Furtivo, e causa +5 de dano caso acerte.
-    
+    Caso esteja Furtivo, em vez de 1 Bênção, você recebe 2 Bênçãos desta Habilidade, além da concedida por estar Furtivo, e causa +5 de dano caso acerte, mas a Investida custa 5 de Vigor para ser utilizada.
 
 ## Velocidade de Gato
 
@@ -90,7 +89,7 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 
 **Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 6 de Destreza
 
-- **Desfoque** (Passiva | Requisitos de Uso: estar Invisível): o seu Deslocamento aumenta em metade do valor dele. Esse valor é arredondado para cima até ser um múltiplo de 1,5 (uma exceção à regra de arredondamento).
+- **Desfoque** (Passiva | Requisitos de Uso: estar Invisível): o seu Deslocamento aumenta em metade do valor dele. Esse valor é arredondado para cima até ser um múltiplo de 1,5.
 
 ## Guepardo
 
@@ -118,7 +117,7 @@ Explorar o mundo com pouca bagagem é algo que você preza.
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Destreza
 
-- **Blitzkrieg** (Ativa | Custo de Vigor: 6 | Custo de Mana: 25 | Alcance: Deslocamento | Alvo: uma Criatura | Duração: 4 Rodadas | Requisitos de Uso: estar Furtivo ou ter pelo menos 2 aliados Adjacentes ao alvo): você faz um Teste de Investigação ou de Percepção para identificar um ponto cego do alvo. A CD é a Evasão dele.
+- **Blitzkrieg** (Ativa | Custo de Vigor: 6 | Custo de Mana: 25 | Alcance: Deslocamento | Alvo: uma Criatura | Duração: 2 Rodadas | Requisitos de Uso: estar Furtivo ou ter pelo menos 2 aliados Adjacentes ao alvo): você faz um Teste de Investigação ou de Percepção para identificar um ponto cego do alvo. A CD é a Evasão dele.
     
     - **Falha Crítica**: igual à Falha.
     - **Falha**: o efeito se encerra, e você não gasta a Mana.
@@ -126,18 +125,17 @@ Explorar o mundo com pouca bagagem é algo que você preza.
     - **Sucesso Crítico**: igual ao Sucesso.
     
     Este movimento não provoca Ataques de Oportunidade e ignora Terreno Difícil.
-    
 
 ## Relâmpago de Plasma
 
 **Custo de Pontos de Habilidade**: 3
 
-- **Relâmpago de Plasma** (Ativa | Custo de Vigor: 6 | Custo de Mana: todos os seus PMs, com um mínimo de 20 | Alcance: Deslocamento | Alvo: todos os inimigos | Requisitos de Uso: ter pelo menos 48 metros de Deslocamento): você se move tão rápido, e golpeia os inimigos com tanta ferocidade, que os seus golpes parecem feixes de luz. Você ataca todos os alvos ao mesmo tempo, causando o dano de 3 Ataques Corpo a Corpo em cada um deles. Você retorna à sua posição inicial ao fim do seu Turno, e este efeito não provoca Ataques de Oportunidade. Ele sempre acerta.
+- **Relâmpago de Plasma** (Ativa | Custo de Vigor: 7 | Custo de Mana: todos os seus PMs, com um mínimo de 30 | Alcance: Deslocamento | Alvo: todos os inimigos | Requisitos de Uso: ter pelo menos 48 metros de Deslocamento): você se move tão rápido, e golpeia os inimigos com tanta ferocidade, que os seus golpes parecem feixes de luz. Você ataca todos os alvos ao mesmo tempo, causando o dano de 3 Ataques Corpo a Corpo em cada um deles. Você retorna à sua posição inicial ao fim do seu Turno, e este efeito não provoca Ataques de Oportunidade. Ele sempre acerta.
 
 ## Monarca do Movimento
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Destreza
 
-- **Monarca do Movimento** (Ativa | Custo de Vigor: 4 | Custo de Mana: 30 | Duração: até o início do seu próximo Turno): você se concentra internamente, preparando-se para arrancar. Os seus reflexos também melhoram significativamente. A sua Evasão aumenta em 3, você tem 2 Bênçãos em Salvaguardas de Reflexos e recebe +9 metros de Deslocamento. Você ignora quaisquer penalidades de Deslocamento, independentemente da origem.
+- **Monarca do Movimento** (Ativa | Custo de Vigor: 4 | Custo de Mana: 30 | Duração: até o início do seu próximo Turno): você se concentra internamente, preparando-se para arrancar. Os seus reflexos também melhoram significativamente. A sua Evasão aumenta em 2, você tem 1 Bênção em Salvaguardas de Reflexos e recebe +9 metros de Deslocamento. Você ignora quaisquer penalidades de Deslocamento, independentemente da origem.
     
     Por último, caso não sofra dano até o início do seu próximo Turno, a duração é estendida por mais um Turno. Ela continua sendo estendida enquanto você cumprir essa condição.
