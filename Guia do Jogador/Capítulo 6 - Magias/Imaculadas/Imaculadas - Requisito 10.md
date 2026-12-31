@@ -33,4 +33,4 @@ Você conjura nas mãos um pequeno projétil mágico, uma esfera branca, e o dis
 
 **Requisitos de Atributos**: 10 de Presença | **Conjuração**: 4 de Vigor | **Custo de Mana**: 20 PMs | **Área**: Esfera 36 | **Duração**: 3 Rodadas
 
-Você manipula as leis da causalidade em um nível intrínseco, deixando-as completamente aleatórias. Todas as Criaturas na área, incluindo você, deixam de ter qualquer bônus ou penalidade em Testes e rolagens de dados. Isso inclui Bênçãos, Maldições e quaisquer outros efeitos similares. A CD de todas as Salvaguardas passa a ser 10.
+Você manipula as leis da causalidade em um nível intrínseco, deixando-as completamente aleatórias. Todas as Criaturas na área, incluindo você, deixam de ter qualquer bônus ou penalidade em Testes e rolagens de dados. Isso inclui Bênçãos, Maldições e quaisquer outros efeitos similares. A CD de todas as Salvaguardas passa a ser 10, e não existem mais resultados automáticos enquanto a Magia durar.

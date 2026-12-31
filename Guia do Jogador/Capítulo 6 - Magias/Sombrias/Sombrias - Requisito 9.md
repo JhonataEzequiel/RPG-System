@@ -1,8 +1,8 @@
-|Magia|Custo de Mana|Requisitos de Atributos|
-|---|---|---|
-|Contaminação|10 PMs|9 de Inteligência e 9 de Instinto|
-|Quebra Ossos|15 PMs|9 de Inteligência e 9 de Instinto|
-|Melancolia Sombria|18 PMs|9 de Inteligência e 9 de Instinto|
+| Magia              | Custo de Mana | Requisitos de Atributos           |
+| ------------------ | ------------- | --------------------------------- |
+| Contaminação       | 10 PMs        | 9 de Inteligência e 9 de Instinto |
+| Quebra Ossos       | 15 PMs        | 9 de Inteligência e 9 de Instinto |
+| Melancolia Sombria | 18 PMs        | 9 de Inteligência e 9 de Instinto |
 
 ## Contaminação
 
