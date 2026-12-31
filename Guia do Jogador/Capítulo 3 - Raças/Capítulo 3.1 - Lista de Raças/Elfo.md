@@ -42,4 +42,4 @@ Os Elfos Negros possuem tonalidades de pele mais acinzentadas ou levemente roxas
 
 #### Teletransporte Curto
 
-- **Teletransporte Curto** (Ativa | Ação de Movimento | Custo de Vigor: 1 | Custo de Mana: 1 | Alcance: 2 x Deslocamento + 1,5 metro): você se teletransporta para um local livre, dentro do alcance, que você consiga ver. Efeitos que diminuam o seu Deslocamento são ignorados nesse cálculo, e efeitos que o aumentem ampliam a distância máxima. O teletransporte não provoca Ataques de Oportunidade. Como exceção à Condição Agarrado, você pode usar este efeito mesmo Agarrado, e ele encerra essa Condição.
+- **Teletransporte Curto** (Ativa | Ação de Movimento | Custo de Vigor: 1 | Custo de Mana: 2 | Alcance: 2 x Deslocamento + 1,5 metro): você se teletransporta para um local livre, dentro do alcance, que você consiga ver. Efeitos que diminuam o seu Deslocamento são ignorados nesse cálculo, e efeitos que o aumentem ampliam a distância máxima. O teletransporte não provoca Ataques de Oportunidade. Como exceção à Condição Agarrado, você pode usar este efeito mesmo Agarrado, e ele encerra essa Condição.

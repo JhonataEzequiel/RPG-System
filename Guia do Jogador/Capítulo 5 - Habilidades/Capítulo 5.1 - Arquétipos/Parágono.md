@@ -1,29 +1,29 @@
 O Arquétipo do Parágono diz respeito ao indivíduo que atingiu o ápice de suas capacidades naturais, servindo como modelo para a sua espécie.
 
-|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Artesão de Runas|3|–|–|ser Anão; estar no Nível 10 ou superior|
-|Adaptação Élfica Superior|3|–|–|ser Alto Elfo; estar no Nível 10 ou superior|
-|Visão Melhorada|3|–|–|ser Elfo da Floresta; estar no Nível 10 ou superior|
-|Onipresença|3|–|–|ser Elfo Negro; estar no Nível 10 ou superior|
-|Muralha de Cristal|3|–|–|ser Gnomo Feérico; estar no Nível 10 ou superior|
-|Floresta Interior|3|–|–|ser Gnomo da Natureza; estar no Nível 10 ou superior|
-|Pequeno Prodígio|3|–|–|ser Halfling; estar no Nível 10 ou superior|
-|Potencial Infinito|3|–|–|ser Humano; estar no Nível 10 ou superior|
-|Aurora Aprimorada|3|–|–|ser Siderium; estar no Nível 10 ou superior|
-|Crepúsculo|3|–|–|ser Siderium Noturno; estar no Nível 10 ou superior|
-|Resiliência de Tartaruga|3|–|–|ser Tártaro; estar no Nível 10 ou superior|
-|Transmutar Essência|3|–|–|ser Cait-Sith; estar no Nível 10 ou superior|
-|Barriga de Sapo|3|–|–|ser Gama; estar no Nível 10 ou superior|
-|Espectro Final|3|–|–|ser Okuri; estar no Nível 10 ou superior|
-|Atestado de Vida|3|–|–|ser Revenã Zumbi; estar no Nível 10 ou superior|
-|Esqueleto Assustador e Amedrontador|3|–|–|ser Revenã Esqueleto; estar no Nível 10 ou superior|
+| Habilidade                          | Custo de Pontos de Habilidade | Requisitos de Atributos | Requisitos de Habilidades | Outros Requisitos                                    |
+| ----------------------------------- | ----------------------------- | ----------------------- | ------------------------- | ---------------------------------------------------- |
+| Coração de Aço                      | 3                             | –                       | –                         | ser Anão; estar no Nível 10 ou superior              |
+| Adaptação Élfica Superior           | 3                             | –                       | –                         | ser Alto Elfo; estar no Nível 10 ou superior         |
+| Visão Melhorada                     | 3                             | –                       | –                         | ser Elfo da Floresta; estar no Nível 10 ou superior  |
+| Onipresença                         | 3                             | –                       | –                         | ser Elfo Negro; estar no Nível 10 ou superior        |
+| Muralha de Cristal                  | 3                             | –                       | –                         | ser Gnomo Feérico; estar no Nível 10 ou superior     |
+| Floresta Interior                   | 3                             | –                       | –                         | ser Gnomo da Natureza; estar no Nível 10 ou superior |
+| Pequeno Prodígio                    | 3                             | –                       | –                         | ser Halfling; estar no Nível 10 ou superior          |
+| Potencial Infinito                  | 3                             | –                       | –                         | ser Humano; estar no Nível 10 ou superior            |
+| Aurora Aprimorada                   | 3                             | –                       | –                         | ser Siderium; estar no Nível 10 ou superior          |
+| Crepúsculo                          | 3                             | –                       | –                         | ser Siderium Noturno; estar no Nível 10 ou superior  |
+| Resiliência de Tartaruga            | 3                             | –                       | –                         | ser Tártaro; estar no Nível 10 ou superior           |
+| Transmutar Essência                 | 3                             | –                       | –                         | ser Cait-Sith; estar no Nível 10 ou superior         |
+| Barriga de Sapo                     | 3                             | –                       | –                         | ser Gama; estar no Nível 10 ou superior              |
+| Espectro Final                      | 3                             | –                       | –                         | ser Okuri; estar no Nível 10 ou superior             |
+| Atestado de Vida                    | 3                             | –                       | –                         | ser Revenã Zumbi; estar no Nível 10 ou superior      |
+| Esqueleto Assustador e Amedrontador | 3                             | –                       | –                         | ser Revenã Esqueleto; estar no Nível 10 ou superior  |
 
-## Artesão de Runas
+## Coração de Aço
 
 **Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Anão; estar no Nível 10 ou superior
 
-- **Artesão de Runas** (Passiva): você ganha uma segunda cópia de cada uma das suas Runas. As cópias só podem ser colocadas em equipamentos diferentes dos das Runas originais e seguem as mesmas regras delas.
+- **Coração de Aço** (Passiva): você pode agir sempre que quiser, seja no seu Turno ou no de Inimigos. Além disso, você ganha +1 de Vigor Máximo permanentemente.
 
 ## Adaptação Élfica Superior
 
@@ -75,12 +75,6 @@ O Arquétipo do Parágono diz respeito ao indivíduo que atingiu o ápice de sua
 
 - **Aurora Aprimorada** (Passiva): o limite de cargas de Aurora que você pode ter ao mesmo tempo aumenta em 1.
 
-## Crepúsculo
-
-**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Siderium Noturno; estar no Nível 10 ou superior
-
-- **Crepúsculo** (Passiva): o Limite de Usos de "Brilho Estelar" passa a ser de uma vez por Encontro, em vez de uma vez por Descanso.
-
 ## Resiliência de Tartaruga
 
 **Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Tártaro; estar no Nível 10 ou superior
@@ -113,7 +107,7 @@ Você só pode engolir uma Criatura por vez.
     - **Sucesso**: você é forçado a cuspi-la.
     - **Sucesso Crítico**: igual ao Sucesso.
     
-    Caso a Criatura engolida seja Imune a Dano Ácido, o Vigor Máximo dela não é reduzido, e ela tem 1 Bênção em Testes de Ataque contra você. Se você engolir uma Criatura do seu Tamanho, a sua barriga cresce para acomodá-la, e o seu Tamanho aumenta em uma categoria enquanto ela estiver engolida.
+    Caso a Criatura engolida seja Imune a Dano Ácido, o Vigor Máximo dela não é reduzido, e ela tem 1 Bênção em Testes de Ataque contra você. Se você engolir uma Criatura do seu Tamanho, a sua barriga cresce para acomodá-la, e o seu Tamanho aumenta em uma categoria enquanto ela estiver engolida. Você só pode engolir uma Criatura por vez.
     
 - **Cuspir Criatura** (Ativa | Custo de Vigor: 1 | Alvo: uma Criatura engolida): você cospe o alvo em um local Adjacente a você.
 
@@ -127,8 +121,8 @@ Você só pode engolir uma Criatura por vez.
 
 **Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Revenã Zumbi; estar no Nível 10 ou superior
 
-- **Atestado de Vida** (Passiva): curas que antes não funcionavam em você, como a Magia "Cura Menor", passam a funcionar. Você também deixa de ser afetado negativamente por Magias e outros efeitos, causados por você ou por aliados, que normalmente prejudicariam Mortos-Vivos.
-- **Absorver Trevas** (Passiva): a cada instância de Dano Sombrio que receber, a cura da sua próxima "Regeneração dos Mortos" aumenta em 1d6, até um máximo de 5d6. O Dano Sombrio não pode ter sido causado por você nem por aliados.
+- **Atestado de Vida** (Passiva): curas que antes não funcionavam em você, como a Magia "Cura Menor", passam a funcionar. Você também deixa de ser afetado negativamente por Magias e outros efeitos, causados por você ou por aliados, que normalmente prejudicariam Mortos-Vivos de alguma forma única. Você é tratado como uma Criatura normal para esses efeitos.
+- **Absorver Trevas** (Passiva): a cada instância de Dano Sombrio que receber, a cura da sua próxima "Regeneração dos Mortos" aumenta em 1d6, até um máximo de 5d6.
 
 ## Esqueleto Assustador e Amedrontador
 
