@@ -30,7 +30,7 @@ Uma pequena corrente de água começa a serpentear pelo campo de batalha e se di
 Você escolhe um dos 3 elementos (Ígneo, Elétrico ou Gélido) e muda temporariamente a composição do seu corpo para ele, ficando Imune ao tipo de dano escolhido pela duração.
 
 - **Aura Elemental** (Custo de Mana adicional: 11): você cria ao seu redor uma aura que emana o poder do elemento escolhido, em uma Esfera 4,5 centrada em você. A duração da Magia passa a ser de 3 Rodadas, e todas as Criaturas que terminarem o Turno dentro da aura fazem uma Salvaguarda de Reflexos. A aura não é um Ataque.
-    - **Falha Crítica**: igual à Falha.
+    - **Falha Crítica**: a Criatura recebe o dobro de dano.
     - **Falha**: a Criatura recebe uma instância de dano do elemento escolhido.
     - **Sucesso**: a Criatura recebe metade do dano.
-    - **Sucesso Crítico**: igual ao Sucesso.
+    - **Sucesso Crítico**: a Criatura não recebe dano.

@@ -9,7 +9,7 @@
 
 **Requisitos de Atributos**: 6 de Inteligência | **Conjuração**: 4 de Vigor | **Custo de Mana**: 18 PMs | **Alcance**: 18 metros | **Área**: Cilindro 9 x 18 | **Duração**: 3 Rodadas
 
-Você cria uma nuvem negra circular, a 18 metros do chão, que faz chover magma no local. Uma Criatura que termine o Turno debaixo da nuvem recebe uma instância de Dano Ígneo. No início do seu próximo Turno, a área abaixo da nuvem se torna Terreno Difícil. Esta Magia não é um Ataque.
+Você cria uma nuvem negra circular, a 18 metros do chão, que faz chover magma no local, causando Dano ígneo Persistente. No início do seu próximo Turno, a área abaixo da nuvem se torna Terreno Difícil. Esta Magia não é um Ataque.
 
 ## Caminho de Gelo
 
@@ -19,7 +19,7 @@ O chão abaixo dos seus pés é temporariamente congelado, o que torna possível
 
 Caso você tenha 10 de Inteligência, um inimigo que terminar o Turno no caminho também recebe uma instância de Dano Gélido. Você não adiciona Atributos a esse dano.
 
-- **Trilha Estendida** (Custo de Mana adicional: 0): a largura do caminho aumenta em 3 metros.
+- **Trilha Estendida** (Custo de Mana adicional: 2): a largura do caminho aumenta em 4,5 metros.
 
 ## Ventania
 
@@ -27,7 +27,7 @@ Caso você tenha 10 de Inteligência, um inimigo que terminar o Turno no caminho
 
 Você cria uma ventania à sua frente, empurrando qualquer Criatura que esteja na área. Todas elas fazem uma Salvaguarda de Fortitude. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: igual à Falha, mas a distância de empurrão aumenta em 9 metros, totalizando 18 metros.
 
 **Falha**: a Criatura é empurrada 9 metros em relação à posição inicial, recebe uma instância de Dano de Impacto ao cair no chão e fica Caída.
 

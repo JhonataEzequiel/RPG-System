@@ -1,25 +1,21 @@
-| Magia         | Custo de Mana | Requisitos de Atributos |
-| ------------- | ------------- | ----------------------- |
-| Lança de Raio | 5 PMs         | 8 de Inteligência       |
-| Terremoto     | 8 PMs         | 8 de Inteligência       |
-| Domo de Gelo  | 13 PMs        | 8 de Inteligência       |
-| Geoforça      | 5 PMs         | 8 de Inteligência       |
+|Magia|Custo de Mana|Requisitos de Atributos|
+|---|---|---|
+|Lança de Raio|5 PMs|8 de Inteligência|
+|Terremoto|8 PMs|8 de Inteligência|
+|Domo de Gelo|13 PMs|8 de Inteligência|
+|Geoforça|5 PMs|8 de Inteligência|
 
 ## Lança de Raio
 
 **Requisitos de Atributos**: 8 de Inteligência | **Conjuração**: 4 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: 48 metros | **Alvo**: uma Criatura
 
-Você canaliza um raio na palma da sua mão e o arremessa contra o alvo. Caso o Ataque acerte, o alvo faz uma Salvaguarda de Reflexos.
+Você canaliza um raio na palma da sua mão e o arremessa contra o alvo.
 
-**Falha Crítica**: igual à Falha.
+**Sucesso**: o alvo recebe uma instância de Dano Elétrico e uma instância de Dano Perfurante.
 
-**Falha**: o alvo recebe uma instância de Dano Elétrico e uma instância de Dano Perfurante.
+**Sucesso Crítico**: o alvo recebe o dobro do dano, e o raio salta para outra Criatura Adjacente a ele, à sua escolha, que recebe uma instância de Dano Elétrico.
 
-**Sucesso**: o alvo recebe apenas metade do Dano Elétrico.
-
-**Sucesso Crítico**: igual ao Sucesso.
-
-- **Segundo Raio** (Custo de Mana adicional: 6): você conjura esta Magia uma segunda vez no mesmo Turno por apenas 2 de Vigor. Nesse caso, caso o Ataque acerte, o alvo não faz a Salvaguarda e recebe o dano completo.
+- **Segundo Raio** (Custo de Mana adicional: 6): você conjura esta Magia uma segunda vez no mesmo Turno por apenas 2 de Vigor.
 - **Área Energizada** (Custo de Mana adicional: 24): você energiza uma Esfera 3 centrada no local do impacto do raio. Pelo resto do Encontro, qualquer Criatura que terminar o Turno dentro da área recebe uma instância de Dano Elétrico e tem 1 Maldição em Salvaguardas de Reflexos até o fim do Encontro.
 
 ## Terremoto
@@ -28,13 +24,13 @@ Você canaliza um raio na palma da sua mão e o arremessa contra o alvo. Caso o 
 
 Um pequeno terremoto toma conta da área, afetando as Criaturas em contato com o solo. Elas fazem uma Salvaguarda de Reflexos. Você não adiciona Atributos ao dano desta Magia. Você é Imune aos efeitos dela, mas os seus aliados não são. Estruturas recebem 6 instâncias de Dano de Impacto. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: a Criatura recebe o dobro do dano, fica Caída e uma fenda prende as suas pernas, deixando-a Agarrada até o fim do próximo Turno dela.
 
 **Falha**: a Criatura recebe uma instância de Dano de Impacto e fica Caída.
 
 **Sucesso**: a Criatura recebe apenas o dano.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a Criatura mantém o equilíbrio e não recebe dano.
 
 ## Domo de Gelo
 
