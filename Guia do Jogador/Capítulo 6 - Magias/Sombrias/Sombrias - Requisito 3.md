@@ -17,7 +17,7 @@ Uma pequena nuvem cobre a retina do alvo, que faz uma Salvaguarda de Vontade.
 
 **Sucesso**: o alvo se sente um pouco desnorteado e recebe Atordoado 1 pela duração.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo não é afetado.
 
 ## Frio Noturno
 
@@ -29,15 +29,11 @@ Você conjura próximo do alvo uma frente fria de aspecto sombrio, que rapidamen
 
 **Requisitos de Atributos**: 3 de Inteligência e 3 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 8 PMs | **Alcance**: 24 metros | **Área**: Esfera 3 centrada em cada cadáver
 
-Você faz os cadáveres no alcance explodirem, até um máximo de 10 ao mesmo tempo. Mortos-Vivos ativos não são considerados cadáveres. Cada Criatura na área de uma explosão faz uma Salvaguarda de Fortitude. Um cadáver com algum membro do corpo faltando causa apenas metade do dano. Uma Criatura pode ser alvo de múltiplas explosões. Esta Magia não é um Ataque.
+Você faz os cadáveres no alcance explodirem, até um máximo de 10 ao mesmo tempo. Mortos-Vivos ativos não são considerados cadáveres. Cada Criatura na área de uma explosão é alvo de um Ataque. Um cadáver com algum membro do corpo faltando causa apenas metade do dano. Uma Criatura pode ser alvo de múltiplas explosões.
 
-**Falha Crítica**: igual à Falha.
+**Sucesso**: a Criatura recebe uma instância de Dano Ígneo.
 
-**Falha**: a Criatura recebe uma instância de Dano Ígneo.
-
-**Sucesso**: a Criatura recebe metade do dano.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a Criatura recebe o dobro do dano e fica Caída.
 
 ## Golem Zumbi
 

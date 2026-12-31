@@ -25,10 +25,10 @@ Você conjura, em um local dentro do alcance, um Golem de Sangue criado completa
 - **Atacar** (2 de Vigor): o golem molda o corpo na hora do Ataque, fazendo com que as mãos tenham a aparência e a funcionalidade de uma Espada Longa, uma Maça ou uma Maça-Estrela (confira o Capítulo 4.2 – Armas). O Ataque causa uma instância de dano, sem adicionar Atributos, do tipo da Arma escolhida.
 - **Defender** (Reação, 2 de Vigor): quando uma Criatura dentro do Deslocamento dele estiver prestes a ser Atacada, o golem pula à frente dela, e o Ataque recebe 1 Maldição. Caso o Ataque acerte mesmo assim, ele é direcionado ao golem.
 - **Agarrar** (6 de Vigor): o golem planta os pés em um local, e parte do sangue dele se infiltra no solo, surgindo abaixo dos pés dos inimigos. Ele seleciona até 3 Criaturas dentro do Deslocamento dele, que fazem uma Salvaguarda de Fortitude. Uma Criatura que falhar fica Agarrada e pode repetir a Salvaguarda no início de cada um dos Turnos dela, gastando 2 de Vigor.
-    - **Falha Crítica**: igual à Falha.
+    - **Falha Crítica**: a Criatura fica ou continua Agarrada e recebe Sangrando 1.
     - **Falha**: a Criatura fica ou continua Agarrada.
     - **Sucesso**: a Criatura não é agarrada ou se solta.
-    - **Sucesso Crítico**: igual ao Sucesso.
+    - **Sucesso Crítico**: a Criatura não é agarrada ou se solta, e se torna Imune a este efeito pelo resto do Encontro.
 
 |Sangue|PVs sacrificados|PVs do golem|Evasão|Deslocamento|
 |---|---|---|---|---|

@@ -20,13 +20,13 @@ Os Ataques Físicos realizados pelo alvo causam uma instância adicional de Dano
 
 Você comanda vinhas a saírem do chão e atacarem o alvo, realizando um Teste de Ataque. Caso acerte, as vinhas emaranham o alvo, que fica Agarrado e faz uma Salvaguarda de Fortitude para se soltar. Ao fim da duração, as vinhas se soltam e o libertam. Criaturas voadoras também podem ser atingidas pelas vinhas, desde que estejam no alcance.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: o alvo continua Agarrado e fica Caído.
 
 **Falha**: o alvo continua Agarrado.
 
 **Sucesso**: o alvo se solta.
 
-**Sucesso Crítico**: o alvo se solta.
+**Sucesso Crítico**: o alvo se solta, e as vinhas murcham, concedendo a ele 1 Bênção na próxima Salvaguarda contra uma Magia sua.
 
 **Repetição da Salvaguarda**: no início de cada um dos Turnos dele, o alvo Agarrado pode gastar 1 de Vigor para refazer a Salvaguarda.
 

@@ -9,29 +9,19 @@
 
 **Requisitos de Atributos**: 7 de Inteligência e 7 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 10 PMs | **Área**: Cilindro 3 x 9 | **Duração**: 3 Rodadas
 
-Uma tempestade de fogo negro circula ao seu redor, queimando as Criaturas que se aproximarem de você. Uma Criatura que termine o Turno na área ou faça contato físico com você faz uma Salvaguarda de Reflexos. Esta Magia não é um Ataque.
+Uma tempestade de fogo negro circula ao seu redor, queimando as Criaturas que se aproximarem de você. Uma Criatura que termine o Turno na área ou faça contato físico com você é alvo de um Ataque.
 
-**Falha Crítica**: igual à Falha.
-
-**Falha**: a Criatura recebe uma instância de Dano Sombrio.
-
-**Sucesso**: a Criatura recebe metade do dano.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso**: a Criatura recebe uma instância de Dano Sombrio.
 
 ## Floresta de Ossos
 
 **Requisitos de Atributos**: 7 de Inteligência e 7 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 12 PMs | **Alcance**: 48 metros | **Área**: Cubo 9
 
-A área é tomada por diversas árvores finas de ossos, que se estendem até uma altura de 60 metros. Cada Criatura na área tem a energia vital sugada, além de ser perfurada pelas árvores que surgem do chão, e faz uma Salvaguarda de Fortitude. Esta Magia não é um Ataque.
+A área é tomada por diversas árvores finas de ossos, que se estendem até uma altura de 60 metros. Cada Criatura na área tem a energia vital sugada, além de ser perfurada pelas árvores que surgem do chão.
 
-**Falha Crítica**: igual à Falha.
+**Sucesso**: a Criatura recebe uma instância de Dano Perfurante e uma instância de Dano Sombrio, pela energia vital sugada. Você recupera PVs iguais à metade do Dano Sombrio causado.
 
-**Falha**: a Criatura recebe uma instância de Dano Perfurante e uma instância de Dano Sombrio, pela energia vital sugada. Você recupera PVs iguais à metade do Dano Sombrio causado.
-
-**Sucesso**: a Criatura recebe metade do dano, e você não recupera PVs por ele.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a Criatura recebe o dobro do dano e fica Agarrada até o fim do próximo Turno dela. Você recupera PVs iguais à metade do Dano Sombrio causado.
 
 ## Singularidade Imperfeita
 

@@ -11,13 +11,13 @@
 
 A lua assume uma coloração vermelho-carmesim, tornando avermelhada toda a matiz do ambiente. Todos no planeta em que a lua orbita podem ver esse fenômeno. Todas as Criaturas na área fazem uma Salvaguarda de Vontade. Você não é afetado por esta Magia. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: igual à Falha, e a Criatura também não pode usar Reações.
 
 **Falha**: a Criatura perde o controle de si mesma, passa a atacar o alvo mais próximo no alcance dela e recebe +4 nos valores de Força e de Destreza.
 
 **Sucesso**: a Criatura não é afetada.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a Criatura não é afetada e tem 1 Bênção em Salvaguardas contra as suas Magias até o fim da duração.
 
 - **Lua Seletiva** (Custo de Mana adicional: 2): você seleciona um alvo para não ser vítima do frenesi. Ele também não recebe o aumento de Força e de Destreza.
 
@@ -25,15 +25,9 @@ A lua assume uma coloração vermelho-carmesim, tornando avermelhada toda a mati
 
 **Requisitos de Atributos**: 10 de Inteligência e 10 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 10 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura viva
 
-Caso o Ataque acerte, o alvo faz uma Salvaguarda de Fortitude.
+Você comanda o coração do alvo a se romper.
 
-**Falha Crítica**: igual à Falha.
-
-**Falha**: o alvo recebe 3 instâncias de Dano Sanguíneo.
-
-**Sucesso**: o sangue do alvo começa a coagular lentamente, e ele recebe uma instância de Dano Sanguíneo.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso**: o alvo recebe 3 instâncias de Dano Sanguíneo.
 
 ## Magia Carmesim
 

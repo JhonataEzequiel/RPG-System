@@ -28,24 +28,20 @@ Qualquer Dano Venenoso Contínuo do alvo é encerrado instantaneamente.
 
 A área começa a emanar um brilho dourado. Todas as Criaturas nela fazem uma Salvaguarda de Vontade.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: igual à Falha, e a Criatura não pode sair da área enquanto a Magia durar.
 
 **Falha**: a Criatura é obrigada a dizer a verdade em resposta a qualquer pergunta feita a ela.
 
 **Sucesso**: a Criatura não é obrigada a dizer a verdade, mas só pode sair da área caso conte alguma curiosidade sobre qualquer coisa de que tenha conhecimento.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a Criatura não é obrigada a dizer a verdade e pode sair da área livremente.
 
 ## Barulho de Inseto
 
 **Requisitos de Atributos**: 3 de Presença | **Conjuração**: 6 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: 36 metros | **Alvo**: uma Criatura | **Duração**: 3 Rodadas
 
-Você produz com a boca um som similar ao de centenas de insetos e o direciona ao alvo, que faz uma Salvaguarda de Fortitude. As outras Criaturas ao redor só conseguem ouvir um chiado baixo. Esta Magia não é um Ataque.
+Você produz com a boca um som similar ao de centenas de insetos e o direciona ao alvo. As outras Criaturas ao redor só conseguem ouvir um chiado baixo.
 
-**Falha Crítica**: igual à Falha.
+**Sucesso**: o alvo recebe Surdo 2 pela duração e uma instância de Dano Psíquico.
 
-**Falha**: o alvo recebe Surdo 2 pela duração e uma instância de Dano Psíquico.
-
-**Sucesso**: o alvo recebe apenas o Dano Psíquico.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo recebe o dobro do dano e Surdo 4 pela duração.

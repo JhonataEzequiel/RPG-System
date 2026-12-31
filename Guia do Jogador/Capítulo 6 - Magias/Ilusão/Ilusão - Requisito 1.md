@@ -49,13 +49,13 @@ Você tenta suprimir emoções fortes em um grupo de pessoas. Cada Criatura na �
 1. você suprime qualquer efeito que esteja deixando a Criatura Encantada ou Amedrontada. Quando a Magia termina, qualquer efeito suprimido volta a funcionar, desde que a duração dele não tenha acabado nesse meio-tempo;
 2. você torna a Criatura indiferente às Criaturas hostis a ela que você escolher. Essa indiferença acaba se a Criatura for alvo de um Ataque, for ferida por uma Magia ou testemunhar qualquer um dos seus amigos sendo ferido. Quando a Magia termina, a Criatura volta a ser hostil.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: a Criatura sofre os 2 efeitos.
 
 **Falha**: a Criatura sofre o efeito escolhido.
 
 **Sucesso**: nada acontece.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: nada acontece, e a Criatura percebe a tentativa, tornando-se Imune a esta Magia até que você tenha um Descanso.
 
 ## Anular Cheiro
 
@@ -75,13 +75,13 @@ Você toca um Item Especial e escolhe qual Patamar e qual efeito serão revelado
 
 O alvo assume a aparência de outra Criatura de mesmo Tamanho, imitando os trejeitos e a voz dela. Caso alguém tenha visto o alvo se disfarçar, essa pessoa sabe que ele está sob efeito de uma ilusão. O alvo tem 1 Bênção em Testes de Social para fazer outras Criaturas pensarem que ele é a Criatura original. Eventualmente, é possível que o alvo falhe em algum Teste desse tipo, o que causa suspeitas sobre quem está por trás do disfarce. Uma Criatura que já esteja desconfiada pode fazer uma Salvaguarda de Vontade.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: a Criatura se convence de vez e não pode mais fazer esta Salvaguarda enquanto a Magia durar.
 
 **Falha**: a Criatura não percebe o disfarce.
 
 **Sucesso**: a Criatura percebe o disfarce.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a Criatura percebe o disfarce e reconhece quem está por trás dele, caso o conheça.
 
 ## Caleidoscópio
 
@@ -89,10 +89,10 @@ O alvo assume a aparência de outra Criatura de mesmo Tamanho, imitando os treje
 
 O alvo passa a enxergar como se estivesse no interior de um caleidoscópio, para onde quer que olhe. Ele faz uma Salvaguarda de Vontade.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: o alvo recebe Atordoado 3 pela duração e fica Caído.
 
 **Falha**: o alvo recebe Atordoado 2 pela duração.
 
 **Sucesso**: nada acontece.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: nada acontece, e o reflexo da própria Magia deixa você com Atordoado 1 por 1 Rodada.

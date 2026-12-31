@@ -16,7 +16,7 @@ Você lança um raio de frenesi no alvo, que faz uma Salvaguarda de Vontade. Est
 
 **Sucesso**: o alvo recebe uma instância de Dano Psíquico.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo não é afetado nem recebe dano.
 
 ## Raio Desacelerador
 
@@ -24,13 +24,13 @@ Você lança um raio de frenesi no alvo, que faz uma Salvaguarda de Vontade. Est
 
 Você lança um raio desacelerador no alvo, que faz uma Salvaguarda de Fortitude. Caso falhe, ele passa a enxergar tudo de maneira desacelerada, e o cérebro dele age mais rápido do que o corpo, que não consegue acompanhar. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: o alvo recebe Atordoado 2 pela duração e tem o Deslocamento reduzido pela metade.
 
 **Falha**: o alvo recebe Atordoado 2 pela duração.
 
 **Sucesso**: o alvo recebe uma instância de Dano Psíquico.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo não recebe dano, e a mente acelerada dele concede 3 metros de Deslocamento até o fim do próximo Turno dele.
 
 ## Esfera de Invisibilidade
 

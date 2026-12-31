@@ -17,13 +17,13 @@ Caso falhe, você toma controle total dele, que obedece às suas ordens. Você g
 
 O alvo se torna Imune a conjurações adicionais desta Magia até ter um Descanso. Esta Magia sempre falha em Criaturas com valor de Instinto igual ou superior a 5.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: igual à Falha, mas o alvo não se lembra de nada do que fizer enquanto estiver sob o seu controle.
 
 **Falha**: você controla o alvo, e ele recebe Encantado 2.
 
 **Sucesso**: o alvo recebe uma instância de Dano Psíquico Contínuo.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo não recebe dano e se torna Imune a esta Magia até ter um Descanso.
 
 ## Sumir
 
@@ -39,15 +39,7 @@ Se o alvo morrer enquanto estiver sob o efeito desta Magia, o corpo dele permane
 
 Você cria uma duplicata de cada alvo. As duplicatas refazem os passos dos alvos, replicando o dano causado por eles naquela Rodada, mas pela metade e como Dano Psíquico.
 
-Caso o dano replicado tenha como alvo uma Criatura que já morreu, ele é anulado. Cada Criatura que recebeu dano durante a Rodada recebe a quantidade adequada a ela. Ou seja, se 2 inimigos estiverem em campo, mas apenas um tiver sofrido dano, ele é o único que sofre dano novamente. Cada Criatura afetada faz uma Salvaguarda de Vontade. Esta Magia não é um Ataque.
-
-**Falha Crítica**: igual à Falha.
-
-**Falha**: a Criatura recebe o dano replicado.
-
-**Sucesso**: a Criatura recebe metade do dano replicado.
-
-**Sucesso Crítico**: igual ao Sucesso.
+Caso o dano replicado tenha como alvo uma Criatura que já morreu, ele é anulado. Cada Criatura que recebeu dano durante a Rodada recebe a quantidade adequada a ela. Ou seja, se 2 inimigos estiverem em campo, mas apenas um tiver sofrido dano, ele é o único que sofre dano novamente.
 
 ## Espaço Branco
 
@@ -57,13 +49,13 @@ O espaço branco é uma dimensão mental que muitas pessoas conseguem acessar, m
 
 Você é Imune a todo Dano Mágico de qualquer fonte. No entanto, faz uma Salvaguarda de Vontade no início de cada um dos seus Turnos, e a CD dela aumenta em 2 a cada Rodada. Você pode desativar a Magia quando quiser, desde que ainda não tenha falhado na Salvaguarda.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: você mergulha tão fundo nas memórias que adormece com Vigor Máximo 0 e não pode fazer a Salvaguarda para despertar no seu próximo Turno.
 
 **Falha**: você se deixa levar pelas boas memórias e entra em um sono profundo, ficando com Vigor Máximo 0. A Magia perde o efeito quando você adormece, mas você continua sonhando com as suas memórias enquanto dormir.
 
 **Sucesso**: nada acontece.
 
-**Sucesso Crítico**: nada acontece.
+**Sucesso Crítico**: nada acontece, e a CD não aumenta na próxima Rodada.
 
 **Salvaguarda para despertar**: no início de cada um dos seus Turnos, você pode fazer uma Salvaguarda de Vontade com 1 Maldição.
 
@@ -85,33 +77,33 @@ Você faz até 3 Salvaguardas, e a CD de cada uma é maior do que a da anterior.
 
 **Primeira Salvaguarda (Fortitude)**:
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: você é dominado pelos seus traumas e recebe Amedrontado 3 até o início do seu próximo Turno, sem redução de custo.
 
 **Falha**: você tem o custo das suas Magias reduzido em 1 PM e recebe Amedrontado 2 até o início do seu próximo Turno.
 
 **Sucesso**: as suas Magias custam 5 PMs a menos pela duração.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: as suas Magias custam 5 PMs a menos pela duração, e você tem 1 Bênção em Salvaguardas de Vontade.
 
 **Segunda Salvaguarda (Vontade)**:
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: você é dominado pelos seus traumas e recebe Amedrontado 3 até o início do seu próximo Turno, sem redução de custo.
 
 **Falha**: você tem o custo das suas Magias reduzido em 1 PM e recebe Amedrontado 2 até o início do seu próximo Turno.
 
 **Sucesso**: a CD para resistir aos efeitos negativos das suas Magias aumenta em 3 pela duração.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a CD para resistir aos efeitos negativos das suas Magias aumenta em 4 pela duração.
 
 **Terceira Salvaguarda (Vontade)**:
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: você é dominado pelos seus traumas e recebe Amedrontado 3 até o início do seu próximo Turno, sem redução de custo.
 
 **Falha**: você tem o custo das suas Magias reduzido em 1 PM e recebe Amedrontado 2 até o início do seu próximo Turno.
 
 **Sucesso**: o custo das suas Magias diminui em mais 5 PMs, totalizando 10 PMs a menos.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o custo das suas Magias diminui em mais 7 PMs.
 
 ## Livro do Fim
 
@@ -123,10 +115,10 @@ Uma vez conjurado o livro, você pode gastar 2 de Vigor para ler o conteúdo del
 
 Você pode alterar a memória da Criatura quantas vezes quiser, pagando o custo a cada vez. Uma vez que ela tenha a memória alterada, sempre falha nas Salvaguardas para resistir a novas alterações.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: a alteração tem efeito, e o alvo passa a defender a nova memória como a mais preciosa que possui.
 
 **Falha**: a alteração tem efeito.
 
 **Sucesso**: a alteração não tem efeito, e a Criatura recebe uma instância de Dano Psíquico.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a alteração não tem efeito, e o alvo percebe a intrusão, tornando-se Imune a novas alterações até que você tenha um Descanso.

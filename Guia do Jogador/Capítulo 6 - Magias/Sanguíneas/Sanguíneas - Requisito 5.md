@@ -21,25 +21,15 @@ Em troca, o alvo recebe uma instância de Dano Sanguíneo Contínuo. Você pode 
 
 **Requisitos de Atributos**: 5 de Inteligência e 5 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 6 PMs | **Alcance**: 36 metros | **Alvo**: uma Criatura | **Duração**: 3 Rodadas
 
-Você sacrifica 2d10 PVs para extrair um pouco do seu sangue e jogá-lo no alvo. Após um tempo, o sangue se materializa em pequenos morcegos carmesins ao redor dele, que sugam o sangue do alvo e ficam maiores. O alvo faz uma Salvaguarda de Fortitude. Esta Magia não é um Ataque.
+Você sacrifica 2d10 PVs para extrair um pouco do seu sangue e jogá-lo no alvo. Após um tempo, o sangue se materializa em pequenos morcegos carmesins ao redor dele, que sugam o sangue do alvo e ficam maiores.
 
-**Falha Crítica**: igual à Falha.
+**Sucesso**: o alvo recebe 3 instâncias de Dano Sanguíneo Contínuo. O dano diminui a cada Rodada, para 2 instâncias e depois para uma. Quando chega a uma instância, os morcegos explodem.
 
-**Falha**: o alvo recebe 3 instâncias de Dano Sanguíneo Contínuo. O dano diminui a cada Rodada, para 2 instâncias e depois para uma. Quando chega a uma instância, os morcegos explodem.
+**Sucesso Crítico**: o alvo recebe o dobro do dano e Sangrando 1.
 
-**Sucesso**: o alvo recebe as 3 instâncias de Dano Sanguíneo uma única vez.
+A explosão dos morcegos abrange uma Esfera 4,5 centrada no alvo, e as Criaturas na área são alvos de um Ataque.
 
-**Sucesso Crítico**: igual ao Sucesso.
-
-A explosão dos morcegos abrange uma Esfera 4,5 centrada no alvo, e as Criaturas na área fazem uma Salvaguarda de Reflexos.
-
-**Falha Crítica**: igual à Falha.
-
-**Falha**: a Criatura recebe uma instância de Dano de Impacto.
-
-**Sucesso**: a Criatura não recebe dano.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso**: a Criatura recebe uma instância de Dano de Impacto.
 
 ## Sobrevida
 

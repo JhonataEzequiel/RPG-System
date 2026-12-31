@@ -18,13 +18,13 @@ Você toca um local, e a área ao redor dele começa a emanar um ar tóxico. As 
 
 Você controla os ossos do alvo, quebrando-os. O alvo faz uma Salvaguarda de Fortitude. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: o alvo recebe o dobro do dano e Atordoado 3, que dura até ele recuperar todos os PVs.
 
 **Falha**: o alvo recebe uma instância de Dano Sombrio e Atordoado 2, que dura até ele recuperar todos os PVs.
 
 **Sucesso**: o alvo não recebe dano e fica Imune a esta Magia pelo resto do Encontro.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo não recebe dano e fica Imune a esta Magia pelo resto do Encontro, e o refluxo deixa você com Atordoado 1 por 1 Rodada.
 
 ## Melancolia Sombria
 

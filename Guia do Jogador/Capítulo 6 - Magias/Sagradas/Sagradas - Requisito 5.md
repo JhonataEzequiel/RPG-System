@@ -26,10 +26,10 @@ Se você tiver qualquer uma dessas Condições ao conjurar a Magia, ela é curad
 
 O alvo faz uma Salvaguarda de Vontade. Caso falhe, ele recebe uma nova Condição, chamada Amaldiçoado: os Dados de Atributo dele passam a ser, no máximo, 1d8, e ele não pode receber Bênçãos. O alvo pode se livrar dessa Condição caso fique uma Rodada sem fazer nada.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: o alvo recebe a Condição Amaldiçoado e só pode se livrar dela caso fique 2 Rodadas seguidas sem fazer nada.
 
 **Falha**: o alvo recebe a Condição Amaldiçoado.
 
 **Sucesso**: nada acontece.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: nada acontece, e a maldição se volta contra você, que recebe 1 Maldição no próximo Teste que realizar.

@@ -24,13 +24,13 @@ Todas as Criaturas na área, aliadas ou não, são afetadas pelos efeitos que a 
 
 Outros efeitos podem ser criados. Converse com o Mestre para decidir se o que você deseja fazer é possível.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: a Criatura acredita cegamente na ilusão, e o efeito sobre ela dura 1 Rodada adicional.
 
 **Falha**: a Criatura é afetada pela ilusão.
 
 **Sucesso**: a Criatura não é afetada.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a Criatura não é afetada e, caso avise os aliados dela, eles têm 1 Bênção nesta Salvaguarda.
 
 ## Ensurdecer
 
@@ -44,4 +44,4 @@ Você projeta no alvo um campo que o impede de emitir ou escutar qualquer som. O
 
 **Sucesso**: nada acontece.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: nada acontece, e o campo ricocheteia, deixando você com Surdo 2 por 1 Rodada.

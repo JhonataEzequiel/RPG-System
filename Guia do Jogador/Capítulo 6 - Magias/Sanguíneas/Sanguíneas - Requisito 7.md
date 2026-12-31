@@ -10,13 +10,13 @@
 
 Você causa uma dor de cabeça intensa no alvo ao comandar as células do cérebro dele. O alvo faz uma Salvaguarda de Fortitude. Caso falhe, ele só se liberta ao receber um total de 30 de dano, de qualquer fonte, ou quando a duração acabar. Nenhuma Magia, Poção ou Teste pode encerrar esse efeito de outra forma. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: o Vigor Máximo do alvo passa a ser 0, e ele precisa receber um total de 45 de dano para se libertar.
 
 **Falha**: o Vigor Máximo do alvo passa a ser 0.
 
 **Sucesso**: o alvo não é afetado.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo não é afetado, e a dor de cabeça se volta contra você, que recebe Atordoado 1 por 1 Rodada.
 
 - **Dor Intensificada** (Custo de Mana adicional: 1): a CD da Salvaguarda aumenta em 1.
 

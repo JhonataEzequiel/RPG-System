@@ -31,13 +31,13 @@ Uma esfera de energia sombria persegue o alvo, causando uma instância de Dano S
 
 Você dispara um raio enfraquecedor contra o alvo, que faz uma Salvaguarda de Vontade. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: igual à Falha, mas o dano é reduzido em 2d8.
 
 **Falha**: o dano de todos os Ataques do alvo é reduzido em 1d8 pela duração, com um mínimo de 1 de dano causado.
 
 **Sucesso**: nada acontece.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: nada acontece, e o raio ricocheteia, reduzindo em 1d8 o dano dos seus Ataques por 1 Rodada.
 
 ## Dose Letal
 

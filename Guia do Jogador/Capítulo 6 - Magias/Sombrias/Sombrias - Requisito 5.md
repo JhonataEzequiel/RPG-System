@@ -10,15 +10,9 @@
 
 Você estende o braço em direção a um local desocupado dentro do alcance, e uma Tumba aparece nele. Dela saem pequenos Mortos-Vivos que atacam uma Criatura indicada por você. Um novo Morto-Vivo sai da Tumba ao final de cada um dos seus Turnos.
 
-Ao chegar perto do alvo, o Morto-Vivo explode, afetando todas as Criaturas em uma Esfera 1,5 centrada no local. Sempre que um Morto-Vivo se aproximar do alvo, este faz uma Salvaguarda de Reflexos para abatê-lo antes que exploda. Independentemente do resultado, o alvo não pode usar Reações até o fim da Rodada. Esta Magia não é um Ataque.
+Ao chegar perto do alvo, o Morto-Vivo explode, afetando todas as Criaturas em uma Esfera 1,5 centrada no local. Cada explosão é um Ataque. Independentemente do resultado, o alvo não pode usar Reações até o fim da Rodada.
 
-**Falha Crítica**: igual à Falha.
-
-**Falha**: o Morto-Vivo explode, e as Criaturas na área recebem uma instância de Dano Sombrio.
-
-**Sucesso**: o alvo ataca o Morto-Vivo, que desaparece.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso**: as Criaturas na área recebem uma instância de Dano Sombrio.
 
 Os pequenos Mortos-Vivos têm aparência de zumbi, mas com a cabeça pegando fogo, como pequenas velas humanoides macabras. Eles não conseguem ir atrás de um alvo que esteja a mais de 12 metros da Tumba. Caso a Tumba seja destruída, ela desaparece, e o efeito da Magia cessa. Você pode ter múltiplas Tumbas ativas ao mesmo tempo. As estatísticas dela estão na tabela a seguir.
 
@@ -34,13 +28,13 @@ Os pequenos Mortos-Vivos têm aparência de zumbi, mas com a cabeça pegando fog
 
 Você dispara um raio de energia sombria contra o alvo. Caso o Ataque acerte e o alvo tenha 30 PVs ou menos, ele morre instantaneamente. Caso tenha mais de 30 PVs, faz uma Salvaguarda de Fortitude. A Condição Exausto causada por esta Magia pode ser curada por qualquer meio capaz de fazê-lo.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: o alvo recebe Exausto 2, cujo valor aumenta em 1 no início de cada um dos Turnos dele, até o máximo de 5.
 
 **Falha**: o alvo recebe Exausto 1, cujo valor aumenta em 1 no início de cada um dos Turnos dele, até o máximo de 5.
 
 **Sucesso**: nada acontece.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: nada acontece, e o alvo se torna Imune a esta Magia pelo resto do Encontro.
 
 ## Ordem e Caos
 

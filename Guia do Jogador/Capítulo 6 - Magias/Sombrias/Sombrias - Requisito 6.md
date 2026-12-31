@@ -16,15 +16,9 @@ O alvo volta à vida com 1 PV. A oferenda desaparece, como se evaporasse, após 
 
 **Requisitos de Atributos**: 6 de Inteligência e 6 de Instinto | **Conjuração**: 2 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: Adjacente | **Alvo**: uma Criatura
 
-Você toca o alvo, que faz uma Salvaguarda de Fortitude. Esta Magia não é um Ataque.
+Você toca o alvo.
 
-**Falha Crítica**: igual à Falha.
-
-**Falha**: o alvo recebe uma instância de Dano Sombrio e uma instância de Dano Venenoso.
-
-**Sucesso**: o alvo recebe apenas o Dano Sombrio.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso**: o alvo recebe uma instância de Dano Sombrio e uma instância de Dano Venenoso.
 
 ## Novo Corpo
 

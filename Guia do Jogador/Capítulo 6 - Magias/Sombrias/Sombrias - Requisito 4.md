@@ -8,15 +8,11 @@
 
 **Requisitos de Atributos**: 4 de Inteligência e 4 de Instinto | **Conjuração**: 2 de Vigor | **Custo de Mana**: 8 PMs | **Alcance**: 45 metros | **Área**: Esfera 6
 
-Você concentra energia negra nas mãos e a arremessa, explodindo-a em um fogo sombrio no local do impacto. As Criaturas na área fazem uma Salvaguarda de Reflexos. Esta Magia não é um Ataque.
+Você concentra energia negra nas mãos e a arremessa, explodindo-a em um fogo sombrio no local do impacto.
 
-**Falha Crítica**: igual à Falha.
+**Sucesso**: a Criatura recebe uma instância de Dano Sombrio.
 
-**Falha**: a Criatura recebe uma instância de Dano Sombrio.
-
-**Sucesso**: a Criatura recebe metade do dano.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a Criatura recebe o dobro do dano e Amedrontado 1.
 
 ## Perguntar aos Mortos
 
@@ -28,12 +24,6 @@ Você revive o cadáver, e esse zumbi consegue responder, de maneira clara, a qu
 
 **Requisitos de Atributos**: 4 de Inteligência e 4 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 7 PMs | **Alcance**: 36 metros | **Área**: Esfera 4,5 | **Duração**: 2 Rodadas
 
-Você conjura uma névoa obscurecida em um local à sua escolha, contaminando a área com veneno. As Criaturas na área fazem uma Salvaguarda de Fortitude. A névoa se dissipa após a duração, mas o Dano Contínuo ativo dura pelo menos 2 Rodadas. Esta Magia não é um Ataque.
+Você conjura uma névoa obscurecida em um local à sua escolha, contaminando a área com veneno. A névoa se dissipa após a duração, mas o Dano Contínuo ativo dura pelo menos 2 Rodadas.
 
-**Falha Crítica**: igual à Falha.
-
-**Falha**: a Criatura recebe uma instância de Dano Venenoso e uma instância de Dano Venenoso Contínuo pela duração.
-
-**Sucesso**: a Criatura recebe metade do dano imediato e não recebe o Dano Contínuo.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso**: a Criatura recebe uma instância de Dano Venenoso e uma instância de Dano Venenoso Contínuo pela duração.

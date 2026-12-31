@@ -22,13 +22,13 @@ Você escolhe um local desocupado dentro do alcance, e um Doppelganger, uma Cria
 
 Você adentra a mente do alvo e o faz enxergar tudo e todos ao redor dele como versões distorcidas e horripilantes. O alvo faz uma Salvaguarda de Vontade. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: o alvo recebe Amedrontado 3, cujo valor não diminui pela duração, e uma instância de Dano Psíquico.
 
 **Falha**: o alvo recebe Amedrontado 2, cujo valor não diminui pela duração, e uma instância de Dano Psíquico.
 
 **Sucesso**: o alvo recebe apenas metade do dano.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo não recebe dano.
 
 ## Mente Conectada
 

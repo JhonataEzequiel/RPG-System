@@ -10,13 +10,13 @@
 
 Você realiza um Teste de Ataque contra o alvo. Caso acerte, ele faz uma Salvaguarda de Vontade para permanecer no plano atual.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: o alvo reaparece no plano de origem dele e não pode retornar por 1 ano por meios próprios.
 
 **Falha**: o alvo reaparece no plano de origem dele.
 
 **Sucesso**: o alvo permanece no plano atual.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo permanece no plano atual, e o choque da ruptura deixa você com Atordoado 1 por 1 Rodada.
 
 ## Luz Resplandecente
 

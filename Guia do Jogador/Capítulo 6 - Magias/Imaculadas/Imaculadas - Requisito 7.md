@@ -19,15 +19,11 @@ Caso o lacaio venha a ajudá-lo em combate, você o controla e decide as Ações
 
 **Requisitos de Atributos**: 7 de Inteligência e 7 de Presença | **Conjuração**: 4 de Vigor | **Custo de Mana**: 5 PMs | **Alcance**: 18 metros | **Alvo**: uma Criatura
 
-A alma do alvo é teletransportada para um local desconhecido, coberto por chamas e calor. O corpo físico dele continua onde estava. Apenas a alma é levada a esse local, que é um lugar real do plano material, escolhido aleatoriamente, como o topo de um vulcão. O alvo faz uma Salvaguarda de Fortitude. Esta Magia não é um Ataque.
+A alma do alvo é teletransportada para um local desconhecido, coberto por chamas e calor. O corpo físico dele continua onde estava. Apenas a alma é levada a esse local, que é um lugar real do plano material, escolhido aleatoriamente, como o topo de um vulcão.
 
-**Falha Crítica**: igual à Falha.
+**Sucesso**: o alvo recebe uma instância de Dano Psíquico e uma instância de Dano Ígneo.
 
-**Falha**: o alvo recebe uma instância de Dano Psíquico e uma instância de Dano Ígneo.
-
-**Sucesso**: o alvo recebe apenas metade do Dano Psíquico.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo recebe o dobro do dano e Amedrontado 1.
 
 ## Ouro no Lixo
 

@@ -18,15 +18,11 @@ Caso esteja dentro da área, você também não pode conjurar Magias, mas não r
 
 **Requisitos de Atributos**: 8 de Inteligência | **Conjuração**: 2 de Vigor | **Custo de Mana**: 37 PMs | **Alcance**: 150 metros | **Área**: Esfera 18 | **Requisitos de Uso**: estar em um local aberto
 
-Você traz um meteoro da atmosfera, que se quebra em pequenos meteoritos. Um deles sobrevive à resistência da atmosfera e atinge um local dentro do alcance, gerando uma explosão na área. O meteorito só cai no início do seu próximo Turno. Toda Criatura na área faz uma Salvaguarda de Reflexos. Você pode convocar vários meteoritos em um único Turno, caso conjure esta Magia múltiplas vezes. Esta Magia não é um Ataque.
+Você traz um meteoro da atmosfera, que se quebra em pequenos meteoritos. Um deles sobrevive à resistência da atmosfera e atinge um local dentro do alcance, gerando uma explosão na área. O meteorito só cai no início do seu próximo Turno. Você pode convocar vários meteoritos em um único Turno, caso conjure esta Magia múltiplas vezes.
 
-**Falha Crítica**: igual à Falha.
+**Sucesso**: a Criatura recebe uma instância de Dano Ígneo e uma instância de Dano de Impacto.
 
-**Falha**: a Criatura recebe uma instância de Dano Ígneo e uma instância de Dano de Impacto.
-
-**Sucesso**: a Criatura recebe apenas o Dano Ígneo.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a Criatura recebe o dobro do dano e fica Caída.
 
 ## Devorar Matéria
 

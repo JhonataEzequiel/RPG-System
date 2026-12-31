@@ -12,15 +12,11 @@ Você concentra uma grande quantidade de energia sagrada e forma com ela uma esp
 
 Caso escolha curar, todas as Criaturas na área que não sejam Mortos-Vivos recebem uma instância de cura.
 
-Caso escolha causar dano, todas as Criaturas na área, inclusive os aliados e você, fazem uma Salvaguarda de Vontade. Esta Magia não é um Ataque.
+Caso escolha causar dano, todas as Criaturas na área, inclusive os aliados e você, são atingidas por um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Sucesso**: a Criatura recebe uma instância de Dano Luminoso.
 
-**Falha**: a Criatura recebe uma instância de Dano Luminoso.
-
-**Sucesso**: a Criatura recebe metade do dano.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a Criatura recebe o dobro do dano e Cego 1 por 1 Rodada.
 
 ## Golpe Divino
 
@@ -34,13 +30,13 @@ O seu próximo Ataque causa uma instância adicional de Dano Luminoso. Com 6 de 
 
 Apenas na mente do alvo, uma palma dourada gigante o segura. Ele faz uma Salvaguarda de Vontade. Esta Magia ignora a Imunidade à Condição Agarrado, assim como Bênçãos contra essa Condição.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: o alvo fica Agarrado e recebe Atordoado 1 pela duração.
 
 **Falha**: o alvo fica Agarrado.
 
 **Sucesso**: nada acontece.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: nada acontece, e o alvo se torna Imune a esta Magia pelo resto do Encontro.
 
 **Repetição da Salvaguarda**: no início de cada um dos Turnos dele, o alvo Agarrado pode gastar 6 de Vigor para refazer a Salvaguarda.
 

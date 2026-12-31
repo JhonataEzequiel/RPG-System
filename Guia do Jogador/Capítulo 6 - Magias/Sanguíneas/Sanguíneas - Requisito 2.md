@@ -14,15 +14,11 @@ Você pode trocar PMs por PVs ou PVs por PMs, na proporção de 1 para 1. Os PVs
 
 **Requisitos de Atributos**: 1 de Inteligência e 2 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 14 PMs | **Alcance**: 18 metros | **Área**: Cilindro 7,5 x 15 | **Duração**: 2 Rodadas
 
-Você aponta para um local desocupado no alcance. Parte da sua força vital é sugada para criar um tornado nele, fazendo com que você receba Exausto 1. O tornado é apenas uma ventania simples, mas pequenas Criaturas são formadas dentro dele, lembrando moscas vermelhas. Todas as Criaturas que terminarem o Turno dentro da área fazem uma Salvaguarda de Fortitude. A área do tornado é considerada Terreno Difícil. Para se livrar do Dano Contínuo, os alvos precisam ficar fora da área por uma Rodada. Esta Magia não é um Ataque.
+Você aponta para um local desocupado no alcance. Parte da sua força vital é sugada para criar um tornado nele, fazendo com que você receba Exausto 1. O tornado é apenas uma ventania simples, mas pequenas Criaturas são formadas dentro dele, lembrando moscas vermelhas. Todas as Criaturas que terminarem o Turno dentro da área são atacadas pelos insetos. A área do tornado é considerada Terreno Difícil. Para se livrar do Dano Contínuo, os alvos precisam ficar fora da área por uma Rodada.
 
-**Falha Crítica**: igual à Falha.
+**Sucesso**: a Criatura recebe Sangrando 1 e uma instância de Dano Cortante Contínuo pela duração.
 
-**Falha**: a Criatura recebe Sangrando 1 e uma instância de Dano Cortante Contínuo pela duração, causado pelos insetos.
-
-**Sucesso**: a Criatura recebe apenas o Dano Contínuo.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a Criatura recebe Sangrando 2, e o Dano Contínuo é dobrado.
 
 ## Quebra Crânios
 

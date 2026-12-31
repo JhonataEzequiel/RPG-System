@@ -10,13 +10,13 @@
 
 O alvo recebe uma visão divina que ultrapassa a capacidade mental dele e faz uma Salvaguarda de Vontade. Caso seja um Morto-Vivo, ele também recebe uma instância de Dano Luminoso. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: igual à Falha, mas, ao despertar, o alvo recebe Atordoado 2 por 1 Rodada.
 
 **Falha**: o alvo desmaia, e o Vigor Máximo dele passa a ser 0 pela duração.
 
 **Sucesso**: o alvo recebe Atordoado 2 pela duração.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo recebe Atordoado 1 pela duração.
 
 ## Discernimento
 

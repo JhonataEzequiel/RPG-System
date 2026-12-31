@@ -34,10 +34,10 @@ O alvo se torna uma estátua de ouro, seja ele um Objeto ou uma Criatura, de qua
 
 Caso o alvo seja uma Criatura, ela faz uma Salvaguarda de Fortitude. A Criatura transformada não está morta, e o efeito pode ser revertido por uma Magia ou qualquer outra coisa capaz de fazê-lo.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: igual à Falha, mas a transformação só pode ser revertida por uma Magia de custo base 30 PMs ou superior.
 
 **Falha**: o alvo é transformado em uma estátua de ouro e fica petrificado, com Vigor Máximo 0, até o efeito ser revertido.
 
 **Sucesso**: o alvo recebe uma instância de Dano Sanguíneo.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo não é transformado nem recebe dano.

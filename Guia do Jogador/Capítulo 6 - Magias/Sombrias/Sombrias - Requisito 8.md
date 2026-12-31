@@ -8,15 +8,9 @@
 
 **Requisitos de Atributos**: 8 de Inteligência e 8 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 15 PMs | **Área**: Esfera 9 | **Duração**: 1 Encontro
 
-Você conjura 5 esferas negras acima da sua cabeça. Quando um inimigo terminar o Turno dele na área, uma dessas esferas o acerta, e ele faz uma Salvaguarda de Reflexos para desviar. Apenas uma esfera pode atacar um mesmo inimigo por vez. Esta Magia não é um Ataque.
+Você conjura 5 esferas negras acima da sua cabeça. Quando um inimigo terminar o Turno dele na área, uma dessas esferas o acerta. Cada acerto de uma esfera é um Ataque. Apenas uma esfera pode atacar um mesmo inimigo por vez.
 
-**Falha Crítica**: igual à Falha.
-
-**Falha**: o alvo recebe uma instância de Dano Sombrio.
-
-**Sucesso**: o alvo não recebe dano.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso**: o alvo recebe uma instância de Dano Sombrio.
 
 - **Esferas Dobradas** (Custo de Mana adicional: 8): você dobra a quantidade de esferas conjuradas, passando a ter 10. Esta Metamagia só pode ser aplicada uma vez na mesma conjuração.
 
@@ -26,13 +20,13 @@ Você conjura 5 esferas negras acima da sua cabeça. Quando um inimigo terminar 
 
 Você dispara contra o alvo um raio capaz de corroer equipamentos. O alvo faz uma Salvaguarda de Reflexos. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: o alvo recebe o dobro do dano, e qualquer Armadura e qualquer Arma que esteja usando são inutilizadas até o fim do Encontro.
 
 **Falha**: qualquer Armadura e qualquer Arma que o alvo esteja usando são inutilizadas pela duração, e ele recebe uma instância de Dano Ácido.
 
 **Sucesso**: o alvo recebe apenas metade do dano e nenhum outro efeito negativo.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo não recebe dano nem sofre outro efeito.
 
 ## Espada de Ossos
 

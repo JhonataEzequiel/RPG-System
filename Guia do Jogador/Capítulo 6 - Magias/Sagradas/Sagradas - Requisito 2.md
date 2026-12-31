@@ -32,15 +32,9 @@ Você dispara um projétil esférico de fogo, com um brilho dourado. Caso o Ataq
 
 **Requisitos de Atributos**: 2 de Instinto | **Conjuração**: 6 de Vigor | **Custo de Mana**: 4 PMs | **Alcance**: 18 metros | **Área**: Esfera 6 | **Duração**: 3 Rodadas | **Requisitos de Uso**: ter um Símbolo Sagrado
 
-Você escolhe um local dentro do alcance, e uma imagem idêntica ao seu Símbolo Sagrado aparece nele, ocupando a área. Você decide quem é aliado e quem é inimigo. Cada aliado na área recebe uma instância de cura no momento da conjuração. Os inimigos na área fazem uma Salvaguarda de Vontade. Esta Magia não é um Ataque.
+Você escolhe um local dentro do alcance, e uma imagem idêntica ao seu Símbolo Sagrado aparece nele, ocupando a área. Você decide quem é aliado e quem é inimigo. Cada aliado na área recebe uma instância de cura no momento da conjuração. A Magia é um Ataque contra os inimigos na área.
 
-**Falha Crítica**: igual à Falha.
-
-**Falha**: o alvo recebe uma instância de Dano Luminoso Contínuo até o fim da duração.
-
-**Sucesso**: o alvo não recebe o dano.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso**: o alvo recebe uma instância de Dano Luminoso Contínuo até o fim da duração.
 
 ## Falar com Animais e Plantas
 

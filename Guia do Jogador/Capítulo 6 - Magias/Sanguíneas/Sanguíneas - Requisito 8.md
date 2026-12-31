@@ -10,13 +10,13 @@
 
 Você muda as propriedades do sangue do alvo, fazendo com que ele comece a agir como um agente patológico. Essencialmente, você transmuta parte do sangue dele em uma espécie de vírus ou bactéria. O alvo faz uma Salvaguarda de Fortitude. O veneno pode ser neutralizado por uma Magia Sagrada de Cura de custo final 15 PMs ou superior. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: igual à Falha, mas ele tem 1 Maldição nas repetições da Salvaguarda.
 
 **Falha**: o Vigor Máximo do alvo passa a ser 0, e ele recebe uma instância de Dano Venenoso Contínuo. No início de cada um dos Turnos dele, ele pode repetir a Salvaguarda, recuperando o Vigor Máximo caso seja bem-sucedido.
 
 **Sucesso**: o alvo se sente tonto e recebe uma instância de Dano Venenoso Contínuo.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o corpo do alvo combate o agente, e nada acontece.
 
 **Repetição da Salvaguarda**:
 
@@ -34,24 +34,20 @@ Você muda as propriedades do sangue do alvo, fazendo com que ele comece a agir 
 
 Você sacrifica metade dos seus PVs Atuais para conjurar uma página de papel transmutada a partir desse sangue e escreve nela, com o dedo indicador, uma ordem. O alvo faz uma Salvaguarda de Vontade. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: igual à Falha, mas cada desobediência causa 2 instâncias de Dano Sanguíneo.
 
 **Falha**: o alvo fica sujeito à ordem escrita. Sempre que realizar uma Ação ou uma Ação Livre que divirja do caminho traçado por você, recebe uma instância de Dano Sanguíneo, simbolizando o próprio corpo lutando contra o destino.
 
 **Sucesso**: você recupera os PVs gastos, mas não os PMs, e o alvo não é afetado.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a página se desfaz, o alvo não é afetado, e você não recupera os PVs nem os PMs gastos.
 
 ## Ferver Sangue
 
 **Requisitos de Atributos**: 8 de Inteligência e 8 de Instinto | **Conjuração**: 4 de Vigor | **Custo de Mana**: 15 PMs | **Alcance**: 18 metros | **Alvo**: uma Criatura | **Duração**: 3 Rodadas
 
-Caso o Ataque acerte, o alvo faz uma Salvaguarda de Fortitude.
+Você comanda o sangue do alvo a esquentar.
 
-**Falha Crítica**: igual à Falha.
+**Sucesso**: o sangue do alvo começa a ferver por dentro, causando uma instância de Dano Sanguíneo Contínuo e uma instância de Dano Ígneo Contínuo até o fim da duração.
 
-**Falha**: o sangue do alvo começa a ferver por dentro, causando uma instância de Dano Sanguíneo Contínuo e uma instância de Dano Ígneo Contínuo até o fim da duração.
-
-**Sucesso**: o alvo recebe apenas uma instância de Dano Ígneo.
-
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o dobro do dano é causado, e o alvo recebe Atordoado 1 pela duração.

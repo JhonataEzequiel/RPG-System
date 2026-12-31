@@ -10,13 +10,13 @@
 
 O alvo fica Invisível, e uma duplicata dele é criada no lugar, agindo sob o seu comando. A duplicata é apenas uma ilusão e não pode fazer nada além de Andar ou tentar distrair os inimigos de alguma forma. O alvo também recebe os efeitos de Desengajar e pode Andar mesmo fora do Turno dele. As Criaturas ao redor podem fazer uma Salvaguarda de Vontade para descobrir a ilusão.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: a Criatura acredita tanto na duplicata que o próximo Ataque dela é obrigatoriamente contra a ilusão.
 
 **Falha**: a Criatura acredita na duplicata.
 
 **Sucesso**: a Criatura descobre que a duplicata é uma ilusão.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: a Criatura descobre que a duplicata é uma ilusão e sabe em que direção o alvo verdadeiro está.
 
 ## Paralisia Cerebral
 
@@ -24,13 +24,13 @@ O alvo fica Invisível, e uma duplicata dele é criada no lugar, agindo sob o se
 
 Você adentra a mente do alvo, que faz uma Salvaguarda de Vontade. Esta Magia não é um Ataque.
 
-**Falha Crítica**: igual à Falha.
+**Falha Crítica**: igual à Falha, mas o dano é dobrado.
 
 **Falha**: o Vigor Máximo do alvo passa a ser 0 pela duração, e ele recebe uma instância de Dano Psíquico.
 
 **Sucesso**: o alvo recebe apenas metade do dano.
 
-**Sucesso Crítico**: igual ao Sucesso.
+**Sucesso Crítico**: o alvo não é afetado nem recebe dano.
 
 ## Comunicação Onírica
 
