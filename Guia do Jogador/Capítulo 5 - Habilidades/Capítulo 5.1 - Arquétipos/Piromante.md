@@ -17,13 +17,13 @@ O Arquétipo do Piromante contém Habilidades relacionadas ao controle do fogo e
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Inteligência
 
 - **Chama Viva** (Ativa | Ação Livre | Alcance: Adjacente): você consegue criar e manipular pequenas chamas com o toque, sem precisar de uma fonte de fogo. Isso permite acender tochas, fogueiras, velas e similares instantaneamente.
-- **Chama Intensificada** (Ativa | Reação | Gatilho: conjurar uma Magia que cause exclusivamente Dano Ígneo | Custo de Vigor: 1 | Limite de Usos: uma vez por Tratamento | Requisitos de Uso: ter 5 ou mais de Inteligência): você adiciona o seu valor de Inteligência ao dano da Magia.
+- **Chama Intensificada** (Ativa | Reação | Gatilho: conjurar uma Magia que cause exclusivamente Dano Ígneo | Custo de Vigor: 1 | Limite de Usos: uma vez por Tratamento): você adiciona metade do seu Nível ao dano da Magia.
 
 ## Incinerar
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Inteligência
 
-- **Incinerar** (Ativa | Reação | Gatilho: conjurar uma Magia de custo base 0 que cause exclusivamente Dano Ígneo | Custo de Vigor: 1 | Custo de Mana: 10): você dobra o dano da Magia. O dano é dobrado após a aplicação de todas as Metamagias.
+- **Incinerar** (Ativa | Reação | Gatilho: conjurar um Arcano Menor que cause exclusivamente Dano Ígneo | Custo de Vigor: 1 | Custo de Mana: 10): você dobra o dano do Arcano Menor. O dano é dobrado após a aplicação de todas as Metamagias.
 
 ## Temperatura Ambiente
 
@@ -41,13 +41,13 @@ O Arquétipo do Piromante contém Habilidades relacionadas ao controle do fogo e
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Inteligência
 
-- **Absorver Chamas** (Passiva | Requisitos de Uso: estar em combate; o dano ter sido causado por um inimigo): ao receber Dano Ígneo, de qualquer fonte, você recupera 1 PM.
+- **Absorver Chamas** (Passiva | Requisitos de Uso: estar em combate; o dano ter sido causado por um inimigo): ao receber Dano Ígneo, você recupera 3 PMs.
 
 ## Conflagração
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 5 de Inteligência
 
-- **Conflagração** (Passiva): ao conjurar uma Magia de custo base 0 que cause Dano Ígneo a um alvo único, caso o resultado do seu Teste de Ataque supere a Evasão do alvo em pelo menos 5 pontos, você causa o mesmo dano a todas as Criaturas Adjacentes a ele. Por exemplo, se a Evasão do alvo for 8 e o resultado do seu Teste for 13, a Conflagração é ativada.
+- **Conflagração** (Passiva): ao conjurar um Arcano Menor que cause Dano Ígneo a um alvo único, caso o resultado do seu Teste de Ataque supere a Evasão do alvo em pelo menos 5 pontos, ou se você obteve Sucesso automático no Teste, você causa o mesmo dano a todas as Criaturas Adjacentes a ele. Por exemplo, se a Evasão do alvo for 8 e o resultado do seu Teste for 13, a Conflagração é ativada.
 
 ## Chama Frenética
 
