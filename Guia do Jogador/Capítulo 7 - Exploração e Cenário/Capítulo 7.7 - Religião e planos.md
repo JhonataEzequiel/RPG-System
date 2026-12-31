@@ -1,0 +1,1 @@
+o caos é apenas uma forma de ordem ainda não compreendida.

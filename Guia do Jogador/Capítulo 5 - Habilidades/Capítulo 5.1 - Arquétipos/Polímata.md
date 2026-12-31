@@ -1,33 +1,33 @@
 O Arquétipo do Polímata contém Habilidades que não necessariamente pertencem a outros Arquétipos ou que têm usos diversos.
 
-|Habilidade|Custo de Pontos de Habilidade|Requisitos de Atributos|Requisitos de Habilidades|Outros Requisitos|
-|---|---|---|---|---|
-|Riqueza Inicial|1|–|–|estar no Nível 1|
-|Bom Início|1|–|–|estar no Nível 1|
-|Engrenagem|1|3 de Inteligência|–|–|
-|Contrário|1|–|–|–|
-|Habitante das Cavernas|1|–|–|–|
-|Cópia Amistosa|1|2 de Presença|–|–|
-|Esquecimento|1|4 de Instinto|–|–|
-|Pacifista|1|–|–|–|
-|Amostra Grátis|2|–|–|–|
-|Reserva Extra|2|–|–|estar no Nível 10 ou superior|
-|Canivete|2|–|–|–|
-|Eremita|3|7 de Força ou Instinto|–|–|
-|Transcender a Matéria|3|10 de Instinto e 10 de Inteligência|–|–|
-|Trocar de Lado|3|10 de Inteligência|–|–|
+| Habilidade             | Custo de Pontos de Habilidade | Requisitos de Atributos             | Requisitos de Habilidades | Outros Requisitos             |
+| ---------------------- | ----------------------------- | ----------------------------------- | ------------------------- | ----------------------------- |
+| Riqueza Inicial        | 1                             | –                                   | –                         | estar no Nível 1              |
+| Bom Início             | 1                             | –                                   | –                         | estar no Nível 1              |
+| Engrenagem             | 1                             | 3 de Inteligência                   | –                         | –                             |
+| Contrário              | 1                             | –                                   | –                         | –                             |
+| Habitante das Cavernas | 1                             | –                                   | –                         | –                             |
+| Cópia Amistosa         | 1                             | 2 de Presença                       | –                         | –                             |
+| Esquecimento           | 1                             | 4 de Instinto                       | –                         | –                             |
+| Pacifista              | 1                             | –                                   | –                         | –                             |
+| Amostra Grátis         | 2                             | –                                   | –                         | –                             |
+| Reserva Extra          | 2                             | –                                   | –                         | estar no Nível 10 ou superior |
+| Canivete               | 2                             | –                                   | –                         | –                             |
+| Eremita                | 3                             | 7 de Força ou Instinto              | –                         | –                             |
+| Transcender a Matéria  | 3                             | 10 de Instinto e 10 de Inteligência | –                         | –                             |
+| Trocar de Lado         | 3                             | 10 de Inteligência                  | –                         | –                             |
 
 ## Riqueza Inicial
 
 **Custo de Pontos de Habilidade**: 1 | **Outros Requisitos**: estar no Nível 1
 
-- **Riqueza Inicial** (Passiva): você tem +150 PO disponíveis para adquirir o seu equipamento inicial. Você pode adquirir esta Habilidade múltiplas vezes.
+- **Riqueza Inicial** (Passiva): você tem +100 PO disponíveis para adquirir o seu equipamento inicial. Você pode adquirir esta Habilidade múltiplas vezes.
 
 ## Bom Início
 
 **Custo de Pontos de Habilidade**: 1 | **Outros Requisitos**: estar no Nível 1
 
-- **Bom Início** (Passiva): você recebe mais 1 Ponto de Atributo para alocar como quiser, respeitando o Limite de Atributo, além de 1d6 PVs Máximos.
+- **Bom Início** (Passiva): você recebe mais 1 Ponto de Atributo para alocar como quiser, respeitando o Limite de Atributo, além de 1d4 PVs Máximos. No entanto, você não pode comprar Pontos de Atributo adicionais por meio de Pontos de Evolução no NV 1.
 
 ## Engrenagem
 
@@ -39,10 +39,9 @@ O Arquétipo do Polímata contém Habilidades que não necessariamente pertencem
 
 **Custo de Pontos de Habilidade**: 1
 
-- **Contrário** (Passiva): você prefere situações em que o desafio é maior e, por isso, se dá bem nelas. No entanto, quanto mais fácil um desafio, mais difícil ele é para você. Sempre que receber um bônus em um Teste, como uma Bênção ou +1, ele se torna uma penalidade, passando a ser uma Maldição ou -1. Analogamente, sempre que receber uma penalidade, ela se torna um bônus.
+- **Contrário** (Passiva): você prefere situações em que o desafio é maior e, por isso, se dá bem nelas. No entanto, quanto mais fácil um desafio, mais difícil ele é para você. Sempre que receber um bônus em um Teste, como uma Bênção ou +1, ele se torna uma penalidade, passando a ser uma Maldição ou -1. Analogamente, sempre que receber uma penalidade, ela se torna um bônus. Isso também é válido para outros efeitos que aumentem ou diminuam números, sendo eles: modificações no Deslocamento, Evasão, Defesas, CDs de efeitos causados por você, e bônus temporários de Atributos.
     
-    Os Atributos, as Bênçãos e Maldições que eles concedem e os bônus de itens não entram no cálculo desta Habilidade. No entanto, bônus e penalidades concedidos por Condições, outras Habilidades, Magias e quaisquer efeitos situacionais estão sujeitos a ela.
-    
+    Os Atributos, as Bênçãos e Maldições que eles concedem e os bônus de itens não entram no cálculo desta Habilidade, assim como PVs Temporários, PMs Temporários, e Vigor Temporário. No entanto, bônus e penalidades concedidos por Condições, outras Habilidades, Magias e quaisquer efeitos situacionais estão sujeitos a ela.
 
 ## Habitante das Cavernas
 
@@ -56,13 +55,13 @@ O Arquétipo do Polímata contém Habilidades que não necessariamente pertencem
 
 Você aprendeu uma maneira de transferir conhecimento apenas por ter uma aliança com alguém, criando um laço de amizade e aprendendo como aquela pessoa pensa.
 
-- **Cópia Amistosa** (Passiva | Alvo: uma Habilidade de um aliado | Duração: até o fim do próximo Encontro): você pode copiar uma Habilidade de um aliado com o qual tenha compartilhado ao menos 3 Descansos. Esse requisito é necessário para realizar qualquer cópia. Você copia uma Habilidade por vez, e Habilidades de Raça não podem ser copiadas. Ao ter um Descanso, você recebe uma cópia dessa Habilidade até o fim do próximo Encontro. Você ignora os Requisitos de Atributos dela, mas ainda precisa cumprir quaisquer outros. A cópia não custa Pontos de Habilidade, por ser temporária, mas você ainda gasta Mana para utilizá-la, se necessário.
+- **Cópia Amistosa** (Passiva | Alvo: uma Habilidade de um aliado | Duração: até o fim do próximo Encontro): você pode copiar uma Habilidade de um aliado com o qual tenha compartilhado ao menos 3 Descansos. Esse requisito é necessário para realizar qualquer cópia. Você copia uma Habilidade por vez, e Habilidades de Raça não podem ser copiadas. Ao ter um Descanso, você recebe uma cópia dessa Habilidade até o fim do próximo Encontro. Você ignora os Requisitos de Atributos dela, mas ainda precisa cumprir quaisquer outros. A cópia não custa Pontos de Habilidade, por ser temporária, mas você ainda gasta Mana, Vigor ou qualquer outro recurso para utilizá-la, se necessário.
 
 ## Esquecimento
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 4 de Instinto
 
-- **Esquecimento** (Ativa | Limite de Usos: uma vez por Descanso | Requisitos de Uso: estar fora de combate): você escolhe uma Habilidade Ativa ou uma Magia que custe Vigor e não seja uma Reação e a esquece temporariamente. Você não pode utilizá-la até usar o efeito "Lembrança".
+- **Esquecimento** (Ativa | Limite de Usos: uma vez por Descanso | Requisitos de Uso: estar fora de combate): você escolhe uma Habilidade Ativa ou uma Magia que custe Vigor e não seja uma Reação e a esquece temporariamente. Você não pode utilizá-la até usar o efeito "Lembrança". Você pode trocar o efeito esquecido ao ter um Descanso.
 - **Lembrança** (Ativa | Reação | Gatilho: outro participante do Encontro terminar uma Ação | Requisitos de Uso: ter uma Habilidade ou Magia esquecida por "Esquecimento"): você utiliza a Habilidade ou Magia esquecida como parte desta Reação, pagando os custos normais de Vigor e de Mana dela.
 
 ## Pacifista
@@ -71,9 +70,7 @@ Você aprendeu uma maneira de transferir conhecimento apenas por ter uma alianç
 
 - **Pacifista** (Passiva): você é fisicamente incapaz de causar dano a outras Criaturas, direta ou indiretamente, seja por um voto pessoal, seja por alguma característica específica sua. Isso significa que qualquer dano que você causar a uma Criatura, seja por um Ataque, uma Magia ou meios diretos similares, ou por meios indiretos, como controlar autômatos, é completamente anulado. Você hesita no último segundo, incapaz de ferir qualquer ser.
     
-    Em troca, você tem 1 Bênção em todas as Salvaguardas. Ao fazer um Descanso, você também recebe uma quantidade de Bênçãos reservadas igual à metade do seu Nível, com um mínimo de 1. Cada uma pode ser gasta para receber 1 Bênção adicional em uma Salvaguarda, e as que sobrarem são perdidas no próximo Descanso. Por fim, você tem 1d10 PMs Máximos adicionais.
-    
-- **Conceder Bênçãos** (Ativa | Ação Livre | Alvo: um aliado): você concede uma ou mais das suas Bênçãos reservadas ao alvo, que pode utilizá-las em qualquer Salvaguarda.
+    Em troca, você tem 1 Bênção em todas as Salvaguardas e suas Magias de Cura curam metade do seu Nível + 1 a mais. Ao fazer um Descanso. Você também tem 1d12 PMs Máximos adicionais.
 
 ## Amostra Grátis
 
@@ -86,7 +83,6 @@ Você aprendeu uma maneira de transferir conhecimento apenas por ter uma alianç
     - redução de 2 pontos nos Requisitos de um tipo de Arma.
     
     Você não pode repetir uma escolha até ter escolhido outras 3 coisas diferentes. Por exemplo, caso opte por receber 1 Bênção em Salvaguardas de Vontade, você não pode optar por isso novamente até escolher outras 3 coisas diferentes, o que inclui outras Salvaguardas.
-    
 
 ## Reserva Extra
 
@@ -98,7 +94,7 @@ Você aprendeu uma maneira de transferir conhecimento apenas por ter uma alianç
 
 **Custo de Pontos de Habilidade**: 2
 
-- **Canivete** (Passiva): você pode trocar 1 Ponto de Atributo por +1 no resultado de todos os Testes. Você pode fazer isso até 3 vezes, sem precisar adquirir esta Habilidade novamente. As trocas só podem ser feitas ao subir de Nível, e os Pontos de Atributo trocados não podem estar alocados.
+- **Canivete** (Passiva): você pode trocar 2 Pontos de Atributo por +1 no resultado de todos os Testes. Você pode fazer isso até 3 vezes, sem precisar adquirir esta Habilidade novamente. As trocas só podem ser feitas ao subir de Nível, e os Pontos de Atributo trocados não podem estar alocados.
 
 ## Eremita
 
@@ -110,7 +106,7 @@ Você aprendeu uma maneira de transferir conhecimento apenas por ter uma alianç
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Instinto e 10 de Inteligência
 
-- **Transcender a Matéria** (Passiva): o seu corpo material perde boa parte da sua influência, enfraquecendo-se e removendo as limitações da sua mente e alma. Os seus PMs Máximos são dobrados. Você tem -10 de Defesa Física. Contra Dano Contínuo, essa penalidade é de apenas -5.
+- **Transcender a Matéria** (Passiva): o seu corpo material perde boa parte da sua influência, enfraquecendo-se e removendo as limitações da sua mente e alma. Os seus PMs Máximos são dobrados. Você tem -10 de Defesa Física, e não pode mais usar Armadura. Se você estiver utilizando Armadura ao adquirir essa Habilidade, ela atravessa o seu corpo, caindo no chão. Roupas ainda permanecem vestidas, e você consegue utilizar outros equipamentos. Contra Dano Contínuo, essa penalidade é de apenas -5.
 
 ## Trocar de Lado
 
