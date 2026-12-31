@@ -1,17 +1,18 @@
 O Arquétipo do Monge contém Habilidades relacionadas à luta desarmada, especialmente direcionadas à manipulação da energia vital (Ki).
 
-| Habilidade        | Custo de Pontos de Habilidade | Requisitos de Atributos                | Requisitos de Habilidades                                             | Outros Requisitos |
-| ----------------- | ----------------------------- | -------------------------------------- | --------------------------------------------------------------------- | ----------------- |
-| Ki                | 1                             | 3 de Instinto                          | –                                                                     | –                 |
-| Extensão do Corpo | 1                             | –                                      | –                                                                     | –                 |
-| Postura de Monge  | 1                             | 2 de Força ou Destreza                 | –                                                                     | –                 |
-| Selamento         | 1                             | 3 de Instinto                          | "Ki" de Custo 1                                                       | –                 |
-| Fluxo do Rio      | 1                             | 5 de Instinto                          | "Ki" de Custo 1                                                       | –                 |
-| Canalizar Energia | 2                             | –                                      | "Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo do Pugilista | –                 |
-| Kata Armado       | 2                             | 4 de Força ou Destreza e 3 de Instinto | –                                                                     | –                 |
-| Explosão de Ki    | 2                             | 2 de Instinto                          | "Ki" de Custo 1                                                       | –                 |
-| Punho do Sol      | 2                             | 3 de Instinto                          | "Ki" de Custo 1                                                       | –                 |
-| Fusão             | 3                             | 3 de Destreza e 1 de Instinto          | "Ki" de Custo 1                                                       | –                 |
+| Habilidade               | Custo de Pontos de Habilidade | Requisitos de Atributos                | Requisitos de Habilidades                                             | Outros Requisitos |
+| ------------------------ | ----------------------------- | -------------------------------------- | --------------------------------------------------------------------- | ----------------- |
+| Ki                       | 1                             | 3 de Instinto                          | –                                                                     | –                 |
+| Extensão do Corpo        | 1                             | –                                      | –                                                                     | –                 |
+| Postura de Monge         | 1                             | 2 de Força ou Destreza                 | –                                                                     | –                 |
+| Selamento                | 1                             | 3 de Instinto                          | "Ki" de Custo 1                                                       | –                 |
+| Fluxo do Rio             | 1                             | 5 de Instinto                          | "Ki" de Custo 1                                                       | –                 |
+| Canalizar Energia        | 2                             | –                                      | "Ki" de Custo 1, "Força Natural" de Custo 1 do Arquétipo do Pugilista | –                 |
+| Kata Armado              | 2                             | 4 de Força ou Destreza e 3 de Instinto | –                                                                     | –                 |
+| Explosão de Ki           | 2                             | 2 de Instinto                          | "Ki" de Custo 1                                                       | –                 |
+| Punho do Sol             | 2                             | 3 de Instinto                          | "Ki" de Custo 1                                                       | –                 |
+| Fusão                    | 3                             | 3 de Destreza e 1 de Instinto          | "Ki" de Custo 1                                                       | –                 |
+| Artista Marcial Completo | 3                             | 10 de Força ou Destreza                | –                                                                     | –                 |
 
 ## Ki
 
@@ -102,3 +103,9 @@ Caso você e um aliado possuam esta Habilidade, vocês podem unir os seus corpos
     - Os PVs Atuais e os PVs Máximos são somados, assim como os PMs Atuais e os PMs Máximos.
     - A aparência ressalta os pontos positivos de cada um dos personagens que se fundiram e fica a critério do Mestre.
 - **Fim da Fusão** (Passiva | Requisitos de Uso: a duração da fusão ter acabado): os PVs Atuais e os PMs Atuais do personagem resultante são divididos igualmente entre vocês, metade para cada um, respeitando o máximo de cada um. O excedente que ultrapassar o limite de um dos dois é perdido. Por exemplo, se a divisão der 10 PMs a quem tem 5 PMs Máximos, os outros 5 são perdidos. Os PVs Temporários acabam junto com a fusão.
+
+## Artista Marcial Completo
+
+**Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Força ou Destreza
+
+- **Artista Marcial Completo** (Passiva): todas as Armas que você utilizar agora possuem o Traço Monge.

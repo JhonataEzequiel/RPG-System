@@ -27,20 +27,20 @@ O Arquétipo do Pugilista contém Habilidades relacionadas à luta desarmada, es
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Força ou Destreza
 
-Você treina o corpo para lutar sem Armas. Cada treinamento exige tempo e uma quantia de moedas que representa os materiais gastos, como ataduras, bonecos de treino e curativos para os ferimentos decorrentes. Cada treinamento aumenta o dado de dano dos seus Ataques Desarmados, seguindo a ordem da tabela a seguir.
+- **Força Natural** (Passiva): você escolhe um Atributo entre Força, Destreza e Instinto. Ele passa a ser o Atributo associado aos seus Ataques Desarmados, sendo utilizado no Teste de Ataque e adicionado ao dano. Além disso, você pode treinar para aumentar o dado de dano desses Ataques, seguindo a tabela abaixo.
+- **Segundo Treino** (Passiva | Requisitos de Uso: estar no Nível 14 ou superior; ter concluído um treinamento de 72 horas e 500 PO em materiais): você escolhe um segundo Atributo, dentre os 2 que não foram escolhidos. Os seus Ataques Desarmados passam a ter ambos como Atributos associados.
 
-|Dado de dano|Tempo de treino|Custo em materiais|
-|---|---|---|
-|1d4 para 1d6|8 horas|3 PO|
-|1d6 para 1d8|24 horas|20 PO|
-|1d8 para 1d10|48 horas|75 PO|
-|1d10 para 1d12|72 horas|300 PO|
-|1d12 para 2d8|1 semana|2.500 PO|
+Você treina o corpo para lutar sem Armas. Cada treinamento exige tempo e uma quantia de moedas que representa os Materiais gastos, como ataduras, bonecos de treino e curativos para os ferimentos decorrentes. Cada treinamento aumenta o dado de dano dos seus Ataques Desarmados, seguindo a ordem da tabela a seguir. Caso esteja criando seu personagem, ele já começa com o primeiro treinamento concluído, e você gasta os PO das suas Moedas iniciais.
+
+| Dado de dano | Tempo de treino | Custo em materiais |
+| ------------ | --------------- | ------------------ |
+| 1d4 para 1d6 | 8 horas         | 5 PO               |
+| 1d6 para 1d8 | 24 horas        | 50 PO              |
+| 1d8 para 2d8 | 48 horas        | 500 PO             |
+| 2d8 para 3d8 | 72 horas        | 1.500 PO           |
+| 3d8 para 4d8 | 1 semana        | 2.500 PO           |
 
 Os Ataques Desarmados podem ter no máximo 2 Atributos associados ao mesmo tempo, independentemente da origem.
-
-- **Força Natural** (Passiva): você escolhe um Atributo entre Força, Destreza e Instinto. Ele passa a ser o Atributo associado aos seus Ataques Desarmados, sendo utilizado no Teste de Ataque e adicionado ao dano. Além disso, você pode treinar para aumentar o dado de dano desses Ataques, seguindo a tabela.
-- **Segundo Treino** (Passiva | Requisitos de Uso: estar no Nível 14 ou superior; ter concluído um treinamento de 72 horas e 300 PO em materiais): você escolhe um segundo Atributo, dentre os 2 que não foram escolhidos. Os seus Ataques Desarmados passam a ter ambos como Atributos associados.
 
 ## Pontos de Pressão
 
@@ -48,17 +48,17 @@ Os Ataques Desarmados podem ter no máximo 2 Atributos associados ao mesmo tempo
 
 - **Pontos de Pressão** (Ativa | Custo de Vigor: 6 | Custo de Mana: 5 | Alvo: uma Criatura | Requisitos de Uso: estar com as condições necessárias para realizar um Ataque Desarmado): você ataca o alvo em seus pontos de pressão, causando danos significativos. Você realiza até 3 Testes de Ataque Desarmado consecutivos. A CD do primeiro é a Evasão do alvo, a do segundo é a Evasão + 2, e a do terceiro é a Evasão + 4. Se você falhar em qualquer um dos Testes, o efeito se encerra. Os efeitos de cada Sucesso estão na tabela a seguir.
 
-|Teste|Efeito|
-|---|---|
-|Primeiro|Você causa o dano de um Ataque Desarmado, e o alvo subtrai 1 de suas Salvaguardas por 3 Rodadas.|
-|Segundo|Você causa o dano de um Ataque Desarmado, e o alvo tem 1 Maldição em Salvaguardas até o fim do Encontro. Este efeito substitui a penalidade do primeiro Teste.|
-|Terceiro|Você causa o dano de um Ataque Desarmado, o alvo recebe Atordoado 2 por 3 Rodadas e tem 2 Maldições em Salvaguardas até o fim do Encontro. Este efeito substitui a penalidade dos 2 primeiros Testes.|
+| Teste    | Efeito                                                                                                                                                         |
+| -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Primeiro | Você causa o dano de um Ataque Desarmado, e o alvo subtrai 1 de suas Salvaguardas por 3 Rodadas.                                                               |
+| Segundo  | Você causa o dano de um Ataque Desarmado, e o alvo tem 1 Maldição em Salvaguardas até o fim do Encontro. Este efeito substitui a penalidade do primeiro Teste. |
+| Terceiro | Você causa o dano de um Ataque Desarmado, o alvo recebe Atordoado 3 por 3 Rodadas. Este efeito substitui a penalidade dos 2 primeiros Testes.                  |
 
 ## Mãos Versáteis
 
 **Custo de Pontos de Habilidade**: 1
 
-- **Mãos Cortantes** (Passiva): você domina uma técnica que o torna capaz de desferir golpes velozes, cortando ou perfurando o seu oponente. Os seus Ataques Desarmados podem causar Dano Cortante ou Perfurante, caso você deseje. Além disso, eles passam a ter os Traços Lâmina e Estocada, e você pode cumprir com eles qualquer Requisito de Uso de Habilidades e efeitos que exijam uma Arma com esses Traços.
+- **Mãos Versáteis** (Passiva): você domina uma técnica que o torna capaz de desferir golpes velozes, cortando ou perfurando o seu oponente. Os seus Ataques Desarmados podem causar Dano Cortante ou Perfurante, caso você deseje. Além disso, eles passam a ter os Traços Lâmina e Estocada, e você pode cumprir com eles qualquer Requisito de Uso de Habilidades e efeitos que exijam uma Arma com esses Traços.
 
 ## Contra-Ataque em Cruz
 
@@ -112,13 +112,11 @@ Os Ataques Desarmados podem ter no máximo 2 Atributos associados ao mesmo tempo
     - **Falha Crítica**: igual à Falha.
     - **Falha**: a Criatura sofre o dano de um Ataque Desarmado e fica Caída.
     - **Sucesso**: a Criatura sofre apenas o dano do Ataque Desarmado.
-    - **Sucesso Crítico**: igual ao Sucesso.
+    - **Sucesso Crítico**: a Criatura sai ilesa.
 
 ## Agarrar
 
 **Custo de Pontos de Habilidade**: 2 | **Requisitos de Atributos**: 3 de Força
-
-Você pode agarrar Criaturas do seu Tamanho, menores ou de um Tamanho acima. Você não pode Atacar nem conjurar Magias enquanto agarra uma Criatura. No entanto, você pode se mover junto com ela, tendo o seu Deslocamento reduzido pela metade.
 
 - **Agarrar** (Ativa | Custo de Vigor: 2 | Alvo: uma Criatura): você executa um golpe no alvo a fim de agarrá-lo, e ele faz uma Salvaguarda de Fortitude. Você pode soltá-lo quando quiser.
     - **Falha Crítica**: igual à Falha.
@@ -130,6 +128,8 @@ Você pode agarrar Criaturas do seu Tamanho, menores ou de um Tamanho acima. Voc
         - **Falha**: o alvo continua Agarrado.
         - **Sucesso**: o alvo deixa de estar Agarrado.
         - **Sucesso Crítico**: o alvo deixa de estar Agarrado.
+
+Você pode agarrar Criaturas do seu Tamanho, menores ou de um Tamanho acima. Você não pode Atacar nem conjurar Magias enquanto agarra uma Criatura. No entanto, você pode se mover junto com ela, tendo o seu Deslocamento reduzido pela metade.
 
 ## Luta Agarrada
 
@@ -159,26 +159,26 @@ Você pode agarrar Criaturas do seu Tamanho, menores ou de um Tamanho acima. Voc
 
 O seu cérebro funciona mais rapidamente que o das outras pessoas, e você processa informações de combate mais depressa do que todas elas. Além disso, você é capaz de trazer à tona elementos da sua mente, como uma luta imaginária que de fato tem efeito no mundo real.
 
-- **Endorfina** (Passiva): o tempo que um sinal enviado pelo seu cérebro leva para ter efeito no seu corpo é completamente eliminado. A sua Evasão aumenta em 1, e você adiciona +1 ao resultado dos seus Testes de Ataque Desarmado.
+- **Endorfina** (Passiva | Requisitos de Uso: não estar usando Armadura): o tempo que um sinal enviado pelo seu cérebro leva para ter efeito no seu corpo é completamente eliminado. A sua Evasão aumenta em 1, e você adiciona +1 ao resultado dos seus Testes de Ataque Desarmado.
 - **Revelar** (Ativa | Custo de Vigor: 6 | Custo de Mana: 3 | Alvo: as suas ilusões | Duração: 1 hora | Limite de Usos: uma vez por Descanso): quaisquer ilusões que você criar e que não visem fazer mal a uma Criatura, seja por Dano Psíquico, seja por um efeito negativo, podem ser manifestadas na realidade pela duração. Você pode interagir com elas como se existissem, e elas têm efeito no plano material.
 
 ## Costas do Demônio
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Força
 
-- **Costas do Demônio** (Ativa | Custo de Vigor: 4 | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso): você contrai as costas, que ficam tão definidas que é possível enxergar uma figura demoníaca nos seus músculos. O seu Deslocamento aumenta em 3 metros, a sua Evasão aumenta em 1, os seus Ataques Desarmados causam 1d12 de dano adicional, e você recebe 15 PVs Temporários.
+- **Costas do Demônio** (Ativa | Custo de Vigor: 4 | Duração: 1 Encontro | Limite de Usos: uma vez por Descanso | Requisitos de Uso: não estar usando Armadura): você contrai as costas, que ficam tão definidas que é possível enxergar uma figura demoníaca nos seus músculos. O seu Deslocamento aumenta em 3 metros, a sua Evasão aumenta em 1, os seus Ataques Desarmados causam 1d12 de dano adicional, e você recebe 15 PVs Temporários.
 
 ## Mandíbula do Demônio
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Força
 
-- **Mandíbula do Demônio** (Ativa | Custo de Vigor: 4 | Alvo: uma Criatura): você ataca o seu oponente com a mandíbula, mordendo-o, e os seus dentes brilham como a luz refletida em um metal. Este efeito é considerado um Ataque Desarmado, e o dano continua sendo calculado da mesma maneira. Caso o Ataque acerte, o alvo recebe Atordoado 2 até o início do próximo Turno dele.
+- **Mandíbula do Demônio** (Ativa | Custo de Vigor: 4 | Alvo: uma Criatura | Requisitos de Uso: não estar usando Armadura): você ataca o seu oponente com a mandíbula, mordendo-o, e os seus dentes brilham como a luz refletida em um metal. Este efeito é considerado um Ataque Desarmado, e o dano continua sendo calculado da mesma maneira. Caso o Ataque acerte, o alvo recebe Atordoado 5 até o início do próximo Turno dele.
 
 ## Assassino Instantâneo do Inferno
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Habilidades**: "Cérebro do Demônio" de Custo 3, "Costas do Demônio" de Custo 3, "Mandíbula do Demônio" de Custo 3
 
-- **Assassino Instantâneo do Inferno** (Ativa | Custo de Vigor: 6 | Custo de Mana: 20 | Alvo: uma Criatura | Duração: 2 Rodadas): você avança contra o alvo, golpeando-o com extrema velocidade e força. Este efeito sempre acerta, e o alvo recebe o dano de 3 Ataques Desarmados ao mesmo tempo. Ele também faz uma Salvaguarda de Fortitude com CD igual a 6 + Força.
+- **Assassino Instantâneo do Inferno** (Ativa | Custo de Vigor: 6 | Custo de Mana: 20 | Alvo: uma Criatura | Duração: 2 Rodadas | Requisitos de Uso: não estar usando Armadura): você avança contra o alvo, golpeando-o com extrema velocidade e força. Este efeito sempre acerta, e o alvo recebe o dano de 3 Ataques Desarmados ao mesmo tempo. Ele também faz uma Salvaguarda de Fortitude.
     - **Falha Crítica**: igual à Falha.
     - **Falha**: o Vigor Máximo do alvo passa a ser 0 pela duração.
     - **Sucesso**: nada acontece.
@@ -188,9 +188,9 @@ O seu cérebro funciona mais rapidamente que o das outras pessoas, e você proce
 
 **Custo de Pontos de Habilidade**: 3 | **Requisitos de Atributos**: 10 de Força
 
-- **Poder Absurdo** (Ativa | Custo de Vigor: 6 | Custo de Mana: 39 | Área: Círculo 18): você coleta toda a sua energia vital em um único golpe, acertando o chão e criando uma cratera centrada em você. Todas as Criaturas na área fazem uma Salvaguarda de Reflexos. Após usar este efeito, você recebe Exausto 4. Esse valor diminui em 1 no início de cada um dos seus Turnos.
+- **Poder Absurdo** (Ativa | Custo de Vigor: 6 | Custo de Mana: 40 | Área: Círculo 18): você coleta toda a sua energia vital em um único golpe, acertando o chão e criando uma cratera centrada em você. Todas as Criaturas na área fazem uma Salvaguarda de Reflexos. Após usar este efeito, você recebe Exausto 4. Esse valor diminui em 1 no início de cada um dos seus Turnos.
     - **Falha Crítica**: igual à Falha.
-    - **Falha**: a Criatura recebe o dano de 4 Ataques Desarmados seus de uma só vez, como Dano de Impacto.
+    - **Falha**: a Criatura recebe o dano de 6 Ataques Desarmados seus de uma só vez, como Dano de Impacto.
     - **Sucesso**: a Criatura recebe metade do dano.
     - **Sucesso Crítico**: igual ao Sucesso.
 
