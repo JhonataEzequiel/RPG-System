@@ -25,21 +25,21 @@ Vestimentas normais não são consideradas Armaduras, nem têm Peso. Você pode 
 | Gibão do Batedor         |       | 2             | 1             | 1 de Força e 1 de Destreza | 5    |
 | Hábito do Exorcista      |       | 1             | 3             | 1 de Força e 2 de Destreza | 5    |
 | Casaca do Mestre de Caça |       | 3             | 3             | 2 de Força e 3 de Destreza | 7    |
-| Cota do Vigia            |       | 4             | 1             | 3 de Força e 1 de Destreza | 8    |
+| Cota do Vigia            |       | 4             | 1             | 3 de Força                 | 8    |
 | Armadura do Juramento    |       | 4             | 3             | 4 de Força e 1 de Destreza | 11   |
 | Armadura do Guardião     |       | 6             | 2             | 5 de Força                 | 13   |
 
 ### Descrições
 
-Cada Armadura possui um motivo para existir, e um uso mais comum. A maioria é feita com o intuito de caçar Criaturas, mas algumas são também utilizadas em conflitos militares, ou para situações diversas.
+Cada Armadura possui um motivo para existir e um uso mais comum. A maioria é feita com o intuito de caçar Criaturas, mas algumas são também utilizadas em conflitos militares ou para outras situações.
 
 #### Traje do Caçador
 
-A primeira proteção de muitos novatos. Ela é simples mas bem feita. Normalmente, quando um novato se junta a uma guilda de Caçadores, ele recebe um desses gratuitamente.
+A primeira proteção de muitos novatos. Ela é simples, mas bem feita. Normalmente, quando um novato se junta a uma guilda de Caçadores, ele recebe um desses gratuitamente.
 
 #### Casaco do Andarilho
 
-Pensado para quem passa mais tempo longe de ambientes urbanos, esse casaco protege bem enquanto se vaga por florestas e outros ambientes.
+Pensado para quem passa muito tempo longe de Ambientes Urbanos. Esse casaco protege bem enquanto se vaga por Florestas e outros Ambientes. Ele requer pouco de seu usuário, e ainda oferece uma mínima proteção contra Magias.
 
 #### Sobretudo do Rastreador
 
