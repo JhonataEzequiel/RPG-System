@@ -40,9 +40,6 @@ Para 1 Encontro, conte 4 vezes o Dano Contínuo, a Regeneração e o Dano Persis
 |1 Bênção ou Maldição em todos os Testes|5 PMs|8 PMs|10 PMs|
 |+1 ou -1 de Evasão|1 PM|1,5 PM|2 PMs|
 |+1 ou -1 na CD de Salvaguardas causadas|1 PM|1,5 PM|2 PMs|
-|+1 ou -1 de Defesa a um tipo de dano|0,2 PM|0,3 PM|0,4 PM|
-|+1 ou -1 de Defesa Física ou de Defesa Mágica|0,4 PM|0,6 PM|0,8 PM|
-|+1 ou -1 de Defesa Física e Mágica|0,7 PM|1 PM|1,4 PM|
 |+5 de dano fixo em cada Ataque|2 PMs|3 PMs|4 PMs|
 |1 instância adicional de dano em cada Ataque|2 PMs|4 PMs|7 PMs|
 |+1 ou -1 no valor de um Atributo|1 PM|1,5 PM|2 PMs|
@@ -58,6 +55,19 @@ Para 1 Encontro, conte 4 vezes o Dano Contínuo, a Regeneração e o Dano Persis
 |Absorção de um tipo de dano|9 PMs|14 PMs|18 PMs|
 |Resultado garantido (Sucesso ou Falha) em um tipo de Teste|6 PMs|9 PMs|12 PMs|
 |Resultado Crítico garantido em um tipo de Teste|9 PMs|14 PMs|18 PMs|
+
+### Defesa
+
+Os preços são por ponto, para bônus ou penalidade.
+
+|Cobertura|1 Rodada|2 ou 3 Rodadas|1 Encontro|
+|---|---|---|---|
+|1 tipo de dano|0,2 PM|0,3 PM|0,4 PM|
+|Elemental (3 tipos)|0,3 PM|0,45 PM|0,6 PM|
+|Física ou Mágica|0,4 PM|0,6 PM|0,8 PM|
+|Física e Mágica (todos os tipos)|0,7 PM|1 PM|1,4 PM|
+
+### PVs e PMs Temporários
 
 PVs e PMs Temporários não são multiplicados pela duração:
 
@@ -195,20 +205,20 @@ Cada grau entra como uma fração do preço do efeito na Falha: 0 se nada aconte
 
 Os descontos são multiplicativos e, juntos, reduzem o custo em no máximo metade.
 
-|Condição|Ajuste|
-|---|---|
-|Ação Livre|aumenta 1/2|
-|Reação|aumenta 1/4|
-|Conjuração de 1 de Vigor|aumenta 1/5|
-|Conjuração de 2 de Vigor|sem ajuste|
-|Conjuração de 4 de Vigor|reduz 1/4|
-|Conjuração de 6 de Vigor|reduz 2/5|
-|Conjuração em minutos (só fora de combate)|reduz 1/2|
-|Afeta somente você|reduz 1/10|
-|Uma vez por Encontro|reduz 1/10|
-|Uma vez por Descanso|reduz 1/4|
-|Requisito de Uso com item ou material|reduz 1/10|
-|Requisito de Uso difícil de cumprir|reduz 1/4|
+| Condição                                   | Ajuste      |
+| ------------------------------------------ | ----------- |
+| Ação Livre                                 | aumenta 1/2 |
+| Reação                                     | aumenta 1/4 |
+| Conjuração de 1 de Vigor                   | aumenta 1/5 |
+| Conjuração de 2 de Vigor                   | sem ajuste  |
+| Conjuração de 4 de Vigor                   | reduz 1/4   |
+| Conjuração de 6 de Vigor                   | reduz 2/5   |
+| Conjuração em minutos (só fora de combate) | reduz 1/2   |
+| Afeta somente você                         | reduz 1/10  |
+| Uma vez por Encontro                       | reduz 1/10  |
+| Uma vez por Descanso                       | reduz 1/4   |
+| Requisito de Uso com item ou material      | reduz 1/10  |
+| Requisito de Uso difícil de cumprir        | reduz 1/4   |
 
 **Sacrifício de PVs**: a cada 5 PVs sacrificados, em média, reduza 1 PM. Esse desconto é aplicado por último e reduz no máximo metade do custo.
 
@@ -224,13 +234,14 @@ As Metamagias não recebem descontos e seguem o Limite de PMs em Metamagias.
 |Aumentar a área|2 PMs|
 |+9 metros de alcance|1 PM|
 |+1 de Defesa a um tipo de dano|1 PM|
+|+1 de Defesa Elemental|1,5 PM|
 |+1 de Defesa Física ou de Defesa Mágica|2 PMs|
-|+1 em todas as Defesas|4 PMs|
+|+1 de Defesa Física e Mágica|4 PMs|
 
 Em Dano Contínuo e Regeneração, as Metamagias de dado custam o dobro. Em Magias com várias instâncias, o custo é pago por instância.
 
 ## 10. Exemplos
 
 - **Projétil explosivo**: 1 instância de dano (2 PMs) em uma Esfera 3 (2x) com 4 de Vigor (reduz 1/4). Custo: 3 PMs.
-- **Grito aterrador**: Amedrontado 2 (4 PMs), Salvaguarda com Amedrontado 3 na Falha Crítica, 2 na Falha e 1 no Sucesso (fator 1,10) e 2 de Vigor. Custo: 4 PMs.
+- **Grito aterrador**: Amedrontado 2 (4 PMs), Salvaguarda com Amedrontado 3 na Falha Crítica, 2 na Falha e 1 no Sucesso (fator de aproximadamente 0,98) e 2 de Vigor. Custo: 4 PMs.
 - **Cura em grupo**: 1 instância de cura (3 PMs) em 3 alvos (3x, mais 1/4). Custo: 11 PMs.

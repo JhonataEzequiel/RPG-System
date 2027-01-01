@@ -50,11 +50,11 @@ Os Traços de Estilo são:
 
 Os Traços de Classe são:
 
-|Traço|Descrição|
-|---|---|
-|Leve|Armas que se empunham com facilidade, sem exigir força para serem manejadas.|
-|Média|Armas que são um meio-termo entre Leves e Pesadas.|
-|Pesada|Armas grandes e difíceis de manejar, em que a massa da própria Arma faz parte do golpe.|
+| Traço  | Descrição                                                                               |
+| ------ | --------------------------------------------------------------------------------------- |
+| Leve   | Armas que se empunham com facilidade, sem exigir força para serem manejadas.            |
+| Média  | Armas que são um meio-termo entre Leves e Pesadas.                                      |
+| Pesada | Armas grandes e difíceis de manejar, em que a massa da própria Arma faz parte do golpe. |
 
 ## Lista de Armas
 
