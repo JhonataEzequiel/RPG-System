@@ -1,24 +1,25 @@
 O Arquétipo do Mestre de Armas contém Habilidades relacionas ao manuseio dos mais diversos tipos de Armas Corpo a Corpo e Escudos.
 
-| Habilidade          | Custo de Pontos de Habilidade | Requisitos de Atributos | Requisitos de Habilidades | Outros Requisitos |
-| ------------------- | ----------------------------- | ----------------------- | ------------------------- | ----------------- |
-| Puxar Alvo          | 1                             | –                       | –                         | –                 |
-| Dor Pontiaguda      | 1                             | 2 de Destreza           | –                         | –                 |
-| Impulso Frontal     | 1                             | 3 de Força              | –                         | –                 |
-| Golpe Giratório     | 1                             | 3 de Força              | –                         | –                 |
-| Dança Combatente    | 1                             | 2 de Força ou Destreza  | –                         | –                 |
-| Guarda Longa        | 1                             | 3 de Força              | –                         | –                 |
-| Controle de Espaço  | 1                             | 2 de Força              | –                         | –                 |
-| Chicotada Ágil      | 1                             | 4 de Destreza           | –                         | –                 |
-| Laçar               | 1                             | 6 de Destreza           | –                         | –                 |
-| Finta               | 1                             | 3 de Destreza           | –                         | –                 |
-| Escudo de Carvalho  | 1                             | –                       | –                         | –                 |
-| Rajada de Estocadas | 2                             | 3 de Força ou Destreza  | –                         | –                 |
-| Sangrar             | 2                             | 7 de Destreza           | –                         | –                 |
-| Estilo de Luta      | 2                             | 3 de Força ou Destreza  | –                         | –                 |
-| Despedaçar Proteção | 2                             | 3 de Força              | –                         | –                 |
-| Defesa de Ferro     | 2                             | –                       | –                         | –                 |
-| A Lâmina Sou Eu     | 3                             | 10 de Força ou Destreza | –                         | –                 |
+| Habilidade          | Custo de Pontos de Habilidade | Requisitos de Atributos    | Requisitos de Habilidades | Outros Requisitos |
+| ------------------- | ----------------------------- | -------------------------- | ------------------------- | ----------------- |
+| Puxar Alvo          | 1                             | –                          | –                         | –                 |
+| Dor Pontiaguda      | 1                             | 2 de Destreza              | –                         | –                 |
+| Impulso Frontal     | 1                             | 3 de Força                 | –                         | –                 |
+| Golpe Giratório     | 1                             | 3 de Força                 | –                         | –                 |
+| Dualidade Militar   | 1                             | 4 de Força e 4 de Destreza | –                         | –                 |
+| Dança Combatente    | 1                             | 2 de Força ou Destreza     | –                         | –                 |
+| Guarda Longa        | 1                             | 3 de Força                 | –                         | –                 |
+| Controle de Espaço  | 1                             | 2 de Força                 | –                         | –                 |
+| Chicotada Ágil      | 1                             | 4 de Destreza              | –                         | –                 |
+| Laçar               | 1                             | 6 de Destreza              | –                         | –                 |
+| Finta               | 1                             | 3 de Destreza              | –                         | –                 |
+| Escudo de Carvalho  | 1                             | –                          | –                         | –                 |
+| Rajada de Estocadas | 2                             | 3 de Força ou Destreza     | –                         | –                 |
+| Sangrar             | 2                             | 7 de Destreza              | –                         | –                 |
+| Estilo de Luta      | 2                             | 3 de Força ou Destreza     | –                         | –                 |
+| Despedaçar Proteção | 2                             | 3 de Força                 | –                         | –                 |
+| Defesa de Ferro     | 2                             | –                          | –                         | –                 |
+| A Lâmina Sou Eu     | 3                             | 10 de Força ou Destreza    | –                         | –                 |
 
 ## Puxar Alvo
 
