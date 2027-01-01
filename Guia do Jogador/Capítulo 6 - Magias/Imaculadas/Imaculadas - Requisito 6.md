@@ -1,9 +1,9 @@
-|Magia|Custo de Mana|Requisitos de Atributos|
-|---|---|---|
-|Nuvem Voadora|36 PMs|6 de Inteligência ou Presença|
-|Batida Pesada|5 PMs|6 de Inteligência ou Presença|
-|Azul|36 PMs|6 de Inteligência|
-|Estalo|33 PMs|6 de Inteligência|
+| Magia         | Custo de Mana | Requisitos de Atributos       |
+| ------------- | ------------- | ----------------------------- |
+| Nuvem Voadora | 36 PMs        | 6 de Inteligência ou Presença |
+| Batida Pesada | 5 PMs         | 6 de Inteligência ou Presença |
+| Azul          | 36 PMs        | 6 de Inteligência             |
+| Estalo        | 33 PMs        | 6 de Inteligência             |
 
 ## Nuvem Voadora
 

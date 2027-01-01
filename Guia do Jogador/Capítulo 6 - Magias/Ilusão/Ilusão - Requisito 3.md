@@ -1,8 +1,8 @@
-|Magia|Custo de Mana|Requisitos de Atributos|
-|---|---|---|
-|Raio de Frenesi|12 PMs|3 de Inteligência ou Presença|
-|Raio Desacelerador|4 PMs|3 de Inteligência ou Presença|
-|Esfera de Invisibilidade|11 PMs|3 de Inteligência ou Presença|
+| Magia                    | Custo de Mana | Requisitos de Atributos       |
+| ------------------------ | ------------- | ----------------------------- |
+| Raio de Frenesi          | 12 PMs        | 3 de Inteligência ou Presença |
+| Raio Desacelerador       | 4 PMs         | 3 de Inteligência ou Presença |
+| Esfera de Invisibilidade | 11 PMs        | 3 de Inteligência ou Presença |
 
 ## Raio de Frenesi
 

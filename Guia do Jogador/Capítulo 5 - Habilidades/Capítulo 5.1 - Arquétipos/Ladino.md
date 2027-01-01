@@ -38,7 +38,7 @@ Você conhece os pormenores do submundo do crime e é capaz de vender e comprar 
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 3 de Destreza
 
-- **Ataque Furtivo** (Passiva | Requisitos de Uso: ter pelo menos 1 Bênção no Teste de Ataque; uma Arma com o Traço Leve): o Ataque causa dano adicional de acordo com o seu Nível.
+- **Ataque Furtivo** (Passiva | Requisitos de Uso: ter pelo menos 1 Bênção no Teste de Ataque; uma Arma com o Traço Leve ou à Distância): o Ataque causa dano adicional de acordo com o seu Nível. Armas à Distância recebem metade do dano adicional, arredondado para cima. Mesmo que você adquira novas Habilidades que melhoram esta no futuro, as Armas à Distância sempre causarão metade do dano adicional concedido por essas Habilidades.
 
 | Nível          | Dano adicional |
 | -------------- | -------------- |

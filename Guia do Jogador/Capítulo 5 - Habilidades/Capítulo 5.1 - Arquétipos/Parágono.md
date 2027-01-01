@@ -1,23 +1,24 @@
 O Arquétipo do Parágono diz respeito ao indivíduo que atingiu o ápice de suas capacidades naturais, servindo como modelo para a sua espécie.
 
-| Habilidade                          | Custo de Pontos de Habilidade | Requisitos de Atributos | Requisitos de Habilidades | Outros Requisitos                                    |
-| ----------------------------------- | ----------------------------- | ----------------------- | ------------------------- | ---------------------------------------------------- |
-| Coração de Aço                      | 3                             | –                       | –                         | ser Anão; estar no Nível 10 ou superior              |
-| Adaptação Élfica Superior           | 3                             | –                       | –                         | ser Alto Elfo; estar no Nível 10 ou superior         |
-| Visão Melhorada                     | 3                             | –                       | –                         | ser Elfo da Floresta; estar no Nível 10 ou superior  |
-| Onipresença                         | 3                             | –                       | –                         | ser Elfo Negro; estar no Nível 10 ou superior        |
-| Muralha de Cristal                  | 3                             | –                       | –                         | ser Gnomo Feérico; estar no Nível 10 ou superior     |
-| Floresta Interior                   | 3                             | –                       | –                         | ser Gnomo da Natureza; estar no Nível 10 ou superior |
-| Pequeno Prodígio                    | 3                             | –                       | –                         | ser Halfling; estar no Nível 10 ou superior          |
-| Potencial Infinito                  | 3                             | –                       | –                         | ser Humano; estar no Nível 10 ou superior            |
-| Aurora Aprimorada                   | 3                             | –                       | –                         | ser Siderium; estar no Nível 10 ou superior          |
-| Crepúsculo                          | 3                             | –                       | –                         | ser Siderium Noturno; estar no Nível 10 ou superior  |
-| Resiliência de Tartaruga            | 3                             | –                       | –                         | ser Tártaro; estar no Nível 10 ou superior           |
-| Transmutar Essência                 | 3                             | –                       | –                         | ser Cait-Sith; estar no Nível 10 ou superior         |
-| Barriga de Sapo                     | 3                             | –                       | –                         | ser Gama; estar no Nível 10 ou superior              |
-| Espectro Final                      | 3                             | –                       | –                         | ser Okuri; estar no Nível 10 ou superior             |
-| Atestado de Vida                    | 3                             | –                       | –                         | ser Revenã Zumbi; estar no Nível 10 ou superior      |
-| Esqueleto Assustador e Amedrontador | 3                             | –                       | –                         | ser Revenã Esqueleto; estar no Nível 10 ou superior  |
+| Habilidade                          | Custo de Pontos de Habilidade | Requisitos de Atributos | Requisitos de Habilidades | Outros Requisitos                                                                                                                                                   |
+| ----------------------------------- | ----------------------------- | ----------------------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Coração de Aço                      | 3                             | –                       | –                         | ser Anão; estar no Nível 10 ou superior                                                                                                                             |
+| Adaptação Élfica Superior           | 3                             | –                       | –                         | ser Alto Elfo; estar no Nível 10 ou superior                                                                                                                        |
+| Visão Melhorada                     | 3                             | –                       | –                         | ser Elfo da Floresta; estar no Nível 10 ou superior                                                                                                                 |
+| Onipresença                         | 3                             | –                       | –                         | ser Elfo Negro; estar no Nível 10 ou superior                                                                                                                       |
+| Muralha de Cristal                  | 3                             | –                       | –                         | ser Gnomo Feérico; estar no Nível 10 ou superior                                                                                                                    |
+| Floresta Interior                   | 3                             | –                       | –                         | ser Gnomo da Natureza; estar no Nível 10 ou superior                                                                                                                |
+| Pequeno Prodígio                    | 3                             | –                       | –                         | ser Halfling; estar no Nível 10 ou superior                                                                                                                         |
+| Potencial Infinito                  | 3                             | –                       | –                         | ser Humano; estar no Nível 10 ou superior                                                                                                                           |
+| Aurora Aprimorada                   | 3                             | –                       | –                         | ser Siderium; estar no Nível 10 ou superior                                                                                                                         |
+| Crepúsculo                          | 3                             | –                       | –                         | ser Siderium Noturno; estar no Nível 10 ou superior                                                                                                                 |
+| Resiliência de Tartaruga            | 3                             | –                       | –                         | ser Tártaro; estar no Nível 10 ou superior                                                                                                                          |
+| Transmutar Essência                 | 3                             | –                       | –                         | ser Cait-Sith; estar no Nível 10 ou superior                                                                                                                        |
+| Barriga de Sapo                     | 3                             | –                       | –                         | ser Gama; estar no Nível 10 ou superior                                                                                                                             |
+| Espectro Final                      | 3                             | –                       | –                         | ser Okuri; estar no Nível 10 ou superior                                                                                                                            |
+| Atestado de Vida                    | 3                             | –                       | –                         | ser Revenã Zumbi; estar no Nível 10 ou superior                                                                                                                     |
+| Esqueleto Assustador e Amedrontador | 3                             | –                       | –                         | ser Revenã Esqueleto; estar no Nível 10 ou superior                                                                                                                 |
+| Shízhú                              | 3                             | –                       | –                         | ter encontrado um Bambu Lendário e se alimentado dele em uma Refeição enquanto tem um Descanso (confira o Capítulo 7.4 - Ingredientes e Refeições); ser um Zhúxióng |
 
 ## Coração de Aço
 
@@ -60,7 +61,7 @@ O Arquétipo do Parágono diz respeito ao indivíduo que atingiu o ápice de sua
 
 **Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Halfling; estar no Nível 10 ou superior
 
-- **Pequeno Prodígio** (Passiva): você tem 2 Bênçãos em Testes de Arte nos quais não receba Bênçãos de nenhuma outra fonte.
+- **Pequeno Prodígio** (Passiva): você tem 1 Bênção em Testes de Arte nos quais não receba Bênçãos de nenhuma outra fonte.
 - **Prodígio Dobrado** (Passiva | Limite de Usos: uma vez por Descanso): em um Teste de Arte, você adiciona ao resultado os valores dos Atributos utilizados. Você pode escolher fazer isso depois de rolar o Teste.
 
 ## Potencial Infinito
@@ -129,3 +130,11 @@ Você só pode engolir uma Criatura por vez.
 **Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ser Revenã Esqueleto; estar no Nível 10 ou superior
 
 - **Esqueleto Assustador e Amedrontador** (Passiva): você tem 2 Bênçãos em Testes de Social para intimidar. Além disso, o Limite de Usos de "Se Juntar" passa a ser de duas vezes por Descanso.
+
+## Shízhú
+
+**Custo de Pontos de Habilidade**: 3 | **Outros Requisitos**: ter encontrado um Bambu Lendário e se alimentado dele em uma Refeição enquanto tem um Descanso (confira o Capítulo 7.4 - Ingredientes e Refeições); ser um Zhúxióng
+
+Você cumpriu uma provação de dificuldade, e finalmente encontrou um Bambu Lendário. O sabor dele, assim como suas propriedades intrínsecas, melhoram a sua biologia.
+
+- **Shízhú** (Passiva): sempre que você tiver uma Refeição, os efeitos são triplicados.

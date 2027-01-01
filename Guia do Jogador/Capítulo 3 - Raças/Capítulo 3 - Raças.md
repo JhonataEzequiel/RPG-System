@@ -22,3 +22,4 @@ As escolhas ligadas à Raça, como a Procedência de um Halfling, são sempre fe
 | Revenã            | 9                      | Médio   | –                |
 | Siderium          | 9                      | Médio   | Élfico           |
 | Tártaro           | 15 (4,5 com Casco)     | Médio   | –                |
+| Zhuàng            | 9                      | Médio   | –                |
