@@ -9,7 +9,7 @@ Vestimentas normais não são consideradas Armaduras, nem têm Peso. Você pode 
 | Roupa               | Preço | Requisitos        | Penalidades | Efeitos adicionais                                                                                                | Peso |
 | ------------------- | ----- | ----------------- | ----------- | ----------------------------------------------------------------------------------------------------------------- | ---- |
 | Roupa Comum         | 1 PC  | –                 | –           | –                                                                                                                 | 0    |
-| Túnica de Monge     |       | 1 de Instinto     | –           | O dano à Postura de Ataques Desarmados aumenta em 1d4.                                                            | 0    |
+| Túnica de Monge     |       | 1 de Instinto     | –           | O dano de Ataques Desarmados aumenta em 2.                                                                        | 0    |
 | Túnica de Mago      |       | 1 de Inteligência | –           | 1d4 de PMs Temporários. Você os obtém ao finalizar um Descanso e os perde ao gastá-los ou ao iniciar um Descanso. | 0    |
 | Vestimenta de Bardo |       | 1 de Presença     | –           | 1d4 de PMs Temporários. Você os obtém ao finalizar um Descanso e os perde ao gastá-los ou ao iniciar um Descanso. | 0    |
 | Manto Clerical      |       | 1 de Instinto     | –           | 1d4 de PMs Temporários. Você os obtém ao finalizar um Descanso e os perde ao gastá-los ou ao iniciar um Descanso. | 0    |
@@ -71,7 +71,7 @@ Feita com esmero por um bom ferreiro, essa Armadura é particularmente confortá
 
 #### Armadura do Guardião
 
-Armadura preferida de brutamontes. Ela torna o movimento particularmente complicado, em troca de ser particularmente impenetrável por boa parte das Criaturas mais fracas.
+Armadura preferida de brutamontes. Ela torna o movimento particularmente complicado, em troca de ser forte contra boa parte das Criaturas mais fracas.
 
 ## Escudos
 

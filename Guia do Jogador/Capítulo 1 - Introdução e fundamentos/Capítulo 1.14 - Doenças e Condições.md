@@ -67,7 +67,7 @@ Sempre que você chega a 0 PVs, você adquire essa Condição. O valor de Morren
 
 Seu Vigor, incluindo o Vigor Temporário, é 0 e não é recuperado enquanto você estiver Morrendo. Você não pode realizar Ações Livres, com exceção de gastar Pontos de Atuação. Você falha automaticamente em Salvaguardas de Reflexos. Você fica desmaiado no chão até que sua situação seja estabilizada.
 
-Um aliado pode realizar um Teste de Medicina (CD 8) para estabilizar você:
+Um aliado pode realizar um Teste de Medicina (CD 12) para estabilizar você:
 
 - **Falha Crítica**: nada acontece, e o aliado não pode realizar o Teste em você por mais 1 hora.
 - **Falha**: nada acontece.

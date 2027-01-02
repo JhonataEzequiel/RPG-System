@@ -4,7 +4,7 @@ Utilizar uma Arma ocupa uma ou 2 mãos. Todas as Armas da Lista de Armas ocupam 
 
 ## Atributos associados
 
-Todas as Armas possuem, por padrão, ao menos um Atributo associado a elas. Algumas possuem 2. Estes são os Atributos que você usará nos seus Testes de Ataque. Além disso, você adiciona o valor desses Atributos ao dano.
+Todas as Armas possuem, por padrão, ao menos um Atributo associado a elas. Algumas possuem 2. Estes são os Atributos que você usará nos seus Testes de Ataque. Além disso, você adiciona o valor desses Atributos ao dano. Se você tiver apenas um associado, adicione ele duas vezes ao dano.
 
 ## Equipar uma Arma em 2 mãos
 
@@ -37,64 +37,64 @@ Por padrão, os Traços não alteram nada na Arma: eles servem apenas como Requi
 
 Os Traços de Estilo são:
 
-| Traço       | Descrição                                                                                    |
-| ----------- | -------------------------------------------------------------------------------------------- |
-| Lâmina      | Armas com gume feito para cortar, como espadas, adagas e machados.                           |
-| Contundente | Armas contundentes, feitas para golpear com a cabeça de um cabo.                             |
-| Haste       | Armas de cabo longo.                                                                         |
-| Punho       | Armas presas ou empunhadas na mão fechada, que estendem o golpe dos punhos.                  |
-| Monge       | Armas comumente utilizadas por monges em seus treinamentos e em combate.                     |
-| Flexível    | Armas que se movem como uma corda ou uma corrente.                                           |
-| Estocada    | Armas capazes de estocar o inimigo a distância ou com grande força, como lanças e rapieiras. |
-| Ágil        | Armas pensadas para precisão e rapidez.                                                      |
+|Traço|Descrição|
+|---|---|
+|Lâmina|Armas com gume feito para cortar, como espadas, adagas e machados.|
+|Contundente|Armas contundentes, feitas para golpear com a cabeça de um cabo.|
+|Haste|Armas de cabo longo.|
+|Punho|Armas presas ou empunhadas na mão fechada, que estendem o golpe dos punhos.|
+|Monge|Armas comumente utilizadas por monges em seus treinamentos e em combate.|
+|Flexível|Armas que se movem como uma corda ou uma corrente.|
+|Estocada|Armas capazes de estocar o inimigo a distância ou com grande força, como lanças e rapieiras.|
+|Ágil|Armas pensadas para precisão e rapidez.|
 
 Os Traços de Classe são:
 
-| Traço  | Descrição                                                                               |
-| ------ | --------------------------------------------------------------------------------------- |
-| Leve   | Armas que se empunham com facilidade, sem exigir força para serem manejadas.            |
-| Média  | Armas que são um meio-termo entre Leves e Pesadas.                                      |
-| Pesada | Armas grandes e difíceis de manejar, em que a massa da própria Arma faz parte do golpe. |
+|Traço|Descrição|
+|---|---|
+|Leve|Armas que se empunham com facilidade, sem exigir força para serem manejadas.|
+|Média|Armas que são um meio-termo entre Leves e Pesadas.|
+|Pesada|Armas grandes e difíceis de manejar, em que a massa da própria Arma faz parte do golpe.|
 
 ## Lista de Armas
 
-|Arma|Preço|Dano|Tipo de Dano|Atributos|Requisitos|Traço de Estilo|Traço de Classe|Característica Única|Aumento de Alcance|Peso|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Manopla de Ferro||1d6|Impacto|Força|2 de Força|Punho|Leve|–|–|2|
-|Clava Pesada||1d12|Impacto|Força|5 de Força|Contundente|Pesada|–|–|7|
-|Soco Inglês||1d4|Impacto|Força|–|Punho|Leve|–|–|1|
-|Katar||1d6|Perfurante|Destreza|1 de Força e 1 de Destreza|Punho, Monge|Leve|–|–|1|
-|Rapieira||1d6|Perfurante|Destreza|2 de Destreza|Lâmina, Ágil, Estocada|Leve|–|–|2|
-|Clava||1d8|Impacto|Força|2 de Força|Contundente|Média|–|–|3|
-|Cimitarra||1d8|Cortante|Destreza|1 de Força e 2 de Destreza|Lâmina, Ágil|Média|–|–|3|
-|Maça||1d8|Impacto|Força|3 de Força|Contundente|Média|–|–|4|
-|Tonfa||1d4|Impacto|Força e Destreza|1 de Destreza|Punho, Monge|Leve|–|–|1|
-|Bastão||1d8|Impacto|Força e Destreza|1 de Força e 1 de Destreza|Monge, Ágil|Média|–|–|2|
-|Maça-Estrela||1d4 e 1d4|Impacto e Perfurante|Força|3 de Força|Contundente|Média|–|–|4|
-|Adaga||1d4|Cortante ou Perfurante|Destreza|–|Lâmina, Ágil|Leve|–|–|1|
-|Lâmina Gêmea||2d6|Cortante|Destreza|3 de Força e 3 de Destreza|Lâmina|Pesada|Você utiliza o dobro do seu valor de Destreza como bônus em vez do valor normal.|–|6|
-|Karambit||1d4|Cortante ou Perfurante|Destreza|1 de Destreza|Lâmina, Punho, Ágil|Leve|–|–|1|
-|Espada Curta||1d6|Cortante ou Perfurante|Força e Destreza|1 de Força|Lâmina|Leve|–|–|2|
-|Clava Imensa||1d12|Impacto|Força|6 de Força|Contundente|Pesada|–|–|10|
-|Machado de Batalha||1d10|Cortante|Força|4 de Força|Lâmina|Média|–|–|4|
-|Nunchaku||1d6|Impacto|Destreza|2 de Destreza|Monge, Flexível, Ágil|Leve|–|–|1|
-|Katana||1d10|Cortante|Força e Destreza|2 de Força e 3 de Destreza|Lâmina, Ágil|Média|–|–|3|
-|Martelo de Guerra||2d6|Impacto ou Perfurante|Força|5 de Força|Contundente|Pesada|–|–|7|
-|Espada Colossal||2d8|Cortante|Força e Destreza|6 de Força e 2 de Destreza|Lâmina|Pesada|–|+1,5 metro|10|
-|Lança||1d8|Perfurante|Força e Destreza|2 de Força e 1 de Destreza|Haste, Estocada|Média|–|+1,5 metro|3|
-|Espada Longa||1d8|Cortante ou Perfurante|Força e Destreza|2 de Força e 1 de Destreza|Lâmina|Média|–|–|3|
-|Urumi||1d8|Cortante|Destreza|3 de Destreza|Lâmina, Flexível, Ágil|Média|–|+1,5 metro|2|
-|Chicote||1d8|Impacto|Destreza|2 de Destreza|Flexível, Ágil|Média|–|+1,5 metro|2|
-|Foice Grande||2d6|Cortante|Força e Destreza|4 de Força e 2 de Destreza|Lâmina, Haste|Pesada|–|+1,5 metro|6|
-|Mangual||1d4 e 1d4|Impacto e Perfurante|Força|3 de Força e 1 de Destreza|Contundente, Flexível|Média|–|+1,5 metro|4|
-|Shotel||1d8|Cortante ou Perfurante|Destreza|1 de Força e 3 de Destreza|Lâmina, Ágil|Média|Ignora 5 de Defesa Física quando o alvo entrar em Guarda.|–|3|
-|Kanabo||1d6 e 1d6|Impacto e Perfurante|Força|6 de Força|Contundente|Pesada|–|–|9|
-|Glaive||2d6|Cortante ou Perfurante|Força e Destreza|4 de Força e 2 de Destreza|Lâmina, Haste, Estocada|Pesada|–|+1,5 metro|6|
-|Alabarda||2d6|Cortante, Perfurante ou Impacto|Força e Destreza|5 de Força e 2 de Destreza|Lâmina, Haste, Estocada|Pesada|–|+1,5 metro|7|
-|Claymore||2d6|Cortante ou Perfurante|Força e Destreza|4 de Força e 1 de Destreza|Lâmina|Pesada|–|–|6|
-|Pique||1d12|Perfurante|Força|4 de Força|Haste, Estocada|Pesada|–|+3 metros|8|
-|Lança de Cavalaria||1d12|Perfurante|Força|5 de Força|Haste, Estocada|Pesada|–|+1,5 metro|8|
-|Guandao||2d8|Cortante ou Perfurante|Força e Destreza|6 de Força e 2 de Destreza|Lâmina, Haste, Estocada|Pesada|–|+1,5 metro|9|
+| Arma               | Preço | Dano      | Tipo de Dano                    | Atributos        | Requisitos                 | Traço de Estilo         | Traço de Classe | Característica Única                                                             | Aumento de Alcance | Peso |
+| ------------------ | ----- | --------- | ------------------------------- | ---------------- | -------------------------- | ----------------------- | --------------- | -------------------------------------------------------------------------------- | ------------------ | ---- |
+| Manopla de Ferro   |       | 1d6       | Impacto                         | Força            | 2 de Força                 | Punho                   | Leve            | –                                                                                | –                  | 2    |
+| Clava Pesada       |       | 1d12      | Impacto                         | Força            | 5 de Força                 | Contundente             | Pesada          | –                                                                                | –                  | 7    |
+| Soco Inglês        |       | 1d4       | Impacto                         | Força            | –                          | Punho                   | Leve            | –                                                                                | –                  | 1    |
+| Katar              |       | 1d6       | Perfurante                      | Destreza         | 1 de Força e 1 de Destreza | Punho, Monge            | Leve            | –                                                                                | –                  | 1    |
+| Rapieira           |       | 1d6       | Perfurante                      | Destreza         | 2 de Destreza              | Lâmina, Ágil, Estocada  | Leve            | –                                                                                | –                  | 2    |
+| Clava              |       | 1d8       | Impacto                         | Força            | 2 de Força                 | Contundente             | Média           | –                                                                                | –                  | 3    |
+| Cimitarra          |       | 1d8       | Cortante                        | Destreza         | 1 de Força e 2 de Destreza | Lâmina, Ágil            | Média           | –                                                                                | –                  | 3    |
+| Maça               |       | 1d8       | Impacto                         | Força            | 3 de Força                 | Contundente             | Média           | –                                                                                | –                  | 4    |
+| Tonfa              |       | 1d4       | Impacto                         | Força e Destreza | 1 de Destreza              | Punho, Monge            | Leve            | –                                                                                | –                  | 1    |
+| Bastão             |       | 1d8       | Impacto                         | Força e Destreza | 1 de Força e 1 de Destreza | Monge, Ágil             | Média           | –                                                                                | –                  | 2    |
+| Maça-Estrela       |       | 1d6 e 1d6 | Impacto e Perfurante            | Força            | 3 de Força                 | Contundente             | Média           | –                                                                                | –                  | 4    |
+| Adaga              |       | 1d4       | Cortante ou Perfurante          | Destreza         | –                          | Lâmina, Ágil            | Leve            | –                                                                                | –                  | 1    |
+| Lâmina Gêmea       |       | 2d6       | Cortante                        | Destreza         | 3 de Força e 3 de Destreza | Lâmina                  | Pesada          | Você utiliza o dobro do seu valor de Destreza como bônus em vez do valor normal. | –                  | 6    |
+| Karambit           |       | 1d4       | Cortante ou Perfurante          | Destreza         | 1 de Destreza              | Lâmina, Punho, Ágil     | Leve            | –                                                                                | –                  | 1    |
+| Espada Curta       |       | 1d6       | Cortante ou Perfurante          | Força e Destreza | 1 de Força                 | Lâmina                  | Leve            | –                                                                                | –                  | 2    |
+| Clava Imensa       |       | 2d8       | Impacto                         | Força            | 6 de Força                 | Contundente             | Pesada          | –                                                                                | –                  | 10   |
+| Machado de Batalha |       | 1d10      | Cortante                        | Força            | 4 de Força                 | Lâmina                  | Média           | –                                                                                | –                  | 4    |
+| Nunchaku           |       | 1d6       | Impacto                         | Destreza         | 2 de Destreza              | Monge, Flexível, Ágil   | Leve            | –                                                                                | –                  | 1    |
+| Katana             |       | 1d10      | Cortante                        | Força e Destreza | 2 de Força e 3 de Destreza | Lâmina, Ágil            | Média           | –                                                                                | –                  | 3    |
+| Martelo de Guerra  |       | 2d6       | Impacto ou Perfurante           | Força            | 5 de Força                 | Contundente             | Pesada          | –                                                                                | –                  | 7    |
+| Espada Colossal    |       | 2d8       | Cortante                        | Força e Destreza | 6 de Força e 2 de Destreza | Lâmina                  | Pesada          | –                                                                                | +1,5 metro         | 10   |
+| Lança              |       | 1d8       | Perfurante                      | Força e Destreza | 2 de Força e 1 de Destreza | Haste, Estocada         | Média           | –                                                                                | +1,5 metro         | 3    |
+| Espada Longa       |       | 1d8       | Cortante ou Perfurante          | Força e Destreza | 2 de Força e 1 de Destreza | Lâmina                  | Média           | –                                                                                | –                  | 3    |
+| Urumi              |       | 1d8       | Cortante                        | Destreza         | 3 de Destreza              | Lâmina, Flexível, Ágil  | Média           | –                                                                                | +1,5 metro         | 2    |
+| Chicote            |       | 1d8       | Impacto                         | Destreza         | 2 de Destreza              | Flexível, Ágil          | Média           | –                                                                                | +1,5 metro         | 2    |
+| Foice Grande       |       | 2d6       | Cortante                        | Força e Destreza | 4 de Força e 2 de Destreza | Lâmina, Haste           | Pesada          | –                                                                                | +1,5 metro         | 6    |
+| Mangual            |       | 1d6 e 1d6 | Impacto e Perfurante            | Força            | 3 de Força e 1 de Destreza | Contundente, Flexível   | Média           | –                                                                                | +1,5 metro         | 4    |
+| Shotel             |       | 1d8       | Cortante ou Perfurante          | Destreza         | 1 de Força e 3 de Destreza | Lâmina, Ágil            | Média           | Ignora 5 de Defesa Física quando o alvo entrar em Guarda.                        | –                  | 3    |
+| Kanabo             |       | 1d8 e 1d8 | Impacto e Perfurante            | Força            | 6 de Força                 | Contundente             | Pesada          | –                                                                                | –                  | 9    |
+| Glaive             |       | 2d6       | Cortante ou Perfurante          | Força e Destreza | 4 de Força e 2 de Destreza | Lâmina, Haste, Estocada | Pesada          | –                                                                                | +1,5 metro         | 6    |
+| Alabarda           |       | 2d6       | Cortante, Perfurante ou Impacto | Força e Destreza | 5 de Força e 2 de Destreza | Lâmina, Haste, Estocada | Pesada          | –                                                                                | +1,5 metro         | 7    |
+| Claymore           |       | 2d6       | Cortante ou Perfurante          | Força e Destreza | 4 de Força e 1 de Destreza | Lâmina                  | Pesada          | –                                                                                | –                  | 6    |
+| Pique              |       | 1d12      | Perfurante                      | Força            | 4 de Força                 | Haste, Estocada         | Pesada          | –                                                                                | +3 metros          | 8    |
+| Lança de Cavalaria |       | 1d12      | Perfurante                      | Força            | 5 de Força                 | Haste, Estocada         | Pesada          | –                                                                                | +1,5 metro         | 8    |
+| Guandao            |       | 2d8       | Cortante ou Perfurante          | Força e Destreza | 6 de Força e 2 de Destreza | Lâmina, Haste, Estocada | Pesada          | –                                                                                | +1,5 metro         | 9    |
 
 ## Armas à Distância
 
@@ -118,18 +118,18 @@ As Armas de Fogo podem disparar uma quantidade de vezes, definida em cada Arma, 
 
 ### Lista de Armas à Distância
 
-|Arma|Tipo|Preço|Dano|Requisitos|Característica Única|Alcance|Peso|
-|---|---|---|---|---|---|---|---|
-|Arco Curto|Arco||1d6|1 de Destreza|–|18 metros|1|
-|Pistola|Arma de Fogo||3d8|3 de Destreza|Recarrega a cada 7 tiros.|24 metros|6|
-|Besta Leve|Besta||2d8|–|–|24 metros|3|
-|Arco Longo|Arco||1d10|1 de Força e 1 de Destreza|–|24 metros|2|
-|Escopeta de Cano Duplo|Arma de Fogo||4d8|5 de Força e 3 de Destreza|Recarrega a cada 2 tiros.|12 metros|8|
-|Besta Pesada|Besta||2d10|–|–|36 metros|5|
-|Arco Curto Composto|Arco||1d8|2 de Destreza|–|24 metros|2|
-|Canhão de Mão|Arma de Fogo||4d8|6 de Força e 3 de Destreza|Recarrega a cada tiro.|12 metros|10|
-|Arco Longo Composto|Arco||1d12|3 de Força e 3 de Destreza|–|30 metros|3|
-|Rifle de Precisão|Arma de Fogo||4d8|6 de Força e 3 de Destreza|Recarrega a cada tiro.|48 metros|9|
+| Arma                   | Tipo         | Preço | Dano | Requisitos                 | Característica Única      | Alcance   | Peso |
+| ---------------------- | ------------ | ----- | ---- | -------------------------- | ------------------------- | --------- | ---- |
+| Arco Curto             | Arco         |       | 1d6  | 1 de Destreza              | –                         | 18 metros | 1    |
+| Pistola                | Arma de Fogo |       | 3d8  | 3 de Destreza              | Recarrega a cada 7 tiros. | 24 metros | 6    |
+| Besta Leve             | Besta        |       | 2d8  | –                          | –                         | 24 metros | 3    |
+| Arco Longo             | Arco         |       | 1d10 | 1 de Força e 1 de Destreza | –                         | 24 metros | 2    |
+| Escopeta de Cano Duplo | Arma de Fogo |       | 4d8  | 5 de Força e 3 de Destreza | Recarrega a cada 2 tiros. | 12 metros | 8    |
+| Besta Pesada           | Besta        |       | 2d10 | –                          | –                         | 36 metros | 5    |
+| Arco Curto Composto    | Arco         |       | 1d8  | 2 de Destreza              | –                         | 24 metros | 2    |
+| Canhão de Mão          | Arma de Fogo |       | 4d8  | 6 de Força e 3 de Destreza | Recarrega a cada tiro.    | 12 metros | 10   |
+| Arco Longo Composto    | Arco         |       | 1d12 | 3 de Força e 3 de Destreza | –                         | 30 metros | 3    |
+| Rifle de Precisão      | Arma de Fogo |       | 4d8  | 6 de Força e 3 de Destreza | Recarrega a cada tiro.    | 48 metros | 9    |
 
 ## Munições
 

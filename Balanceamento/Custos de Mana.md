@@ -4,13 +4,6 @@ Este documento calcula o preço, em PMs, dos efeitos de Magias. O objetivo não 
 
 **Arredondamento dos preços**: some tudo, aplique os fatores e descontos e só então arredonde para o inteiro mais próximo, com 0,5 subindo. O custo mínimo de uma Magia é de 0 PM.
 
-**Como calcular**:
-
-1. some o preço de cada efeito (seções 1 a 5);
-2. multiplique cada efeito pela área ou pela quantidade de alvos (seção 6);
-3. multiplique cada efeito pelo fator de resolução dele (seção 7);
-4. aplique os descontos da Magia (seção 8).
-
 ## 1. Dano e cura
 
 Os preços são por instância (1d6 mais os Atributos), em alvo único, a até 9 metros e com Conjuração de 2 de Vigor.

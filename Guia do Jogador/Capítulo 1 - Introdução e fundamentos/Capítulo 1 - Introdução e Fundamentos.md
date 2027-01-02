@@ -22,7 +22,7 @@ RPG, do inglês _Role-Playing Game_, significa "jogo de interpretação de papé
 
 ### Qual é a motivação para o Beastwhisper existir?
 
-Este sistema visa a levar a modularidade na criação de personagens a outro patamar. A ideia é poder alterar qualquer coisa, desde que isso não atrapalhe o andamento do jogo. Aqui não existem restrições, como classes, que muitas vezes limitam a criação dos personagens. Tudo neste sistema é feito para permitir a expressão máxima da criatividade.
+Este sistema visa a levar a modularidade na criação de personagens a outro patamar. A ideia é poder alterar qualquer coisa, desde que isso não atrapalhe o andamento do jogo. Aqui não existem restrições que limitam demais a criação dos personagens. Tudo neste sistema é feito para permitir a expressão máxima da criatividade.
 
 No Beastwhisper, você encarnará um Caçador. Caçadores são pessoas que buscam relíquias e riquezas pelo mundo. Toda a ideia do jogo é sobrepujar Criaturas poderosas, extraindo delas recursos que permitem a evolução do seu personagem. Caçadores são extremamente bem pagos, e costumam resolver problemas para os cidadãos. Eles saem em Caçadas com frequência, a fim de eliminar Criaturas perigosas, arriscando a própria vida pelo senso de aventura.
 

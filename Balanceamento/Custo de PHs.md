@@ -163,31 +163,28 @@ Em múltiplos alvos, multiplique o preço pela quantidade de alvos, até um máx
 
 ### 4.1 Custos e limites
 
-|Restrição|Desconto|
-|---|---|
-|Custa 1 de Vigor|1/10|
-|Custa 2 de Vigor|1/5|
-|Custa 4 de Vigor|1/3|
-|Custa 6 de Vigor|1/2|
-|Custa Mana|1/24 por PM, até 1/2|
-|Uma vez por Turno ou por Rodada|1/10|
-|Uma vez por Encontro|1/4|
-|Duas vezes por Encontro ou por Descanso|1/4|
-|Uma vez por Tratamento|1/3|
-|Uma vez por Descanso|2/5|
-|Uma vez por alvo|1/10|
+| Restrição                               | Desconto             |
+| --------------------------------------- | -------------------- |
+| Cada 1 de Vigor de custo                | 1/12                 |
+| Custa Mana                              | 1/24 por PM, até 1/2 |
+| Uma vez por Turno ou por Rodada         | 1/24                 |
+| Uma vez por Encontro                    | 1/12                 |
+| Duas vezes por Encontro ou por Descanso | 1/14                 |
+| Uma vez por Tratamento                  | 1/16                 |
+| Uma vez por Descanso                    | 2/5                  |
+| Uma vez por alvo                        | 1/12                 |
 
 ### 4.2 Requisitos de Uso
 
-|Restrição|Desconto|
-|---|---|
-|Exige um item equipado ou a ausência dele (Escudo, Armadura etc.)|1/10|
-|Exige uma Arma com um Traço|1/5|
-|Vale só para um tipo de Ataque|1/6|
-|Vale só para um tipo de dano ou de Magia|1/4|
-|Só vale fora de combate|1/4|
-|Só vale em um ambiente ou contra um tipo de Criatura|1/3|
-|Só vale em uma situação rara (Morrendo, lutando sozinho etc.)|2/5|
+| Restrição                                                         | Desconto |
+| ----------------------------------------------------------------- | -------- |
+| Exige um item equipado ou a ausência dele (Escudo, Armadura etc.) | 1/12     |
+| Exige uma Arma com um Traço                                       | 1/8      |
+| Vale só para um tipo de Ataque                                    | 1/8      |
+| Vale só para um tipo de dano ou de Magia                          | 1/8      |
+| Só vale fora de combate                                           | 1/4      |
+| Só vale em um ambiente ou contra um tipo de Criatura              | 1/6      |
+| Só vale em uma situação rara (Morrendo, lutando sozinho etc.)     | 2/5      |
 
 ### 4.3 Salvaguardas
 
@@ -206,11 +203,11 @@ Cada grau entra como uma fração do preço do efeito na Falha: 0 se nada aconte
 
 ### 4.4 Requisitos de aquisição
 
-|Requisito|Desconto fixo|
-|---|---|
-|Cada ponto de Requisito de Atributo|0,1 PH|
-|Habilidade anterior|0,2 PH por PH do custo dela|
-|Nível mínimo|0,05 PH por Nível|
+| Requisito                           | Desconto fixo               |
+| ----------------------------------- | --------------------------- |
+| Cada ponto de Requisito de Atributo | 0,1 PH                      |
+| Habilidade anterior                 | 0,2 PH por PH do custo dela |
+| Nível mínimo                        | 0,05 PH por Nível           |
 
 Em Requisitos alternativos, como "Força ou Destreza", conte o valor uma única vez.
 
@@ -220,8 +217,12 @@ O orçamento de uma Raça é de 3 PHs, somando todas as Habilidades de Raça del
 
 ## 6. Habilidades de Parágono
 
-Habilidades com o Requisito de ser de uma Raça e estar no Nível 10 custam 3 PHs e não recebem o desconto fixo de Nível.
+Habilidades com o Requisito de ser de uma Raça e estar no Nível 10 custam 3 PHs e não recebem o desconto fixo de Nível. A exceção é o Zhúxióng, que tem como Requisito adquirir um Bambu Lendário.
 
 ## 7. Exemplo
 
 Uma Habilidade que concede +1 PV Máximo por Nível (1 PH) e exige 4 de Força (desconto de 0,4 PH) custa 0,6 PH, arredondado para 1 PH.
+
+## 8. Exceções
+
+Algumas Habilidades são particularmente fracas, mas servem de Requisitos para outras. O custo em PH delas é proposital. Esse documento é mais um guia do que um conjunto de regras a ser seguido.

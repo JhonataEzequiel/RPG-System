@@ -1,6 +1,6 @@
 ## Seu personagem
 
-Você assumirá o papel de um personagem fictício que agirá no mundo narrado pelo Mestre. Este livro utilizará o pronome "você" para se referir ao seu personagem.
+Você assumirá o papel de um personagem fictício que agirá no mundo narrado pelo Mestre. Este livro utilizará o pronome "você" para se referir tanto ao seu personagem, quanto a você, jogador.
 
 ## Funcionamento dos dados
 

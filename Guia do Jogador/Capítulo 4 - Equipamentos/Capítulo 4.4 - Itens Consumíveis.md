@@ -6,33 +6,33 @@ Resinas são itens que podem ser aplicados em alguns equipamentos, concedendo um
 
 As Resinas não deterioram os equipamentos. Adicionar Dano Ígneo, por exemplo, não afeta a Arma em si, queimando-a: apenas se aplica uma fina camada química por cima, que produz a reação ao acertar um Ataque.
 
-|Nome|Itens Aplicáveis|Funcionalidade|Preço|
-|---|---|---|---|
-|Resina Ardente|Armas|Adiciona 10 de Dano Ígneo.||
-|Resina Congelante|Armas|Adiciona 10 de Dano Gélido.||
-|Resina Elétrica|Armas|Adiciona 10 de Dano Elétrico.||
-|Resina Radiante|Armas|Adiciona 10 de Dano Luminoso.||
-|Resina Sombria|Armas|Adiciona 10 de Dano Sombrio.||
-|Resina Sanguínea|Armas|Adiciona 10 de Dano Sanguíneo.||
-|Resina Pura|Armas|Adiciona 10 ao Dano Físico de uma Arma. Caso a Arma já cause algum tipo de Dano Físico, o dano adicional é de um dos tipos da Arma, à sua escolha. Caso contrário, você escolhe o tipo de Dano Físico adicional.||
-|Resina de Escudo|Escudos|Aumenta em 5 a Defesa Física e a Defesa Mágica ao entrar em Guarda.||
-|Resina Venenosa|Armas|Adiciona 5 de Dano Venenoso Contínuo.||
+| Nome              | Itens Aplicáveis | Funcionalidade                                                                                                                                                                                                   | Preço |
+| ----------------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
+| Resina Ardente    | Armas            | Adiciona 10 de Dano Ígneo.                                                                                                                                                                                       |       |
+| Resina Congelante | Armas            | Adiciona 10 de Dano Gélido.                                                                                                                                                                                      |       |
+| Resina Elétrica   | Armas            | Adiciona 10 de Dano Elétrico.                                                                                                                                                                                    |       |
+| Resina Radiante   | Armas            | Adiciona 10 de Dano Luminoso.                                                                                                                                                                                    |       |
+| Resina Sombria    | Armas            | Adiciona 10 de Dano Sombrio.                                                                                                                                                                                     |       |
+| Resina Sanguínea  | Armas            | Adiciona 10 de Dano Sanguíneo.                                                                                                                                                                                   |       |
+| Resina Pura       | Armas            | Adiciona 10 ao Dano Físico de uma Arma. Caso a Arma já cause algum tipo de Dano Físico, o dano adicional é de um dos tipos da Arma, à sua escolha. Caso contrário, você escolhe o tipo de Dano Físico adicional. |       |
+| Resina de Escudo  | Escudos          | Aumenta em 5 a Defesa Física e a Defesa Mágica ao entrar em Guarda.                                                                                                                                              |       |
+| Resina Venenosa   | Armas            | Adiciona 5 de Dano Venenoso Contínuo por 3 Rodadas.                                                                                                                                                              |       |
 
 ## Itens Arremessáveis
 
 Existem alguns Itens Arremessáveis capazes de causar dano ou um efeito negativo a um inimigo. O custo de Vigor para arremessá-los é 2, assim como o de qualquer outro item. A tabela a seguir detalha os Itens Arremessáveis:
 
-|Item|Funcionalidade|Preço|
-|---|---|---|
-|Bomba Incendiária|Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Ígneo.||
-|Urna de Bruxaria|Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Sombrio.||
-|Azagaia|Pequeno dardo de arremesso que causa 2d12 de Dano Perfurante por Ataque.||
-|Raio Engarrafado|Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Elétrico.||
-|Ventania Congelante|Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Gélido.||
-|Granada de Estilhaços|A granada explode, liberando dezenas de espinhos em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Perfurante.||
-|Frasco de Água Benta|Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Luminoso.||
-|Frasco de Ácido|Diminui a Defesa Física do alvo em 5 por 2 Rodadas.||
-|Bomba Venenosa|Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Venenoso.||
+| Item                  | Funcionalidade                                                                                                            | Preço |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------- | ----- |
+| Bomba Incendiária     | Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Ígneo.                                              |       |
+| Urna de Bruxaria      | Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Sombrio.                                            |       |
+| Azagaia               | Pequeno dardo de arremesso que causa 2d12 de Dano Perfurante por Ataque.                                                  |       |
+| Raio Engarrafado      | Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Elétrico.                                           |       |
+| Ventania Congelante   | Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Gélido.                                             |       |
+| Granada de Estilhaços | A granada explode, liberando dezenas de espinhos em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Perfurante. |       |
+| Frasco de Água Benta  | Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Luminoso.                                           |       |
+| Frasco de Ácido       | Diminui a Defesa Física do alvo em 5 por 2 Rodadas.                                                                       |       |
+| Bomba Venenosa        | Explosão em uma área esférica de 3 metros de raio. Causa 2d12 de Dano Venenoso.                                           |       |
 
 ## Poções
 
@@ -40,33 +40,33 @@ Poções são itens portáteis que garantem um efeito ao seu corpo quando são c
 
 ### Poções de Restauração
 
-|Item|Funcionalidade|Preço|
-|---|---|---|
-|Poção de Cura Menor|Restaura 1d10 + 5 PVs.||
-|Poção de Cura Média|Restaura 3d10 + 15 PVs.||
-|Poção de Cura Maior|Restaura 5d10 + 50 PVs.||
-|Poção de Mana Menor|Restaura 1d10 PMs.||
-|Poção de Mana Média|Restaura 3d10 PMs.||
-|Poção de Mana Maior|Restaura 5d10 PMs.||
+| Item                | Funcionalidade          | Preço |
+| ------------------- | ----------------------- | ----- |
+| Poção de Cura Menor | Restaura 1d10 + 5 PVs.  |       |
+| Poção de Cura Média | Restaura 3d10 + 15 PVs. |       |
+| Poção de Cura Maior | Restaura 5d10 + 50 PVs. |       |
+| Poção de Mana Menor | Restaura 1d10 PMs.      |       |
+| Poção de Mana Média | Restaura 3d10 PMs.      |       |
+| Poção de Mana Maior | Restaura 5d10 PMs.      |       |
 
 ### Outras Poções
 
 As outras Poções têm efeitos diversos, que estão detalhados a seguir:
 
-|Item|Funcionalidade|Preço|
-|---|---|---|
-|Poção de Atributo|Aumenta em 2 um Atributo, à sua escolha, por 1 Encontro.||
-|Poção de Respiração|Você pode respirar debaixo d'água por 1 hora.||
-|Poção de Escalada|Você se torna capaz de escalar superfícies verticais planas sem precisar de Testes para tal. Suas mãos e seus pés grudam nas paredes. Seu Deslocamento Vertical é igual ao seu Deslocamento Terrestre. Dura 1 hora.||
-|Poção de Visão no Escuro|Você tem Visão no Escuro em um alcance de 18 metros por 1 hora.||
-|Poção de Invisibilidade|Você se torna Invisível por 1 Encontro.||
-|Poção de Levitação|Você é capaz de levitar, ganhando seu Deslocamento Terrestre como Deslocamento Aéreo por 1 Encontro. Você também pode escolher cair normalmente e negar completamente o dano de Queda Livre.||
-|Poção de Resistência (Ígneo, Gélido ou Elétrico)|Aumenta em 15 a sua Defesa a um tipo de Dano Elemental, a depender da Poção. Dura 1 Encontro.||
-|Poção de Encolhimento|Seu Tamanho é reduzido em uma categoria por 1 Encontro. Se você for Grande, por exemplo, se tornará uma Criatura de Tamanho Médio, e assim por diante. O limite é Minúsculo.||
-|Poção de Crescimento|Seu Tamanho é aumentado em uma categoria por 1 Encontro. Se você for Grande, por exemplo, se tornará uma Criatura de Tamanho Enorme, e assim por diante. O limite é Colossal.||
-|Poção de Regeneração|Regeneração de 2d8 PVs por 1 Encontro.||
-|Bafo de Dragão|Ao consumir, você ganha a capacidade de soprar um projétil que cai em um local dentro do seu alcance de arremesso. Esse projétil explode, liberando energia dracônica. Uma área esférica de 3 metros de raio é afetada, causando 3d12 de Dano Sombrio Persistente por 3 Rodadas.||
-|Poção de Velocidade|Você ganha 3 de Vigor Temporário.||
+| Item                                             | Funcionalidade                                                                                                                                                                                                                                                                   | Preço |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
+| Poção de Atributo                                | Aumenta em 2 um Atributo, à sua escolha, por 1 Encontro.                                                                                                                                                                                                                         |       |
+| Poção de Respiração                              | Você pode respirar debaixo d'água por 1 hora.                                                                                                                                                                                                                                    |       |
+| Poção de Escalada                                | Você se torna capaz de escalar superfícies verticais planas sem precisar de Testes para tal. Suas mãos e seus pés grudam nas paredes. Seu Deslocamento Vertical é igual ao seu Deslocamento Terrestre. Dura 1 hora.                                                              |       |
+| Poção de Visão no Escuro                         | Você tem Visão no Escuro em um alcance de 18 metros por 1 hora.                                                                                                                                                                                                                  |       |
+| Poção de Invisibilidade                          | Você se torna Invisível por 1 Encontro.                                                                                                                                                                                                                                          |       |
+| Poção de Levitação                               | Você é capaz de levitar, ganhando seu Deslocamento Terrestre como Deslocamento Aéreo por 1 Encontro. Você também pode escolher cair normalmente e negar completamente o dano de Queda Livre.                                                                                     |       |
+| Poção de Resistência (Ígneo, Gélido ou Elétrico) | Aumenta em 15 a sua Defesa a um tipo de Dano Elemental, a depender da Poção. Dura 1 Encontro.                                                                                                                                                                                    |       |
+| Poção de Encolhimento                            | Seu Tamanho é reduzido em uma categoria por 1 Encontro. Se você for Grande, por exemplo, se tornará uma Criatura de Tamanho Médio, e assim por diante. O limite é Minúsculo.                                                                                                     |       |
+| Poção de Crescimento                             | Seu Tamanho é aumentado em uma categoria por 1 Encontro. Se você for Grande, por exemplo, se tornará uma Criatura de Tamanho Enorme, e assim por diante. O limite é Colossal.                                                                                                    |       |
+| Poção de Regeneração                             | Regeneração de 2d8 PVs por 1 Encontro.                                                                                                                                                                                                                                           |       |
+| Bafo de Dragão                                   | Ao consumir, você ganha a capacidade de soprar um projétil que cai em um local dentro do seu alcance de arremesso. Esse projétil explode, liberando energia dracônica. Uma área esférica de 3 metros de raio é afetada, causando 3d12 de Dano Sombrio Persistente por 3 Rodadas. |       |
+| Poção de Velocidade                              | Você ganha 3 de Vigor Temporário.                                                                                                                                                                                                                                                |       |
 
 ## Venenos
 

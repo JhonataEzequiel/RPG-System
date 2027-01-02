@@ -22,7 +22,7 @@ O Arquétipo do Druida representa o habitante e defensor das florestas e matas, 
 
 **Custo de Pontos de Habilidade**: 1 | **Requisitos de Atributos**: 2 de Instinto
 
-- **Druídico** (Passiva): você aprende o Idioma Druídico, uma língua secreta dos druidas, além dos Idiomas que já conhece. Com ele, você pode dar comandos simples a plantas e animais, que os seguem, desde que não sejam levados a se machucar de alguma forma. Esse Idioma também serve como um código entre os druidas, já que somente eles são capazes de compreendê-lo.
+- **Druídico** (Passiva): você aprende o Idioma Florês. Além disso, você pode dar comandos simples a plantas e animais, que os seguem, desde que não sejam levados a se machucar de alguma forma.
 
 ## Força Animal
 

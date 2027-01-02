@@ -16,17 +16,17 @@ O custo de aprimoramento varia de acordo com qual aprimoramento está sendo feit
 
 Armas, Armaduras e Escudos possuem Espaços de Runa. Eles simbolizam o quanto um item pode ser alterado magicamente sem Transbordar. Ao Transbordar, a quantidade de Espaços de Runa em um item dobra, mas ele perde todos os efeitos de aprimoramentos feitos até então. Armas, Armaduras e Escudos possuem 3 Espaços de Runa, enquanto os outros tipos de item possuem apenas 1. A exceção são os itens que você usa para conjurar Magias através da Conjuração Instrumental, cujas regras estão disponíveis no Capítulo 6 – Magias. Apenas itens com 3 Espaços de Runa podem Transbordar.
 
-As Runas são pedras gravadas com uma letra, que guardam em seu interior uma energia mágica abundante. Elas podem ser de 5 raridades: Comum, Incomum, Rara, Mítica e Lendária. Um ferreiro mágico (mago capaz de ler as Runas) consegue extrair o poder de uma Runa e aplicá-lo em um item. A Runa é perdida no processo, e o item recebe o efeito da Runa. Essa extração e aplicação levam 8 horas para serem finalizadas. Uma vez que um item receba o efeito de uma Runa, ela ainda pode ser removida do item. Fazer isso, no entanto, faz com que o efeito se perca permanentemente. Para remover o efeito de uma Runa de um item é necessária 1 hora.
+As Runas são pedras gravadas com uma letra, que guardam em seu interior uma energia mágica abundante. Elas podem ser de 5 raridades: Comum, Incomum, Rara, Mítica e Lendária. Um ferreiro mágico (mago capaz de ler as Runas) consegue extrair o poder de uma Runa e aplicá-lo em um item. A Runa é perdida no processo, e o item recebe o efeito da Runa. Essa extração e aplicação levam 2 horas para serem finalizadas. Uma vez que um item receba o efeito de uma Runa, ela ainda pode ser removida do item. Fazer isso, no entanto, faz com que o efeito se perca permanentemente. Para remover o efeito de uma Runa de um item é necessária 1 hora.
 
 Os preços das Runas variam de acordo com a sua raridade. O ferreiro mágico cobra um preço para aplicar a Runa que varia de acordo com a raridade dela. Você também pode comprar uma Runa em diversos locais. Runas mais raras estão disponíveis apenas em locais específicos, como um grande centro de vendas de uma capital ou uma loja prestigiada.
 
-|Runa|Preço de Aplicação|Preço da Runa|
-|---|---|---|
-|Comum|5 PO|5 PO|
-|Incomum|250 PO|500 PO|
-|Rara|500 PO|1.000 PO|
-|Mítica|1.500 PO|3.000 PO|
-|Lendária|2.500 PO|5.000 PO|
+| Runa     | Preço de Aplicação | Preço da Runa |
+| -------- | ------------------ | ------------- |
+| Comum    | 5 PO               | 20 PO         |
+| Incomum  | 250 PO             | 500 PO        |
+| Rara     | 500 PO             | 1.000 PO      |
+| Mítica   | 1.500 PO           | 3.000 PO      |
+| Lendária | 2.500 PO           | 5.000 PO      |
 
 ### Lista de Runas
 
